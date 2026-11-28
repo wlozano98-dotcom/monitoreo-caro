@@ -1,79 +1,29 @@
 {
   "vinetas": [
-    "Medios del país y extranjeros replican el balance SNGR: 34 muertos y 126.935 afectados; damnificados difieren (casi 47.000 o cerca de 50.000).",
-    "El voto del domingo domina medios: CNE reubica 11 recintos, vigila otros 37 y no logró sesionar sobre Babahoyo.",
-    "Críticas en YouTube bajan (6 frente a 9 ayer), pero insisten en falta de prevención y comparan con Perú, que cerró clases.",
-    "Cifras de ríos no coinciden: El Universo reporta 42 desbordamientos el viernes; IMTV, 36. Milagro inundado suma 25.293 vistas."
+    "El balance oficial de 34 fallecidos y 126.935 afectados domina medios nacionales e internacionales; los damnificados difieren: 47.000 o 50.000.",
+    "El CNE reubicó 21 recintos en seis provincias y, a horas de votar, aún no definía qué pasa en Babahoyo.",
+    "Crítica directa casi nula en medios: 1 pieza crítica de 169 en 24 h; en YouTube reclaman prevención y comparan con Perú.",
+    "Nuevos frentes: 40 ríos desbordados, emergencia en Pindal y cantones de Loja, Inocar advierte mareas de tres metros en Esmeraldas."
   ],
   "fuentes_vinetas": [
-    ["62f77aa965", "e671c99e44", "8151d3b3db", "a3896d9296"],
-    ["b547cffd9f", "06b2cde256", "592a1c7c95"],
-    ["cb5d5ecdbc", "fbf0bd8f89", "a37fe6bbd3", "e35c1d06d3"],
-    ["c802593850", "52b923ad12", "65e9416076"]
+    ["751e2ab574", "3587d801ca", "147e3e38c8", "100e6a4f05", "8f89041fb1", "f4fb0a106a"],
+    ["a34ab75659", "4557655f10", "ea033e012e", "4f0ab651d5", "3e0a30d1d2"],
+    ["cb5d5ecdbc", "e35c1d06d3", "fbf0bd8f89"],
+    ["e756ffe477", "34bac4b23e", "c5f4efca2d", "9553631c45", "d623a7bed0"]
   ],
   "acciones": [
-    {
-      "accion": "Publicar con CNE e Inamhi parte de lluvia para los 37 recintos vigilados, sábado y domingo.",
-      "porque": "CNE reubicó 11 recintos, vigila 37 y no logró sesionar sobre Babahoyo; Teleamazonas y Ecuavisa preguntan si se suspenden elecciones.",
-      "base_legal": "Art. 61 y 64.6",
-      "fuentes": ["06b2cde256", "592a1c7c95", "684dc2eacc", "819b70113e", "05edea2f65"]
-    },
-    {
-      "accion": "Enviar a medios un único corte diario: fallecidos, damnificados, desbordamientos, hora de corte.",
-      "porque": "Damnificados aparecen como casi 47.000 o cerca de 50.000; desbordamientos como 42 o 36; medios extranjeros replican sin fuente única.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": ["e671c99e44", "8151d3b3db", "c802593850", "52b923ad12"]
-    },
-    {
-      "accion": "Publicar en la web entregas en Los Ríos: kits, bonos y albergados, sin imagen política.",
-      "porque": "Más de 4.000 damnificados en Los Ríos recibirán bono; albergados difieren (160 Babahoyo, 276 Los Ríos); Radio Pichincha recoge críticas por campaña.",
-      "base_legal": "Art. 73 y 78.5",
-      "fuentes": ["8ff496d746", "19d500302b", "d0224afa15", "67fa301bb6"]
-    }
+    {"accion": "Difundir con CNE y ECU 911 vías cerradas y alertas para votantes este domingo", "porque": "Panorama y Metro reportan 55 tramos viales afectados en 17 provincias; el CNE reubicó 21 recintos y Babahoyo seguía sin decisión.", "base_legal": "Art. 23.5 y 61", "fuentes": ["c00c0c4a36", "13ffdcadfa", "a34ab75659", "4f0ab651d5", "b707ec622a"]},
+    {"accion": "Publicar en el informe diario una sola cifra de damnificados, explicando el cambio", "porque": "MSN y El Tiempo hablan de cerca de 47.000 damnificados; El Universo, de cerca de 50.000; ambos con 34 fallecidos.", "base_legal": "Art. 61, 72 y 73", "fuentes": ["147e3e38c8", "b0728ecd8f", "100e6a4f05", "8151d3b3db"]},
+    {"accion": "Ofrecer al COE de Loja apoyo subsidiario en Pindal, Puyango, Celica y Macará", "porque": "Teleamazonas reporta emergencia en Pindal; Metro Ecuador, evacuaciones, viviendas dañadas y al menos 12 personas en albergues en Loja.", "base_legal": "Art. 13, 14 y 21.4", "fuentes": ["c5f4efca2d", "9553631c45", "0504c08ed1", "655c3f2866"]}
   ],
   "narrativas": [
-    {
-      "titulo": "La lluvia amenaza el voto del domingo",
-      "explicacion": "Una decena de medios replica la reubicación de 11 recintos por el CNE y su imposibilidad de sesionar sobre Babahoyo; comentarios piden suspender. Si hay incidentes el domingo, se preguntará por la previsión del Estado.",
-      "ids": ["b547cffd9f", "06b2cde256", "592a1c7c95", "c15bd1a1cc", "51a70abb67", "3c34b9509a", "850ca09d38", "be13294d48", "fc3cf85ba1", "244692d70d", "b4c14c1a7c", "b607050cf9", "fb7c5b727a", "cb5c8e103f", "4d6311279d", "684dc2eacc", "7589c504ff", "df433ebde9", "f4e39e83ca", "84c5e92912"]
-    },
-    {
-      "titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
-      "explicacion": "La República, Primicias, El Universo, Teleamazonas y Latina muestran el 80 % de Babahoyo inundado, canoas sin chalecos y un puente caído en Montalvo; la SNGR habla de 63.000 expuestos. Es donde se medirá la llegada de la ayuda.",
-      "ids": ["feb3d7fbe9", "30afbb37cf", "dbd0540596", "320f2ff2f2", "e1a58f9ffb", "19d500302b", "d0224afa15", "f384254ebe", "33486265b4", "e1844262a9", "784b0a2929", "3c7de4d58d", "8e01df5e3a"]
-    },
-    {
-      "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, Vistazo, TC Televisión y La República destacan el bono para más de 4.000 damnificados de Los Ríos, bienes de la Aduana, kits y la visita de Noboa a Portoviejo. Oportunidad para mostrar la ayuda con datos, no con imagen política.",
-      "ids": ["8ff496d746", "1919b87386", "71486e43ca", "67ddab36cb", "2360c60401", "e5245d7d73", "657e2f4497", "b0bbf3c1e9", "3f0b21d818", "d8e121beb5"]
-    },
-    {
-      "titulo": "El país no está preparado para emergencias",
-      "explicacion": "Comentarios en YouTube acusan falta de plan de prevención y de obras de desagüe, y comparan con Perú, que terminó el año escolar. Riesgo de que la falta de prevención se atribuya a la Secretaría.",
-      "ids": ["cb5d5ecdbc", "fbf0bd8f89", "3c3b46ef00", "94485e2ec1", "a37fe6bbd3", "e35c1d06d3", "01db687ae6"]
-    },
-    {
-      "titulo": "Culpan a los municipios de inundarse cada año",
-      "explicacion": "FM Mundo recoge que, según Riesgos, municipios no ejecutan planes de prevención; Extra y Radio Canal Águila señalan basura en canales y falta de dragado en Guayaquil y Samborondón. Respalda a la Secretaría, pero exige mostrar acompañamiento a esos GAD.",
-      "ids": ["3990944078", "888bdb1360", "eeb8ba7787", "812450e915", "04eeaccb45", "b8fd8ec2ca"]
-    },
-    {
-      "titulo": "Las autoridades están en campaña y no ayudan",
-      "explicacion": "Radio Pichincha recoge cuestionamientos a Noboa por priorizar la campaña frente al despliegue tardío en Manabí; comentarios hablan de ayuda para fotos. Riesgo para Carolina si la entrega de ayuda se asocia a la campaña.",
-      "ids": ["67fa301bb6", "511fc8b233", "e2d472e00d", "31646de3e0"]
-    }
+    {"titulo": "La lluvia amenaza el voto del domingo", "explicacion": "Ecuavisa, Metro, Vistazo, La República y La Hora siguen la reubicación de recintos, que subió de 11 a 21, y la indecisión sobre Babahoyo. Si hay incidentes el domingo, se preguntará por la previsión del Estado.", "ids": ["0847fe2062", "a34ab75659", "4557655f10", "ea033e012e", "722ee35996", "4f0ab651d5", "3e0a30d1d2", "803e67150c", "b3da96a907", "69907c98a5", "13ffdcadfa", "376ccb519b", "c00c0c4a36", "7589c504ff", "592a1c7c95", "68c3fc551f", "06b2cde256", "684dc2eacc", "4d6311279d"]},
+    {"titulo": "Babahoyo y Los Ríos quedaron bajo el agua", "explicacion": "Primicias, La República, El Universo y Teleamazonas muestran canoas en lugar de autos y agua de 1,25 m en la vía a Jujan; la SNGR habla de 63.000 expuestos. Es donde se medirá la llegada de la ayuda.", "ids": ["696f528013", "f61a0f5120", "f1d8956646", "b9488a7341", "33486265b4", "feb3d7fbe9", "dbd0540596", "320f2ff2f2", "30afbb37cf", "44fc12b79c"]},
+    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "El Universo, El Diario, La República y TC Televisión destacan el bono de vivienda de hasta USD 964, el bono para más de 4.000 damnificados de Los Ríos, bienes de la Aduana y la visita de Noboa a Portoviejo. Oportunidad para mostrar la ayuda con datos, sin imagen política.", "ids": ["bf62b3fc17", "123ea03ece", "6d045fc828", "8ff496d746", "1919b87386", "71486e43ca", "67ddab36cb", "2360c60401", "e5245d7d73", "657e2f4497", "b0bbf3c1e9"]},
+    {"titulo": "El país no está preparado para emergencias", "explicacion": "Comentarios en YouTube acusan falta de plan de prevención y de obras de desagüe y comparan con Perú, que terminó el año escolar; Radio Pichincha recoge críticas por atención tardía en Manabí. Riesgo de que la falta de prevención se atribuya a la Secretaría.", "ids": ["e35c1d06d3", "cb5d5ecdbc", "fbf0bd8f89", "3c3b46ef00", "a37fe6bbd3", "01db687ae6", "6cd83329fa", "67fa301bb6"]},
+    {"titulo": "Culpan a los municipios de inundarse cada año", "explicacion": "Comentarios y Extra señalan alcantarillas tapadas, basura en canales y falta de dragado en Guayaquil y Samborondón. Respalda el mensaje de prevención local, pero exige mostrar acompañamiento de la Secretaría a esos GAD.", "ids": ["2369ca35c0", "dc3f064687", "de67fecc06", "04eeaccb45", "812450e915", "b8fd8ec2ca", "888bdb1360", "eeb8ba7787", "d8da15139b"]},
+    {"titulo": "Es un Superniño con cifras nunca vistas", "explicacion": "El Mundo, Acento y medios de la región repiten los 34 muertos que reporta la SNGR y hablan de un 'meganiño'. La Secretaría aparece como fuente oficial: oportunidad de fijar las cifras, riesgo si difieren entre reportes.", "ids": ["8f89041fb1", "95052501ab", "de0b75ad0b", "117dc14e73", "f4fb0a106a", "0d118f8c24", "751e2ab574", "580cb551e3", "f529f54853", "147e3e38c8", "100e6a4f05"]}
   ],
-  "rumores": [
-    {
-      "titulo": "No habrá elecciones en Manabí",
-      "explicacion": "Comentario en YouTube de Teleamazonas afirma que no habrá elecciones en Manabí; las piezas solo informan reubicación de recintos por el CNE. Respuesta: remitir a la información oficial del CNE sobre recintos (arts. 61 y 72).",
-      "ids": ["c8b84b0106", "3c34b9509a"]
-    },
-    {
-      "titulo": "Cantones desaparecerán y habrá más de mil muertos",
-      "explicacion": "Comentario en YouTube anuncia cantones que desaparecen y más de mil muertos, sin fuente. Respuesta: pronóstico del Inamhi y balance oficial de la SNGR con hora de corte (arts. 61 y 72).",
-      "ids": ["1ce78a9de6"]
-    }
-  ],
+  "rumores": [],
   "hitos": []
 }
