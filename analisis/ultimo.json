@@ -1,29 +1,191 @@
 {
   "vinetas": [
-    "El balance oficial de 34 fallecidos y 126.935 afectados domina medios nacionales e internacionales; los damnificados difieren: 47.000 o 50.000.",
-    "El CNE reubicó 21 recintos en seis provincias y, a horas de votar, aún no definía qué pasa en Babahoyo.",
-    "Crítica directa casi nula en medios: 1 pieza crítica de 169 en 24 h; en YouTube reclaman prevención y comparan con Perú.",
-    "Nuevos frentes: 40 ríos desbordados, emergencia en Pindal y cantones de Loja, Inocar advierte mareas de tres metros en Esmeraldas."
+    "Se vota mañana: el CNE reubicó 21 recintos en seis provincias; Ecuavisa reporta nuevos puntos de votación en Babahoyo.",
+    "Primicias: diez cantones en emergencia; 40 ríos desbordados, 30 en Guayas y Los Ríos, según El Universo.",
+    "El balance oficial de 34 fallecidos circula en medios internacionales; los damnificados difieren entre reportes: 47.000 o cerca de 50.000.",
+    "Crítica directa baja: 1 pieza crítica de 169 en medios; en YouTube piden prevención y comparan con Perú."
   ],
   "fuentes_vinetas": [
-    ["751e2ab574", "3587d801ca", "147e3e38c8", "100e6a4f05", "8f89041fb1", "f4fb0a106a"],
-    ["a34ab75659", "4557655f10", "ea033e012e", "4f0ab651d5", "3e0a30d1d2"],
-    ["cb5d5ecdbc", "e35c1d06d3", "fbf0bd8f89"],
-    ["e756ffe477", "34bac4b23e", "c5f4efca2d", "9553631c45", "d623a7bed0"]
+    [
+      "a34ab75659",
+      "4557655f10",
+      "ea033e012e",
+      "4f0ab651d5",
+      "3e0a30d1d2",
+      "0847fe2062"
+    ],
+    [
+      "ebcbd1e616",
+      "e756ffe477",
+      "34bac4b23e",
+      "522137d2d3"
+    ],
+    [
+      "751e2ab574",
+      "8f89041fb1",
+      "f4fb0a106a",
+      "147e3e38c8",
+      "b0728ecd8f",
+      "100e6a4f05",
+      "8151d3b3db"
+    ],
+    [
+      "cb5d5ecdbc",
+      "fbf0bd8f89",
+      "e35c1d06d3",
+      "a37fe6bbd3"
+    ]
   ],
   "acciones": [
-    {"accion": "Difundir con CNE y ECU 911 vías cerradas y alertas para votantes este domingo", "porque": "Panorama y Metro reportan 55 tramos viales afectados en 17 provincias; el CNE reubicó 21 recintos y Babahoyo seguía sin decisión.", "base_legal": "Art. 23.5 y 61", "fuentes": ["c00c0c4a36", "13ffdcadfa", "a34ab75659", "4f0ab651d5", "b707ec622a"]},
-    {"accion": "Publicar en el informe diario una sola cifra de damnificados, explicando el cambio", "porque": "MSN y El Tiempo hablan de cerca de 47.000 damnificados; El Universo, de cerca de 50.000; ambos con 34 fallecidos.", "base_legal": "Art. 61, 72 y 73", "fuentes": ["147e3e38c8", "b0728ecd8f", "100e6a4f05", "8151d3b3db"]},
-    {"accion": "Ofrecer al COE de Loja apoyo subsidiario en Pindal, Puyango, Celica y Macará", "porque": "Teleamazonas reporta emergencia en Pindal; Metro Ecuador, evacuaciones, viviendas dañadas y al menos 12 personas en albergues en Loja.", "base_legal": "Art. 13, 14 y 21.4", "fuentes": ["c5f4efca2d", "9553631c45", "0504c08ed1", "655c3f2866"]}
+    {
+      "accion": "Difundir desde las 6:00, con CNE y ECU 911, vías cerradas y alertas para votantes",
+      "porque": "Panorama y Metro reportan 55 tramos viales afectados en 17 provincias; CNE reubicó 21 recintos y vigilaba otros 37 en riesgo.",
+      "base_legal": "Art. 23.5 y 61",
+      "fuentes": [
+        "c00c0c4a36",
+        "13ffdcadfa",
+        "a34ab75659",
+        "06b2cde256",
+        "b707ec622a"
+      ]
+    },
+    {
+      "accion": "Publicar una sola cifra oficial de damnificados y explicar por qué cambió",
+      "porque": "MSN y El Tiempo hablan de cerca de 47.000 damnificados; El Universo, de cerca de 50.000; ambos con 34 fallecidos.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": [
+        "147e3e38c8",
+        "b0728ecd8f",
+        "100e6a4f05",
+        "8151d3b3db"
+      ]
+    },
+    {
+      "accion": "Ofrecer al COE de Loja apoyo subsidiario en Pindal, Puyango, Celica y Macará",
+      "porque": "Teleamazonas reporta emergencia en Pindal; Metro Ecuador, evacuaciones y al menos 12 personas en albergues; Primicias, cantones aislados por derrumbes.",
+      "base_legal": "Art. 13, 14 y 21.4",
+      "fuentes": [
+        "c5f4efca2d",
+        "9553631c45",
+        "0504c08ed1",
+        "d1a56fffb1"
+      ]
+    }
   ],
   "narrativas": [
-    {"titulo": "La lluvia amenaza el voto del domingo", "explicacion": "Ecuavisa, Metro, Vistazo, La República y La Hora siguen la reubicación de recintos, que subió de 11 a 21, y la indecisión sobre Babahoyo. Si hay incidentes el domingo, se preguntará por la previsión del Estado.", "ids": ["0847fe2062", "a34ab75659", "4557655f10", "ea033e012e", "722ee35996", "4f0ab651d5", "3e0a30d1d2", "803e67150c", "b3da96a907", "69907c98a5", "13ffdcadfa", "376ccb519b", "c00c0c4a36", "7589c504ff", "592a1c7c95", "68c3fc551f", "06b2cde256", "684dc2eacc", "4d6311279d"]},
-    {"titulo": "Babahoyo y Los Ríos quedaron bajo el agua", "explicacion": "Primicias, La República, El Universo y Teleamazonas muestran canoas en lugar de autos y agua de 1,25 m en la vía a Jujan; la SNGR habla de 63.000 expuestos. Es donde se medirá la llegada de la ayuda.", "ids": ["696f528013", "f61a0f5120", "f1d8956646", "b9488a7341", "33486265b4", "feb3d7fbe9", "dbd0540596", "320f2ff2f2", "30afbb37cf", "44fc12b79c"]},
-    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "El Universo, El Diario, La República y TC Televisión destacan el bono de vivienda de hasta USD 964, el bono para más de 4.000 damnificados de Los Ríos, bienes de la Aduana y la visita de Noboa a Portoviejo. Oportunidad para mostrar la ayuda con datos, sin imagen política.", "ids": ["bf62b3fc17", "123ea03ece", "6d045fc828", "8ff496d746", "1919b87386", "71486e43ca", "67ddab36cb", "2360c60401", "e5245d7d73", "657e2f4497", "b0bbf3c1e9"]},
-    {"titulo": "El país no está preparado para emergencias", "explicacion": "Comentarios en YouTube acusan falta de plan de prevención y de obras de desagüe y comparan con Perú, que terminó el año escolar; Radio Pichincha recoge críticas por atención tardía en Manabí. Riesgo de que la falta de prevención se atribuya a la Secretaría.", "ids": ["e35c1d06d3", "cb5d5ecdbc", "fbf0bd8f89", "3c3b46ef00", "a37fe6bbd3", "01db687ae6", "6cd83329fa", "67fa301bb6"]},
-    {"titulo": "Culpan a los municipios de inundarse cada año", "explicacion": "Comentarios y Extra señalan alcantarillas tapadas, basura en canales y falta de dragado en Guayaquil y Samborondón. Respalda el mensaje de prevención local, pero exige mostrar acompañamiento de la Secretaría a esos GAD.", "ids": ["2369ca35c0", "dc3f064687", "de67fecc06", "04eeaccb45", "812450e915", "b8fd8ec2ca", "888bdb1360", "eeb8ba7787", "d8da15139b"]},
-    {"titulo": "Es un Superniño con cifras nunca vistas", "explicacion": "El Mundo, Acento y medios de la región repiten los 34 muertos que reporta la SNGR y hablan de un 'meganiño'. La Secretaría aparece como fuente oficial: oportunidad de fijar las cifras, riesgo si difieren entre reportes.", "ids": ["8f89041fb1", "95052501ab", "de0b75ad0b", "117dc14e73", "f4fb0a106a", "0d118f8c24", "751e2ab574", "580cb551e3", "f529f54853", "147e3e38c8", "100e6a4f05"]}
+    {
+      "titulo": "La lluvia amenaza el voto del domingo",
+      "explicacion": "Ecuavisa, Metro, Vistazo, La República y La Hora siguieron la reubicación de recintos, que subió de 11 a 21, y la sesión fallida sobre Babahoyo, que tendrá nuevos puntos de votación. Si hay incidentes el domingo, se preguntará por la previsión del Estado.",
+      "ids": [
+        "0847fe2062",
+        "a34ab75659",
+        "4557655f10",
+        "ea033e012e",
+        "722ee35996",
+        "4f0ab651d5",
+        "3e0a30d1d2",
+        "803e67150c",
+        "b3da96a907",
+        "69907c98a5",
+        "13ffdcadfa",
+        "376ccb519b",
+        "c00c0c4a36",
+        "592a1c7c95",
+        "68c3fc551f",
+        "06b2cde256",
+        "4d6311279d",
+        "c15bd1a1cc",
+        "cb5c8e103f",
+        "f4e39e83ca"
+      ]
+    },
+    {
+      "titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
+      "explicacion": "Primicias, La República, El Universo y Teleamazonas muestran canoas en lugar de autos y agua de 1,25 m en la vía a Jujan; la SNGR habla de 63.000 expuestos. Es donde se medirá la llegada de la ayuda.",
+      "ids": [
+        "696f528013",
+        "f61a0f5120",
+        "f1d8956646",
+        "b9488a7341",
+        "33486265b4",
+        "44fc12b79c",
+        "8e01df5e3a",
+        "ea636aa7f3"
+      ]
+    },
+    {
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "El Universo, El Diario, La República y TC Televisión destacan el bono de vivienda de hasta USD 964, el bono para más de 4.000 damnificados de Los Ríos, bienes de la Aduana y la visita de Noboa a Portoviejo. Oportunidad para mostrar la ayuda con datos, sin imagen política.",
+      "ids": [
+        "bf62b3fc17",
+        "123ea03ece",
+        "6d045fc828",
+        "8ff496d746",
+        "1919b87386",
+        "71486e43ca",
+        "67ddab36cb",
+        "2360c60401",
+        "e5245d7d73",
+        "657e2f4497",
+        "b0bbf3c1e9"
+      ]
+    },
+    {
+      "titulo": "El país no está preparado para emergencias",
+      "explicacion": "Comentarios en YouTube acusan falta de plan de prevención y de obras de desagüe y comparan con Perú, que terminó el año escolar; Radio Pichincha recoge críticas por atención tardía en Manabí. Riesgo de que la falta de prevención se atribuya a la Secretaría.",
+      "ids": [
+        "e35c1d06d3",
+        "cb5d5ecdbc",
+        "fbf0bd8f89",
+        "3c3b46ef00",
+        "a37fe6bbd3",
+        "01db687ae6",
+        "6cd83329fa",
+        "67fa301bb6"
+      ]
+    },
+    {
+      "titulo": "Culpan a los municipios de inundarse cada año",
+      "explicacion": "Comentarios y Reporta Ya señalan alcantarillas tapadas o sin tapa, basura y falta de muros en Guayaquil y La Joya de los Sachas. Respalda el mensaje de prevención local, pero exige mostrar acompañamiento de la Secretaría a esos GAD.",
+      "ids": [
+        "2369ca35c0",
+        "dc3f064687",
+        "de67fecc06",
+        "04eeaccb45",
+        "812450e915",
+        "b8fd8ec2ca",
+        "d8da15139b"
+      ]
+    },
+    {
+      "titulo": "Es un Superniño con cifras nunca vistas",
+      "explicacion": "El Mundo, Acento y medios de la región repiten los 34 muertos que reporta la SNGR y hablan de un 'meganiño'. La Secretaría aparece como fuente oficial: oportunidad de fijar las cifras, riesgo si difieren entre reportes.",
+      "ids": [
+        "8f89041fb1",
+        "95052501ab",
+        "de0b75ad0b",
+        "117dc14e73",
+        "f4fb0a106a",
+        "0d118f8c24",
+        "751e2ab574",
+        "580cb551e3",
+        "f529f54853",
+        "147e3e38c8",
+        "100e6a4f05"
+      ]
+    }
   ],
   "rumores": [],
-  "hitos": []
+  "hitos": [
+    {
+      "dia": "2026-11-27",
+      "titulo": "Aluvión mata a madre e hijo en San Vicente",
+      "ids": [
+        "891dac7dc8",
+        "16ae62be96",
+        "6db2f21e3d",
+        "b86146c6a7"
+      ]
+    }
+  ]
 }
