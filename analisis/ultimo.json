@@ -1,60 +1,50 @@
 {
   "vinetas": [
-    "Hoy se vota: el CNE elevó a 29 los recintos reubicados en seis provincias; lo replican Infobae y Perú 21.",
-    "Inamhi prevé lluvias fuertes en 16 localidades este domingo; La Hora recomienda votar temprano en la Costa.",
-    "Tres de las 6 piezas positivas en medios en 24 h son Carolina entregando kits en Guayaquil (El Universo, TC).",
-    "Crítica baja: ninguna pieza crítica en medios en 24 h; en Quito un asambleísta acusa 'cero prevención' al municipio."
+    "El CNE elevó a 29 los recintos reubicados en seis provincias; lo replican Infobae, El Tiempo y Perú 21.",
+    "Las cifras no coinciden: El Diario habla de 126.935 damnificados; canales extranjeros, de 47.000 afectados; Prensa Mercosur, 30 fallecidos.",
+    "Tormenta del sábado en Quito: muros caídos en Cumbayá y Tumbaco, un conductor herido; video de El Comercio supera 3.000 vistas.",
+    "Crítica baja: una sola pieza crítica en 24 h, en YouTube; El Universo y TC mostraron a Carolina entregando kits en Guayaquil."
   ],
   "fuentes_vinetas": [
     [
       "0003c8f24a",
-      "cddfe0f3f4",
       "d538e57901",
       "2ea0146d50",
-      "71b42d31f2",
-      "4eb0f74dc4"
+      "71b42d31f2"
     ],
     [
-      "08b3f44fb6",
-      "c18842a342",
-      "3e1ff10434"
+      "8910733ffb",
+      "be7aec8469",
+      "b299032390",
+      "9c8ef7d8d5"
     ],
     [
+      "b966c26f4d",
+      "4db56776bc",
+      "566c8919d1",
+      "c1f683b50c"
+    ],
+    [
+      "89119b096f",
       "24071b3aea",
       "8b85863438",
       "cb7a33fb10"
-    ],
-    [
-      "90405c64a5",
-      "c1f683b50c"
     ]
   ],
   "acciones": [
     {
-      "accion": "Difundir con CNE y ECU 911, en radio y redes, lluvias previstas y vías cerradas",
-      "porque": "Inamhi prevé lluvias fuertes en 16 localidades; El Universo reporta 55 tramos afectados y 12 cerrados en 17 provincias.",
+      "accion": "Publicar, con CNE y ECU 911, pronóstico del Inamhi y vías cerradas para votantes",
+      "porque": "El Universo: lluvias fuertes en 16 localidades este domingo; 55 tramos afectados y 12 cerrados en 17 provincias.",
       "base_legal": "Art. 23.5 y 61",
       "fuentes": [
         "08b3f44fb6",
         "17e7b34122",
-        "c18842a342",
-        "b707ec622a"
+        "c18842a342"
       ]
     },
     {
-      "accion": "Ofrecer al COE de Esmeraldas apoyo subsidiario en evacuaciones cerca de recintos electorales",
-      "porque": "Teleamazonas: crecida del río Esmeraldas obliga a evacuar; Inocar advierte mareas de hasta tres metros; tres recintos ya reubicados.",
-      "base_legal": "Art. 13, 14 y 21.4",
-      "fuentes": [
-        "af771ff74b",
-        "d623a7bed0",
-        "1cef389cb0",
-        "0a8d6d0b88"
-      ]
-    },
-    {
-      "accion": "Publicar balance oficial con hora de corte, separando afectados de damnificados",
-      "porque": "El Diario Ecuador habla de 126.935 damnificados; otros, de 126.935 afectados o 47.000; Prensa Mercosur aún dice 30 fallecidos.",
+      "accion": "Publicar balance oficial con hora de corte, separando fallecidos, afectados y damnificados",
+      "porque": "El Diario dice 126.935 damnificados, otros 126.935 afectados o 47.000; Prensa Mercosur aún cita 30 fallecidos.",
       "base_legal": "Art. 61, 72 y 73",
       "fuentes": [
         "8910733ffb",
@@ -62,12 +52,22 @@
         "be7aec8469",
         "9c8ef7d8d5"
       ]
+    },
+    {
+      "accion": "Ofrecer al Municipio de Quito apoyo subsidiario para evaluar muros en Cumbayá y Tumbaco",
+      "porque": "Pabel Muñoz reportó cinco emergencias en Tumbaco; dos muros colapsaron en Cumbayá; un asambleísta acusa 'cero prevención'.",
+      "base_legal": "Art. 21.4 y 23.4",
+      "fuentes": [
+        "c1f683b50c",
+        "b966c26f4d",
+        "90405c64a5"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "La lluvia amenaza el voto del domingo",
-      "explicacion": "Medios nacionales e internacionales siguieron la reubicación de recintos, que subió de 11 a 29, y el CNE aclaró que solo su Pleno puede suspender votaciones; algunos comentarios piden suspender la elección. Si hay incidentes hoy, se preguntará por la previsión del Estado.",
+      "explicacion": "Vistazo, El Universo, Infobae, Perú 21 y El Tiempo siguieron la reubicación de recintos, que subió de 11 a 29 en seis provincias; algún comentario pide suspender la elección. Si hay incidentes hoy, se preguntará por la previsión del Estado.",
       "ids": [
         "0847fe2062",
         "a34ab75659",
