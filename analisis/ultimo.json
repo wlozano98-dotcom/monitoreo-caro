@@ -1,206 +1,74 @@
 {
   "vinetas": [
-    "El CNE elevó a 29 los recintos reubicados en seis provincias; lo replican Infobae, El Tiempo y Perú 21.",
-    "Las cifras no coinciden: El Diario habla de 126.935 damnificados; canales extranjeros, de 47.000 afectados; Prensa Mercosur, 30 fallecidos.",
-    "Tormenta del sábado en Quito: muros caídos en Cumbayá y Tumbaco, un conductor herido; video de El Comercio supera 3.000 vistas.",
-    "Crítica baja: una sola pieza crítica en 24 h, en YouTube; El Universo y TC mostraron a Carolina entregando kits en Guayaquil."
+    "Día de elecciones: el CNE reubicó 34 recintos en seis provincias; Radio Pichincha calcula 100.000 a 140.000 electores movidos.",
+    "Cifras dispares: La República EC habla de 35 muertos, casi todos los medios de 34; un post en Facebook llama heridos a 126.935.",
+    "Esmeraldas y Los Ríos votaron entre agua; El Universo y La Hora reportan 31 ríos desbordados, 16 en Los Ríos.",
+    "Crítica casi nula: 2 piezas críticas en 24 h frente a 6 antes; solo hay datos de medios y YouTube."
   ],
   "fuentes_vinetas": [
-    [
-      "0003c8f24a",
-      "d538e57901",
-      "2ea0146d50",
-      "71b42d31f2"
-    ],
-    [
-      "8910733ffb",
-      "be7aec8469",
-      "b299032390",
-      "9c8ef7d8d5"
-    ],
-    [
-      "b966c26f4d",
-      "4db56776bc",
-      "566c8919d1",
-      "c1f683b50c"
-    ],
-    [
-      "89119b096f",
-      "24071b3aea",
-      "8b85863438",
-      "cb7a33fb10"
-    ]
+    ["2e0be3444c", "61a0459d64", "7c6d818301", "97d14023e6"],
+    ["10d253e968", "6baff74dff", "7ef42e60a3", "68515a6e4f"],
+    ["331b55acb0", "fe574e447d", "2037f9ddd4", "6304527f12", "fa980fcdcc"],
+    []
   ],
   "acciones": [
     {
-      "accion": "Publicar, con CNE y ECU 911, pronóstico del Inamhi y vías cerradas para votantes",
-      "porque": "El Universo: lluvias fuertes en 16 localidades este domingo; 55 tramos afectados y 12 cerrados en 17 provincias.",
+      "accion": "Difundir con Inamhi e Inocar aviso de lluvia y pleamar en Guayaquil esta noche",
+      "porque": "Metro Ecuador: lluvia desde las 20:00 y pleamar a las 20:45; Teleamazonas: Inamhi prevé lluvias al cierre electoral.",
       "base_legal": "Art. 23.5 y 61",
-      "fuentes": [
-        "08b3f44fb6",
-        "17e7b34122",
-        "c18842a342"
-      ]
+      "fuentes": ["a7dd7cd73a", "3c201862a0", "07b463cb87"]
     },
     {
       "accion": "Publicar balance oficial con hora de corte, separando fallecidos, afectados y damnificados",
-      "porque": "El Diario dice 126.935 damnificados, otros 126.935 afectados o 47.000; Prensa Mercosur aún cita 30 fallecidos.",
-      "base_legal": "Art. 61, 72 y 73",
-      "fuentes": [
-        "8910733ffb",
-        "c7321a3983",
-        "be7aec8469",
-        "9c8ef7d8d5"
-      ]
+      "porque": "La República EC dice 35 muertos y la mayoría 34; un post en Facebook llama heridos a 126.935 personas.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["10d253e968", "6baff74dff", "68515a6e4f", "8910733ffb"]
     },
     {
-      "accion": "Ofrecer al Municipio de Quito apoyo subsidiario para evaluar muros en Cumbayá y Tumbaco",
-      "porque": "Pabel Muñoz reportó cinco emergencias en Tumbaco; dos muros colapsaron en Cumbayá; un asambleísta acusa 'cero prevención'.",
-      "base_legal": "Art. 21.4 y 23.4",
-      "fuentes": [
-        "c1f683b50c",
-        "b966c26f4d",
-        "90405c64a5"
-      ]
+      "accion": "Pedir al COE de Esmeraldas reporte de Quinindé y ofrecer apoyo subsidiario en agua",
+      "porque": "El Universo: Quinindé sin agua potable por palizada en el río Blanco; Teleamazonas: crecida del río Esmeraldas obligó a evacuar.",
+      "base_legal": "Art. 13, 21.4 y 29",
+      "fuentes": ["744afdce60", "6304527f12", "af771ff74b"]
     }
   ],
   "narrativas": [
     {
       "titulo": "La lluvia amenaza el voto del domingo",
-      "explicacion": "Vistazo, El Universo, Infobae, Perú 21 y El Tiempo siguieron la reubicación de recintos, que subió de 11 a 29 en seis provincias; algún comentario pide suspender la elección. Si hay incidentes hoy, se preguntará por la previsión del Estado.",
-      "ids": [
-        "0847fe2062",
-        "a34ab75659",
-        "4557655f10",
-        "ea033e012e",
-        "722ee35996",
-        "4f0ab651d5",
-        "3e0a30d1d2",
-        "803e67150c",
-        "b3da96a907",
-        "69907c98a5",
-        "13ffdcadfa",
-        "376ccb519b",
-        "c00c0c4a36",
-        "592a1c7c95",
-        "68c3fc551f",
-        "06b2cde256",
-        "4d6311279d",
-        "c15bd1a1cc",
-        "cb5c8e103f",
-        "f4e39e83ca",
-        "0003c8f24a",
-        "cddfe0f3f4",
-        "d538e57901",
-        "2ea0146d50",
-        "71b42d31f2",
-        "a622d2dd87",
-        "4eb0f74dc4",
-        "df741652b1",
-        "5dffdd3782",
-        "c10063ccc4",
-        "5fe3ec1138",
-        "f0712a64e3",
-        "7f66e9d4aa",
-        "c768a80ef8",
-        "8f9e7a1e61",
-        "1f20f01f65",
-        "7a50504c44",
-        "7589c504ff"
-      ]
+      "explicacion": "El Telégrafo, Vistazo, Radio Pichincha y medios extranjeros siguieron la reubicación de recintos, que llegó a 34, y gente votando en canoa o con el agua a las rodillas; algún comentario pidió suspender la elección. Si hay incidentes esta noche, se preguntará por la previsión del Estado.",
+      "ids": ["2e0be3444c", "61a0459d64", "aad32b9f13", "7c6d818301", "97d14023e6", "cd52b8bf12", "fa980fcdcc", "2037f9ddd4", "57e128cd9c", "7ff9e83542", "d3e7b13fcd", "7a50504c44", "faeaf44980", "3343d6e58a"]
     },
     {
       "titulo": "Es un Superniño con cifras nunca vistas",
-      "explicacion": "El Mundo, Infobae, América Económica y decenas de medios y canales extranjeros repiten los 34 fallecidos y cifras de afectados que no siempre coinciden. La Secretaría aparece como fuente oficial: oportunidad de fijar las cifras, riesgo si circulan versiones distintas.",
-      "ids": [
-        "8f89041fb1",
-        "95052501ab",
-        "de0b75ad0b",
-        "117dc14e73",
-        "f4fb0a106a",
-        "0d118f8c24",
-        "751e2ab574",
-        "580cb551e3",
-        "f529f54853",
-        "147e3e38c8",
-        "100e6a4f05",
-        "0c1dbb9e18",
-        "7ef42e60a3",
-        "0f83345540",
-        "a562b0eb9b",
-        "8910733ffb",
-        "9d102283dd",
-        "cc2a5ce721",
-        "9c8ef7d8d5"
-      ]
+      "explicacion": "Decenas de medios y canales extranjeros repiten los 34 fallecidos con cifras de afectados que no coinciden (47.000, 126.935, 35 muertos en La República EC). La Secretaría aparece como fuente: oportunidad de fijar las cifras con hora de corte.",
+      "ids": ["6baff74dff", "10d253e968", "68515a6e4f", "2add6ebbce", "9cb9fb7cd8", "b299032390", "971f5c3451", "f53cf432c8", "0c1dbb9e18", "7ef42e60a3", "e91ce41677"]
     },
     {
       "titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
-      "explicacion": "Primicias, Teleamazonas y videos en YouTube muestran canoas, el 80 % de Babahoyo anegado y agua que sigue subiendo; la SNGR habla de 63.000 expuestos en Los Ríos. Es donde se medirá la llegada de la ayuda.",
-      "ids": [
-        "696f528013",
-        "f61a0f5120",
-        "f1d8956646",
-        "b9488a7341",
-        "33486265b4",
-        "44fc12b79c",
-        "8e01df5e3a",
-        "ea636aa7f3",
-        "06c9f990e8",
-        "c7e793717e",
-        "f384254ebe",
-        "320f2ff2f2",
-        "cf7e6d9d7a"
-      ]
+      "explicacion": "Radio Pichincha mostró gente buscando en canoa dónde votar y Ecuavisa a vecinos de Barreiro y El Salto yendo a votar; El Universo, El Diario y La Hora ya reportan que el agua baja en la vía Babahoyo-Jujan y se habilitó el puente La Chorrera. Es donde se medirá la recuperación y la ayuda.",
+      "ids": ["fa980fcdcc", "2b288c7444", "be5ca8ea10", "7e75e93f6b", "058f9551a5", "fe574e447d", "3c65942857", "06c9f990e8"]
     },
     {
-      "titulo": "Culpan a los municipios de inundarse cada año",
-      "explicacion": "Comentarios en YouTube y Extra señalan alcantarillas tapadas, basura y falta de muros en Guayaquil; en Quito un asambleísta acusa al municipio de 'cero prevención' tras la tormenta del sábado. Apunta a los GAD, no a la Secretaría, pero exige mostrar su acompañamiento técnico.",
-      "ids": [
-        "2369ca35c0",
-        "dc3f064687",
-        "de67fecc06",
-        "04eeaccb45",
-        "812450e915",
-        "b8fd8ec2ca",
-        "d8da15139b",
-        "90405c64a5",
-        "888bdb1360"
-      ]
+      "titulo": "Esmeraldas sigue bajo el agua",
+      "explicacion": "Teleamazonas, Extra y Panorama mostraron calles anegadas en la isla Luis Vargas Torres y evacuaciones por la crecida del río Esmeraldas; en Quinindé se suspendió el agua potable. Riesgo de que se perciba abandono si no se ve respuesta coordinada.",
+      "ids": ["6304527f12", "2037f9ddd4", "836a14b38e", "71d5a7c320", "af771ff74b", "4fc50bdd20", "744afdce60"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Diario, El Universo y medios de Manabí destacan el bono de vivienda de hasta USD 964, el bono para damnificados de Los Ríos y la visita de Noboa a Portoviejo; El Universo y TC muestran a Carolina entregando kits en Guayaquil. Oportunidad de mostrar la ayuda con datos, sin imagen política.",
-      "ids": [
-        "bf62b3fc17",
-        "123ea03ece",
-        "6d045fc828",
-        "8ff496d746",
-        "1919b87386",
-        "71486e43ca",
-        "67ddab36cb",
-        "2360c60401",
-        "24071b3aea",
-        "8b85863438",
-        "cb7a33fb10"
-      ]
+      "explicacion": "Metro Ecuador destaca 20.111 bonos de contingencia y más de USD 1,1 millones para Los Ríos; El Universo y TC mostraron a Carolina entregando kits en Guayaquil. Oportunidad de mostrar la ayuda con datos, sin imagen política.",
+      "ids": ["e9c85b1384", "04c871d446", "bf62b3fc17", "24071b3aea", "8b85863438", "cb7a33fb10"]
     },
     {
-      "titulo": "El país no está preparado para emergencias",
-      "explicacion": "Un editorial de Extra pide que el Estado esté a la altura y comentarios en YouTube acusan falta de obras de desagüe y comparan con Perú, que terminó el año escolar; Radio Pichincha recogió críticas por atención tardía en Manabí. Riesgo de que la falta de prevención se atribuya a la Secretaría.",
-      "ids": [
-        "e35c1d06d3",
-        "cb5d5ecdbc",
-        "fbf0bd8f89",
-        "3c3b46ef00",
-        "01db687ae6",
-        "6cd83329fa",
-        "67fa301bb6",
-        "b9cc25dd82",
-        "89119b096f"
-      ]
+      "titulo": "Culpan a los municipios de inundarse cada año",
+      "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención' tras la tormenta en Tumbaco y comentarios en YouTube piden drenaje; en cambio El Diario muestra barrios de Portoviejo que ya no se inundan tras obras. Apunta a los GAD, no a la Secretaría.",
+      "ids": ["90405c64a5", "41a60e1198", "5181b6304b", "a25d39be80", "3b81a7e775"]
     }
   ],
-  "rumores": [],
+  "rumores": [
+    {
+      "titulo": "126.935 heridos por las lluvias",
+      "explicacion": "Una publicación en Facebook llama heridos a la cifra que otros medios dan como afectados o damnificados. Respuesta sugerida: balance oficial que distinga fallecidos, heridos, afectados y damnificados (arts. 61 y 72).",
+      "ids": ["68515a6e4f", "8910733ffb"]
+    }
+  ],
   "hitos": []
 }
