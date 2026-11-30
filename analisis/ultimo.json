@@ -1,28 +1,67 @@
 {
   "vinetas": [
-    "Volumen en baja: 84 notas de medios en 24 h frente a 183 el día previo; ninguna crítica a la SNGR.",
-    "Cifra oficial sin fijar: Infobae dice 35 fallecidos y más de 136.000 afectados; Primicias 135.800; otros repiten 126.935.",
-    "Teleamazonas reporta hoy 28 ríos y esteros desbordados en Guayas y Los Ríos; Radio Pichincha cita corte SNGR de 19:30.",
-    "Inamhi prevé lluvias fuertes y tormentas hoy en Costa y Sierra; Los Ríos, Santo Domingo y Milagro siguen con clases virtuales."
+    "Pasada la elección, la conversación cae a la mitad: 84 notas de medios en 24 h frente a 183 ayer; sin datos recientes de X, TikTok ni Facebook.",
+    "Cifras dispares: Primicias e Infobae dan 35 fallecidos y más de 135.800 afectados; medios extranjeros repiten 34 y 126.000.",
+    "Ríos desbordados el domingo según el medio: El Universo 31, Ecuavisa 33, y la SNGR 28 con corte a las 19:30.",
+    "Milagro se anegó el domingo por lluvia, aguaje y desborde (El Universo); Los Ríos, Santo Domingo y Milagro siguen con clases virtuales."
   ],
   "fuentes_vinetas": [
     [],
-    ["ec77b0ef13", "05191447c8", "b9dd1a60b7", "602e01ae21"],
-    ["b574cc9540", "47cc301410", "7b5ad84023"],
-    ["5c6e09fc3c", "6f9c9b3f09", "45149571b5", "51ed2e1af7", "c581d660ac"]
+    ["05191447c8", "ec77b0ef13", "b9dd1a60b7", "42d3943135", "61bc1c3a0c", "e41be7007e"],
+    ["331b55acb0", "6cc449b35d", "7b5ad84023", "b574cc9540"],
+    ["ec74d95a62", "51ed2e1af7", "66d321e878", "c581d660ac"]
   ],
   "acciones": [
-    {"accion": "Publicar hoy balance único de fallecidos, afectados y ríos desbordados con hora de corte.", "porque": "Infobae publica más de 136.000 afectados, Primicias 135.800 y otros 126.935; la Secretaría es la fuente que citan.", "base_legal": "Art. 61 y 72", "fuentes": ["ec77b0ef13", "05191447c8", "602e01ae21", "7b5ad84023"]},
-    {"accion": "Ofrecer al COE de Milagro apoyo subsidiario y evaluación de afectados tras anegación dominical.", "porque": "El Universo: lluvias, aguaje y desborde anegaron Milagro el domingo; Milagro sigue con clases virtuales hoy.", "base_legal": "Art. 21.4, 14 y 68", "fuentes": ["ec74d95a62", "51ed2e1af7"]},
-    {"accion": "Difundir con Inamhi recomendaciones para tormentas de hoy en Guayas y Los Ríos por redes SNGR.", "porque": "Primicias y Ecuavisa: Inamhi prevé lluvias fuertes y tormentas hoy; Teleamazonas reporta 28 ríos desbordados en esas provincias.", "base_legal": "Art. 61, 62 y 64.6", "fuentes": ["5c6e09fc3c", "6f9c9b3f09", "b574cc9540"]}
+    {
+      "accion": "Publicar hoy en X y web un parte único con hora de corte y fuente.",
+      "porque": "Primicias e Infobae dicen 35 fallecidos; extranjeros, 34; ríos desbordados: 28, 31 o 33 según El Universo, Ecuavisa o SNGR.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["05191447c8", "ec77b0ef13", "42d3943135", "331b55acb0", "6cc449b35d", "7b5ad84023"]
+    },
+    {
+      "accion": "Ofrecer al COE cantonal de Milagro apoyo subsidiario con kits y evaluación de necesidades.",
+      "porque": "El Universo: lluvia, aguaje y desborde anegaron calles de Milagro el domingo; Teleamazonas: 28 ríos desbordados en Guayas y Los Ríos.",
+      "base_legal": "Art. 13, 14 y 21.4",
+      "fuentes": ["ec74d95a62", "b574cc9540", "47cc301410"]
+    },
+    {
+      "accion": "Acordar con Ecuavisa, Teleamazonas y Primicias una franja diaria de prevención con el Inamhi.",
+      "porque": "Infobae: científicos dicen que El Niño está en fase madura y podría intensificarse en 2027; hoy hay tormentas en Costa y Sierra.",
+      "base_legal": "Art. 61",
+      "fuentes": ["b5aefa0e46", "5c6e09fc3c", "6f9c9b3f09"]
+    }
   ],
   "narrativas": [
-    {"titulo": "Es un Superniño con cifras nunca vistas", "explicacion": "Infobae y Primicias difunden balances que no coinciden (126.935, 135.800 y más de 136.000 afectados) y canales extranjeros como Al Jazeera amplifican la emergencia. La Secretaría es la fuente: oportunidad de fijar la cifra con hora de corte.", "ids": ["9f5eeca89e", "6d11c57a50", "61bc1c3a0c", "05191447c8", "b9dd1a60b7", "35342ad99c", "46c887bc3f", "6e84c08eed", "d47d575344", "971f5c3451", "6d380c8c7d", "ec77b0ef13", "42d3943135", "2df7991ad0", "9676346eec", "c7924dac94", "602e01ae21", "e41be7007e", "23d8d048e5", "b5aefa0e46"]},
-    {"titulo": "Babahoyo y Los Ríos quedaron bajo el agua", "explicacion": "Teleamazonas y Radio Pichincha concentran en Guayas y Los Ríos los 28 ríos desbordados; Milagro se anegó el domingo y la zona sigue con clases virtuales. Ahí se medirá la llegada de la ayuda.", "ids": ["fe574e447d", "703ce02309", "4f0071db65", "be5ca8ea10", "51ed2e1af7", "c581d660ac", "47cc301410", "b574cc9540", "7b5ad84023", "ec74d95a62", "d77cf1f667", "6d7073d96f", "c1d7975541"]},
-    {"titulo": "La lluvia amenaza el voto del domingo", "explicacion": "Teleamazonas y Extra News cierran la historia con más del 80 % de participación pese a las lluvias. La narrativa se apaga y deja de ser riesgo.", "ids": ["703ce02309", "4f0071db65", "2037f9ddd4", "61a0459d64", "2116082d1c", "97d14023e6", "cd52b8bf12", "d3e7b13fcd", "faeaf44980", "afa4aa7ab5", "534eee95e0", "57e128cd9c", "3c65942857", "c77b8a2591", "4f46a0c4d4", "59f4565f58", "0f0856fa66", "cc96d10784", "b7b6d4f9b3"]},
-    {"titulo": "Esmeraldas sigue bajo el agua", "explicacion": "Teleamazonas, Extra y Panorama mostraron la isla Luis Vargas Torres anegada por la crecida del río Esmeraldas; hoy no hay piezas nuevas de la provincia. Riesgo de percepción de abandono si vuelve al foco sin respuesta visible.", "ids": ["6304527f12", "2037f9ddd4", "836a14b38e", "71d5a7c320", "744afdce60"]},
-    {"titulo": "Culpan a los municipios de inundarse cada año", "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención' en Tumbaco y comentarios piden drenaje; Extra mostró daños en Cumbayá y Tumbaco. Apunta a los GAD, no a la Secretaría.", "ids": ["90405c64a5", "5781248acc", "5181b6304b", "41a60e1198", "3b81a7e775", "ee79adc188"]},
-    {"titulo": "Tras las urnas llegan los apagones", "explicacion": "Radio Pichincha y El Congresista unen inundaciones y crisis eléctrica: Mazar a 1,22 metros de su límite operativo. Apunta al Gobierno central en energía, no a la Secretaría, pero suma a la sensación de crisis múltiple.", "ids": ["e12419a4ff", "c8d2495212", "734561e5ae", "89119b096f"]}
+    {
+      "titulo": "Es un Superniño con cifras nunca vistas",
+      "explicacion": "Primicias, Infobae, Prensa Mercosur y canales extranjeros como Al Jazeera hablan de 34 o 35 muertos y más de 126.000 o 136.000 afectados; Infobae suma que podría intensificarse en 2027. La Secretaría es la fuente: oportunidad de fijar una sola cifra con hora de corte.",
+      "ids": ["05191447c8", "ec77b0ef13", "b9dd1a60b7", "42d3943135", "61bc1c3a0c", "e41be7007e", "c7924dac94", "b5aefa0e46", "6d380c8c7d", "68515a6e4f"]
+    },
+    {
+      "titulo": "La lluvia amenaza el voto del domingo",
+      "explicacion": "Teleamazonas y Extra cerraron la jornada con más del 80 % de participación pese a las lluvias, tras las imágenes de votantes en canoa en Babahoyo y con agua a las rodillas en Esmeraldas. Con la votación cerrada, la narrativa se apaga y queda la secuela de clases virtuales.",
+      "ids": ["4f46a0c4d4", "4718ccd22f", "59f4565f58", "703ce02309", "4f0071db65", "fa980fcdcc", "2037f9ddd4", "61a0459d64", "57e128cd9c", "d77cf1f667"]
+    },
+    {
+      "titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
+      "explicacion": "La Hora y El Universo reportan que el agua baja en Babahoyo y la vía a Jujan, pero Teleamazonas cuenta 28 ríos desbordados en Guayas y Los Ríos y Milagro volvió a anegarse. Ahí se medirá la recuperación y la llegada de la ayuda.",
+      "ids": ["be5ca8ea10", "058f9551a5", "7e75e93f6b", "fe574e447d", "b574cc9540", "47cc301410", "ec74d95a62", "51ed2e1af7", "6d7073d96f"]
+    },
+    {
+      "titulo": "Esmeraldas sigue bajo el agua",
+      "explicacion": "Teleamazonas, Extra y Panorama mostraron la isla Luis Vargas Torres anegada y evacuaciones por la crecida del río Esmeraldas; El Universo informó la suspensión del agua potable en Quinindé. Riesgo de percepción de abandono si no se ve respuesta.",
+      "ids": ["6304527f12", "2037f9ddd4", "836a14b38e", "71d5a7c320", "af771ff74b", "4fc50bdd20", "744afdce60", "1cef389cb0"]
+    },
+    {
+      "titulo": "Culpan a los municipios de inundarse cada año",
+      "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención' y comentarios piden drenaje; El Diario muestra barrios de Portoviejo que ya no se inundan. Apunta a los GAD, no a la Secretaría.",
+      "ids": ["90405c64a5", "5181b6304b", "41a60e1198", "2369ca35c0", "3b81a7e775"]
+    },
+    {
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "Metro Ecuador destaca 20.111 bonos de contingencia y más de USD 1,1 millones para Los Ríos; El Universo y TC mostraron a Carolina entregando kits en Guayaquil y TC al Presidente en Portoviejo. Oportunidad de mostrar la ayuda con datos, sin imagen política.",
+      "ids": ["e9c85b1384", "04c871d446", "24071b3aea", "8b85863438", "cb7a33fb10", "8e07964b43", "bf62b3fc17"]
+    }
   ],
   "rumores": [],
   "hitos": []
