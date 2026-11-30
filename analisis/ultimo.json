@@ -1,174 +1,29 @@
 {
   "vinetas": [
-    "Corte 16:03: el CNE reubicó 34 recintos en seis provincias; Radio Pichincha calcula 100.000 a 140.000 electores movidos.",
-    "Cifras dispares: La República EC dice 35 muertos, la mayoría 34; un post en Facebook llama heridos a 126.935.",
-    "El agua baja en Babahoyo: La Hora reporta habilitado el puente La Chorrera; Esmeraldas votó con calles anegadas.",
-    "Crítica casi nula: 2 piezas críticas en 24 h frente a 6 antes; solo hay datos de medios y YouTube."
+    "Cifras de desborde difieren: El Universo y La Hora 31 ríos, Ecuavisa 33, Radio Pichincha 28 con corte SNGR 19:30.",
+    "Balance oficial dispar: 34 muertos y 126.935 afectados se repiten; Primicias y Prensa Mercosur ya dicen 35 y más de 135.000.",
+    "Pasada la elección, el foco vuelve al agua: Milagro anegada el domingo en la noche e Inamhi prevé lluvias fuertes hoy.",
+    "Tono estable: 136 notas de medios sin crítica a la SNGR; en YouTube solo 2 críticas, comentarios pequeños al Gobierno."
   ],
   "fuentes_vinetas": [
-    [
-      "2e0be3444c",
-      "61a0459d64",
-      "7c6d818301",
-      "97d14023e6"
-    ],
-    [
-      "10d253e968",
-      "6baff74dff",
-      "7ef42e60a3",
-      "68515a6e4f"
-    ],
-    [
-      "be5ca8ea10",
-      "7e75e93f6b",
-      "2037f9ddd4",
-      "836a14b38e",
-      "6304527f12"
-    ],
+    ["331b55acb0", "fe574e447d", "6cc449b35d", "7b5ad84023", "47cc301410"],
+    ["9f5eeca89e", "61bc1c3a0c", "05191447c8", "b9dd1a60b7"],
+    ["ec74d95a62", "1a94122706", "51ed2e1af7", "c581d660ac"],
     []
   ],
   "acciones": [
-    {
-      "accion": "Publicar mañana temprano balance oficial con hora de corte: fallecidos, afectados, damnificados",
-      "porque": "La República EC dice 35 muertos y la mayoría 34; un post en Facebook llama heridos a 126.935 personas.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "10d253e968",
-        "6baff74dff",
-        "68515a6e4f",
-        "8910733ffb"
-      ]
-    },
-    {
-      "accion": "Pedir al COE de Esmeraldas reporte de Quinindé y ofrecer apoyo subsidiario en agua",
-      "porque": "El Universo: Quinindé sin agua potable por palizada en el río Blanco; Teleamazonas: crecida del río Esmeraldas obligó a evacuar.",
-      "base_legal": "Art. 13, 21.4 y 29",
-      "fuentes": [
-        "744afdce60",
-        "6304527f12",
-        "af771ff74b"
-      ]
-    },
-    {
-      "accion": "Coordinar con GAD de Babahoyo y MIES evaluación de necesidades mientras baja el agua",
-      "porque": "La Hora y El Universo: baja el agua en Babahoyo; Metro Ecuador: USD 1,1 millones en bonos para Los Ríos.",
-      "base_legal": "Art. 14 y 68",
-      "fuentes": [
-        "be5ca8ea10",
-        "7e75e93f6b",
-        "04c871d446",
-        "2b288c7444"
-      ]
-    }
+    {"accion": "Publicar hoy una sola cifra de ríos desbordados y afectados, con hora de corte, en redes SNGR.", "porque": "Medios publican 28, 31 y 33 ríos y 34 o 35 fallecidos; la Secretaría es la fuente citada.", "base_legal": "Art. 61 y 72", "fuentes": ["7b5ad84023", "6cc449b35d", "331b55acb0", "05191447c8", "9f5eeca89e"]},
+    {"accion": "Ofrecer al COE de Milagro apoyo subsidiario y evaluación de afectados tras la anegación del domingo.", "porque": "El Universo: lluvias, aguaje y desborde anegaron Milagro el domingo en la noche; sigue con clases virtuales.", "base_legal": "Art. 21.4, 68 y 14", "fuentes": ["ec74d95a62", "51ed2e1af7"]},
+    {"accion": "Difundir con Inamhi alerta para las seis provincias costeras con lluvias fuertes previstas hoy.", "porque": "El Universo cita al Inamhi: lluvias fuertes hoy en localidades de seis provincias de la Costa, con ríos ya desbordados.", "base_legal": "Art. 61, 62 y 64.6", "fuentes": ["1a94122706", "47cc301410"]}
   ],
   "narrativas": [
-    {
-      "titulo": "La lluvia amenaza el voto del domingo",
-      "explicacion": "El Telégrafo, Vistazo, Radio Pichincha y medios extranjeros siguieron la reubicación de recintos, que llegó a 34, y gente votando en canoa o con el agua a las rodillas; algún comentario pidió suspender la elección. Si hay incidentes esta noche, se preguntará por la previsión del Estado.",
-      "ids": [
-        "2e0be3444c",
-        "61a0459d64",
-        "aad32b9f13",
-        "7c6d818301",
-        "97d14023e6",
-        "cd52b8bf12",
-        "fa980fcdcc",
-        "2037f9ddd4",
-        "57e128cd9c",
-        "7ff9e83542",
-        "d3e7b13fcd",
-        "7a50504c44",
-        "faeaf44980",
-        "3343d6e58a"
-      ]
-    },
-    {
-      "titulo": "Es un Superniño con cifras nunca vistas",
-      "explicacion": "Decenas de medios y canales extranjeros repiten los 34 fallecidos con cifras de afectados que no coinciden (47.000, 126.935, 35 muertos en La República EC). La Secretaría aparece como fuente: oportunidad de fijar las cifras con hora de corte.",
-      "ids": [
-        "6baff74dff",
-        "10d253e968",
-        "68515a6e4f",
-        "2add6ebbce",
-        "9cb9fb7cd8",
-        "b299032390",
-        "971f5c3451",
-        "f53cf432c8",
-        "0c1dbb9e18",
-        "7ef42e60a3",
-        "e91ce41677"
-      ]
-    },
-    {
-      "titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
-      "explicacion": "Radio Pichincha mostró gente buscando en canoa dónde votar y Ecuavisa a vecinos de Barreiro y El Salto yendo a votar; El Universo, El Diario y La Hora ya reportan que el agua baja en la vía Babahoyo-Jujan y se habilitó el puente La Chorrera. Es donde se medirá la recuperación y la ayuda.",
-      "ids": [
-        "fa980fcdcc",
-        "2b288c7444",
-        "be5ca8ea10",
-        "7e75e93f6b",
-        "058f9551a5",
-        "fe574e447d",
-        "3c65942857",
-        "06c9f990e8"
-      ]
-    },
-    {
-      "titulo": "Esmeraldas sigue bajo el agua",
-      "explicacion": "Teleamazonas, Extra y Panorama mostraron calles anegadas en la isla Luis Vargas Torres y evacuaciones por la crecida del río Esmeraldas; en Quinindé se suspendió el agua potable. Riesgo de que se perciba abandono si no se ve respuesta coordinada.",
-      "ids": [
-        "6304527f12",
-        "2037f9ddd4",
-        "836a14b38e",
-        "71d5a7c320",
-        "af771ff74b",
-        "4fc50bdd20",
-        "744afdce60"
-      ]
-    },
-    {
-      "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Metro Ecuador destaca 20.111 bonos de contingencia y más de USD 1,1 millones para Los Ríos; El Universo y TC mostraron a Carolina entregando kits en Guayaquil. Oportunidad de mostrar la ayuda con datos, sin imagen política.",
-      "ids": [
-        "e9c85b1384",
-        "04c871d446",
-        "bf62b3fc17",
-        "24071b3aea",
-        "8b85863438",
-        "cb7a33fb10"
-      ]
-    },
-    {
-      "titulo": "Culpan a los municipios de inundarse cada año",
-      "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención' tras la tormenta en Tumbaco y comentarios en YouTube piden drenaje; en cambio El Diario muestra barrios de Portoviejo que ya no se inundan tras obras. Apunta a los GAD, no a la Secretaría.",
-      "ids": [
-        "90405c64a5",
-        "41a60e1198",
-        "5181b6304b",
-        "a25d39be80",
-        "3b81a7e775"
-      ]
-    }
+    {"titulo": "La lluvia amenaza el voto del domingo", "explicacion": "La Hora, El Universo, Extra y medios extranjeros contaron votantes en canoa en Babahoyo y con agua a las rodillas en Esmeraldas; el CNE reubicó 34 recintos. Con la votación cerrada, la narrativa tiende a apagarse.", "ids": ["703ce02309", "4f0071db65", "2037f9ddd4", "61a0459d64", "2116082d1c", "97d14023e6", "cd52b8bf12", "d3e7b13fcd", "faeaf44980", "afa4aa7ab5", "534eee95e0", "57e128cd9c", "3c65942857", "c77b8a2591"]},
+    {"titulo": "Es un Superniño con cifras nunca vistas", "explicacion": "Medios y canales extranjeros repiten 34 muertos y 126.935 afectados, mientras Primicias y Prensa Mercosur ya hablan de 35 y más de 135.000. La Secretaría es la fuente: oportunidad de fijar la cifra con hora de corte.", "ids": ["9f5eeca89e", "6d11c57a50", "61bc1c3a0c", "05191447c8", "b9dd1a60b7", "35342ad99c", "46c887bc3f", "6e84c08eed", "d47d575344", "971f5c3451", "6d380c8c7d"]},
+    {"titulo": "Babahoyo y Los Ríos quedaron bajo el agua", "explicacion": "Los Ríos concentra 16 de los desbordes según La Hora y mantiene clases virtuales; La Hora reporta que el agua baja y se habilitó el puente La Chorrera. Ahí se medirá la recuperación y la ayuda.", "ids": ["fe574e447d", "703ce02309", "4f0071db65", "be5ca8ea10", "51ed2e1af7", "c581d660ac", "47cc301410"]},
+    {"titulo": "Esmeraldas sigue bajo el agua", "explicacion": "Teleamazonas, Extra y Panorama mostraron la isla Luis Vargas Torres anegada y evacuaciones por la crecida del río Esmeraldas; Quinindé sin agua potable. Riesgo de percepción de abandono si no se ve respuesta.", "ids": ["6304527f12", "2037f9ddd4", "836a14b38e", "71d5a7c320", "af771ff74b", "744afdce60"]},
+    {"titulo": "Culpan a los municipios de inundarse cada año", "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención' en Tumbaco y comentarios piden drenaje; El Diario muestra barrios de Portoviejo que ya no se inundan. Apunta a los GAD, no a la Secretaría.", "ids": ["90405c64a5", "5781248acc", "5181b6304b", "41a60e1198", "3b81a7e775", "ee79adc188"]},
+    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "Metro Ecuador destaca 20.111 bonos de contingencia y más de USD 1,1 millones para Los Ríos; El Universo y TC mostraron a Carolina entregando kits en Guayaquil. Oportunidad de mostrar la ayuda con datos, sin imagen política.", "ids": ["04c871d446", "e9c85b1384", "24071b3aea", "8b85863438", "cb7a33fb10"]}
   ],
-  "rumores": [
-    {
-      "titulo": "126.935 heridos por las lluvias",
-      "explicacion": "Una publicación en Facebook llama heridos a la cifra que otros medios dan como afectados o damnificados. Respuesta sugerida: balance oficial que distinga fallecidos, heridos, afectados y damnificados (arts. 61 y 72).",
-      "ids": [
-        "68515a6e4f",
-        "8910733ffb"
-      ]
-    }
-  ],
-  "hitos": [
-    {
-      "dia": "2026-11-29",
-      "titulo": "Ecuador vota con 34 recintos reubicados por lluvias",
-      "ids": [
-        "61a0459d64",
-        "2e0be3444c",
-        "97d14023e6"
-      ]
-    }
-  ]
+  "rumores": [],
+  "hitos": []
 }
