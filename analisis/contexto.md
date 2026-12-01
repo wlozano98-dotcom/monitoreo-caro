@@ -1,25 +1,27 @@
-# Contexto para el análisis de fondo (2026-11-30 10:53, hora de Ecuador)
+# Contexto para el análisis de fondo (2026-12-01 02:01, hora de Ecuador)
 
 Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Cita las piezas por su [id].
 
 ## Cifras: últimas 24 h frente a las 24 h anteriores
 
-- hoy · medios · neutro: 84
-- hoy · youtube · critico: 2
-- hoy · youtube · neutro: 57
-- ayer · medios · neutro: 175
-- ayer · medios · positivo: 8
-- ayer · youtube · critico: 2
-- ayer · youtube · neutro: 104
+- hoy · medios · neutro: 85
+- hoy · medios · positivo: 10
+- hoy · youtube · critico: 3
+- hoy · youtube · neutro: 52
+- hoy · youtube · positivo: 2
+- ayer · medios · neutro: 134
+- ayer · medios · positivo: 2
+- ayer · youtube · critico: 3
+- ayer · youtube · neutro: 74
 
 ## Narrativas de la corrida anterior
 
-- La lluvia amenaza el voto del domingo — 14 piezas; 14 en 24 h vs 0 antes. La Hora, El Universo, Extra y medios extranjeros contaron votantes en canoa en Babahoyo y con agua a las rodillas en Esmeraldas; el CNE reubicó 34 recintos. Con la votación cerrada, la narrativa tiende a apagarse.
-- Es un Superniño con cifras nunca vistas — 11 piezas; 11 en 24 h vs 0 antes. Medios y canales extranjeros repiten 34 muertos y 126.935 afectados, mientras Primicias y Prensa Mercosur ya hablan de 35 y más de 135.000. La Secretaría es la fuente: oportunidad de fijar la cifra con hora de corte.
-- Babahoyo y Los Ríos quedaron bajo el agua — 7 piezas; 7 en 24 h vs 0 antes. Los Ríos concentra 16 de los desbordes según La Hora y mantiene clases virtuales; La Hora reporta que el agua baja y se habilitó el puente La Chorrera. Ahí se medirá la recuperación y la ayuda.
-- Esmeraldas sigue bajo el agua — 6 piezas; 5 en 24 h vs 1 antes. Teleamazonas, Extra y Panorama mostraron la isla Luis Vargas Torres anegada y evacuaciones por la crecida del río Esmeraldas; Quinindé sin agua potable. Riesgo de percepción de abandono si no se ve respuesta.
-- Culpan a los municipios de inundarse cada año — 6 piezas; 4 en 24 h vs 2 antes. Un asambleísta acusa al municipio de Quito de 'cero prevención' en Tumbaco y comentarios piden drenaje; El Diario muestra barrios de Portoviejo que ya no se inundan. Apunta a los GAD, no a la Secretaría.
-- El Gobierno llega con bonos y brigadas — 5 piezas; 2 en 24 h vs 3 antes. Metro Ecuador destaca 20.111 bonos de contingencia y más de USD 1,1 millones para Los Ríos; El Universo y TC mostraron a Carolina entregando kits en Guayaquil. Oportunidad de mostrar la ayuda con datos, sin imagen política.
+- Es un Superniño con cifras nunca vistas — 10 piezas; 6 en 24 h vs 4 antes. Primicias, Infobae, Prensa Mercosur y canales extranjeros como Al Jazeera hablan de 34 o 35 muertos y más de 126.000 o 136.000 afectados; Infobae suma que podría intensificarse en 2027. La Secretaría es la fuente: oportunidad de fijar una sola cifra con hora de corte.
+- Babahoyo y Los Ríos quedaron bajo el agua — 9 piezas; 5 en 24 h vs 4 antes. La Hora y El Universo reportan que el agua baja en Babahoyo y la vía a Jujan, pero Teleamazonas cuenta 28 ríos desbordados en Guayas y Los Ríos y Milagro volvió a anegarse. Ahí se medirá la recuperación y la llegada de la ayuda.
+- La lluvia amenaza el voto del domingo — 10 piezas; 3 en 24 h vs 7 antes. Teleamazonas y Extra cerraron la jornada con más del 80 % de participación pese a las lluvias, tras las imágenes de votantes en canoa en Babahoyo y con agua a las rodillas en Esmeraldas. Con la votación cerrada, la narrativa se apaga y queda la secuela de clases virtuales.
+- Esmeraldas sigue bajo el agua — 8 piezas; 0 en 24 h vs 7 antes. Teleamazonas, Extra y Panorama mostraron la isla Luis Vargas Torres anegada y evacuaciones por la crecida del río Esmeraldas; El Universo informó la suspensión del agua potable en Quinindé. Riesgo de percepción de abandono si no se ve respuesta.
+- El Gobierno llega con bonos y brigadas — 7 piezas; 0 en 24 h vs 3 antes. Metro Ecuador destaca 20.111 bonos de contingencia y más de USD 1,1 millones para Los Ríos; El Universo y TC mostraron a Carolina entregando kits en Guayaquil y TC al Presidente en Portoviejo. Oportunidad de mostrar la ayuda con datos, sin imagen política.
+- Culpan a los municipios de inundarse cada año — 5 piezas; 0 en 24 h vs 4 antes. Un asambleísta acusa al municipio de Quito de 'cero prevención' y comentarios piden drenaje; El Diario muestra barrios de Portoviejo que ya no se inundan. Apunta a los GAD, no a la Secretaría.
 
 ## Hitos ya marcados (no los repitas)
 
@@ -67,6 +69,548 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 
 ## Piezas de los últimos 3 días (450, de la más reciente a la más antigua)
 
+[1768d43958] 2026-12-01 06:11 UTC · youtube · @ (ShockFrontEarth) · neutro · Lluvias e inundaciones
+    El Niño Floods Drown Peru and Ecuador — Cities Underwater #shorts #flood
+    Noticia sobre ciudades inundadas en Perú y Ecuador por El Niño.
+    El Niño-linked deluges flooded cities in Peru and Ecuador after downpours that began on Thursday 27 November 2026. In Piura ...
+
+[22a16be9b5] 2026-12-01 05:46 UTC · medios · Noticias Venevisión · neutro · Afectados y damnificados · ALERTA
+    Fenómeno de El Niño deja 35 fallecidos y 136.000 afectados en Ecuador
+    Cifras de El Niño reportan 35 muertos y miles de damnificados en el país.
+
+[2ae16a5df0] 2026-12-01 05:20 UTC · medios · La Hora · neutro · Energía y servicios · Santo Domingo de los Tsáchilas · dirigido a: Municipio o Prefectura (neutro) · pide: Agua
+    Santo Domingo: Epmapa prevé recuperar el 40 % del caudal de agua la noche de este lunes 30 de noviembre
+    Epmapa prevé restablecer parcialmente el servicio de agua en Santo Domingo.
+
+[3de1ea1e67] 2026-12-01 05:04 UTC · medios · Prensa Latina · neutro · Energía y servicios · dirigido a: Gobierno central (neutro)
+    Ecuador enfrenta riesgo de apagones por caída de embalses
+    Ecuador enfrenta riesgo de apagones debido al bajo nivel de embalses.
+
+[2ccf71447d] 2026-12-01 04:49 UTC · medios · El Universo · positivo · Respuesta del Gobierno · Esmeraldas · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo)
+    Ministerio de Infraestructura y Policía atendieron emergencias por lluvias en Esmeraldas
+    Ministerio de Infraestructura y Policía atendieron emergencias invernales en Esmeraldas.
+    idea: Las autoridades atienden emergencias en Esmeraldas
+
+[af0069e909] 2026-12-01 04:33 UTC · youtube · @ (Notic-IAs) · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza · 1 vistas
+    Un aguacero inunda calles de Portoviejo
+    Fuerte aguacero causa anegamiento de calles en Portoviejo.
+    Una fuerte lluvia inundó calles de Portoviejo, en la provincia ecuatoriana de Manabí, la tarde del lunes 30 de noviembre. El agua ...
+
+[c9bfba999a] 2026-12-01 04:25 UTC · medios · El Comercio Perú · neutro · Afectados y damnificados · dirigido a: Gobierno central (neutro) · ALERTA
+    Fenómeno El Niño en Ecuador deja al menos 36 fallecidos y más de 136.000 afectados desde agosto
+    El Niño deja 36 fallecidos y más de 136.000 afectados en Ecuador.
+
+[72f30c15ae] 2026-12-01 04:05 UTC · youtube · @@yaso.1446 (العربي - أخبار ) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Comentario afirmando que el sujeto del video está actuando.
+    لو كان مصدوم كان فقد توازنه وسقط في الماء لكن لاحظوا كيف ثبت نفسه بقوة لأنه يمثل
+
+[7592305608] 2026-12-01 03:47 UTC · medios · El Universo · positivo · Ayuda humanitaria · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
+    18.713 bonos de contingencia se habilitaron para damnificados por las lluvias en Ecuador
+    Se habilitaron más de 18 mil bonos de contingencia para damnificados por lluvias.
+    idea: El Gobierno entrega bonos a damnificados
+
+[fd423ae61f] 2026-12-01 03:46 UTC · medios · Infobae · neutro · Afectados y damnificados
+    Fenómeno de El Niño en Ecuador deja 36 fallecidos y más de 136.000 afectados desde agosto
+    Infobae reporta 36 fallecidos y más de 136 mil afectados por El Niño en Ecuador.
+
+[30b60044e4] 2026-12-01 03:42 UTC · medios · Prensa Libre · neutro · Afectados y damnificados · ALERTA
+    Fenómeno de El Niño deja 36 muertos y más de 136 mil afectados en Ecuador desde agosto
+    El Niño deja 36 fallecidos y más de 136 mil afectados en Ecuador.
+
+[87285fc614] 2026-12-01 03:35 UTC · medios · www.abc.com.py · neutro · Afectados y damnificados
+    Fenómeno de El Niño en Ecuador deja 36 fallecidos y más de 136.000 afectados desde agosto
+    El fenómeno El Niño deja 36 fallecidos y miles de afectados en Ecuador.
+
+[7061bdedf8] 2026-12-01 03:12 UTC · medios · Diario Extra · neutro · Educación · dirigido a: Gobierno central (neutro)
+    Estos cantones retoman las clases presenciales este 1 de diciembre en Ecuador
+    Retoman clases presenciales en cantones afectados a partir del 1 de diciembre.
+
+[33c2fc05ec] 2026-12-01 03:09 UTC · medios · El Diario · neutro · Lluvias e inundaciones · Manabí
+    Oleajes agravan las situación del edificio abandonado en Crucita
+    Oleajes empeoran el estado de edificio abandonado en la playa de Crucita.
+
+[5d349db6fe] 2026-12-01 03:03 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Prevención y alertas · Pichincha · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas · 3 interacciones · 471 vistas
+    Inamhi prevé lluvias fuertes en la tarde de este domingo en Quito, Los Ríos y Esmeraldas
+    Inamhi prevé precipitaciones fuertes en Quito, Los Ríos y Esmeraldas.
+    Visita nuestra web oficial en: ▻ http://www.teleamazonas.com/ ...
+
+[619db1f765] 2026-12-01 02:37 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones · El Oro
+    Lluvias en Ecuador este martes 1 de diciembre: INAMHI prevé precipitaciones fuertes en El Oro y Loja
+    INAMHI prevé lluvias fuertes en El Oro y Loja este martes.
+
+[ea35b36ba1] 2026-12-01 02:16 UTC · youtube · @ (Datazo) · neutro · Deslaves y vías · Cotopaxi · 1 vistas
+    ¡TRAGEDIA EN MEDIO DE LAS FUERTES LLUVIAS!
+    Conductor de volqueta fallece tras caer a un río al intentar cruzar un puente en La Maná.
+    Un conductor de una volqueta falleció luego de que el vehículo cayera a un río cuando intentaba cruzar un puente en el cantón ...
+
+[8be66a2ea8] 2026-12-01 02:11 UTC · youtube · @ (Datazo) · neutro · Lluvias e inundaciones · Los Ríos
+    ¡LAS MOTOCICLETAS TAMBIÉN QUEDARON BAJO EL AGUA!
+    Inundaciones en Babahoyo causan complicaciones y dejan motocicletas bajo el agua.
+    Las inundaciones continúan causando complicaciones en Babahoyo, provincia de Los Ríos. Imágenes difundidas en redes ...
+
+[6eb7ca194a] 2026-12-01 02:09 UTC · medios · Vistazo · neutro · Educación · Los Ríos · dirigido a: Gobierno central (neutro)
+    Ministerio anuncia retorno a clases presenciales en Los Ríos y Santo Domingo este martes 1 de diciembre, pero hay excepciones
+    Se anuncia el retorno a clases presenciales en Los Ríos y Santo Domingo con excepciones.
+
+[0dbfcd42e8] 2026-12-01 01:48 UTC · medios · El Universo · neutro · Lluvias e inundaciones
+    Localidades de dos provincias tendrán lluvias fuertes durante este martes, 1 de diciembre
+    Pronostican fuertes lluvias en localidades de dos provincias durante el martes.
+
+[b1e8b6b3c2] 2026-12-01 01:47 UTC · youtube · @ (AC planes) · neutro · Lluvias e inundaciones · Los Ríos · 9 vistas
+    FENÓMENO DE EL NIÑO EN ECUADOR
+    Video mostrando afectaciones por el fenómeno de El Niño en Los Ríos.
+    Este año nos afectó bastante el fenómeno del niño en el Ecuador en especial en la Provincia de Los Ríos, aquí te muestro parte ...
+
+[4c62c4cc98] 2026-12-01 01:44 UTC · medios · Primicias · neutro · Lluvias e inundaciones · El Oro
+    Lluvias fuertes en El Oro y Loja: así estará el clima en Ecuador este 1 de diciembre de 2026
+    INAMHI pronostica lluvias fuertes en El Oro y Loja para el 1 de diciembre.
+
+[4ff3ce244d] 2026-12-01 01:42 UTC · medios · Ecuavisa · neutro · Educación · Los Ríos · dirigido a: Gobierno central (neutro)
+    Babahoyo, Ventanas y Milagro seguirán sin clases presenciales este martes 1 de diciembre
+    Suspenden clases presenciales en Babahoyo, Ventanas y Milagro por temporales.
+
+[891a4579d5] 2026-12-01 01:36 UTC · medios · Metro Ecuador · neutro · Respuesta del Gobierno · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · pide: Albergue
+    Bono de Arrendamiento de USD 723 en Ecuador: quiénes pueden recibirlo y cómo acceder
+    Requisitos y procedimiento para acceder al bono de arrendamiento por emergencia.
+
+[181727259d] 2026-12-01 01:32 UTC · medios · Teleamazonas · neutro · Educación · Los Ríos · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Vuelven las clases presenciales en la Costa, excepto en Babahoyo, Ventanas y Milagro
+    Clases presenciales retornan en la Costa excepto Babahoyo, Ventanas y Milagro.
+
+[856fe2fd4d] 2026-12-01 01:20 UTC · medios · ReliefWeb · neutro · Afectados y damnificados · pide: Alimentos
+    Ecuador: Análisis de inseguridad alimentaria aguda de la CIF agosto – noviembre 2026, Publicado el 30 de noviembre de 2026
+    Publican análisis sobre inseguridad alimentaria aguda en Ecuador por el fenómeno.
+
+[c7bf47523a] 2026-12-01 01:17 UTC · medios · Diario Correo · neutro · Afectados y damnificados · El Oro · pide: Albergue
+    Cinco horas de lluvia volvieron a provocar afectaciones en viviendas
+    Lluvia de cinco horas causa nuevas afectaciones en viviendas.
+
+[6148145167] 2026-12-01 01:16 UTC · medios · El Diario · neutro · Educación · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Clases presenciales en Ecuador: estas provincias regresan a clases presenciales este 1 de diciembre
+    Provincias de Ecuador retoman clases presenciales el 1 de diciembre.
+
+[06b55ea7ac] 2026-12-01 01:12 UTC · medios · El Comercio · neutro · Prevención y alertas · Santa Elena · aspecto: Prevención y alertas · pide: Información y alertas
+    Inocar prevé mar agitado en la costa ecuatoriana del 1 al 3 de diciembre
+    Inocar advierte mar agitado y oleaje en la costa ecuatoriana y Galápagos.
+    El pronóstico advierte condiciones de mar entre moderado y agitado en el perfil continental. Santa Elena y Guayas tendrán olas de hasta 1,40 metros, mientras que en Galápagos el oleaje alcanzará los 2,30 metros
+
+[f76e6f6f63] 2026-12-01 01:09 UTC · medios · El Universo · neutro · Educación · Santo Domingo de los Tsáchilas · dirigido a: Gobierno central (neutro)
+    En planteles de Santo Domingo de los Tsáchilas y de la mayor parte de Los Ríos se retoman las clases presenciales desde este martes, 1 de diciembre
+    Reanudación de clases presenciales en Santo Domingo y la mayor parte de Los Ríos.
+
+[b9ac68476e] 2026-12-01 01:04 UTC · medios · Metro Ecuador · neutro · Educación · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Clases en Ecuador este martes 1 de diciembre: estas son las localidades que mantienen la virtualidad
+    Listado de localidades en Ecuador que mantienen clases virtuales este martes.
+
+[f27da30ef2] 2026-12-01 01:00 UTC · youtube · @ (Minny TV News) · neutro · Afectados y damnificados · 4 vistas
+    Ecuador: ¿cuenta más muertos por El Niño?
+    Reporte de fallecidos en Ecuador vinculados a las lluvias de El Niño.
+    Ecuador: ¿cuenta más muertos por El Niño? El balance de muertos por lluvias vinculadas a El Niño en Ecuador subió a treinta y ...
+
+[b2565c9cfd] 2026-12-01 00:59 UTC · medios · El Diario · neutro · Energía y servicios · Manabí · dirigido a: Municipio o Prefectura (critico) · pide: Maquinaria y limpieza
+    El Progreso 2 denuncia contaminación por aguas servidas y pide una solución definitiva en Manta
+    Moradores de El Progreso 2 en Manta exigen solución a contaminación por aguas servidas.
+    idea: El municipio no soluciona el problema de aguas servidas
+
+[f782d569e6] 2026-12-01 00:52 UTC · youtube · @ (Carlos Izquierdo) · neutro · Deslaves y vías · pide: Vías y puentes · 9 interacciones · 1503 vistas
+    El Fenómeno del Niño Destruyó el puente 😱 🌧️ #fenómenodelniño #ecuador #video #shorts #natunatural
+    Destrucción de un puente por las lluvias del fenómeno de El Niño.
+    Las fuertes lluvias causadas por el fenómeno de El Niño dejaron graves daños en este sector! El puente quedó afectado por la ...
+
+[9a600aab90] 2026-12-01 00:42 UTC · medios · Primicias · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
+    Guayaquil y la mayoría de ciudades de la Costa de Ecuador tendrán clases presenciales el 1 de diciembre
+    Retorno a clases presenciales en Guayaquil y ciudades de la Costa el 1 de diciembre.
+
+[08f5c0f3b6] 2026-12-01 00:30 UTC · medios · El Universo · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Información y alertas
+    Inocar advierte sobre oleaje y mar agitado en las costas de Ecuador desde este martes 1 de diciembre
+    Inocar prevé condiciones de mar agitado en costas ecuatorianas hasta el 3 de diciembre.
+    Estas condiciones del mar se mantendrán hasta el jueves 3 de diciembre.
+
+[c53108215a] 2026-12-01 00:21 UTC · medios · Teleamazonas · neutro · Prevención y alertas · Galápagos · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Inocar advierte de olas que llegarán hasta 1,40 metros en la Costa y 2,30 metros en Galápagos
+    Inocar advierte sobre llegada de oleajes a la Costa ecuatoriana y Galápagos.
+
+[d0f5ccb4b0] 2026-12-01 00:17 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Lluvias e inundaciones · Pichincha · 10 interacciones · 867 vistas
+    Fuertes lluvias provocan inundaciones en el norte de Quito, sector de La Y
+    Intensas lluvias provocan inundaciones y calles anegadas en el sector de La Y, norte de Quito.
+    TAnoticias | ¡Calles anegadas en el norte de #Quito! ⛈️Las intensas lluvias de este lunes inundaron varios puntos de la capital, ...
+
+[f6491c5cc0] 2026-12-01 00:12 UTC · youtube · @ (EL COMERCIO de Ecuador) · neutro · Deslaves y vías · Cotopaxi · 19 interacciones · 1064 vistas
+    Un conductor de volqueta falleció
+    Fallece conductor de volqueta al caer al río intentando cruzar puente en La Maná.
+    Un conductor de volqueta falleció tras caer al río cuando intentaba cruzar un puente en el cantón La Maná, este lunes 30 de ...
+
+[75871be559] 2026-12-01 00:11 UTC · medios · El Mercurio · positivo · Ayuda humanitaria · Azuay · aspecto: Presencia en territorio · dirigido a: Secretaría de Gestión de Riesgos (positivo) · pide: Albergue
+    La SNGR habilitó el primer alojamiento temporal en Cuenca por el fenómeno de El Niño
+    La SNGR habilitó el primer alojamiento temporal en Cuenca ante el fenómeno de El Niño.
+    idea: La Secretaría habilita alojamientos temporales
+
+[428d481f22] 2026-11-30 23:38 UTC · medios · FM Mundo · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
+    Inundaciones afectan viviendas en ocho sectores de Portoviejo
+    Inundaciones afectan viviendas en ocho sectores de Portoviejo.
+
+[e2757ad345] 2026-11-30 23:30 UTC · medios · TC Televisión · neutro · Prevención y alertas · dirigido a: Gobierno central (positivo) · pide: Maquinaria y limpieza
+    MIT ejecuta obras preventivas y limpieza vial ante El Niño en cuatro provincias
+    MIT realiza limpieza vial y obras preventivas en cuatro provincias ante El Niño.
+
+[5345507912] 2026-11-30 22:58 UTC · youtube · @@mariapedro5396 (Canal 26) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Comentario con emoticonos de rezo y tristeza ante la emergencia.
+    🙏🏼🙏🏼🙏🏼😢😢
+
+[ba989bc96a] 2026-11-30 22:44 UTC · youtube · @ (ClipsX) · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Secretaría de Gestión de Riesgos (positivo) · 2 interacciones · 1117 vistas
+    Para los que dicen que Gestión de Riesgos no hace nada #ecuador #gestiónderiesgos #actividades #fyp
+    Video que muestra actividades y labor de la Gestión de Riesgos en Ecuador.
+    idea: La Secretaría trabaja en la emergencia
+
+[dfd9f19bde] 2026-11-30 22:39 UTC · youtube · @ (Jimmy Jairala - Un Café con JJ) · neutro · Política y críticas · 4 interacciones · 227 vistas
+    Ni el niño pudo con la fiesta democrática en Ecuador #ecuador
+    Comentario sobre la jornada electoral desarrollada pese al fenómeno de El Niño.
+    El Niño amenazaba con complicar las elecciones, pero el clima terminó jugando a favor de Ecuador. Así lo destacó el experto ...
+
+[740fe6b556] 2026-11-30 22:38 UTC · medios · Ecuavisa · neutro · Respuesta del Gobierno · aspecto: Coordinación entre instituciones · dirigido a: Gobierno central (neutro)
+    11 mil emergencias fueron atendidas en Ecuador durante la jornada electoral, según el ECU 911
+    ECU 911 reporta la atención de 11 mil emergencias en jornada electoral.
+
+[851045e0a1] 2026-11-30 22:32 UTC · medios · Ladevi Medios y Soluciones · neutro · Agricultura y producción · Santa Elena
+    El Niño impacta sitios turísticos de Santa Elena, Galápagos y Baños
+    El Niño afecta destinos turísticos en Santa Elena, Galápagos y Baños.
+
+[c5106c5377] 2026-11-30 22:30 UTC · youtube · @ (REGIONETWORK EXTRA) · neutro · Lluvias e inundaciones · 2 interacciones · 64 vistas
+    ¡LLUVIAS NO PARECEN MAZAR A UN CENTIMETROS DE NIVEL CRITICO!
+    Reportan que niveles por lluvias no parecen amansar y rozan nivel crítico.
+    noticiasecuador #ecuadorenvivo #noticiasdeecuadorhoy @Regionetworknextra #noticias ¡Suscríbete!
+
+[1a710d013a] 2026-11-30 22:19 UTC · youtube · @ (ClipsX) · positivo · Respuesta del Gobierno · aspecto: Rapidez de la respuesta · dirigido a: Secretaría de Gestión de Riesgos (positivo) · 16 interacciones · 1101 vistas
+    GESTIÓN DE RIESGOS AL RESCATE #ecuador #gestiónderiesgo #humor #fyp #parati
+    Publicación sobre la respuesta al rescate por parte de Gestión de Riesgos.
+    idea: La Secretaría acude al rescate
+
+[4e8b4ce08a] 2026-11-30 22:16 UTC · medios · Ecuavisa · neutro · Prevención y alertas · Galápagos
+    Las aguas de Galápagos están hasta 7 grados más cálidas por El Niño
+    Aguas en Galápagos registran alza de hasta 7 grados debido a El Niño.
+
+[828a84ff0b] 2026-11-30 22:11 UTC · medios · El Universo · neutro · Prevención y alertas · Azuay · dirigido a: Municipio o Prefectura (neutro) · pide: Albergue
+    Cuenca se prepara ante El Niño: Chaucha ya cuenta con un alojamiento temporal
+    La parroquia Chaucha en Cuenca acondiciona alojamiento temporal ante El Niño.
+
+[b288e8850d] 2026-11-30 22:06 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Pichincha · pide: Maquinaria y limpieza
+    El Niño al Día EC | El granizo bloqueó todo en Cumbayá
+    Fuerte granizada causa bloqueos viales en la parroquia de Cumbayá.
+
+[361ee41ed9] 2026-11-30 22:04 UTC · medios · La República EC · neutro · Prevención y alertas · Galápagos
+    Registran aguas entre 4 y 7 grados celsius más cálidas en Galápagos por fenómeno El Niño
+    Galápagos registra un aumento de la temperatura del agua por El Niño.
+
+[166231e5ef] 2026-11-30 22:04 UTC · youtube · @ (TC Televisión) · neutro · Agricultura y producción · Santa Elena · pide: Dinero y créditos · 54 interacciones · 2958 vistas
+    Más de 40 cabañas gastronómicas destruidas en San Pablo por El Niño
+    Destrucción de más de 40 cabañas gastronómicas en San Pablo por oleajes.
+    Fenómeno de El Niño, aguajes y oleajes destruyeron más de 40 cabañas de mariscos y platos típicos en San Pablo, Santa Elena ...
+
+[501adef68d] 2026-11-30 21:50 UTC · medios · El Diario Ecuador · neutro · Prevención y alertas · Galápagos
+    El Niño cambia la vida en Galápagos: ¿qué pasa con las iguanas y los tiburones?
+    Efectos del fenómeno El Niño en la fauna marina de Galápagos.
+
+[18f96d84a2] 2026-11-30 21:46 UTC · medios · BeritaJejaring.co.id · neutro · Lluvias e inundaciones
+    El Niño intensifica las lluvias y amenaza los ecosistemas de Ecuador
+    El Niño intensifica las lluvias y amenaza ecosistemas en Ecuador.
+
+[6420880ff3] 2026-11-30 21:42 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones · Azuay
+    Cuenca registra lluvias este lunes 30 de noviembre ¿Cómo estará el clima esta semana?
+    Cuenca registra lluvias y se monitorea el clima para la semana.
+
+[6c24783c3a] 2026-11-30 21:37 UTC · medios · Diario Digital Manabí Noticias · positivo · Ayuda humanitaria · Los Ríos · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Alimentos
+    EMERGENCIA | Las inundaciones en Los Ríos y Manabí movilizan a militares para llevar ayuda a los afectados
+    Militares movilizan ayuda para los afectados por inundaciones en Los Ríos y Manabí.
+    idea: Las Fuerzas Armadas auxilian a las víctimas
+
+[b3c6115eec] 2026-11-30 21:16 UTC · medios · Diario Extra · positivo · Respuesta del Gobierno · Los Ríos · aspecto: Presencia en territorio · dirigido a: Fuerzas Armadas y Policía (positivo)
+    Inundaciones en Los Ríos y Manabí: militares despliegan ayuda para los afectados
+    Militares despliegan ayuda para afectados por inundaciones en Los Ríos y Manabí.
+
+[1838f3cc6c] 2026-11-30 21:15 UTC · medios · El Comercio · neutro · Prevención y alertas · Galápagos
+    ‘El Niño’ en Galápagos calienta el mar y altera la vida de las especies
+    El Niño afecta las condiciones marinas y la fauna silvestre en Galápagos.
+
+[74c146e925] 2026-11-30 21:06 UTC · youtube · @ (DNews) · neutro · Deslaves y vías · pide: Vías y puentes · 5 interacciones · 7409 vistas
+    🇪🇨 El Niño deja 54 puentes destruidos y miles de familias afectadas en Ecuador | DNews
+    El Niño deja 54 puentes destruidos y miles de afectados en Ecuador.
+    FenomenoDelNiño #Ecuador #ElNiño #Latinoamérica #Dnews 00:00 Fenómeno de El Niño en Ecuador: cifras de muertos y ...
+
+[d748fac84f] 2026-11-30 20:59 UTC · medios · Diario Extra · neutro · Afectados y damnificados · Guayas · pide: Evacuación y rescate
+    Inundaciones en Guayas: más de 200 evacuados por el desbordamiento del río Daule en Santa Lucía
+    Más de 200 personas evacuadas en Santa Lucía por desbordamiento del río Daule.
+
+[84ee64c938] 2026-11-30 20:49 UTC · medios · Vistazo · neutro · Ayuda humanitaria · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (neutro) · pide: Dinero y créditos
+    Bono de Contingencia para familias afectadas por lluvias en Baba: ¿Dónde y cómo cobrarlo?
+    Información sobre el cobro del Bono de Contingencia para afectados por lluvias en Baba.
+
+[f8efd64d61] 2026-11-30 20:46 UTC · medios · El Universo · neutro · Lluvias e inundaciones
+    En estos cantones de la Costa se esperan lluvias fuertes entre la noche de este lunes y madrugada del martes
+    Se esperan lluvias intensas en cantones de la Costa entre lunes y martes.
+
+[38ebf1bfae] 2026-11-30 20:24 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Pichincha · dirigido a: Bomberos y Cruz Roja (neutro) · pide: Maquinaria y limpieza
+    Lluvias en Quito inundaron el paso deprimido de la avenida 10 de Agosto y una casa en El Inca
+    Lluvias en Quito causan inundaciones en paso deprimido y vivienda en El Inca.
+    Las autoridades de emergencia atendieron los diversos incidentes desde las 13:00 de este lunes, 30 de noviembre.
+
+[25808dbb5b] 2026-11-30 20:01 UTC · medios · Promar TV · neutro · Afectados y damnificados · ALERTA
+    Precipitaciones en Ecuador dejan 34 fallecidos y más de 126.900 afectados – Noticias de Barquisimeto
+    Precipitaciones en Ecuador dejan 34 fallecidos y miles de afectados.
+
+[5c1fe0a28d] 2026-11-30 19:57 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Guayas · pide: Vías y puentes
+    Inundación cubre la vía Jujan–Babahoyo por el desbordamiento del río Chilintomo
+    Inundación cubre la vía Jujan-Babahoyo tras desbordamiento del río Chilintomo.
+
+[8e1de90ea9] 2026-11-30 19:51 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Galápagos
+    Tormentas eléctricas en Galápagos y lluvias en Ecuador para la tarde de este 30 de noviembre
+    Se prevén tormentas eléctricas en Galápagos y lluvias en varias regiones del país.
+
+[72e291cffc] 2026-11-30 19:48 UTC · medios · El Diario Ecuador · neutro · Lluvias e inundaciones
+    Las lluvias no dan tregua: 35 muertos y más de 136 mil afectados por las lluvias en Ecuador
+    Lluvias persistentes dejan 35 muertos y más de 136 mil afectados en el país.
+
+[aa82ce25f3] 2026-11-30 19:44 UTC · medios · El Comercio · positivo · Afectados y damnificados · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
+    4 010 familias damnificadas en Baba recibirán bono de contingencia de 305 dólares
+    Familias damnificadas en Baba recibirán bono de contingencia del Gobierno.
+
+[820deb26b3] 2026-11-30 19:32 UTC · youtube · @ (Novedades Ecuador) · neutro · Lluvias e inundaciones · Pichincha
+    🔥 Top 5 lo más buscado en Ecuador: lluvias, Quito y fútbol #shorts
+    Resumen de lo más buscado en Ecuador incluye lluvias e inundaciones en Cumbayá y Tumbaco.
+    Lluvias e inundaciones en Cumbayá y Tumbaco, la elección de alcalde en Quito, el penal atajado en Instituto vs River, Monterrey ...
+
+[2cf2314578] 2026-11-30 19:28 UTC · medios · Primicias · neutro · Lluvias e inundaciones · Pichincha · pide: Maquinaria y limpieza
+    Lluvias en Quito inundaron calles y pasos deprimidos este 30 de noviembre
+    Calles y pasos deprimidos inundados en Quito por fuertes lluvias.
+
+[17ce86ebc4] 2026-11-30 19:27 UTC · youtube · @ (Novedades Ecuador) · neutro · Lluvias e inundaciones · Pichincha
+    🗳️ Elecciones en Quito, lluvias y River: lo más buscado en Ecuador #shorts
+    Mencionan emergencias por lluvias en Quito entre lo más buscado en el país.
+    Top 5 de lo más buscado en Ecuador: los diez candidatos a la Alcaldía de Quito, las emergencias por lluvias en Cumbayá y ...
+
+[b7613d0cde] 2026-11-30 19:25 UTC · medios · Metro Ecuador · neutro · Ayuda humanitaria · dirigido a: Gobierno central (neutro) · pide: Dinero y créditos
+    Bono de USD 305,27 en Ecuador: consulta si eres beneficiario y dónde cobrar
+    Información sobre cómo consultar y cobrar bono de ayuda económica en Ecuador.
+
+[9ba3c2f9f3] 2026-11-30 19:15 UTC · youtube · @ (Jimmy Jairala - Un Café con JJ) · neutro · Prevención y alertas · aspecto: Prevención y alertas · 9 interacciones · 373 vistas
+    Cómo hacerle la jugada a El Niño
+    Análisis sobre las medidas para mitigar el impacto de El Niño.
+    La intensidad con la que se siente el fenómeno de El Niño no depende solo del clima o del cambio climático, sino también de ...
+
+[2879053be6] 2026-11-30 18:57 UTC · medios · Primicias · neutro · Lluvias e inundaciones · El Oro · ALERTA
+    Clima en Ecuador: Inamhi prevé lluvias fuertes en El Oro mientras se reportan 35 fallecidos a causa de El Niño
+    Reportan 35 fallecidos por El Niño mientras INAMHI prevé lluvias fuertes en El Oro.
+
+[f2446820ef] 2026-11-30 18:52 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Pichincha
+    Lluvias provocan acumulación de agua y cierres y tráfico en Quito este 30 de noviembre
+    Lluvias causan congestión vehicular y acumulación de agua en Quito.
+
+[868e803615] 2026-11-30 18:49 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Pichincha
+    Lluvias, tormentas eléctricas y acumulación de agua en Quito este lunes 30 de noviembre
+    Quito registra lluvias, tormentas eléctricas y acumulación de agua este lunes.
+
+[d634873f5f] 2026-11-30 18:43 UTC · youtube · @@Alfailag_Eldarfury-z6k (العربي - أخبار ) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Comentario con emosis de risa sobre el video de inundación.
+    😂😂😂
+
+[8ed3ef3d6a] 2026-11-30 18:40 UTC · medios · Ecuavisa · neutro · Ayuda humanitaria · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (neutro) · pide: Dinero y créditos
+    Fenómeno de El Niño | 4 010 familias recibirán el bono de contingencia en Baba, Los Ríos
+    Más de 4.000 familias recibirán el bono de contingencia por inundaciones en Baba.
+
+[9ef7e519d2] 2026-11-30 18:39 UTC · medios · TC Televisión · neutro · Prevención y alertas · Guayas · dirigido a: Municipio o Prefectura (neutro)
+    Prefectura del Guayas alista nuevas medidas de prevención ante lo más exigente de El Niño en Diciembre
+    Prefectura del Guayas alista medidas preventivas ante el incremento de El Niño.
+
+[3825719129] 2026-11-30 18:22 UTC · medios · Ecuavisa · neutro · Afectados y damnificados
+    El Niño en Ecuador: 35 fallecidos y más de 136 mil personas afectadas
+    Cifra de afectados por El Niño supera los 136 mil en Ecuador.
+
+[01cb974c59] 2026-11-30 18:18 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones
+    Ecuador inicia diciembre con lluvias en varias provincias según el INAMHI
+    INAMHI reporta inicio de diciembre con lluvias en varias provincias.
+
+[224a662a89] 2026-11-30 18:15 UTC · youtube · @@maitefalcones9954 (Ecuavisa) · critico · Afectados y damnificados · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (critico) · pide: Albergue · es respuesta/comentario
+    Familia con bebés pide ayuda inmediata al tener la casa inundada de agua.
+    idea: Las familias no reciben ayuda
+    Necesitamos ayudas ya vieron como esta las casa con agua tenemos bbes pequeños y no hemos recibido ayuda de nadie 😢
+
+[4656590fae] 2026-11-30 18:14 UTC · youtube · @@maitefalcones9954 (Ecuavisa) · critico · Ayuda humanitaria · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (critico) · pide: Alimentos · es respuesta/comentario
+    Usuario pide ayuda urgente para su abuela de 80 años por las emergencias.
+    idea: Las autoridades no llegan a los vulnerables
+    Mi abuelita también necesita ayuda casi tiene 80 años 😢
+
+[00a887cb12] 2026-11-30 18:13 UTC · youtube · @@200555280 (العربي - أخبار ) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Usuario duda de la veracidad del video de la inundación.
+    واضح مدبرة والكاميرا جاهزة
+
+[b8c6385455] 2026-11-30 18:12 UTC · youtube · @ (CausaTerrestre) · neutro · Lluvias e inundaciones · 46 vistas
+    ¿Por qué El Niño siempre golpea primero a Perú y Ecuador?
+    Análisis sobre por qué El Niño afecta fuerte a Ecuador y Perú.
+    En Tumbes cayeron 70 litros de lluvia por metro cuadrado en una sola noche. Más del 70 % de los municipios de Perú están en ...
+
+[10702e06d3] 2026-11-30 18:10 UTC · youtube · @@maitefalcones9954 (Ecuavisa) · critico · Afectados y damnificados · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (critico) · pide: Albergue · es respuesta/comentario
+    En Babahoyo piden ayuda a las autoridades por inundación total de vivienda.
+    idea: Las autoridades no ayudan a los inundados
+    Si necesitamos ayuda aquí en Babahoyo el salto nuestra casa está toda llena de agua se nos daño casi todo ahí vieron como esta mi casa con agua no tenemos ayuda de las autoridades tenemos bbes pequeños
+
+[0f9b0feb12] 2026-11-30 18:09 UTC · medios · El Universo · positivo · Respuesta del Gobierno · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (positivo)
+    El Gobierno refuerza la respuesta ante las lluvias en Ecuador a tres meses de la declaratoria de alerta roja por El Niño
+    El Gobierno refuerza acciones tras tres meses de alerta roja por El Niño.
+    idea: El Gobierno refuerza la respuesta en emergencias
+
+[adf2f03e2c] 2026-11-30 18:01 UTC · medios · El Diario · neutro · Energía y servicios · Santo Domingo de los Tsáchilas · dirigido a: Municipio o Prefectura (neutro) · pide: Agua
+    Santo Domingo recuperaría el 40 % del agua potable hoy, lunes 30 de noviembre
+    Santo Domingo prevé recuperar el 40 por ciento del servicio de agua potable.
+
+[37c09fcf0e] 2026-11-30 18:00 UTC · youtube · @ (Lo Dice el Dato) · neutro · Prevención y alertas · 4 interacciones · 533 vistas
+    El Niño 2026: ¿el más fuerte desde 1950? #Shorts
+    Datos sobre el aumento de temperatura marina en las costas ecuatorianas.
+    El Niño 2026 en Perú: el mar frente a Perú y Ecuador está 4,4 °C más caliente de lo normal. ¿Será el más fuerte desde 1950?
+
+[7e387fb38c] 2026-11-30 18:00 UTC · medios · Primicias · neutro · Lluvias e inundaciones · Guayas · pide: Evacuación y rescate · ALERTA
+    El Niño: Guayaquil registra casi 24 veces la cantidad habitual de lluvia de noviembre, con seis fallecidos y 1.898 personas afectadas
+    Guayaquil registra severas lluvias por El Niño con fallecidos y miles de afectados.
+
+[b77dca56fa] 2026-11-30 17:56 UTC · youtube · @@عبدالجليلالسامدي-ض2خ (العربي - أخبار ) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Comentario expresando incredulidad sobre el hecho grabado.
+    مااستوعبته اصلن مارضت تدخل عقلي غصب من المستحيلات 😂
+
+[ea129036b1] 2026-11-30 17:51 UTC · youtube · @ (Ecuavisa) · neutro · Salud · pide: Salud · 6 interacciones · 1147 vistas
+    Aumentan casos de influenza y virus respiratorios por lluvias en Ecuador | En Contacto | Ecuavisa
+    Aumentan casos de influenza y virus respiratorios debido a las constantes lluvias en Ecuador.
+    Ante la persistencia de lluvias e inundaciones en Ecuador, se reporta un aumento significativo de la influenza, cuya incidencia ...
+
+[e237e83180] 2026-11-30 17:45 UTC · youtube · @ (Ecuavisa) · neutro · Afectados y damnificados · Los Ríos · pide: Albergue · 23 interacciones · 2925 vistas
+    Inundaciones en Babahoyo dejan sin hogar a cientos de familias en El Salto | En Contacto | Ecuavisa
+    Inundaciones en El Salto, Babahoyo, afectan a más de 2.000 familias dejándolas sin hogar.
+    Las inundaciones en la parroquia El Salto, provincia de Los Ríos, han afectado a más de 2.000 familias, provocando la ...
+
+[8c6164a8b6] 2026-11-30 17:44 UTC · youtube · @ (RTS La Noticia) · neutro · Lluvias e inundaciones · Guayas · 1 interacciones · 123 vistas
+    Inundaciones obligan al CNE a reubicar diez recintos electorales en el cantón Milagro
+    CNE reubica diez recintos electorales en el cantón Milagro por causa de las inundaciones.
+    Nueve de las sedes trasladadas se instalaron en la Universidad Estatal de Milagro.
+
+[407656157c] 2026-11-30 17:41 UTC · youtube · @ (Lazaro Batule) · neutro · Prevención y alertas · pide: Información y alertas · 24 interacciones · 486 vistas
+    GeoAlerta Ecuador: el riesgo de lluvias en tu cantón, muy pronto en Android
+    Anuncian aplicación GeoAlerta Ecuador para monitorear semáforo de riesgo por lluvias en cantones.
+    Va a llover fuerte en tu cantón? 🌧️ Muy pronto llega GeoAlerta Ecuador a Android: semáforo de riesgo para hoy y mañana en ...
+
+[30c23f2454] 2026-11-30 17:34 UTC · youtube · @ (Zoom al dato) · neutro · Lluvias e inundaciones · 36 interacciones · 1408 vistas
+    Por qué El Fenómeno delNiño causa tanto daño en la costa ecuatoriana?
+    Explicación de los motivos de las fuertes lluvias en la costa ecuatoriana.
+    Por qué El Niño puede hacer que llueva tanto en la costa ecuatoriana? Mira el mapa#FenómenoDelNiño #curiosidades.
+
+[21721dfe20] 2026-11-30 17:20 UTC · medios · El Universo · positivo · Ayuda humanitaria · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
+    Gobierno habilita bono de contingencia de $ 305,27 para 4.010 familias en Baba
+    Gobierno entregará bono de contingencia a más de 4.000 familias en Baba.
+    idea: El gobierno entrega bonos a familias afectadas
+    La ayuda se dirige a hogares de las parroquias rurales Isla Bejucal y Guare afectados por las lluvias vinculadas a El Niño.
+
+[a99bb85ebc] 2026-11-30 17:09 UTC · medios · El Diario · neutro · Prevención y alertas · Manabí
+    Oleajes agravan situación de edificio abandonado en Crucita
+    Oleajes agravan el socavamiento de un edificio abandonado en Crucita.
+    Edificio abandonado que ya presentaba daños sufre mayor socavamiento tras fuertes oleajes en Crucita
+
+[09c34c2d3d] 2026-11-30 17:00 UTC · youtube · @ (Abimael Abreu Green) · neutro · Lluvias e inundaciones · 13 interacciones · 1094 vistas
+    El Niño Sigue Desatado #ecuador #elniño2026 #ecuatorianos #ecuatorianosenelmundo #ecuatorianosenusa
+    Publicación informativa sobre la continuidad del fenómeno de El Niño.
+
+[10aa63613a] 2026-11-30 17:00 UTC · youtube · @ (Así Aguanta) · neutro · Lluvias e inundaciones · Galápagos · 2 interacciones · 348 vistas
+    Santa Cruz, Galápagos: el agua de toda una ladera bajó a un barrio, ¿por qué ahí?
+    Explicación técnica sobre acumulación de agua de lluvia en un barrio de Santa Cruz, Galápagos.
+    Por qué la lluvia de toda una ladera termina en un solo barrio? Tres claves en una maqueta 3D: la lluvia busca el punto más bajo, ...
+
+[00446e3510] 2026-11-30 17:00 UTC · medios · El Productor (Ecuador) · neutro · Agricultura y producción
+    El cacao ecuatoriano cierra un buen año y mira con cautela el 2027
+    El sector cacaotero ecuatoriano evalúa perspectivas ante el fenómeno de El Niño.
+
+[25f6c886a5] 2026-11-30 17:00 UTC · medios · El Diario · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Información y alertas
+    Inocar alerta por oleaje fuerte en Ecuador: estas son las playas con olas de hasta 1,40 metros
+    Inocar emite alerta por oleaje fuerte en el perfil costero e insular de Ecuador.
+    Según el reporte difundido el 30 de noviembre, este martes continuará el arribo de oleaje predominante del noroeste del Pacífico hacia las costas continental e insular.
+
+[8569911869] 2026-11-30 16:59 UTC · medios · El Nuevo Diario · neutro · Afectados y damnificados
+    Fenómeno de El Niño en Ecuador deja 35 fallecidos y más de 136,000 afectados desde agosto
+    Balance de emergencias señala 35 fallecidos y miles de afectados desde agosto.
+
+[4fcfb33132] 2026-11-30 16:54 UTC · medios · La Hora · neutro · Deslaves y vías · Los Ríos · pide: Vías y puentes
+    Vías de Babahoyo mantienen restricciones por inundaciones
+    Restricciones viales en Babahoyo por inundaciones provocadas por el clima.
+
+[062ddddd6a] 2026-11-30 16:52 UTC · medios · FM Mundo · neutro · Salud · pide: Salud
+    Virus respiratorios aumentan en Ecuador y encienden las alertas ante la temporada de lluvias y las fiestas
+    Aumentan virus respiratorios en Ecuador por la temporada de lluvias.
+
+[71a6504732] 2026-11-30 16:45 UTC · youtube · @ (Fresh World News) · neutro · Lluvias e inundaciones · 1 interacciones · 8 vistas
+    Ecuador & Peru Floods: Super El Niño Kills 34 and Disrupts Ecuador's Election
+    Reporte sobre muertos e inundaciones graves por Super El Niño en Ecuador.
+    What is happening in Ecuador and Peru? In late November 2026, a Super El Niño is causing deadly floods across Ecuador and ...
+
+[6a7e1ce7eb] 2026-11-30 16:43 UTC · youtube · @@KhalidAbdallah-g1r (العربي - أخبار ) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Comentario en árabe sobre video viral de inundación en Ecuador.
+    مصدوم مسكين يقول لحاله انا في حلم ولا حقيقة هذا 😂😂😂😂😂
+
+[3af601ae71] 2026-11-30 16:39 UTC · medios · Vistazo · neutro · Prevención y alertas · pide: Información y alertas
+    Lluvias en Ecuador este lunes 30 de noviembre: estas son las provincias con precipitaciones de alta intensidad
+    Vistazo detalla las provincias con precipitaciones de alta intensidad este lunes.
+
+[9cdaec2886] 2026-11-30 16:39 UTC · medios · El Comercio · neutro · Afectados y damnificados
+    El Niño deja 35 fallecidos y más de 136 000 afectados por las lluvias en Ecuador
+    El Comercio informa 35 fallecidos y 136 mil afectados por el fenómeno El Niño.
+
+[1036dd7dfd] 2026-11-30 16:22 UTC · medios · Panorama Ecuador · neutro · Prevención y alertas · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Alerta meteorológica: el Inamhi advierte fuertes lluvias y tormentas eléctricas en varias provincias de Ecuador
+    Inamhi emite alerta meteorológica por fuertes lluvias y tormentas eléctricas.
+
+[9792962b5b] 2026-11-30 16:21 UTC · medios · Panorama Ecuador · neutro · Deslaves y vías · Manabí · dirigido a: Municipio o Prefectura (positivo) · pide: Maquinaria y limpieza
+    Municipio de Manta ejecuta trabajos urgentes para reparar socavón en la calle Primero de Enero
+    Municipio de Manta ejecuta reparaciones urgentes en socavón de calle intervenida.
+
+[2f7b42b274] 2026-11-30 16:16 UTC · youtube · @ (Ingeniero Meteorólogo Wilian Alva) · neutro · Prevención y alertas · 17 vistas
+    Hoy; casi todo el litoral de Ecuador, sin lluvias.En costa/litoral norte de Perú, lluvias regulares.
+    Reporte meteorológico que señala ausencia de lluvias en el litoral ecuatoriano.
+    30 de Noviembre 2026. Hoy; casi todo el litoral (cerca al mar de Ecuador), sin lluvias, y, en algunas zonas lluvias débiles y/o ...
+
+[7fb9819b59] 2026-11-30 16:14 UTC · youtube · @ (Ingeniero Meteorólogo Wilian Alva) · neutro · Prevención y alertas · 7 vistas
+    Hoy; casi todo el litoral de Ecuador, sin lluvias.En costa/litoral norte de Perú, lluvias regulares.
+    Reporte meteorológico señala ausencia de lluvias en casi todo el litoral ecuatoriano.
+    30 de Noviembre 2026. Hoy; casi todo el litoral (cerca al mar de Ecuador), sin lluvias, y, en algunas zonas lluvias débiles y/o ...
+
+[13675883c0] 2026-11-30 16:12 UTC · youtube · @ (Ingeniero Meteorólogo Wilian Alva) · neutro · Prevención y alertas · 22 vistas
+    Hoy; casi todo el litoral de Ecuador, sin lluvias.En costa/litoral norte de Perú, lluvias regulares.
+    Reporte meteorológico indica bajas probabilidades de lluvia en la costa de Ecuador.
+    30 de Noviembre 2026. Hoy; casi todo el litoral (cerca al mar de Ecuador), sin lluvias, y, en algunas zonas lluvias débiles y/o ...
+
+[0a32d1640e] 2026-11-30 16:07 UTC · medios · Diario Correo · neutro · Lluvias e inundaciones
+    El Niño en Ecuador: fuertes lluvias dejan 35 muertos y más de 136 mil afectados
+    Fuertes lluvias causan víctimas mortales y miles de personas damnificadas.
+
+[f3633325ad] 2026-11-30 16:00 UTC · medios · El Universo · neutro · Lluvias e inundaciones
+    El Niño y las inundaciones
+    Análisis sobre el impacto del fenómeno El Niño y las inundaciones en Ecuador.
+
+[15affa53fe] 2026-11-30 15:52 UTC · youtube · @ (El Mapa Oculto) · neutro · Lluvias e inundaciones · Santa Elena · 4 interacciones · 77 vistas
+    EL NIÑO AMENAZA SALINAS: las olas ya golpean las torres frente al Pacífico
+    Olas y fuerte oleaje impactan en el malecón y torres de Salinas.
+    Salinas es la playa de las vacaciones de Ecuador: un malecón largo, torres de departamentos frente al mar y yates en Puerto ...
+
+[6cc5d515fe] 2026-11-30 15:51 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Galápagos
+    De la Costa a Galápagos, tres meses de lluvias ligadas a El Niño dejan 35 fallecidos y más de 36.000 viviendas afectadas en Ecuador
+    Lluvias de El Niño afectan viviendas e infraestructuras en el país y Galápagos.
+
+[41e8d25625] 2026-11-30 15:45 UTC · youtube · @ (العربي - أخبار ) · neutro · Lluvias e inundaciones · 39 interacciones · 6717 vistas
+    نام ليستيقظ على مرتبة تطفو في الشارع بعد فيضان الإكوادور │ تواصل
+    Noticia internacional en árabe sobre persona arrastrada en un colchón tras inundación en Ecuador.
+    نام ليستيقظ على مرتبة تطفو في الشارع بعد فيضان الإكوادور │ تواصل تابعوا أبرز الأخبار، وآخر مستجدات الأحداث العربية والعالمية، ...
+
+[6e81f88a5a] 2026-11-30 15:43 UTC · medios · Diario La Hora · neutro · Respuesta del Gobierno · Los Ríos · dirigido a: Gobierno central (neutro) · pide: Vías y puentes
+    Babahoyo: MIT anuncia medidas ante inundaciones
+    El MTOP anuncia medidas y acciones ante las inundaciones en Babahoyo.
+
+[a97c75b6d6] 2026-11-30 15:34 UTC · youtube · @ (Universo em Escala) · neutro · Afectados y damnificados · 97 vistas
+    O El Niño está afogando o Peru e o Equador. E o Brasil?
+    Reporte internacional sobre muertos y miles de afectados por El Niño en Ecuador.
+    34 mortos no Equador desde agosto, cerca de 47 mil pessoas atingidas e alerta vermelho em Piura e Tumbes, no Peru.
+
 [45149571b5] 2026-11-30 15:30 UTC · medios · El Diario · neutro · Prevención y alertas · aspecto: Prevención y alertas
     Estas provincias tendrán lluvias fuertes este lunes 30 de noviembre
     Pronostican lluvias fuertes para este lunes en varias provincias.
@@ -80,7 +624,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     INAMHI prevé radiación alta y lluvias moderadas por la tarde en Quito.
     El INAMHI recomendó usar ropa mixta para prever el sol y las precipitaciones que se presenten por la tarde
 
-[2df7991ad0] 2026-11-30 15:11 UTC · youtube · @ (The Daily Toon News) · neutro · Lluvias e inundaciones · 4 vistas
+[b213461210] 2026-11-30 15:12 UTC · medios · Noticias SIN · neutro · Afectados y damnificados
+    Fenómeno de El Niño en Ecuador deja 35 fallecidos y más de 136,000 afectados desde agosto
+    El fenómeno de El Niño deja 35 fallecidos y más de 136 mil afectados en Ecuador.
+
+[2df7991ad0] 2026-11-30 15:11 UTC · youtube · @ (The Daily Toon News) · neutro · Lluvias e inundaciones · 11 vistas
     El Niño Drowned a Desert City in a Day: 143mm of Rain, 34 Dead in Ecuador
     Inundaciones severas por El Niño en Ecuador y Perú.
     A desert city, drowned in a single day. In Peru and Ecuador, El Niño has turned streets into rivers — and the rain is not done yet.
@@ -89,9 +637,27 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     28 ríos y esteros están desbordados en Guayas y Los Ríos este 30 de noviembre
     Reportan 28 ríos y esteros desbordados en Guayas y Los Ríos.
 
+[9cb696bee5] 2026-11-30 14:17 UTC · youtube · @@WajihaShah (Al Jazeera English) · neutro · Ayuda humanitaria · 2 interacciones · es respuesta/comentario
+    Usuario pide socorro e intervención de embajadas para esfuerzos de ayuda.
+    Oh Allah have mercy on the people there. Contact embassies to start relief efforts
+
+[d602b779e7] 2026-11-30 14:05 UTC · youtube · @ (Archivo Oculto TV) · neutro · Prevención y alertas · 2 vistas
+    🚨 ¡EL NIÑO PISA EL ACELERADOR! EL DATO DEL PACÍFICO QUE ALERTA A AMÉRICA LATINA 😱👁️
+    Informe sobre el calentamiento del Pacífico y alertas de El Niño.
+    EXPEDIENTE DESCLASIFICADO DE ARCHIVO OCULTO TV: Un nuevo informe meteorológico basado en registros del Centro ...
+
+[c9722adcd6] 2026-11-30 14:01 UTC · medios · El Diario · neutro · Energía y servicios · Guayas · dirigido a: Municipio o Prefectura (positivo)
+    Terminal Terrestre de Guayaquil reabre sus rampas de buses tras concluir reparaciones por las lluvias
+    Terminal Terrestre de Guayaquil reabre rampas tras reparar daños ocasionados por lluvias.
+    La Fundación Terminal Terrestre de Guayaquil confirma que los trabajos en los niveles 1 y 2 finalizaron y que las rampas de ingreso y salida de autobuses funcionan con normalidad.
+
 [b5aefa0e46] 2026-11-30 13:53 UTC · medios · Infobae · neutro · Lluvias e inundaciones · aspecto: Prevención y alertas · pide: Información y alertas
     El Niño alcanzó su fase madura en Ecuador y científicos advierten que las lluvias podrían intensificarse en 2027
     Científicos señalan que El Niño llegó a su fase madura en Ecuador.
+
+[85612fbd6e] 2026-11-30 13:52 UTC · medios · Forbes Ecuador · positivo · Ayuda humanitaria · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo)
+    La UE dona 200.000 euros para ayuda humanitaria por inundaciones en Ecuador
+    La Unión Europea dona 200.000 euros para atender inundaciones en Ecuador.
 
 [5c6e09fc3c] 2026-11-30 13:41 UTC · medios · Primicias · neutro · Lluvias e inundaciones · aspecto: Prevención y alertas · pide: Información y alertas
     El Niño en Ecuador: Lluvias fuertes y tormentas eléctricas afectarán a varias provincias este 30 de noviembre
@@ -101,22 +667,26 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     LAMENTABLE | El fenómeno de El Niño suma 34 muertos en Ecuador tras un deslizamiento mortal en San Vicente
     Suman 34 muertos en Ecuador tras deslizamiento mortal en San Vicente.
 
-[9676346eec] 2026-11-30 13:27 UTC · youtube · @ (Skardu Times English) · neutro · Lluvias e inundaciones · Manabí · 24 vistas
+[9676346eec] 2026-11-30 13:27 UTC · youtube · @ (Skardu Times English) · neutro · Lluvias e inundaciones · Manabí · 295 vistas
     El Niño floods swamp Piura and Manta; Ecuador reports 34 dead #Shorts
     Inundaciones de El Niño afectan Piura y Manta.
     El Niño floods swamp Piura and Manta; Ecuador reports 34 dead Peru's president called off a trip to Colombia as pumps arrived ...
 
-[c1d7975541] 2026-11-30 13:01 UTC · youtube · @ (WQ Radio) · neutro · Prevención y alertas · Los Ríos · aspecto: Coordinación entre instituciones · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 8 interacciones · 416 vistas
+[ec9782f373] 2026-11-30 13:18 UTC · medios · ElOriente.com · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo)
+    Ecuador refuerza la atención a familias afectadas por las lluvias en cinco provincias
+    Gobierno refuerza la atención a familias afectadas por lluvias en cinco provincias.
+
+[c1d7975541] 2026-11-30 13:01 UTC · youtube · @ (WQ Radio) · neutro · Prevención y alertas · Los Ríos · aspecto: Coordinación entre instituciones · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 8 interacciones · 936 vistas
     🔴EN VIVO - WQ Entrevistas | Acciones frente al fenómeno de El Niño en Los Ríos
     Debaten acciones frente al fenómeno de El Niño en Los Ríos.
     AGENDA | LUNES 30 DE NOVIEMBRE DE 2026 🎙️ Con la conducción de José Toledo 08H00 Gustavo Palacio Ex cónsul de ...
 
-[c7924dac94] 2026-11-30 12:55 UTC · youtube · @ (Al Jazeera English) · neutro · Deslaves y vías · 49 interacciones · 1154 vistas
+[c7924dac94] 2026-11-30 12:55 UTC · youtube · @ (Al Jazeera English) · neutro · Deslaves y vías · 93 interacciones · 5539 vistas
     Ecuador floods and landslides leave widespread destruction
     Lluvias torrenciales causan inundaciones y deslaves en Ecuador.
     Weeks of torrential rain linked to the El Niño weather phenomenon have triggered devastating floods and landslides across ...
 
-[8c4a6330b3] 2026-11-30 12:49 UTC · youtube · @ (Canal 26) · neutro · Lluvias e inundaciones · 10 interacciones · 622 vistas
+[8c4a6330b3] 2026-11-30 12:49 UTC · youtube · @ (Canal 26) · neutro · Lluvias e inundaciones · 79 interacciones · 15490 vistas
     🌎 EMERGENCIA MUNDIAL | Inundaciones, terremotos, incendios y rescates extremos sacuden al mundo
     Emergencia mundial por inundaciones en Ecuador y Perú.
     Canal26 Distintas emergencias sacuden al mundo: inundaciones en Perú y Ecuador, un terremoto en Rusia, daños por lluvias ...
@@ -125,7 +695,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Clima en Ecuador este 30 de noviembre: el Inamhi reporta lluvias y tormentas en la Costa y la Sierra
     INAMHI prevé lluvias y tormentas en las regiones Costa y Sierra.
 
-[a628cb6788] 2026-11-30 12:30 UTC · youtube · @ (El contexto 60) · neutro · Lluvias e inundaciones · Galápagos · 1 interacciones · 156 vistas
+[a628cb6788] 2026-11-30 12:30 UTC · youtube · @ (El contexto 60) · neutro · Lluvias e inundaciones · Galápagos · 2 interacciones · 205 vistas
     Ecuador reubica 29 recintos electorales por las inundaciones
     CNE reubica recintos electorales por inundaciones.
     El Consejo Nacional Electoral reubicó 29 recintos en seis provincias. Las imágenes de archivo corresponden a Galápagos.
@@ -135,22 +705,32 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     INAMHI advierte nuevas lluvias para Guayaquil y varias provincias costeras.
     El Inamhi advierte de nuevas precipitaciones en varias provincias de la Costa.
 
+[ec368bafd9] 2026-11-30 12:20 UTC · medios · El Diario · neutro · Lluvias e inundaciones · Manabí · pide: Albergue
+    Aguacero en El Carmen inunda unas 15 casas y desborda el río Maicito
+    Aguacero inunda 15 casas y desborda el río Maicito en El Carmen.
+    Una mujer fue hospitalizada tras caer mientras retiraba sus pertenencias en la parroquia rural Wilfrido Loor Moreira.
+
 [4f46a0c4d4] 2026-11-30 12:16 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Lluvias e inundaciones · 7 interacciones · 839 vistas
     Ecuador cerró votaciones marcada por lluvias y más del 80 % de participación electoral
     Jornada electoral concluye con alta participación pese a lluvias.
     Visita nuestra web oficial en: ▻ http://www.teleamazonas.com/ ...
 
-[b7b6d4f9b3] 2026-11-30 12:01 UTC · youtube · @ (Todo En Noticias) · neutro · Lluvias e inundaciones · 2 interacciones · 30 vistas
+[b7b6d4f9b3] 2026-11-30 12:01 UTC · youtube · @ (Todo En Noticias) · neutro · Lluvias e inundaciones · 2 interacciones · 138 vistas
     Ecuador vota hoy entre 31 ríos desbordados
     Ecuador vota con 31 ríos desbordados y fallecidos por El Niño.
     Ecuador vota hoy entre 31 ríos desbordados y 35 muertos por El Niño: 13,8 millones eligen a sus autoridades. ¿Tú votarías con el ...
+
+[cd88cc0e01] 2026-11-30 11:17 UTC · medios · El Diario · neutro · Política y críticas · Manabí
+    ¿El invierno es excusa? Pasajeros de buses intra e interprovinciales denuncian cobros extras en sus pasajes
+    Pasajeros denuncian cobros excesivos de pasajes justificándose en las lluvias.
+    Usuarios de rutas desde Portoviejo aseguran que algunos conductores aumentan entre $0,25 y $0,50 al pasaje por las lluvias. Cobrar por encima de la tarifa regulada puede acarrear una multa de $2.892
 
 [89870fe556] 2026-11-30 11:08 UTC · youtube · @ (Canal 26) · neutro · Lluvias e inundaciones · pide: Evacuación y rescate · 2 interacciones · 673 vistas
     ⚠️ FENÓMENOS EXTREMOS | Lluvias torrenciales provocan evacuaciones y despliegues de rescate
     Lluvias torrenciales generan evacuaciones y rescates en Ecuador.
     Canal26 Las intensas lluvias provocaron inundaciones en Ecuador y Perú, con calles, viviendas y vehículos bajo el agua.
 
-[602e01ae21] 2026-11-30 11:00 UTC · youtube · @ (Coordenadas Alerta) · neutro · Afectados y damnificados · 1 interacciones · 18 vistas
+[602e01ae21] 2026-11-30 11:00 UTC · youtube · @ (Coordenadas Alerta) · neutro · Afectados y damnificados · 3 interacciones · 60 vistas
     El Niño ahoga la costa: Ecuador y Perú bajo el agua | Noviembre 2026
     Ecuador registra 35 fallecidos y 126.000 afectados por El Niño.
     Ecuador suma 35 fallecidos y más de 126.000 personas afectadas por las lluvias de El Niño. En Piura (Perú) cayeron 143 mm en ...
@@ -164,7 +744,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Elecciones en Ecuador marcadas por el impacto de El Niño.
     NOTICIA COMPLETA Y CON MÁS DETALLES AQUÍ: https://play.google.com/store/apps/details?id=com.noticiaslat.app , Este ...
 
-[1712abfede] 2026-11-30 05:50 UTC · youtube · @ (The_Guido85) · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 1 vistas · RUMOR: Ecuador declara alerta Roja en todo el país por el fenómeno del Niño
+[1712abfede] 2026-11-30 05:50 UTC · youtube · @ (The_Guido85) · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 6 vistas · RUMOR: Ecuador declara alerta Roja en todo el país por el fenómeno del Niño
     #URGENTE | Ecuador declara alerta Roja en todo el país por el fenómen...
     Anuncian supuesta declaratoria de alerta roja nacional.
     idea: Hay alerta roja en todo el país
@@ -325,7 +905,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Quito registró inundaciones tras fuerte tormenta con granizo.
     inundaciones #lluvias #quito #ecuador #notishock #noticias, QUITO SE INUNDA Tras una Intensa Tormenta con Granizo y ...
 
-[9f5eeca89e] 2026-11-29 23:55 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas · 57 vistas
+[9f5eeca89e] 2026-11-29 23:55 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas · 101 vistas
     El Niño deja 34 muertos y más de 126.000 afectados en Ecuador | Noticias al Día
     Reportan 34 muertos y 126 mil afectados por El Niño según datos oficiales de la Secretaría.
     Las lluvias e inundaciones del fenómeno de El Niño dejan 34 muertos y 126.935 afectados en Ecuador, según la Secretaría ...
@@ -339,12 +919,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Fuertes inundaciones por El Niño provocan alertas de emergencia en Perú y Ecuador.
     A strong El Niño weather pattern is causing severe flooding across Peru and Ecuador, prompting emergency alerts and disaster ...
 
-[6d11c57a50] 2026-11-29 23:46 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas · 21 vistas
+[6d11c57a50] 2026-11-29 23:46 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas · 37 vistas
     El Niño deja 34 muertos y más de 126.000 afectados en Ecuador | Noticias al Día
     Informe oficial de la Secretaría detalla las víctimas y afectados por lluvias en Ecuador.
     Las lluvias e inundaciones del fenómeno de El Niño dejan 34 muertos y 126.935 afectados en Ecuador, según la Secretaría ...
 
-[afa4aa7ab5] 2026-11-29 23:37 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Lluvias e inundaciones · 17 interacciones · 6058 vistas
+[afa4aa7ab5] 2026-11-29 23:37 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Lluvias e inundaciones · 19 interacciones · 7552 vistas
     El Niño al Día EC | El Niño deja inundaciones y afecta a recintos electorales en Ecuador |TANoticias
     Lluvias de El Niño causan inundaciones y afectan recintos electorales en Ecuador.
     La jornada de elecciones seccionales de este 29 de noviembre se desarrolla en medio de la emergencia por las lluvias ...
@@ -443,7 +1023,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Ecuador celebra elecciones intermedias en medio de lluvias y vigilancia reforzada
     Jornada electoral en Ecuador se lleva a cabo bajo fuertes lluvias y resguardo policial.
 
-[7a194c3159] 2026-11-29 21:15 UTC · youtube · @ (Atlas Misterioso) · neutro · Lluvias e inundaciones · Guayas · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 27 interacciones · 1251 vistas
+[7a194c3159] 2026-11-29 21:15 UTC · youtube · @ (Atlas Misterioso) · neutro · Lluvias e inundaciones · Guayas · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 27 interacciones · 1318 vistas
     Ríos desbordados en Ecuador: lo que dice Gestión de Riesgos
     Gestión de Riesgos reporta 33 ríos desbordados en Guayas y Los Ríos.
     Ecuador amaneció el 22 de noviembre con 33 ríos y esteros desbordados, sobre todo en Guayas y Los Ríos 🌧️ Gestión de ...
@@ -461,12 +1041,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Babahoyo: votantes llegan en canoas a sufragar en medio de las inundaciones
     Ciudadanos de Babahoyo usan canoas para ir a votar por inundaciones.
 
-[35342ad99c] 2026-11-29 21:00 UTC · youtube · @ (El Dato que No Sabías) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 15 vistas
+[35342ad99c] 2026-11-29 21:00 UTC · youtube · @ (El Dato que No Sabías) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 17 vistas
     34 muertos en Ecuador por El Niño: el balance oficial #Shorts
     Secretaría de Gestión de Riesgos reporta 34 fallecidos en balance oficial por El Niño.
     La Secretaría de Gestión de Riesgos de Ecuador actualizó el 27 de noviembre de 2026, a las 15:00, el SitRep 112: 34 muertos ...
 
-[46c887bc3f] 2026-11-29 20:52 UTC · youtube · @ (Noticia Mundial Ultimo M) · neutro · Afectados y damnificados · Galápagos · 4 vistas
+[46c887bc3f] 2026-11-29 20:52 UTC · youtube · @ (Noticia Mundial Ultimo M) · neutro · Afectados y damnificados · Galápagos · 8 vistas
     El Niño devasta Ecuador y Galápagos: 34 muertos y 127.000 afectados
     El Niño deja 34 fallecidos y casi 127 mil afectados en Ecuador y Galápagos.
     Las lluvias del fenómeno de El Niño han dejado 34 personas fallecidas y 126.935 personas afectadas o damnificadas en ...
@@ -796,6 +1376,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [fa980fcdcc] 2026-11-29 14:35 UTC · medios · Radio Pichincha · neutro · Lluvias e inundaciones
     En canoas y entre calles inundadas, ciudadanos de Babahoyo buscan dónde votar
     Ciudadanos de Babahoyo votan en canoas debido a inundaciones.
+
+[9f958f9906] 2026-11-29 14:35 UTC · medios · En blanco y Negro | Noticias de Chihuahua · neutro · Política y críticas
+    Ecuador celebra elecciones intermedias en medio de inundaciones; renovará más de 250 cargos locales
+    Ecuador realiza elecciones intermedias en el contexto de inundaciones locales.
 
 [0494d0362e] 2026-11-29 14:32 UTC · youtube · @ (حار | HOT NEWS) · neutro · Lluvias e inundaciones · 6 interacciones · 811 vistas
     فيضانات تُغرق مدناً في بيرو والإكوادور · El Niño floods in northern Peru and coastal Ecuador
@@ -1494,589 +2078,3 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [0a8d6d0b88] 2026-11-28 23:00 UTC · medios · El Universo · neutro · Respuesta del Gobierno · Esmeraldas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
     Tres recintos electorales fueron reubicados por lluvias e inundaciones en Esmeraldas
     Reubican tres recintos electorales en Esmeraldas por inundaciones.
-
-[c768a80ef8] 2026-11-28 23:00 UTC · medios · Extra · neutro · Lluvias e inundaciones · Los Ríos · pide: Vías y puentes
-    Los Ríos: inundaciones afectan recintos electorales y vías antes de las elecciones
-    Inundaciones en Los Ríos anegaron recintos electorales y carreteras antes de votar.
-
-[30df85dbf3] 2026-11-28 22:59 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones · Pichincha
-    Los estragos que dejaron las fuertes lluvias en Quito este 28 de noviembre
-    Lluvias en Quito dejan un conductor herido por colapso de un muro en Cumbayá.
-    Un conductor resultó herido por el colapso de un muro en Cumbayá.
-
-[cddfe0f3f4] 2026-11-28 22:53 UTC · medios · El Universo · neutro · Lluvias e inundaciones
-    CNE reubica 29 recintos electorales para los comicios de este 29 de noviembre por condiciones climáticas
-    CNE dispone el cambio de 29 recintos electorales por mal clima.
-
-[afc0a336b0] 2026-11-28 22:51 UTC · youtube · @@JulioDanielChaca (MILLONES AL AGUA) · neutro · Lluvias e inundaciones · 5 interacciones · es respuesta/comentario
-    Comentario reflexiona que las inundaciones afectan a todas las clases sociales.
-    El agua no tiene clase social esa es la verdad parece chiste pero es real
-
-[4be5ed3e9e] 2026-11-28 22:48 UTC · youtube · @ (Lujo en Falla) · neutro · Lluvias e inundaciones · Guayas · 2 interacciones · 348 vistas
-    GUAYAQUIL: Mansiones de $1 MILLÓN de Guayaquil se están inundando… y el río no da tregua
-    Reporte sobre la afectación del aguaje e inundaciones en zonas de alto valor económico.
-    Samborondón, la orilla de lujo de Guayaquil, con casas anunciadas por 1 millón de dólares y mucho más, quedó golpeada por el ...
-
-[4db56776bc] 2026-11-28 22:45 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · Pichincha · aspecto: Rapidez de la respuesta · dirigido a: Bomberos y Cruz Roja (positivo)
-    Conductor resulta herido tras el colapso de un muro sobre un vehículo en Cumbayá
-    Bomberos atienden a conductor tras colapso de muro sobre un auto en Cumbayá.
-    idea: Los bomberos responden a las emergencias
-    El Cuerpo de Bomberos de Quito informó que el ciudadano recibió atención y se encuentra estable. La emergencia ocurrió frente al Complejo Nacional.
-
-[18194c4a08] 2026-11-28 22:45 UTC · youtube · @ (STORMORA) · neutro · Lluvias e inundaciones · Los Ríos · 4 interacciones · 81 vistas
-    Ecuador Floods: Rivers Burst Banks, Landslides BURY Homes — At Least 34 Lives Lost Since August
-    Inundaciones y deslaves dejan víctimas en la costa ecuatoriana.
-    Ecuador floods and landslides hit the coast this week, from Babahoyo and Milagro to San Vicente and Mocache, while extreme ...
-
-[8910733ffb] 2026-11-28 22:44 UTC · medios · El Diario Ecuador · neutro · Afectados y damnificados · Manabí
-    Fenómeno El Niño deja 34 muertos y 126.935 damnificados en Ecuador, las últimas dos víctimas son de San Vicente
-    Reportan 34 víctimas mortales y más de 126 mil damnificados en Ecuador por El Niño.
-
-[4e566ddb91] 2026-11-28 22:41 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Pichincha
-    Dos muros y un auto quedan destruidos en Cumbayá por lluvias en Quito
-    Lluvias en Cumbayá dejan daños materiales tras el colapso de estructuras.
-
-[52a771dedd] 2026-11-28 22:39 UTC · youtube · @@CreacionInfinitaTV (Creación infinita) · neutro · Lluvias e inundaciones · 2 interacciones · es respuesta/comentario
-    Mensaje de solidaridad con las familias afectadas por lluvias en Ecuador.
-    🙏 Que Dios proteja a todas las familias de Ecuador que están sufriendo las consecuencias de las inundaciones. ¿Desde qué ciudad o país estás viendo este video? ¿También se están presentando fuertes lluvias en tu región? 📖 Visita también nuestro proyecto HISTORIAS DE LA BIBLIA. 🌎 
-
-[35b27237ef] 2026-11-28 22:39 UTC · youtube · @ (Creación infinita) · neutro · Lluvias e inundaciones · Manabí · 20 interacciones · 301 vistas
-    🌊 ¿Por qué El Niño está provocando inundaciones en Ecuador? | El fenómeno explicado
-    Explicación del fenómeno de El Niño y desbordamiento del río Manta.
-    EL FENÓMENO DE EL NIÑO Y SUS CONSECUENCIAS EN ECUADOR. El viernes 27 de noviembre de 2026, el río Manta volvió ...
-
-[b2cde31a12] 2026-11-28 22:38 UTC · youtube · @ (Unbiased Headlines) · neutro · Lluvias e inundaciones
-    El Niño-Linked Rains Cause Deadly Flooding in Peru and Ecuador
-    Titular de podcast sobre mortales inundaciones en Perú y Ecuador.
-    El Niño-Linked Rains Cause Deadly Flooding in Peru and Ecuador From the Unbiased Headlines Podcast Daily, November 28, ...
-
-[e4ff00d5b1] 2026-11-28 22:36 UTC · medios · Diario La Hora · neutro · Lluvias e inundaciones · Pichincha
-    Quito: un muro cayó sobre un carro por las fuertes lluvias
-    Colapso de muro aplasta a un vehículo en Quito tras fuertes precipitaciones.
-
-[0d4a041a0d] 2026-11-28 22:36 UTC · youtube · @ (Super Intelligence News) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 2 vistas
-    El Niño floods Ecuador and Peru, at least 34 dead in Ecuador
-    Noticia internacional sobre desbordes y 34 muertos citando a la entidad de riesgos.
-    ECUADOR/PERU: rivers overflow, at least 34 dead in Ecuador since August, risk management agency Sources: ABC News, PBS ...
-
-[f831e5fda6] 2026-11-28 22:36 UTC · medios · Metro Ecuador · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Elecciones Ecuador 2026: estas son las provincias donde lloverá durante la madrugada del 29 de noviembre
-    Inamhi prevé lluvias en varias regiones durante la jornada previa a las elecciones.
-    El Inamhi prevé precipitaciones de diferente intensidad en la Sierra, Costa, Amazonía y Galápagos durante las horas previas al inicio de la jornada elector
-
-[3089864dc9] 2026-11-28 22:32 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Pichincha
-    Intensas lluvias en Quito anegan calles y causan caída de una pared cerca de un centro comercial este sábado, 28 de noviembre
-    Lluvias anegan calles en Quito y provocan la caída de un muro cerca de un centro comercial.
-    El Paseo San Francisco se inundó y una pared aledaña colapsó.
-
-[7ef42e60a3] 2026-11-28 22:29 UTC · medios · América Económica · neutro · Afectados y damnificados
-    Ecuador contabiliza 34 muertos por El Niño y 126.935 damnificados
-    Balance oficial registra 34 fallecidos y más de 126 mil personas afectadas por El Niño.
-
-[eb0aa18004] 2026-11-28 22:26 UTC · youtube · @ (ANGELICA MENDOZA) · neutro · Lluvias e inundaciones · Guayas · 10 vistas
-    Ciudad de Milagro bajo agua 💧, #titanic #inundaciones #guayas #ecuador
-    Ciudad de Milagro registra inundaciones por intensas lluvias.
-
-[80811fa008] 2026-11-28 22:24 UTC · youtube · @ (Unbiased Headlines) · neutro · Lluvias e inundaciones · 2 vistas
-    El Niño-Linked Rains Cause Deadly Flooding in Peru and Ecuador
-    Resumen de noticias internacionales sobre fuertes inundaciones en la región.
-    El Niño-Linked Rains Cause Deadly Flooding in Peru and Ecuador From the Unbiased Headlines Podcast Daily, November 28, ...
-
-[5e65c2be67] 2026-11-28 22:23 UTC · medios · Gobernantes.com · neutro · Respuesta del Gobierno
-    Ecuador vota entre inundaciones, crisis eléctrica y restricciones fronterizas.
-    Ecuador realiza jornada electoral en medio de inundaciones, crisis eléctrica y restricciones fronterizas.
-
-[938e507e41] 2026-11-28 22:23 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones
-    Elecciones 2027: CNE reubica 28 recintos electorales en seis provincias por las lluvias
-    Reubican 28 recintos electorales en seis provincias por afectación de lluvias.
-
-[bde35ea2a4] 2026-11-28 22:23 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · Pichincha · aspecto: Rapidez de la respuesta · dirigido a: Municipio o Prefectura (positivo) · pide: Maquinaria y limpieza
-    Colapso de un muro restringe el paso entre Cumbayá y Tumbaco este 28 de noviembre
-    Bomberos y AMT atienden emergencia por colapso de muro entre Cumbayá y Tumbaco.
-    idea: El municipio atiende los colapsos viales
-    Equipos del Cuerpo de Bomberos de Quito y de la Agencia Metropolitana de Tránsito atienden la emergencia en el sector de El Nacional.
-
-[120534e8bd] 2026-11-28 22:17 UTC · youtube · @@LuzGuaman-ii8iu (MILLONES AL AGUA) · neutro · Lluvias e inundaciones · Guayas · 8 interacciones · es respuesta/comentario
-    Usuario agradece que su barrio en el sur no se haya inundado.
-    Doy gracias a Dios Todopoderoso mi barrio no se inunda, vivo en el sur donde vivimos gente de clase media y pobre. Dios es tan bueno con nosotros y para siempre es su misericordia.! Para Dios nada es imposible.!
-
-[0f83345540] 2026-11-28 22:15 UTC · medios · Infobae · neutro · Afectados y damnificados
-    Ecuador suma 34 fallecidos por El Niño tras dos nuevas muertes
-    Se contabilizan 34 victimas mortales asociadas al impacto del fenómeno de El Niño.
-
-[18fdfd0ac5] 2026-11-28 22:13 UTC · medios · FM Mundo · neutro · Lluvias e inundaciones
-    CNE reubica 29 recintos electorales en seis provincias por las afectaciones por El Niño
-    CNE reubica 29 recintos electorales en seis provincias por efectos de El Niño.
-
-[47587539e4] 2026-11-28 22:08 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Pichincha · pide: Maquinaria y limpieza
-    Intensas lluvias causan acumulación de agua en Cumbayá y caída de un muro en Tumbaco
-    Lluvias provocan acumulación de agua en Cumbayá y colapso de muro en Tumbaco.
-
-[c8d2495212] 2026-11-28 22:05 UTC · medios · El Congresista · neutro · Energía y servicios
-    Más de 13 millones de ecuatorianos votarán en elecciones en medio de inundaciones y crisis eléctrica
-    Ecuatorianos votarán en elecciones marcadas por inundaciones y crisis eléctrica.
-
-[0f485a1b8f] 2026-11-28 22:00 UTC · medios · El Universo · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Alerta del Inamhi: lluvias fuertes y posible caída de granizo se esperan en sectores de la Sierra durante este sábado
-    Inamhi advierte fuertes lluvias y granizo en seis provincias de la Sierra.
-    Seis provincias presentan sectores donde se esperan precipitaciones de fuerte intensidad.
-
-[988edef1d7] 2026-11-28 21:58 UTC · medios · Noticias de Israel · neutro · Lluvias e inundaciones
-    Las lluvias de El Niño inundan el norte de Perú y la costa de Ecuador
-    Lluvias por El Niño afectan simultáneamente la costa ecuatoriana y el norte peruano.
-
-[24071b3aea] 2026-11-28 21:53 UTC · medios · El Universo · positivo · Ayuda humanitaria · Guayas · aspecto: Llegada de la ayuda · dirigido a: Carolina Lozano (positivo) · pide: Alimentos
-    Lozano entregó kits de asistencia humanitaria en zonas de Guayaquil
-    La secretaria Carolina Lozano entregó kits de asistencia humanitaria en sectores de Guayaquil.
-    idea: La Secretaría entrega ayuda a los afectados
-
-[8b85863438] 2026-11-28 21:53 UTC · medios · El Universo · positivo · Ayuda humanitaria · Guayas · aspecto: Llegada de la ayuda · dirigido a: Carolina Lozano (positivo) · pide: Alimentos
-    Lozano entrega kits de asistencia humanitaria en zonas de Guayaquil
-    Carolina Lozano entrega kits de ayuda humanitaria en varios sectores de Guayaquil.
-    idea: La Secretaría entrega ayuda humanitaria directamente
-
-[c842e06e32] 2026-11-28 21:52 UTC · medios · Teleprensa · neutro · Afectados y damnificados
-    Ecuador suma 34 fallecidos por El Niño tras dos nuevas muertes
-    Ecuador eleva a 34 los fallecidos por efectos de El Niño tras dos muertes recientes.
-
-[a562b0eb9b] 2026-11-28 21:48 UTC · medios · Demócrata · neutro · Afectados y damnificados · ALERTA
-    Ecuador eleva a 34 los muertos por El Niño tras registrar dos nuevas víctimas
-    Ecuador eleva a 34 las víctimas mortales por el fenómeno El Niño.
-
-[a22624bbc3] 2026-11-28 21:48 UTC · medios · notiecuador · neutro · Afectados y damnificados
-    Ecuador registra 34 muertes a causa de El Niño tras dos fallecimientos recientes
-    Cifra de muertos por temporal asciende a 34 tras reportarse dos recientes decesos.
-
-[6127634c68] 2026-11-28 21:43 UTC · youtube · @ (STORMORA ES) · neutro · Deslaves y vías · Manabí
-    Inundaciones en Ecuador: Deslaves SEPULTAN Casas en Mocache y San Vicente, y el Agua Llega a Piura
-    Deslaves e inundaciones afectan viviendas en Mocache y San Vicente.
-    Inundaciones en Ecuador y el norte de Perú: recorremos la costa del Pacífico de Manabí a Piura, parada por parada. Datos al ...
-
-[dc2c225e3c] 2026-11-28 21:36 UTC · medios · Metro Ecuador · neutro · Afectados y damnificados · Manabí · pide: Albergue
-    Hombre despierta en un colchón que era arrastrado por las inundaciones en Manta
-    Desbordamiento del río Manta anega viviendas y arrastra colchones en barrios vulnerables.
-    El desbordamiento del río Manta afectó nuevamente a varios barrios de la ciudad manabita.
-
-[1ab448429a] 2026-11-28 21:32 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Pichincha
-    Tormenta eléctrica en Quito provoca inundaciones y deja sin luz a los valles
-    Tormenta eléctrica en Quito causa inundaciones, cortes de luz y colapso de muros.
-    La tormenta eléctrica en Quito registrada la tarde del 28 de noviembre de 2026 provocó acumulación de agua en varias vías, inundaciones, congestión vehicular, cortes de energía y la caída de dos muros.
-
-[92e295f8c8] 2026-11-28 21:32 UTC · medios · El Comercio · neutro · Energía y servicios · Pichincha
-    Tormenta eléctrica en Quito deja sin luz a los valles
-    Tormenta eléctrica en Quito causa cortes de luz en sectores de los valles.
-
-[c20a447ab2] 2026-11-28 21:31 UTC · youtube · @ (Matias Zambrano) · neutro · Lluvias e inundaciones · 4 interacciones · 909 vistas
-    Ecuador. con lluvias
-    Reporte breve sobre presencia de lluvias en Ecuador.
-
-[1f20f01f65] 2026-11-28 21:23 UTC · medios · Diario Extra · neutro · Lluvias e inundaciones · pide: Información y alertas
-    ¿No puede llegar a votar por las inundaciones en Ecuador? Esto debe saber sobre las multas
-    Información sobre justificativos y multas si las inundaciones impiden ir a votar.
-
-[8390e21044] 2026-11-28 21:21 UTC · youtube · @ (EL COMERCIO de Ecuador) · neutro · Lluvias e inundaciones · Pichincha · 10 interacciones · 468 vistas
-    Fuertes lluvias en Quito
-    Se registran fuertes lluvias en varios sectores de Quito.
-
-[5c5ad5ae55] 2026-11-28 21:21 UTC · medios · Diario La Hora · neutro · Lluvias e inundaciones · Pichincha · aspecto: Comunicación e información · pide: Maquinaria y limpieza
-    Lluvias en Quito: ECU 911 reporta ocho sectores con acumulación de agua
-    ECU 911 reporta acumulación de agua en ocho sectores de Quito por lluvias.
-
-[831b3dc60d] 2026-11-28 21:03 UTC · youtube · @@MillonesAlAgua (MILLONES AL AGUA) · neutro · Lluvias e inundaciones · Guayas · pide: Información y alertas · 6 interacciones · es respuesta/comentario
-    Canal pide testimonios sobre inundaciones en Guayaquil y advierte de nuevo aguaje en diciembre.
-    Gracias a todos los que nos escribieron en el video de Urdesa. Con sus testimonios hicimos este video barrio por barrio. 🙏 ¿En qué calle vives y qué pasó en tu barrio durante el aguaje? ¿Entró el agua o te salvaste? 👇 Leemos todos los comentarios y con ellos preparamos los próxim
-
-[b4903fa110] 2026-11-28 21:02 UTC · medios · Teleamazonas · neutro · Prevención y alertas · Pichincha · pide: Maquinaria y limpieza
-    Fuertes lluvias en Quito provocan acumulación de agua en vías; Inamhi alerta por caída de granizo
-    Lluvias provocan acumulaciones de agua en Quito e Inamhi prevé granizo.
-
-[5684e4acf8] 2026-11-28 21:01 UTC · medios · El Nuevo Día · neutro · Lluvias e inundaciones
-    Ríos desbordados en Perú y Ecuador a causa de intenso fenómeno de El Niño
-    Reportan desbordamiento de ríos en Ecuador y Perú por el fenómeno El Niño.
-
-[c7e793717e] 2026-11-28 21:00 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Lluvias e inundaciones · Los Ríos · 82 interacciones · 21331 vistas
-    El Niño al Día EC | Estragos por lluvias en Manabí y Babahoyo, marea alta y desbordes | TANoticias
-    Lluvias, desbordes de ríos y aguaje provocan inundaciones en Manabí y Babahoyo.
-    Las intensas lluvias y el temporal mantienen en alerta a varias provincias: en Babahoyo destacan las inundaciones en Barreiro y ...
-
-[ac4bf11834] 2026-11-28 21:00 UTC · youtube · @ (MILLONES AL AGUA) · neutro · Afectados y damnificados · Guayas · 212 interacciones · 21765 vistas
-    GUAYAQUIL: El Aguaje Máximo VUELVE en Nochebuena… Así Golpeó Barrio por Barrio
-    Testimonios del impacto del aguaje y desbordes en barrios de Guayaquil.
-    El jueves por la noche, en Cisne 2, un hombre de 63 años durmió sobre un colchón con su perrita mientras el agua le pasaba de ...
-
-[a73d0027ee] 2026-11-28 20:58 UTC · youtube · @ (Lazaro Batule) · neutro · Lluvias e inundaciones · Guayas · 9 interacciones · 299 vistas
-    Milagro: llovió el jueves… y se inundó el viernes. ¿De dónde salió el agua?
-    Reporte sobre las inundaciones registradas en el cantón Milagro tras las precipitaciones.
-    Milagro: llovió el jueves… y se inundó el viernes El viernes, de día, la estación del INAMHI marcó 0 mm. Pero el miércoles y el ...
-
-[17e7b34122] 2026-11-28 20:56 UTC · medios · El Universo · neutro · Deslaves y vías · pide: Vías y puentes
-    Estado de las carreteras en Ecuador: 55 tramos presentan afectaciones y 12 están cerrados al paso vehicular
-    Reportan 55 tramos afectados y 12 vías cerradas por lluvias en 17 provincias.
-    En 17 provincias del Ecuador existen problemas viales debido a las lluvias.
-
-[5dffdd3782] 2026-11-28 20:53 UTC · medios · Radio Pichincha · neutro · Lluvias e inundaciones · Los Ríos
-    10 juntas electorales de Babahoyo serán reubicadas: 21 cambian de ubicación en todo el país
-    Reubican 10 juntas electorales en Babahoyo y 21 a nivel nacional por lluvias.
-
-[a3232ad30c] 2026-11-28 20:53 UTC · medios · La Jornada · neutro · Lluvias e inundaciones
-    Ecuador vota entre inundaciones, crisis eléctrica y restricciones fronterizas
-    Ecuador acude a las urnas en medio de inundaciones y crisis de energía.
-
-[455951b597] 2026-11-28 20:52 UTC · youtube · @ (Nexo Actual) · neutro · Respuesta del Gobierno · aspecto: Coordinación entre instituciones · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Ecuador reubica 21 recintos por las lluvias. Cómo comprobar dónde votas
-    El CNE reubica 21 recintos electorales debido a afectaciones por las lluvias.
-    El Consejo Nacional Electoral informó de 21 recintos reubicados por las lluvias en seis provincias, con corte a las 10:00 del ...
-
-[cffe301a01] 2026-11-28 20:48 UTC · youtube · @ (Notic-IAs) · neutro · Lluvias e inundaciones · Guayas · 11 vistas
-    Lluvia anega una avenida en Guayaquil
-    Acumulación de agua anega la avenida Barcelona en Guayaquil.
-    El 27 de noviembre, la lluvia dejó agua acumulada en la avenida Barcelona, a la entrada de Bellavista, en Guayaquil, Ecuador.
-
-[cb7a33fb10] 2026-11-28 20:48 UTC · medios · TC Televisión · positivo · Ayuda humanitaria · Guayas · aspecto: Presencia en territorio · dirigido a: Carolina Lozano (positivo) · pide: Alimentos
-    Carolina Lozano recorre zonas afectadas por lluvias y coordina entrega de ayuda en Guayaquil
-    Carolina Lozano recorre zonas afectadas por lluvias y entrega ayuda en Guayaquil.
-    idea: La Secretaria está en el territorio
-
-[3d0e90b9fc] 2026-11-28 20:41 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones · Pichincha
-    Un fuerte aguacero con tormentas eléctricas provocó emergencias en Quito, este 28 de noviembre
-    Fuerte tormenta eléctrica genera múltiples emergencias en la ciudad de Quito.
-
-[9a0d2f7081] 2026-11-28 20:40 UTC · medios · Primicias · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Información y alertas
-    Inamhi prevé lluvias en tres provincias de Ecuador la noche de este sábado y la madrugada del domingo de elecciones
-    Inamhi prevé lluvias en tres provincias durante el fin de semana electoral.
-
-[c10063ccc4] 2026-11-28 20:39 UTC · medios · Diario La Hora · neutro · Respuesta del Gobierno · Los Ríos · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Babahoyo: 10 recintos electorales cambian de ubicación
-    Cambian de ubicación 10 recintos electorales en Babahoyo por temporales.
-
-[5fe3ec1138] 2026-11-28 20:37 UTC · medios · El Universo · neutro · Respuesta del Gobierno · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Consejo Nacional Electoral aclara que delegados provinciales “no tienen potestad para suspender” la votación en recintos afectados por las lluvias
-    CNE aclara que solo el Pleno puede suspender votaciones en recintos por lluvias.
-    El organismo difundió un comunicado en el que se aclaró que solo el Pleno, integrado por los cinco vocales electorales, puede tomar resoluciones.
-
-[e517f8d659] 2026-11-28 20:29 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones · Pichincha · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro)
-    Quito soporta fuertes lluvias con tormenta eléctrica este sábado 28 de noviembre
-    Quito registra acumulación de agua y tormentas eléctricas; Inamhi advierte posible granizo.
-    Se registran acumulaciones de agua en algunas calles de la capital, además de congestión vehicular. El Inamhi advierte sobre la posibilidad de caída de gra
-
-[3eb5cac9e8] 2026-11-28 20:21 UTC · youtube · @ (Marco Estupiñan | Voz) · neutro · Lluvias e inundaciones · 38 interacciones · 893 vistas
-    fenómeno del niño 🇪🇨😭 #ecuador #viral #short #like #lluvia
-    Video corto sobre las lluvias del fenómeno de El Niño en Ecuador.
-
-[a5d522f815] 2026-11-28 20:17 UTC · medios · El Universo · neutro · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo) · pide: Vías y puentes
-    Luque ofrece ejecutar trabajos de protección con piedra escollera en la vía del malecón Santa Marianita
-    Se comprometen trabajos de piedra escollera en la vía del malecón Santa Marianita.
-
-[de3cb14c66] 2026-11-28 20:17 UTC · medios · El Universo · neutro · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo) · pide: Vías y puentes
-    Luque ofrece ejecutar trabajos de protección con piedra escollera en vía del malecón Santa Marianita
-    Ofrecen ejecutar obras de protección con piedra escollera en Santa Marianita.
-
-[48a9049ec3] 2026-11-28 20:15 UTC · medios · El Telégrafo (por eliminar) · neutro · Salud
-    El Niño: cómo prevenir la gripe, los resfriados y las complicaciones respiratorias durante las lluvias
-    Consejos para prevenir problemas respiratorios y gripe durante la temporada de lluvias por El Niño.
-
-[b37f873372] 2026-11-28 20:02 UTC · medios · Confirmado.net · neutro · Lluvias e inundaciones · Galápagos
-    Miedo a nuevas inundaciones desvela a unas Islas Galápagos golpeadas por El Niño
-    Preocupación en Galápagos por riesgo de nuevas inundaciones por El Niño.
-
-[c7321a3983] 2026-11-28 20:00 UTC · youtube · @ (vantor4) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 1 interacciones · 4 vistas
-    🚨 AVANCE EL NIÑO: Ecuador suma 34 muertos y el mar casi iguala 1997 | ÚLTIMA HORA
-    Balance oficial reporta 34 muertos y más de 126.000 afectados por El Niño en Ecuador.
-    Avance verificado de El Niño en Ecuador: el balance oficial sube a 34 muertos y 126.935 afectados, y Espol/Inamhi confirman el ...
-
-[f0712a64e3] 2026-11-28 19:58 UTC · medios · Vistazo · neutro · Política y críticas · pide: Información y alertas
-    Elecciones Ecuador 2026: CNE aclara sobre facultad para suspender votaciones por motivo de "fuerza mayor"
-    CNE explica normativa sobre facultad para suspender comicios por fuerza mayor.
-
-[8947440055] 2026-11-28 19:43 UTC · medios · Primicias · neutro · Prevención y alertas · Pichincha
-    Inamhi: Quito y otros cinco cantones de Pichincha tendrán lluvias fuertes la tarde de este sábado 28 de noviembre
-    Inamhi pronostica lluvias fuertes en Quito y cantones de Pichincha.
-
-[f5af8d1d38] 2026-11-28 19:40 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Manabí
-    El Niño al Día EC | Estragos por lluvias en Manabí y Babahoyo, marea alta y desbordes | TANoticias
-    Resumen de estragos por lluvias en Manabí y Babahoyo.
-
-[9d88118a5d] 2026-11-28 19:37 UTC · medios · Extra · neutro · Lluvias e inundaciones · Los Ríos
-    El CNE mueve recintos electorales por las lluvias y Babahoyo concentra los cambios
-    CNE traslada recintos electorales por lluvias, principalmente en Babahoyo.
-
-[117dc14e73] 2026-11-28 19:36 UTC · medios · Canal 9 Bío Bío Televisión · neutro · Lluvias e inundaciones
-    El Niño provoca inundaciones de gran magnitud en Perú y Ecuador
-    Medio internacional reporta fuertes inundaciones en Ecuador y Perú por El Niño.
-
-[afed3e18cd] 2026-11-28 19:30 UTC · youtube · @ (Corte Transversal 3D) · neutro · Afectados y damnificados · 1 interacciones · 277 vistas
-    El Niño 2026: por qué es tan fuerte y lo que está provocando en Ecuador y Sudamérica, en 3D
-    Ecuador en alerta roja con 34 muertos y miles de afectados.
-    Ecuador lleva tres meses en alerta roja: 34 muertos y casi 127.000 personas afectadas o damnificadas. En el norte del Perú la ...
-
-[054853cf8e] 2026-11-28 19:30 UTC · youtube · @ (Adrian TamaCa) · neutro · Lluvias e inundaciones · Guayas · 4 vistas
-    Despegando desde Guayaquil en pleno fenómeno del niño en Ecuador
-    Video grabó un despegue desde el aeropuerto de Guayaquil durante el fenómeno de El Niño.
-    Video grabado durante el despegue desde el Aeropuerto Internacional José Joaquín de Olmedo, en noviembre de 2026, ...
-
-[74cf257da8] 2026-11-28 19:30 UTC · medios · www.eltelegrafo.com.ec · neutro · Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Alerta por lluvias en Ecuador: Inamhi prevé tormentas en estas ciudades para hoy
-    Inamhi prevé tormentas eléctricas y fuertes lluvias en varias ciudades.
-
-[ceca91deb9] 2026-11-28 19:21 UTC · medios · El Comercio Perú · neutro · Respuesta del Gobierno · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Elecciones locales en Ecuador: al menos 21 centros de votación reubicados por las lluvias por El Niño
-    Prensa peruana reporta la reubicación de 21 centros de votación en Ecuador.
-
-[dc7d135613] 2026-11-28 19:19 UTC · medios · El Telégrafo · neutro · Lluvias e inundaciones
-    Elecciones 2026: CNE reubica 21 recintos electorales por las lluvias
-    Reubican recintos electorales por las intensas lluvias para las elecciones 2026.
-
-[05b2487059] 2026-11-28 19:00 UTC · medios · La Razón · neutro · Lluvias e inundaciones
-    El Niño deja 30 muertos por lluvias en Ecuador %
-    El Niño deja 30 muertos por lluvias en Ecuador.
-
-[5875a39ab1] 2026-11-28 19:00 UTC · youtube · @ (ASMADRA) · neutro · Afectados y damnificados · 2 interacciones · 107 vistas
-    El Niño deja 34 muertos en Ecuador, Israel ataca una clínica de MSF y explosión en Kunar
-    Resumen de noticias menciona que El Niño deja 34 muertos en Ecuador.
-    El Niño deja 34 muertos en Ecuador, Israel ataca una clínica de MSF y explosión en Kunar Las lluvias de El Niño ya dejan 34 ...
-
-[1a5586c3ec] 2026-11-28 18:54 UTC · youtube · @ (EL R11CHY) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 1 interacciones · 101 vistas
-    DESPERTÓ FLOTANDO EN SU COLCHÓN 😱 Inundación en Manta, Ecuador
-    Un hombre despertó flotando en su colchón durante la inundación en Manta.
-    Un hombre despertó flotando en su colchón durante la inundación en Manta, Ecuador. El viernes 27 de noviembre, el río ...
-
-[0847fe2062] 2026-11-28 18:52 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones · Los Ríos
-    Babahoyo tendrá nuevos puntos de votación por las inundaciones
-    Reubican recintos electorales en Babahoyo por afectaciones causadas por inundaciones.
-
-[4eb0f74dc4] 2026-11-28 18:52 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones
-    Ascienden a 29 los recintos electorales reubicados por las lluvias
-    Autoridades reubican 29 recintos electorales anegados o inaccesibles por lluvias.
-
-[df741652b1] 2026-11-28 18:48 UTC · medios · Primicias · neutro · Lluvias e inundaciones
-    CNE sube a 21 los recintos electorales reubicados en seis provincias por el invierno para las elecciones del domingo
-    CNE reubica 21 recintos electorales en seis provincias debido al invierno.
-
-[c5f4efca2d] 2026-11-28 18:41 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Loja
-    Emergencia por lluvias en Pindal y otros cantones de la provincia de Loja
-    Emergencia por lluvias en Pindal y cantones de Loja.
-
-[a34ab75659] 2026-11-28 18:40 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones · Los Ríos · dirigido a: Gobierno central (neutro)
-    Elecciones Ecuador 2026: listado de los 21 recintos electorales reubicados por lluvias en seis provincias
-    CNE reubica 21 recintos electorales por severas lluvias en seis provincias.
-    Los Ríos concentra el mayor número de cambios en los lugares de votación. Los ciudadanos pueden consultar dónde deberán sufragar este domingo 29 de noviemb
-
-[4557655f10] 2026-11-28 18:39 UTC · medios · Noticias SIN · neutro · Lluvias e inundaciones
-    Ascienden a 21 el número de centros de votación reubicados en Ecuador por las lluvias
-    Cifra de recintos electorales reubicados por lluvias sube a 21 en Ecuador.
-
-[9a082321a0] 2026-11-28 18:38 UTC · medios · El Universo · neutro · Lluvias e inundaciones
-    CNE reubica 21 recintos electorales para los comicios de este 29 de noviembre por condiciones climáticas
-    El CNE reubica 21 recintos electorales ante condiciones climáticas adversas.
-
-[edabe308ff] 2026-11-28 18:38 UTC · medios · El Universo · neutro · Lluvias e inundaciones
-    CNE reubica 28 recintos electorales para los comicios de este 29 de noviembre por condiciones climáticas
-    CNE cambia la ubicación de 28 recintos electorales debido a afectaciones climáticas.
-
-[085e9541fc] 2026-11-28 18:21 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones
-    CNE traslada 21 recintos electorales en seis provincias por efectos de las lluvias
-    CNE traslada recintos electorales en seis provincias por afectaciones de las lluvias.
-
-[9553631c45] 2026-11-28 18:20 UTC · medios · Metro Ecuador · neutro · Afectados y damnificados · Loja · pide: Albergue
-    Lluvias en Loja provocan evacuaciones, daños en viviendas y cierres de vías
-    Lluvias provocan evacuaciones, daños en casas y cierres de vías en Loja.
-    Las emergencias se registraron en los cantones Puyango, Celica y Macará. Al menos 12 personas fueron trasladadas a albergues.
-
-[bf62b3fc17] 2026-11-28 18:08 UTC · medios · El Diario Ecuador · positivo · Ayuda humanitaria · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
-    Bono de reparación de viviendas en Ecuador entrega hasta USD 964 a damnificados por lluvias: así se accede
-    Gobierno entrega bono de hasta 964 dólares para reparar viviendas a damnificados por lluvias.
-    idea: El gobierno entrega bonos de vivienda a damnificados
-
-[0ccf5da4f9] 2026-11-28 18:03 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados · 24 vistas
-    El Niño deja 34 muertos y más de 126.000 afectados en Ecuador | Noticias al Día
-    Informa sobre 34 muertos y 126.000 afectados en Ecuador por lluvias de El Niño.
-    El Niño deja 34 muertos y más de 126.000 afectados en Ecuador por lluvias e inundaciones, según el reporte oficial.
-
-[d04324df5f] 2026-11-28 18:01 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados · 15 vistas
-    El Niño deja 34 muertos y más de 126.000 afectados en Ecuador | Noticias al Día
-    Reporte oficial señala 34 muertos y 126.000 afectados por lluvias de El Niño en Ecuador.
-    El Niño deja 34 muertos y más de 126.000 afectados en Ecuador por lluvias e inundaciones, según el reporte oficial.
-
-[ea033e012e] 2026-11-28 17:53 UTC · medios · Vistazo · neutro · Respuesta del Gobierno · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Elecciones Ecuador 2026: CNE cambia 21 recintos electorales en seis provincias por afectaciones de El Niño
-    CNE cambia recintos electorales por emergencias de El Niño.
-
-[ffbd4b8413] 2026-11-28 17:45 UTC · medios · El Universo · neutro · Deslaves y vías · Pichincha · pide: Vías y puentes
-    Rocas gigantes cayeron sobre la vía Mitad del Mundo-Río Blanco: habilitan una variante para evitar el cierre
-    Habilitan variante tras caída de rocas gigantes en la vía Mitad del Mundo-Río Blanco.
-
-[f1d8956646] 2026-11-28 17:44 UTC · medios · Diario La Hora · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
-    Un hombre despierta flotando en un colchón en Manta y en Babahoyo las canoas reemplazan a los autos: las imágenes de las lluvias en Ecuador
-    Imágenes de inundaciones muestran colchones flotando en Manta y canoas en Babahoyo.
-
-[0d118f8c24] 2026-11-28 17:42 UTC · youtube · @ (Earth Today From Space) · neutro · Lluvias e inundaciones · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 1 interacciones · 152 vistas
-    Floods in Peru and Ecuador from space: 34 dead in Ecuador
-    Imágenes satelitales muestran inundaciones y la Secretaría reporta 34 fallecidos en Ecuador.
-    El Niño rains have flooded northern Peru and Ecuador. Ecuador's national risk agency says the rains have killed 34 people there ...
-
-[c00c0c4a36] 2026-11-28 17:42 UTC · medios · Panorama Ecuador · neutro · Deslaves y vías · pide: Vías y puentes
-    Lluvias dejan 55 tramos viales afectados en 17 provincias antes de elecciones
-    Lluvias afectan 55 tramos de carreteras en 17 provincias del país.
-
-[b707ec622a] 2026-11-28 17:28 UTC · medios · El Comercio · neutro · Deslaves y vías · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    ¿Qué vías están cerradas en Ecuador? Así puedes consultar el estado vial en el ECU 911
-    ECU 911 permite consultar vias cerradas y estado vial en el país.
-
-[722ee35996] 2026-11-28 17:26 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · dirigido a: Gobierno central (neutro)
-    CNE reubica 11 recintos electorales en Ecuador por las lluvias
-    CNE cambia de lugar 11 recintos electorales por severas lluvias.
-
-[2e79f3db6f] 2026-11-28 17:17 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Manabí
-    Aguajes destruyen parte del malecón de Santa Marianita en Manta
-    Aguajes destruyen parte del malecón de Santa Marianita en Manta.
-
-[13ffdcadfa] 2026-11-28 17:09 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · pide: Vías y puentes
-    Elecciones Ecuador 2026: consulta las vías cerradas por lluvias antes de salir a votar este 29 de noviembre
-    Reportan 55 tramos viales afectados por lluvias en 17 provincias previo a elecciones.
-    Al menos 55 tramos viales presentaban afectaciones en 17 provincias hasta la mañana del sábado. El ECU 911 dispone de una plataforma para revisar las condi
-
-[4f0ab651d5] 2026-11-28 17:09 UTC · medios · La República · neutro · Lluvias e inundaciones · Los Ríos · dirigido a: Gobierno central (neutro)
-    CNE cambia sede de once recintos electorales por las inundaciones; no hay decisión aún sobre Babahoyo
-    CNE cambia sedes electorales por inundaciones y analiza situación en Babahoyo.
-    Falta menos de un día para las elecciones seccionales y del Consejo de Participación Ciudadana y Control Social (CPCCS) y el Consejo Nacional Electoral (CNE) aún no resuelve qué pasará con la votación en Babahoyo. [...] The post CNE cambia sede de once recintos electorales por la
-
-[751b34d8eb] 2026-11-28 17:08 UTC · youtube · @@Muvifot (Muvifot) · neutro · Afectados y damnificados · aspecto: Coordinación entre instituciones · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Albergue · es respuesta/comentario
-    Más de 25.000 familias damnificadas por El Niño según la SNGR.
-    idea: Hay miles de familias damnificadas por las lluvias
-    🌧️ MÁS DE 25.000 FAMILIAS DAMNIFICADAS POR EL NIÑO EN ECUADOR EN LA VÍSPERA DE LAS ELECCIONES LOCALES Las intensas lluvias asociadas al fenómeno de El Niño superaron las 25.000 familias damnificadas en Ecuador a un día de las elecciones seccionales y del Consejo de Participación 
-
-[b8a2c6cf44] 2026-11-28 17:08 UTC · youtube · @ (Muvifot) · neutro · Afectados y damnificados · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Albergue · 2 interacciones · 922 vistas
-    🌧️ MÁS DE 25.000 FAMILIAS DAMNIFICADAS POR EL NIÑO EN ECUADOR
-    Reportan más de 25.000 familias damnificadas por El Niño en Ecuador.
-    MÁS DE 25.000 FAMILIAS DAMNIFICADAS POR EL NIÑO EN ECUADOR EN LA VÍSPERA DE LAS ELECCIONES LOCALES ...
-
-[696f528013] 2026-11-28 17:00 UTC · medios · diariolosandes.com.ec · neutro · Lluvias e inundaciones · Los Ríos
-    Inundaciones obligan a habitantes de Babahoyo a movilizarse en canoas
-    Pobladores de Babahoyo deben trasladarse en canoas debido a las graves inundaciones.
-
-[8732105898] 2026-11-28 17:00 UTC · youtube · @ (Así Aguanta) · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro) · 15 interacciones · 891 vistas
-    Marea del Guayas: ¿por qué la marea alta empeora las calles inundadas de Guayaquil?
-    Explicación técnica de cómo la marea alta del río Guayas agrava inundaciones en Guayaquil.
-    Qué tiene que ver la marea del río Guayas con el agua en tu calle? Tres claves en una maqueta 3D: el drenaje desemboca en el ...
-
-[34bac4b23e] 2026-11-28 16:30 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
-    Guayas y Los Ríos concentran 30 de los 40 ríos y esteros desbordados este sábado, 28 de noviembre
-    Guayas y Los Ríos concentran 30 de los 40 afluentes desbordados por el temporal.
-
-[3624686a77] 2026-11-28 16:15 UTC · youtube · @ (Noticias LAT | AHORA) · neutro · Respuesta del Gobierno · aspecto: Coordinación entre instituciones · dirigido a: Gobierno central (neutro) · 1 interacciones · 1 vistas
-    CNE reubica 11 recintos electorales en cinco provincias por lluvias y reparaciones
-    CNE reubica 11 recintos electorales en cinco provincias por afectaciones de las lluvias.
-    NOTICIA COMPLETA Y CON MÁS DETALLES AQUÍ: https://play.google.com/store/apps/details?id=com.noticiaslat.app Lluvias y ...
-
-[8ff4937f91] 2026-11-28 16:14 UTC · medios · Prensa Mercosur · neutro · Lluvias e inundaciones · Guayas · pide: Maquinaria y limpieza
-    Ecuador — Lluvias e inundaciones afectan a Guayaquil y la vía a la Costa este viernes 27 de noviembre
-    Inundaciones por lluvias afectan a Guayaquil y la vía a la Costa.
-
-[59c8fdcd20] 2026-11-28 16:07 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
-    Un hombre despierta sobre un colchón que flotaba por una calle inundada en Manta
-    Hombre despierta flotando en colchón por inundación en Manta.
-
-[4d573fb169] 2026-11-28 16:01 UTC · youtube · @ (Noticias Al Instante Esmeraldas, Ecuador y el Mundo) · neutro · Lluvias e inundaciones · Esmeraldas · 9 interacciones · 129 vistas
-    😭😱 Desbordamiento del río Esmeraldas
-    Imágenes del desbordamiento del río Esmeraldas tras intensas lluvias.
-
-[8755877051] 2026-11-28 16:01 UTC · youtube · @ (Aine Noticias ) · neutro · Lluvias e inundaciones · Loja · pide: Evacuación y rescate · 4 interacciones · 81 vistas
-    Pindal sufre brutal inundación #loja #ecuador #pindal
-    Pindal sufre inundación tras el desbordamiento de varias quebradas.
-    Pindal, en la provincia de Loja, enfrenta una grave emergencia invernal tras el desbordamiento de varias quebradas. Las fuertes ...
-
-[098b89ca02] 2026-11-28 16:01 UTC · youtube · @ (Noticias Al Instante Esmeraldas, Ecuador y el Mundo) · neutro · Lluvias e inundaciones · Esmeraldas · 8 interacciones · 520 vistas
-    😭😱 Desbordamiento del río Esmeraldas
-    Video muestra el desbordamiento del río Esmeraldas.
-
-[1cef389cb0] 2026-11-28 16:00 UTC · medios · El Universo · neutro · Respuesta del Gobierno · Esmeraldas · aspecto: Coordinación entre instituciones · dirigido a: Bomberos y Cruz Roja (neutro) · pide: Evacuación y rescate
-    Lluvias y desbordamientos de los ríos Teaone y Esmeraldas provocaron evacuaciones
-    Organismos de socorro y gestión de riesgos auxilian a evacuados por lluvias.
-    Bomberos, Policía Nacional, CNEL y organismos de gestión de riesgos activaron labores de atención y monitoreo en trece sectores.
-
-[53f2da1ccd] 2026-11-28 16:00 UTC · youtube · @ (Noticias Al Instante Esmeraldas, Ecuador y el Mundo) · neutro · Lluvias e inundaciones · Esmeraldas · 10 interacciones · 358 vistas
-    😭😱 Desbordamiento del río Esmeraldas
-    Imágenes del desbordamiento del río Esmeraldas debido a intensas lluvias.
-
-[03083ce885] 2026-11-28 15:52 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
-    Acumulación de agua se registra en sectores de Guayaquil por marea alta
-    Acumulación de agua en sectores de Guayaquil por marea alta.
-
-[2369ca35c0] 2026-11-28 15:48 UTC · youtube · @@VIAJER0 (VIAJERO) · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Municipio o Prefectura (critico) · es respuesta/comentario
-    Comentario cuestionando si se realizan trabajos preventivos reales.
-    idea: No hay trabajos preventivos reales
-    Qué fuerte lo que cuentas de la basura y de las obras preventivas. ¿Los que viven por allá ven que se haga algún trabajo real antes de cada temporada o siempre pasa lo mismo?
-
-[6816fafb5a] 2026-11-28 15:47 UTC · youtube · @ (EL COMERCIO de Ecuador) · neutro · Afectados y damnificados · Manabí · 15 interacciones · 1495 vistas
-    Su colchón terminó en medio de una inundación
-    Un hombre es captado sobre un colchón flotando tras inundación en Manta.
-    Su colchón terminó en medio de una inundación! Un hombre fue captado sobre su colchón en el barrio 4 de Noviembre, ...
-
-[98b111f8d8] 2026-11-28 15:46 UTC · medios · Radio Pichincha · neutro · Lluvias e inundaciones · Loja · pide: Evacuación y rescate
-    El cantón Pindal en Loja vive una emergencia climática ante el desbordamiento de ríos
-    Pindal en emergencia por desbordamiento de ríos que afecta a decenas de personas.
-    A la espera de nuevas cifras, al menos 62 personas resultaron afectadas por el incremento súbito del caudal de una quebrada. Las intensas precipitaciones registradas en las últimas horas en el suroccidente de la provincia de Loja han generado una grave emergencia en el cantón Pin
-
-[0ea7d1eea8] 2026-11-28 15:40 UTC · youtube · @ (JuniorDocumentales) · neutro · Lluvias e inundaciones · 46 interacciones · 1160 vistas
-    ¿Por qué el océano está inundando Perú y Ecuador?
-    Explicación documental sobre las inundaciones costeras que afectan a Perú y Ecuador.
-    Por qué el océano está inundando Perú y Ecuador? En Piura, al norte de Perú, doce horas de lluvia dejaron las calles con el ...
-
-[95052501ab] 2026-11-28 15:33 UTC · medios · elconurbano.com.ar · neutro · Lluvias e inundaciones
-    El Superniño golpea con fuerza a Ecuador y Perú con cifras sin precedentes
-    Fenómeno El Niño causa graves afectaciones y cifras récord en Ecuador.
-
-[43b11a2e6e] 2026-11-28 15:31 UTC · medios · Diario Extra · neutro · Afectados y damnificados · Manabí · pide: Vías y puentes
-    El Niño golpea hasta las despedidas: cruzan un río crecido con un féretro en Manabí
-    Habitantes en Manabí cruzan féretro por río crecido debido a lluvias.
-
-[ce92c6b7f7] 2026-11-28 15:30 UTC · medios · El Universo · neutro · Deslaves y vías · Pichincha · pide: Vías y puentes
-    Dos vías cerradas en Pichincha y 143 restricciones viales en Quito por las elecciones de este domingo
-    Reportan vías cerradas y restricciones viales en Pichincha y Quito por elecciones.
-
-[f61a0f5120] 2026-11-28 15:29 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Los Ríos
-    Emergencia invernal en Babahoyo: nivel del agua llega a 1,25 metros en vía a Jujan
-    Emergencia invernal en Babahoyo con nivel de agua alto en vía.
-
-[6ac38abf06] 2026-11-28 15:28 UTC · medios · El Diario · neutro · Energía y servicios · Santo Domingo de los Tsáchilas · dirigido a: Municipio o Prefectura (neutro) · pide: Agua
-    COE Cantonal de Santo Domingo fija tope de USD 29 a tanqueros tras denuncias de cobros de hasta USD 80
-    COE de Santo Domingo fija precio máximo a tanqueros y gestiona servicios tras socavón.
-    idea: El municipio regula el agua tras cobros excesivos
-    El COE también dispuso abastecer de agua a 33 recintos electorales y centros de salud, restablecer energía eléctrica y abrir portones viales por un socavón en el baipás QuinindéQuito.
-
-[98b4b8900a] 2026-11-28 15:25 UTC · youtube · @ (Javier Davila) · neutro · Lluvias e inundaciones · 5 interacciones · 258 vistas
-    Fenómeno de El Niño en Ecuador. #ecuador #peru #fenomenodelniño #viral #video #yotubeshorts
-    Shorts de YouTube sobre los impactos de El Niño en Ecuador y Perú.
-
-[edfbac0296] 2026-11-28 15:23 UTC · youtube · @ (N60 Noticias) · neutro · Afectados y damnificados · pide: Evacuación y rescate · 18 interacciones · 1021 vistas
-    TIERNO PERRITO ES RESCATADO POR INUNDACIONES
-    Video viral muestra el rescate de un perrito durante las inundaciones.
-    RESCATAN A PERRITO! En redes sociales se volvió viral un video donde aparece un hombre cargando a un perrito para ...
-
-[738eaeef6e] 2026-11-28 15:13 UTC · youtube · @ (Nexo Actual) · neutro · Lluvias e inundaciones · Manabí · 11 vistas
-    Manta se inundó otra vez: ¿qué pasó río arriba?
-    Reporte sobre el desbordamiento del río por segunda vez en Manta y análisis de lluvias.
-    El río se salió de su cauce por segunda vez en tres días. Comparamos las mediciones de lluvia en la zona urbana y la rural para ...
-
-[0504c08ed1] 2026-11-28 15:05 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Loja
-    Calles de Pindal permanecen anegadas por las lluvias y el desbordamiento de dos quebradas en este cantón de Loja
-    Calles de Pindal anegadas por desbordamiento de quebradas y intensas lluvias.
-    El Inamhi pronostica lluvias fuertes en cinco localidades de Loja, entre ellas, Pindal, durante este sábado 28 de noviembre.
-
-[a8cefcd2c7] 2026-11-28 15:05 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Loja · pide: Maquinaria y limpieza
-    Calles de Pindal permanecen anegadas tras las lluvias y el desbordamiento de dos quebradas en este cantón de Loja
-    Calles de Pindal permanecen anegadas tras desbordamiento de quebradas por lluvias.
-
-[ac73913eaf] 2026-11-28 15:01 UTC · medios · Panorama Ecuador · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Información y alertas
-    Inundaciones en Ecuador: qué hacer en la calle o en el carro
-    Guía de recomendaciones y medidas de seguridad ante inundaciones en calles y vehículos.
-
-[065b7d25ce] 2026-11-28 15:01 UTC · medios · Panorama Ecuador · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas
-    Lluvias en Ecuador: qué hacer si el agua te sorprende en calle o carro
-    Recomendaciones sobre qué hacer si el agua sorprende en la calle o carro.
-    idea: Se emiten recomendaciones de prevención
-
-[7ee7016bdd] 2026-11-28 15:00 UTC · youtube · @ (Naturaleza y Vida Urbana) · neutro · Lluvias e inundaciones · Galápagos · 1 interacciones · 11 vistas
-    El Niño de dos caras: lluvias en Ecuador, sequía y humo en Asia
-    El fenómeno de El Niño provoca lluvias e inundaciones en Ecuador y sequía en Asia.
-    El mismo océano, dos desastres: El Niño inunda Ecuador y Galápagos mientras Filipinas pierde cosechas e Indonesia respira ...
