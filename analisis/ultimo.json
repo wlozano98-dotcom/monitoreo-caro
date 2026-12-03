@@ -1,162 +1,71 @@
 {
   "vinetas": [
-    "Contexto de hace 44 h (1 dic, 02:01): faltan el 1 y 2 de diciembre y no hay datos de X, TikTok ni Facebook.",
-    "Cifras de víctimas difieren: Ecuavisa y El Comercio dicen 35 fallecidos; Infobae, Prensa Libre y El Comercio Perú, 36.",
-    "Babahoyo: Ecuavisa reporta más de 2.000 familias afectadas en El Salto; comentarios en su video dicen que no llega ayuda.",
-    "Bonos sin cifra única: El Universo cuenta 18.713 y Metro 20.111; El Mercurio destaca alojamiento temporal de la SNGR en Cuenca."
+    "Sin datos de X, TikTok ni Facebook en 3 días; piezas críticas en 24 h bajan de 4 a 1.",
+    "Cifras de víctimas difieren: Ecuavisa da 36 fallecidos y 83 346 afectados; Teleamazonas, 141 000 impactados; Infobae, 136.000 afectados.",
+    "Riesgos contó 23 desbordamientos (El Universo); Chone y la provincia de Bolívar en emergencia; Inamhi alerta hasta el viernes 4.",
+    "Bus en socavón de Santo Domingo: 2 muertos, 13 heridos; medios señalan obra pendiente desde octubre y disputa Municipio-Prefectura."
   ],
   "fuentes_vinetas": [
     [],
-    [
-      "3825719129",
-      "9cdaec2886",
-      "fd423ae61f",
-      "30b60044e4",
-      "c9bfba999a"
-    ],
-    [
-      "e237e83180",
-      "10702e06d3",
-      "224a662a89"
-    ],
-    [
-      "7592305608",
-      "e9c85b1384",
-      "75871be559"
-    ]
+    ["c4dd6b82d7", "8209b7e43f", "ec77b0ef13"],
+    ["1f3267b943", "bcb2771c3e", "72c30b0ae6", "1525822cb0", "4125360c42"],
+    ["49c8fa4182", "41ae6c1cd2", "a4bb60f6cd", "098988de10"]
   ],
   "acciones": [
     {
-      "accion": "Publicar una cifra oficial única de fallecidos y afectados, con hora de corte",
-      "porque": "Medios publican 34, 35 o 36 fallecidos: Promar TV 34, Ecuavisa y El Comercio 35, Infobae y Prensa Libre 36.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "25808dbb5b",
-        "3825719129",
-        "9cdaec2886",
-        "fd423ae61f",
-        "30b60044e4"
-      ]
+      "accion": "Difundir con Celec e Inamhi aviso a cantones bajo Daule-Peripa hasta el viernes.",
+      "porque": "Celec anuncia descarga de Daule-Peripa; Inocar prevé mareas de 4,32 m en Guayaquil hasta el 4; Prefectura del Guayas advierte desbordes.",
+      "base_legal": "Art. 23.4, 61 y 62",
+      "fuentes": ["be4bb7ddd7", "496bc63fd6", "c6667f0f5e", "ee7b79f83d"]
     },
     {
-      "accion": "Verificar con el COE de Babahoyo la atención en El Salto y ofrecer apoyo subsidiario",
-      "porque": "Ecuavisa reporta más de 2.000 familias afectadas en El Salto; La Hora, vías restringidas; vecinos dicen que no reciben ayuda.",
-      "base_legal": "Art. 14, 21.4 y 61",
-      "fuentes": [
-        "e237e83180",
-        "4fcfb33132",
-        "10702e06d3",
-        "224a662a89"
-      ]
+      "accion": "Ofrecer a los COE de Chone y Bolívar kits y apoyo subsidiario en evaluación.",
+      "porque": "Chone declaró emergencia con 110 viviendas inundadas y más de 400 familias afectadas (Ecuavisa); Bolívar fue declarada en emergencia.",
+      "base_legal": "Art. 13, 14, 21.4 y 68",
+      "fuentes": ["bcb2771c3e", "6c93ab9ae8", "d25b48fa65", "72c30b0ae6"]
     },
     {
-      "accion": "Publicar con el MIES, en la web, bonos y ayuda entregados por cantón",
-      "porque": "Metro habló de 20.111 bonos y El Universo de 18.713; en comentarios de Ecuavisa dicen que la ayuda no llega.",
-      "base_legal": "Art. 68 y 73",
-      "fuentes": [
-        "7592305608",
-        "e9c85b1384",
-        "21721dfe20",
-        "4656590fae"
-      ]
+      "accion": "Publicar hoy en web y redes un corte único de fallecidos, afectados e impactados.",
+      "porque": "Medios difunden cifras distintas: 83 346 afectados (Ecuavisa), 141 000 impactados (Teleamazonas) y 136.000 afectados (Infobae).",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["c4dd6b82d7", "8209b7e43f", "ec77b0ef13"]
     }
   ],
   "narrativas": [
     {
       "titulo": "Es un Superniño con cifras nunca vistas",
-      "explicacion": "Medios nacionales y extranjeros (Infobae, Prensa Libre, Ecuavisa, El Comercio, Promar TV, Al Jazeera) repiten balances con 34, 35 o 36 fallecidos y más de 126.900 o 136.000 afectados. La Secretaría es la fuente: riesgo de cifras dispersas y oportunidad de fijar una sola.",
-      "ids": [
-        "22a16be9b5",
-        "c9bfba999a",
-        "fd423ae61f",
-        "30b60044e4",
-        "3825719129",
-        "8569911869",
-        "9cdaec2886",
-        "0a32d1640e",
-        "ec77b0ef13",
-        "b213461210",
-        "72e291cffc",
-        "25808dbb5b",
-        "05191447c8",
-        "b5aefa0e46",
-        "c7924dac94",
-        "6cc5d515fe",
-        "74c146e925"
-      ]
+      "explicacion": "Medios nacionales y canales de YouTube repiten fase madura, ríos desbordados y decenas de fallecidos. Sostiene la presión sobre la Secretaría, y las cifras dispares entre medios pueden restarle credibilidad.",
+      "ids": ["12d7959327", "7a63ab9d98", "b229cea5c9", "c4dd6b82d7", "8209b7e43f", "74c146e925", "43c625aefa", "b5d830e522", "75d5cc2c17", "7e387fb38c"]
     },
     {
       "titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
-      "explicacion": "Ecuavisa muestra más de 2.000 familias afectadas en El Salto, Teleamazonas cuenta 28 ríos y esteros desbordados en Guayas y Los Ríos, y Babahoyo, Ventanas y Milagro siguieron sin clases presenciales el 1 de diciembre. Ahí se medirá si la ayuda llega.",
-      "ids": [
-        "e237e83180",
-        "4fcfb33132",
-        "6e81f88a5a",
-        "5c1fe0a28d",
-        "b574cc9540",
-        "47cc301410",
-        "4ff3ce244d",
-        "181727259d",
-        "703ce02309",
-        "be5ca8ea10",
-        "d748fac84f"
-      ]
+      "explicacion": "Teleamazonas, El Universo, Extra y Ecuavisa muestran el centro, la terminal y el acceso al hospital del IESS inundados, y niños con diarrea en albergues. Riesgo operativo si la atención en alojamientos falla.",
+      "ids": ["4125360c42", "58159750a6", "adf540bc81", "c4fd630b34", "fe33612773", "4191268c61", "661f67f0da", "e237e83180", "3eb920c675"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, El Comercio, Ecuavisa y Metro difunden bonos de contingencia (4.010 familias en Baba, USD 305,27), Forbes la donación de la UE de 200.000 euros y El Mercurio el alojamiento temporal de la SNGR en Cuenca. Oportunidad de mostrar la ayuda con datos verificables, sin imagen política.",
-      "ids": [
-        "7592305608",
-        "aa82ce25f3",
-        "21721dfe20",
-        "8ed3ef3d6a",
-        "84ee64c938",
-        "b7613d0cde",
-        "e9c85b1384",
-        "04c871d446",
-        "2ccf71447d",
-        "6c24783c3a",
-        "b3c6115eec",
-        "0f9b0feb12",
-        "ec9782f373",
-        "75871be559",
-        "85612fbd6e",
-        "8e07964b43"
-      ]
+      "explicacion": "Medios difunden bonos de contingencia, 40 millones para emergencias, kits en Galápagos y alojamientos de la SNGR. Oportunidad para la Secretaría de mostrar entrega verificable.",
+      "ids": ["bd1c5f8ffb", "f688f5078c", "06d3c02251", "7c285ac4a5", "aa82ce25f3", "21721dfe20", "158807dfe1", "62f957dc70", "75871be559", "9d4525a3c3", "b3c6115eec"]
     },
     {
-      "titulo": "A los inundados no les llega nadie",
-      "explicacion": "Comentarios en videos de Ecuavisa y otros canales piden ayuda desde casas inundadas en Babahoyo y dicen que ninguna autoridad llega; son cuentas pequeñas, pero coinciden. Videos de ClipsX (unas 1.100 vistas cada uno) responden 'a los que dicen que Gestión de Riesgos no hace nada': la crítica ya apunta a la Secretaría.",
-      "ids": [
-        "224a662a89",
-        "4656590fae",
-        "10702e06d3",
-        "2b7777bc2b",
-        "99957c167d",
-        "ba989bc96a",
-        "1a710d013a"
-      ]
-    },
-    {
-      "titulo": "Después de las lluvias vienen los apagones",
-      "explicacion": "Radio Pichincha dice que Mazar está a 1,22 metros de su límite operativo y Prensa Latina habla de riesgo de apagones por caída de embalses. Apunta al Gobierno central, no a la Secretaría, pero puede sumar malestar en zonas ya afectadas.",
-      "ids": [
-        "e12419a4ff",
-        "3de1ea1e67",
-        "c5106c5377"
-      ]
+      "titulo": "Apunta al Gobierno: la ley de alivio toca los décimos",
+      "explicacion": "Sindicatos, asambleístas y medios cuestionan el aporte al IESS sobre los décimos en la ley urgente. No apunta a la Secretaría, pero puede contaminar la percepción de la ayuda.",
+      "ids": ["ec68599b77", "03c10d5d5e", "e0032bf135", "9df008b2b9", "761b08edc3", "689851db27", "6565fe2e3c", "012097ddfc", "cffcbf01c2"]
     },
     {
       "titulo": "Culpan a los municipios de inundarse cada año",
-      "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención', comentarios piden drenaje y moradores de Manta denuncian aguas servidas. Apunta a los GAD, no a la Secretaría.",
-      "ids": [
-        "90405c64a5",
-        "5181b6304b",
-        "41a60e1198",
-        "b2565c9cfd"
-      ]
+      "explicacion": "Editoriales y diarios locales de Guayaquil y Manabí reclaman alcantarillas colapsadas y obras pendientes a los GAD. Desvía presión al nivel local, sin atribuirla a la Secretaría.",
+      "ids": ["3b320a5418", "7052b347e7", "ac22692cd4", "edb5f4a843", "7b9c6588b0", "b2565c9cfd"]
+    },
+    {
+      "titulo": "Apunta a la Prefectura: el socavón quedó sin terminar",
+      "explicacion": "La Hora, Extra y El Universo vinculan las dos muertes del bus en Santo Domingo a una obra pendiente desde octubre; el Municipio exige a la Prefectura concluirla. Riesgo de que el debate escale a la prevención nacional.",
+      "ids": ["a4bb60f6cd", "41ae6c1cd2", "098988de10", "27e60059da"]
     }
   ],
   "rumores": [],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-02", "titulo": "Bus cae en socavón en Santo Domingo: dos muertos", "ids": ["49c8fa4182", "c629ec1fe5", "ef2ef3a1ad"]},
+    {"dia": "2026-12-01", "titulo": "Noboa envía ley urgente de alivio por El Niño", "ids": ["74933081cd", "3ba8f71b6f", "139c1adb2d"]}
+  ]
 }
