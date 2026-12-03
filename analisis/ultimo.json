@@ -1,70 +1,162 @@
 {
   "vinetas": [
-    "Las cifras de víctimas difieren: Ecuavisa y El Comercio dicen 35 fallecidos; Infobae y Prensa Libre ya publican 36.",
-    "Ecuavisa: inundaciones afectan a más de 2.000 familias en El Salto, Babahoyo; comentarios en su video dicen que no llega ayuda.",
-    "Lo positivo son los bonos: El Universo cuenta 18.713 de contingencia, Metro decía 20.111 el domingo; las cifras no cuadran.",
-    "Medios bajan de 136 a 95 piezas en 24 h; en este corte no hay datos de X, TikTok ni Facebook."
+    "Contexto de hace 44 h (1 dic, 02:01): faltan el 1 y 2 de diciembre y no hay datos de X, TikTok ni Facebook.",
+    "Cifras de víctimas difieren: Ecuavisa y El Comercio dicen 35 fallecidos; Infobae, Prensa Libre y El Comercio Perú, 36.",
+    "Babahoyo: Ecuavisa reporta más de 2.000 familias afectadas en El Salto; comentarios en su video dicen que no llega ayuda.",
+    "Bonos sin cifra única: El Universo cuenta 18.713 y Metro 20.111; El Mercurio destaca alojamiento temporal de la SNGR en Cuenca."
   ],
   "fuentes_vinetas": [
-    ["3825719129", "9cdaec2886", "fd423ae61f", "30b60044e4"],
-    ["e237e83180", "10702e06d3", "224a662a89"],
-    ["7592305608", "e9c85b1384"],
-    []
+    [],
+    [
+      "3825719129",
+      "9cdaec2886",
+      "fd423ae61f",
+      "30b60044e4",
+      "c9bfba999a"
+    ],
+    [
+      "e237e83180",
+      "10702e06d3",
+      "224a662a89"
+    ],
+    [
+      "7592305608",
+      "e9c85b1384",
+      "75871be559"
+    ]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy una cifra oficial única de fallecidos y afectados, con hora de corte",
-      "porque": "Ecuavisa y El Comercio reportan 35 fallecidos; Infobae, Prensa Libre y El Comercio Perú reportan 36, todos con más de 136.000 afectados.",
+      "accion": "Publicar una cifra oficial única de fallecidos y afectados, con hora de corte",
+      "porque": "Medios publican 34, 35 o 36 fallecidos: Promar TV 34, Ecuavisa y El Comercio 35, Infobae y Prensa Libre 36.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["3825719129", "9cdaec2886", "fd423ae61f", "30b60044e4", "c9bfba999a"]
+      "fuentes": [
+        "25808dbb5b",
+        "3825719129",
+        "9cdaec2886",
+        "fd423ae61f",
+        "30b60044e4"
+      ]
     },
     {
-      "accion": "Ofrecer apoyo subsidiario al COE de Babahoyo para El Salto, con canal de pedidos",
-      "porque": "Ecuavisa reporta más de 2.000 familias afectadas en El Salto; La Hora, vías restringidas; comentarios dicen que no reciben ayuda.",
+      "accion": "Verificar con el COE de Babahoyo la atención en El Salto y ofrecer apoyo subsidiario",
+      "porque": "Ecuavisa reporta más de 2.000 familias afectadas en El Salto; La Hora, vías restringidas; vecinos dicen que no reciben ayuda.",
       "base_legal": "Art. 14, 21.4 y 61",
-      "fuentes": ["e237e83180", "4fcfb33132", "10702e06d3", "224a662a89"]
+      "fuentes": [
+        "e237e83180",
+        "4fcfb33132",
+        "10702e06d3",
+        "224a662a89"
+      ]
     },
     {
-      "accion": "Publicar con el MIES los bonos y la ayuda entregados por cantón, en la web",
+      "accion": "Publicar con el MIES, en la web, bonos y ayuda entregados por cantón",
       "porque": "Metro habló de 20.111 bonos y El Universo de 18.713; en comentarios de Ecuavisa dicen que la ayuda no llega.",
       "base_legal": "Art. 68 y 73",
-      "fuentes": ["7592305608", "e9c85b1384", "21721dfe20", "4656590fae"]
+      "fuentes": [
+        "7592305608",
+        "e9c85b1384",
+        "21721dfe20",
+        "4656590fae"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "Es un Superniño con cifras nunca vistas",
-      "explicacion": "Medios nacionales y extranjeros (Infobae, Prensa Libre, Ecuavisa, El Comercio, Promar TV) repiten el balance con 34, 35 o 36 fallecidos y más de 126.900 o 136.000 afectados. La Secretaría es la fuente: riesgo de que circulen cifras distintas y oportunidad de fijar una sola.",
-      "ids": ["22a16be9b5", "c9bfba999a", "fd423ae61f", "30b60044e4", "87285fc614", "3825719129", "8569911869", "9cdaec2886", "0a32d1640e", "ec77b0ef13", "b213461210", "72e291cffc", "25808dbb5b", "b5aefa0e46", "c7924dac94", "6cc5d515fe", "74c146e925"]
+      "explicacion": "Medios nacionales y extranjeros (Infobae, Prensa Libre, Ecuavisa, El Comercio, Promar TV, Al Jazeera) repiten balances con 34, 35 o 36 fallecidos y más de 126.900 o 136.000 afectados. La Secretaría es la fuente: riesgo de cifras dispersas y oportunidad de fijar una sola.",
+      "ids": [
+        "22a16be9b5",
+        "c9bfba999a",
+        "fd423ae61f",
+        "30b60044e4",
+        "3825719129",
+        "8569911869",
+        "9cdaec2886",
+        "0a32d1640e",
+        "ec77b0ef13",
+        "b213461210",
+        "72e291cffc",
+        "25808dbb5b",
+        "05191447c8",
+        "b5aefa0e46",
+        "c7924dac94",
+        "6cc5d515fe",
+        "74c146e925"
+      ]
     },
     {
       "titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
-      "explicacion": "Ecuavisa muestra más de 2.000 familias afectadas en El Salto, Teleamazonas cuenta 28 ríos y esteros desbordados en Guayas y Los Ríos y Babahoyo, Ventanas y Milagro siguen sin clases presenciales. Ahí se medirá si la ayuda llega; ya hay comentarios que dicen que no.",
-      "ids": ["e237e83180", "10702e06d3", "224a662a89", "4656590fae", "4fcfb33132", "6e81f88a5a", "8be66a2ea8", "5c1fe0a28d", "b574cc9540", "4ff3ce244d", "181727259d", "d748fac84f"]
+      "explicacion": "Ecuavisa muestra más de 2.000 familias afectadas en El Salto, Teleamazonas cuenta 28 ríos y esteros desbordados en Guayas y Los Ríos, y Babahoyo, Ventanas y Milagro siguieron sin clases presenciales el 1 de diciembre. Ahí se medirá si la ayuda llega.",
+      "ids": [
+        "e237e83180",
+        "4fcfb33132",
+        "6e81f88a5a",
+        "5c1fe0a28d",
+        "b574cc9540",
+        "47cc301410",
+        "4ff3ce244d",
+        "181727259d",
+        "703ce02309",
+        "be5ca8ea10",
+        "d748fac84f"
+      ]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, El Comercio y Ecuavisa difunden el bono de USD 305,27 para 4.010 familias de Baba y 18.713 bonos en total; Extra muestra a militares llevando ayuda a Los Ríos y Manabí y Forbes la donación de 200.000 euros de la UE. Oportunidad de mostrar la ayuda con datos verificables, sin imagen política.",
-      "ids": ["7592305608", "21721dfe20", "8ed3ef3d6a", "aa82ce25f3", "84ee64c938", "0f9b0feb12", "ec9782f373", "6c24783c3a", "b3c6115eec", "85612fbd6e", "2ccf71447d", "e9c85b1384", "04c871d446"]
+      "explicacion": "El Universo, El Comercio, Ecuavisa y Metro difunden bonos de contingencia (4.010 familias en Baba, USD 305,27), Forbes la donación de la UE de 200.000 euros y El Mercurio el alojamiento temporal de la SNGR en Cuenca. Oportunidad de mostrar la ayuda con datos verificables, sin imagen política.",
+      "ids": [
+        "7592305608",
+        "aa82ce25f3",
+        "21721dfe20",
+        "8ed3ef3d6a",
+        "84ee64c938",
+        "b7613d0cde",
+        "e9c85b1384",
+        "04c871d446",
+        "2ccf71447d",
+        "6c24783c3a",
+        "b3c6115eec",
+        "0f9b0feb12",
+        "ec9782f373",
+        "75871be559",
+        "85612fbd6e",
+        "8e07964b43"
+      ]
     },
     {
-      "titulo": "Gestión de Riesgos sí está en territorio",
-      "explicacion": "Dos videos de ClipsX con más de 1.100 vistas cada uno defienden a la Secretaría ('para los que dicen que no hace nada'); El Mercurio destaca el primer alojamiento temporal de la SNGR en Cuenca y Radio Pichincha cita su reporte de ríos. Oportunidad: el reconocimiento aparece cuando se ve trabajo concreto.",
-      "ids": ["ba989bc96a", "1a710d013a", "75871be559", "828a84ff0b", "7b5ad84023"]
+      "titulo": "A los inundados no les llega nadie",
+      "explicacion": "Comentarios en videos de Ecuavisa y otros canales piden ayuda desde casas inundadas en Babahoyo y dicen que ninguna autoridad llega; son cuentas pequeñas, pero coinciden. Videos de ClipsX (unas 1.100 vistas cada uno) responden 'a los que dicen que Gestión de Riesgos no hace nada': la crítica ya apunta a la Secretaría.",
+      "ids": [
+        "224a662a89",
+        "4656590fae",
+        "10702e06d3",
+        "2b7777bc2b",
+        "99957c167d",
+        "ba989bc96a",
+        "1a710d013a"
+      ]
     },
     {
-      "titulo": "Ya no es solo la Costa: Quito se inunda",
-      "explicacion": "Primicias, El Comercio, Teleamazonas y El Universo reportan pasos deprimidos y calles anegadas en Quito, granizo en Cumbayá y una casa inundada en El Inca. Le toca sobre todo al municipio, pero amplía la emergencia a la Sierra.",
-      "ids": ["2cf2314578", "f2446820ef", "868e803615", "38ebf1bfae", "d0f5ccb4b0", "b288e8850d", "820deb26b3"]
+      "titulo": "Después de las lluvias vienen los apagones",
+      "explicacion": "Radio Pichincha dice que Mazar está a 1,22 metros de su límite operativo y Prensa Latina habla de riesgo de apagones por caída de embalses. Apunta al Gobierno central, no a la Secretaría, pero puede sumar malestar en zonas ya afectadas.",
+      "ids": [
+        "e12419a4ff",
+        "3de1ea1e67",
+        "c5106c5377"
+      ]
     },
     {
       "titulo": "Culpan a los municipios de inundarse cada año",
-      "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención', moradores de Manta reclaman por aguas servidas y comentarios piden drenaje; El Diario muestra barrios de Portoviejo que ya no se inundan. Apunta a los GAD, no a la Secretaría.",
-      "ids": ["90405c64a5", "b2565c9cfd", "5181b6304b", "41a60e1198", "3b81a7e775"]
+      "explicacion": "Un asambleísta acusa al municipio de Quito de 'cero prevención', comentarios piden drenaje y moradores de Manta denuncian aguas servidas. Apunta a los GAD, no a la Secretaría.",
+      "ids": [
+        "90405c64a5",
+        "5181b6304b",
+        "41a60e1198",
+        "b2565c9cfd"
+      ]
     }
   ],
   "rumores": [],
-  "hitos": [
-    {"dia": "2026-11-30", "titulo": "Conductor de volqueta muere en río en La Maná", "ids": ["f6491c5cc0", "ea35b36ba1"]}
-  ]
+  "hitos": []
 }
