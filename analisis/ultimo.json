@@ -1,9 +1,9 @@
 {
   "vinetas": [
-    "Sin datos de X, TikTok ni Facebook en 24 h; en 130 notas y 47 videos solo un comentario critica al Gobierno.",
+    "Sin datos de X, TikTok ni Facebook; en 130 notas y 47 videos, un solo comentario crítico.",
     "TC Televisión, El Universo y Metro difunden 105.000 personas asistidas; Primicias y Vistazo, bonos para 2.017 familias de Babahoyo.",
     "Balance de 36 fallecidos se replica; El Universo da 151.000 afectados o damnificados, un video de PrimeraPlana dice 147.000.",
-    "Nuevos desbordes en La Maná (en emergencia), Las Naves y Valle Hermoso; Inamhi prevé lluvias y tormentas hasta el 7 de diciembre."
+    "Desbordes en La Maná (en emergencia), Las Naves y Valle Hermoso; Inamhi prevé tormentas hasta el 7 de diciembre."
   ],
   "fuentes_vinetas": [
     ["e80d690f24"],
@@ -12,7 +12,7 @@
     ["4625965c02", "ecf692aad9", "1cb2578a95", "4bbfd27866", "efe9023bbf", "7dbddf26cc"]
   ],
   "acciones": [
-    {"accion": "Hoy, mensaje de autoprotección por web, redes y medios a las 12 provincias en alerta.",
+    {"accion": "Hoy, mensaje de autoprotección en web, redes y medios para 12 provincias en alerta.",
      "porque": "Teleamazonas reporta alerta en 12 provincias esta madrugada; Primicias cita al Inamhi: lluvias y tormentas hasta el 7 de diciembre.",
      "base_legal": "Art. 61 y 62",
      "fuentes": ["7dbddf26cc", "efe9023bbf", "6fa18cdc87"]},
@@ -20,7 +20,7 @@
      "porque": "Medios replican 151.000 afectados; un video circula 147.000; la cifra de 105.000 asistidos aún sin desglose territorial en las piezas.",
      "base_legal": "Art. 61, 72 y 73",
      "fuentes": ["817685cf1f", "ed0b0cbb40", "1295a67a79", "559728a2fb"]},
-    {"accion": "Ofrecer apoyo subsidiario en evaluación y albergue a COE de La Maná, Santo Domingo, Las Naves.",
+    {"accion": "Ofrecer apoyo subsidiario en albergue a COE de La Maná, Santo Domingo, Las Naves.",
      "porque": "Río Chipe inundó 40 viviendas en La Maná; río Blanco obligó a evacuar en Valle Hermoso; Naves Chico afectó viviendas.",
      "base_legal": "Art. 14, 21.4 y 68",
      "fuentes": ["317a5e4702", "4625965c02", "4bbfd27866", "8414f27c5f", "1cb2578a95"]}
