@@ -1,49 +1,67 @@
 {
   "vinetas": [
-    "Sin datos de X, TikTok ni Facebook; en 130 notas y 47 videos, un solo comentario crítico.",
-    "TC Televisión, El Universo y Metro difunden 105.000 personas asistidas; Primicias y Vistazo, bonos para 2.017 familias de Babahoyo.",
-    "Balance de 36 fallecidos se replica; El Universo da 151.000 afectados o damnificados, un video de PrimeraPlana dice 147.000.",
-    "Desbordes en La Maná (en emergencia), Las Naves y Valle Hermoso; Inamhi prevé tormentas hasta el 7 de diciembre."
+    "36 fallecidos se replica en más de 12 medios, pero afectados difieren: 147.000 (PrimeraPlanaEcu) y 151.000 (El Universo).",
+    "TC, El Universo, Metro y El Telégrafo difunden más de 105.000 personas asistidas; notas positivas suben de 4 a 9.",
+    "Desbordes en cantones pequeños crecen en la cobertura: La Maná en emergencia con 40 viviendas anegadas, Las Naves, Valle Hermoso, Echeandía.",
+    "YouTube: lluvias en Guayaquil suman más de 14.000 vistas (Jairala, Ecuavisa); críticas apuntan al municipio. Sin datos de X, TikTok ni Facebook."
   ],
   "fuentes_vinetas": [
-    ["e80d690f24"],
-    ["1295a67a79", "e3963257ea", "9e1f321d6e", "fe0ac6057c", "ed92643a87"],
-    ["817685cf1f", "c4d978ae8a", "ed0b0cbb40", "6d8aa62958", "fdc1e986db"],
-    ["4625965c02", "ecf692aad9", "1cb2578a95", "4bbfd27866", "efe9023bbf", "7dbddf26cc"]
+    ["817685cf1f", "ed0b0cbb40", "45f10a10bd", "b8b2fc4a41", "6d8aa62958"],
+    ["1295a67a79", "e3963257ea", "9e1f321d6e", "68c0260788"],
+    ["4625965c02", "ecf692aad9", "5909528db9", "1edaad2366", "e6dfedfecb"],
+    ["43d7824f03", "2248b70a0b", "9edf8336d7", "ce5bcebb9e"]
   ],
   "acciones": [
-    {"accion": "Hoy, mensaje de autoprotección en web, redes y medios para 12 provincias en alerta.",
-     "porque": "Teleamazonas reporta alerta en 12 provincias esta madrugada; Primicias cita al Inamhi: lluvias y tormentas hasta el 7 de diciembre.",
-     "base_legal": "Art. 61 y 62",
-     "fuentes": ["7dbddf26cc", "efe9023bbf", "6fa18cdc87"]},
-    {"accion": "Publicar parte diario con afectados, damnificados y asistidos por provincia en la web SNGR.",
-     "porque": "Medios replican 151.000 afectados; un video circula 147.000; la cifra de 105.000 asistidos aún sin desglose territorial en las piezas.",
-     "base_legal": "Art. 61, 72 y 73",
-     "fuentes": ["817685cf1f", "ed0b0cbb40", "1295a67a79", "559728a2fb"]},
-    {"accion": "Ofrecer apoyo subsidiario en albergue a COE de La Maná, Santo Domingo, Las Naves.",
-     "porque": "Río Chipe inundó 40 viviendas en La Maná; río Blanco obligó a evacuar en Valle Hermoso; Naves Chico afectó viviendas.",
-     "base_legal": "Art. 14, 21.4 y 68",
-     "fuentes": ["317a5e4702", "4625965c02", "4bbfd27866", "8414f27c5f", "1cb2578a95"]}
+    {
+      "accion": "Publicar hoy un parte oficial único de afectados y damnificados por provincia",
+      "porque": "El mismo día circulan 147.000 y 151.000 afectados; El Diario daba 83.346 el 3 de diciembre. Cifras dispares restan credibilidad.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["ed0b0cbb40", "817685cf1f", "b9f508fb3f"]
+    },
+    {
+      "accion": "Coordinar con Inamhi y COE de Guayas aviso directo a cantones ribereños del Daule",
+      "porque": "Ecuavisa: cuatro cantones de Guayas en riesgo por crecida del Daule; Inamhi advierte lluvias y tormentas hasta el 7 de diciembre.",
+      "base_legal": "Art. 61, 62 y 64.6",
+      "fuentes": ["b15fb2cf26", "b7d8e7f9de", "119ad50629", "81583254df"]
+    },
+    {
+      "accion": "Ofrecer apoyo subsidiario a La Maná, Las Naves y Valle Hermoso y difundir la entrega",
+      "porque": "Ecuavisa, Teleamazonas y El Comercio muestran desbordes ahí; La Maná declaró emergencia con unas 40 viviendas anegadas.",
+      "base_legal": "Art. 13, 14 y 21.4",
+      "fuentes": ["4625965c02", "317a5e4702", "5909528db9", "1edaad2366", "cb21fd2d3f"]
+    }
   ],
   "narrativas": [
-    {"titulo": "El Gobierno llega con bonos y brigadas",
-     "explicacion": "Crece en medios nacionales: 105.000 personas asistidas atribuidas a Riesgos, bonos de contingencia en Babahoyo, rescates militares y limpieza de vías. Es la mejor ventana para que la Secretaría muestre resultados verificables, sin usar la ayuda con fines políticos.",
-     "ids": ["1295a67a79", "68c0260788", "9e1f321d6e", "e3963257ea", "ed92643a87", "3ea8eca2ed", "f13564eb3f", "fe0ac6057c", "fd65d16a58", "1cbd5028d0", "3ba9bdae9f", "e411fce6ca", "9522241bba", "309e32c671", "c478fd2481", "2a3902ee67"]},
-    {"titulo": "Los ríos se desbordan en pueblos pequeños",
-     "explicacion": "Ecuavisa, Teleamazonas, El Comercio y El Universo muestran desbordes en La Maná, Las Naves, Echeandía, Valle Hermoso y Bucay. Riesgo de que se perciba que la ayuda solo llega a las ciudades grandes si no hay presencia visible en esos cantones.",
-     "ids": ["b40588a477", "ecf692aad9", "317a5e4702", "4625965c02", "1fb58599ce", "1cb2578a95", "a3db90c499", "5909528db9", "d9e8b9b197", "0ce8d4f80a", "c449dc56a9", "cb21fd2d3f", "4bbfd27866", "1edaad2366", "8414f27c5f", "dfd28be560", "e6dfedfecb", "6c870f7faf"]},
-    {"titulo": "Babahoyo y Los Ríos quedaron bajo el agua",
-     "explicacion": "Pierde fuerza: La Hora reporta que el agua empieza a ceder en El Salto y Barreiro, y la conversación pasa a los bonos para damnificados. Oportunidad de mostrar la transición de la emergencia a la recuperación.",
-     "ids": ["6d13455016", "661f67f0da", "72e0fcd9f1", "6c870f7faf", "5f304b2ea3"]},
-    {"titulo": "Es un Superniño con cifras nunca vistas",
-     "explicacion": "Medios nacionales, internacionales y canales de YouTube replican a la OMM: el más potente registrado y con efectos hasta 2027. Justifica la magnitud del impacto, pero eleva la exigencia de preparación sostenida.",
-     "ids": ["a087c92168", "194c32bddd", "3bd596c6a6", "7a42690786", "0dad56bfd2", "30cbc5bf84", "88b2c46d57", "9392f3b28d", "86e48f3fa8", "3edafa3dfc", "046b1308dd"]},
-    {"titulo": "La ley de El Niño alivia deudas pero toca décimos",
-     "explicacion": "Medios explican diferimiento de deudas, buró y protección a inquilinos; sindicatos y un canal de YouTube objetan el aporte de décimos al IESS. Apunta al Gobierno central y a la Asamblea, no a la Secretaría, pero puede contaminar la percepción de la respuesta.",
-     "ids": ["0f7be77a58", "ec68599b77", "761b08edc3", "5129d4059e", "54ef3a33af", "5657426620", "c7ad81f479", "a178e321bb", "75b0a74a2f", "2355df53e8"]},
-    {"titulo": "Culpan a los municipios de inundarse cada año",
-     "explicacion": "Teleamazonas, Extra y El Diario señalan baches, socavones y alcantarillas en Guayaquil y Santo Domingo; comuneros de Las Piñas piden obras a la Prefectura. Apunta a los GAD; para la Secretaría es espacio para lineamientos, no para confrontar.",
-     "ids": ["8fff05383d", "ec5878e02d", "3b320a5418", "ce5bcebb9e", "3273be101c", "a4bb60f6cd", "41ae6c1cd2", "098988de10", "27e60059da"]}
+    {
+      "titulo": "Los ríos se desbordan en pueblos pequeños",
+      "explicacion": "Ecuavisa, Teleamazonas, El Comercio, El Universo y La Hora muestran desbordes en La Maná, Las Naves, Echeandía, Valle Hermoso, Bucay y Piñas. Riesgo de que se perciba que la ayuda solo llega a ciudades grandes si no hay presencia visible.",
+      "ids": ["b40588a477", "ecf692aad9", "317a5e4702", "4625965c02", "1fb58599ce", "5909528db9", "d9e8b9b197", "c449dc56a9", "0ce8d4f80a", "a3db90c499", "1cb2578a95", "cb21fd2d3f", "e6dfedfecb", "1edaad2366", "8414f27c5f", "4bbfd27866", "dfd28be560", "6f35e3847a", "f689942b1b", "6c870f7faf", "401644d887"]
+    },
+    {
+      "titulo": "El Niño ya dejó 36 muertos en el país",
+      "explicacion": "Medios nacionales e internacionales replican el balance oficial de 36 fallecidos, con cifras de afectados que varían entre notas. Oportunidad de que la Secretaría fije una sola cifra clara y actualizada.",
+      "ids": ["817685cf1f", "45f10a10bd", "ed0b0cbb40", "986a8a3b51", "b8b2fc4a41", "fdc1e986db", "6d8aa62958", "40619d9acf", "56125f924f", "580554106a", "b55304785c", "243f42948a", "845f8063c5", "b2c5b2ae6e", "1bbd4aaf11", "b9f508fb3f"]
+    },
+    {
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "Medios nacionales difunden más de 105.000 personas asistidas, el bono de 305 dólares para 2.017 familias de Babahoyo, 18.432 rescates de las Fuerzas Armadas y limpieza de vías. Ventana para mostrar resultados verificables sin uso político de la ayuda.",
+      "ids": ["1295a67a79", "e3963257ea", "9e1f321d6e", "68c0260788", "ed92643a87", "fe0ac6057c", "9522241bba", "3ea8eca2ed", "f13564eb3f", "706a2d6e04", "309e32c671", "c478fd2481", "2a3902ee67", "2fde6a47f3", "bd1c5f8ffb"]
+    },
+    {
+      "titulo": "Es un Superniño con cifras nunca vistas",
+      "explicacion": "Medios y canales de YouTube replican a la OMM y la ONU: el más intenso registrado, con efectos hasta 2027. Explica la magnitud del impacto, pero eleva la exigencia de preparación sostenida.",
+      "ids": ["86e48f3fa8", "a087c92168", "194c32bddd", "7a42690786", "0dad56bfd2", "3bd596c6a6", "c583214c90", "88b2c46d57", "7868d01cf1", "4339bb0796", "df117c6e45", "9322e8f7b0"]
+    },
+    {
+      "titulo": "La ley de El Niño alivia deudas pero toca décimos",
+      "explicacion": "Medios explican diferimiento de deudas, protección del buró y de inquilinos; Teleamazonas recoge los aportes al IESS. Apunta al Gobierno central y a la Asamblea, no a la Secretaría.",
+      "ids": ["c7ad81f479", "c63ce12f13", "50c31316e6", "2355df53e8", "a178e321bb", "54ef3a33af", "5657426620", "75b0a74a2f", "27c63c2a88", "0f7be77a58", "5129d4059e"]
+    },
+    {
+      "titulo": "Culpan a los municipios de inundarse cada año",
+      "explicacion": "Teleamazonas y El Diario señalan baches y socavones en Guayaquil, Santo Domingo y Manabí; comentarios en YouTube ironizan sobre las alcantarillas de Guayaquil. Apunta a los GAD; para la Secretaría es espacio para lineamientos, no para confrontar.",
+      "ids": ["9edf8336d7", "ad92b551f9", "ce5bcebb9e", "8fff05383d", "ec5878e02d", "3b5117e8d8", "a4bb60f6cd", "36f44191d5", "3273be101c", "25dd8ec270"]
+    }
   ],
   "rumores": [],
   "hitos": []
