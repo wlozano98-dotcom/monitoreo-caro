@@ -1,73 +1,70 @@
 {
   "vinetas": [
-    "San Vicente domina la cobertura: medios dan entre uno y tres muertos y hasta cinco desaparecidos; las cifras difieren.",
-    "Críticas en YouTube suben a 12 frente a 1 ayer; Hechos Ecuador Noticias denuncia abandono con 7.948 vistas.",
-    "Sin cifra nacional única: la Secretaría informó 36 fallecidos; France 24, Infobae y Diario Correo ya publican 38.",
-    "Frentes abiertos: embalse Baba en nivel récord con cinco cantones de Los Ríos en alerta; Esmeraldas con cinco ríos desbordados."
+    "El Diario reporta un alud en Santo Domingo que sepultó una vivienda y mató a cinco niños; sin cifra oficial aún.",
+    "Críticas en YouTube suben a 11 frente a 2 ayer; video de Hechos Ecuador Noticias sobre abandono suma 7.948 vistas.",
+    "Sin cifra nacional única: la Secretaría informó 36 fallecidos el 4 de diciembre; France 24, Infobae y Diario Correo publican 38.",
+    "Medios difunden respuesta estatal: COE Nacional atendió a más de 9.000 personas en Manabí y kits llegan a nueve provincias."
   ],
   "fuentes_vinetas": [
-    ["2eea4f2c07", "c7bca12511", "f182f3089f", "fb33c2e3fb"],
-    ["e2db2f9694", "06f4c5eeaf", "5f646a5c4a", "60b9013060"],
+    ["2cb3ae5a5e"],
+    ["e2db2f9694", "06f4c5eeaf", "5f646a5c4a", "dabd0d1443"],
     ["817685cf1f", "65e2d710f5", "6c464d75c3", "b67709d858"],
-    ["1ca74f2fa6", "203c65ced8", "b4db3a4e12"]
+    ["db3e13bb6c", "4ad7f9a37c"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy cifra consolidada de San Vicente y nacional, con hora de corte.",
-      "porque": "Medios publican de uno a tres muertos en San Vicente, y 36 o 38 fallecidos a nivel nacional.",
+      "accion": "Publicar hoy balance oficial con hora de corte: país, San Vicente y Santo Domingo.",
+      "porque": "Medios dan 36 o 38 muertos nacionales; San Vicente de uno a cinco; El Diario reporta cinco niños en Santo Domingo.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["2eea4f2c07", "f182f3089f", "c7bca12511", "817685cf1f", "65e2d710f5"]
+      "fuentes": ["817685cf1f", "65e2d710f5", "2eea4f2c07", "88e1f15852", "2cb3ae5a5e"]
     },
     {
-      "accion": "Coordinar con COE de Los Ríos y Celec mensaje único de evacuación por Baba.",
-      "porque": "Vistazo, Ecuavisa y Teleamazonas: embalse Baba en nivel récord y cinco cantones preparándose para evacuar.",
+      "accion": "Pedir al COE de Los Ríos y a Celec un mensaje único de evacuación por Baba.",
+      "porque": "Teleamazonas: embalse Baba en 117,60 m s. n. m., nivel histórico; Celec pide prevención en cinco cantones.",
       "base_legal": "Art. 23.5, 29 y 61",
-      "fuentes": ["1ca74f2fa6", "203c65ced8", "e88d628cd8"]
+      "fuentes": ["86fa13a28e", "1ca74f2fa6", "203c65ced8", "d7e4265e24"]
     },
     {
-      "accion": "Difundir en YouTube y radios de Manabí qué ayuda llegó, dónde y cuánta.",
-      "porque": "Video de Hechos Ecuador Noticias sobre abandono suma 7.948 vistas; medios reportan Riesgos en El Tillal y 540 alojados.",
+      "accion": "Difundir en YouTube y radios de Manabí y Esmeraldas qué ayuda llegó y dónde.",
+      "porque": "Video de Hechos Ecuador sobre abandono suma 7.948 vistas; COE informa 9.000 atendidos en Manabí y 540 alojados en San Vicente.",
       "base_legal": "Art. 61 y 73",
-      "fuentes": ["e2db2f9694", "9378f234b2", "0bc9b148fd"]
+      "fuentes": ["e2db2f9694", "db3e13bb6c", "0bc9b148fd"]
     }
   ],
   "narrativas": [
     {
       "titulo": "San Vicente, peor tragedia desde el terremoto",
-      "explicacion": "El Universo, Vistazo, Primicias, Ecuavisa y canales de YouTube con más de 60.000 vistas muestran lodo, muertos y el cementerio arrasado. La respuesta en ese cantón será la vara con que se mida a la Secretaría.",
-      "ids": ["afb0918449", "fb33c2e3fb", "155e127851", "987f225acb", "2c98d27a3a", "f182f3089f", "4ad11623b1", "b515ce9e51", "2c3a86c5c8", "a14e53e234"]
+      "explicacion": "El Universo, Vistazo, Primicias, Teleamazonas y canales de YouTube con más de 60.000 vistas muestran lodo, muertos y el cementerio arrasado; Teleamazonas ya habla de al menos cinco fallecidos. La respuesta en ese cantón será la vara con que se mida a la Secretaría.",
+      "ids": ["afb0918449", "fb33c2e3fb", "155e127851", "987f225acb", "2c98d27a3a", "4ad11623b1", "2c3a86c5c8", "a14e53e234", "88e1f15852", "300b42abf8", "3c0883bbd3", "441afc1566", "999a587a40"]
     },
     {
       "titulo": "Los ríos se desbordan en pueblos pequeños",
-      "explicacion": "Teleamazonas, Ecuavisa, La Hora y Extra suman Esmeraldas, Echeandía, Tosagua, Cotopaxi y Santo Domingo. Riesgo de que se perciba ausencia del Estado si la ayuda no se ve en esos cantones.",
-      "ids": ["a4d12241eb", "0216d6cc88", "3bf317e26b", "123758aa4c", "da825dc09b", "b4db3a4e12", "2e5b0c3fbb", "787063fddd", "3c52287208", "ecb646c0bf", "79e8905dfa"]
+      "explicacion": "Teleamazonas, Ecuavisa, La Hora, Extra y El Diario suman Esmeraldas, Echeandía, Tosagua, Cotopaxi y Santo Domingo, donde se reporta un alud con cinco niños muertos. Riesgo de que se perciba ausencia del Estado si la ayuda no se ve en esos cantones.",
+      "ids": ["a4d12241eb", "0216d6cc88", "3bf317e26b", "123758aa4c", "da825dc09b", "b4db3a4e12", "2e5b0c3fbb", "787063fddd", "590e9df771", "24212ff7c4", "c03c215455", "2cb3ae5a5e"]
     },
     {
       "titulo": "Las represas Baba y Daule-Peripa amenazan a cantones",
-      "explicacion": "Vistazo, El Comercio, Metro, TC y Teleamazonas difunden el nivel récord del embalse Baba y la crecida del Quevedo y el Daule. Exige información de evacuación clara para Los Ríos y Guayas.",
-      "ids": ["1ca74f2fa6", "203c65ced8", "48f10d3179", "063dd11c92", "e88d628cd8", "24ef21aa87", "9f6e7df58f", "2665ec3aa1", "6b2388250b", "c8ccf5c31b", "953b228a58"]
+      "explicacion": "Teleamazonas, Vistazo, Ecuavisa, Extra y Radio Pichincha difunden el nivel histórico del embalse Baba y la crecida del Quevedo; municipios de Buena Fe, Mocache y Quevedo activan medidas. Exige información de evacuación clara y única para Los Ríos.",
+      "ids": ["86fa13a28e", "1ca74f2fa6", "203c65ced8", "2665ec3aa1", "c8ccf5c31b", "63157b6ade", "0a773fe951", "d7e4265e24"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Medios difunden el bono del COE Nacional en San Vicente, evacuaciones de Riesgos y FF. AA. en El Tillal y kits en Babahoyo; Carolina Lozano habla del despliegue en El Universo. Ventana para mostrar resultados sin uso político de la ayuda.",
-      "ids": ["c18af36a5d", "8df4522462", "2e1d888ded", "0bc9b148fd", "9378f234b2", "e7d68f276c", "47c4ad3394", "5a3d85261a", "26fdd5db79", "423e2d9b5b"]
-    },
-    {
-      "titulo": "El Niño ya dejó 36 muertos en el país",
-      "explicacion": "La cifra oficial de 36 convive con 38 en France 24, Infobae, Diario Correo y AmericaEconomica. Si la Secretaría no actualiza, otros fijan la cifra por ella.",
-      "ids": ["817685cf1f", "65e2d710f5", "6c464d75c3", "b67709d858", "5ef8383a89", "e00dc77b96", "541a8454e0", "5cad5f5966"]
+      "explicacion": "El Universo, TC y Teleamazonas difunden kits en nueve provincias, 9.000 atendidos en Manabí, bonos en San Vicente y Babahoyo y evacuaciones de Riesgos en El Tillal; Carolina Lozano habla del despliegue. Ventana para mostrar resultados sin uso político de la ayuda.",
+      "ids": ["4ad7f9a37c", "db3e13bb6c", "fb08dea6bb", "82d039bdbf", "7f7f531542", "c18af36a5d", "8df4522462", "2e1d888ded", "9378f234b2", "e7d68f276c", "26fdd5db79", "0abbc8d0d7"]
     },
     {
       "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "La empuja el canal Hechos Ecuador Noticias y decenas de comentarios que acusan al Gobierno central de ausencia y de ocuparse de las elecciones; uno nombra a Gestión de Riesgos. Riesgo de que alcance a la Secretaría si no se ve presencia.",
-      "ids": ["e2db2f9694", "06f4c5eeaf", "5f646a5c4a", "60b9013060", "81d343cbe2", "afcbc58c87", "41b2228d0c", "49a50b8068", "dabd0d1443", "59f30a0d52"]
+      "explicacion": "La empuja el canal Hechos Ecuador Noticias y sus comentarios, que acusan al Gobierno central de ausencia y de ocuparse de las elecciones; uno pregunta qué hace Gestión de Riesgos. Riesgo de que alcance a la Secretaría si no se ve presencia.",
+      "ids": ["e2db2f9694", "41b2228d0c", "06f4c5eeaf", "5f646a5c4a", "81d343cbe2", "afcbc58c87", "dabd0d1443", "60b9013060", "49a50b8068", "59f30a0d52", "3ffd5d16ec"]
     },
     {
-      "titulo": "Culpan a los municipios de inundarse cada año",
-      "explicacion": "Apunta a los GAD: comentarios ironizan sobre las alcantarillas de Guayaquil y medios reportan huecos y agua estancada. Para la Secretaría es espacio para lineamientos, no para confrontar.",
-      "ids": ["ad92b551f9", "9edf8336d7", "ea904f8e98", "797035d252", "8fff05383d"]
+      "titulo": "El Niño ya dejó 36 muertos en el país",
+      "explicacion": "La cifra oficial de 36 convive con 38 en France 24, Infobae, Diario Correo, Cubadebate y AmericaEconomica. Si la Secretaría no actualiza, otros fijan la cifra por ella.",
+      "ids": ["817685cf1f", "11ebdfcddd", "65e2d710f5", "6c464d75c3", "b67709d858", "5ef8383a89", "c645eaeaac", "5cad5f5966", "541a8454e0"]
     }
   ],
   "rumores": [],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-06", "titulo": "Alud en Santo Domingo mata a cinco niños", "ids": ["2cb3ae5a5e"]}
+  ]
 }
