@@ -1,70 +1,182 @@
 {
   "vinetas": [
-    "San Vicente (Manabí) domina la conversación: aluvión con fallecidos; dos videos en YouTube suman más de 92.000 vistas.",
-    "Las cifras de San Vicente difieren: medios reportan 1 o 2 fallecidos, 1 a 3 desaparecidos y 60 a 100 viviendas.",
-    "Embalse Baba en nivel histórico (117,60 m): COE Nacional activa protocolos en cinco cantones de Los Ríos; Daule también vigilado.",
-    "Infobae ya publica 38 fallecidos; el resto repite 36. Crítica: solo 4 comentarios en YouTube, ninguno contra la Secretaría."
+    "San Vicente (Manabí) concentra medios y YouTube: dos videos del aluvión suman más de 92.000 vistas.",
+    "Cifras dispersas en San Vicente: 1 o 2 fallecidos, 1 a 3 desaparecidos; La Hora reporta 450 viviendas en Manabí.",
+    "Esmeraldas abre otro frente: el Teaone inunda Tabiazo (cerca de 100 familias); Teleamazonas reporta dos desaparecidos.",
+    "Embalse Baba en récord (117,60 m): COE Nacional activa protocolos en cinco cantones de Los Ríos."
   ],
   "fuentes_vinetas": [
-    ["987f225acb", "2c98d27a3a", "21165e2a04", "a530e069e2"],
-    ["2eea4f2c07", "21165e2a04", "a846477378", "7e6d0bc2fd", "4ad11623b1", "c7bca12511"],
-    ["063dd11c92", "9f6e7df58f", "e88d628cd8", "6b2388250b"],
-    ["6c464d75c3", "817685cf1f", "e2db2f9694", "60b9013060", "2f63f1f3aa", "e80d690f24"]
+    [
+      "987f225acb",
+      "2c98d27a3a",
+      "21165e2a04",
+      "a530e069e2"
+    ],
+    [
+      "2eea4f2c07",
+      "21165e2a04",
+      "a846477378",
+      "7e6d0bc2fd",
+      "c7bca12511",
+      "ba54e950e9"
+    ],
+    [
+      "763e65fb44",
+      "3c52287208",
+      "c3065fad7a",
+      "ecb646c0bf"
+    ],
+    [
+      "063dd11c92",
+      "9f6e7df58f",
+      "e88d628cd8",
+      "1ca74f2fa6"
+    ]
   ],
   "acciones": [
     {
       "accion": "Publicar hoy en redes SNGR un balance único de San Vicente, validado con el COE cantonal.",
       "porque": "Medios difieren: 1 o 2 fallecidos, 1 a 3 desaparecidos, 60 a 100 viviendas; videos del aluvión superan 92.000 vistas.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["2eea4f2c07", "21165e2a04", "7e6d0bc2fd", "4ad11623b1", "987f225acb", "2c98d27a3a"]
+      "fuentes": [
+        "2eea4f2c07",
+        "21165e2a04",
+        "7e6d0bc2fd",
+        "4ad11623b1",
+        "987f225acb",
+        "2c98d27a3a"
+      ]
     },
     {
       "accion": "Con Celec y COE Nacional, difundir rutas de evacuación para cantones bajo Baba y Daule-Peripa.",
       "porque": "Baba en récord de 117,60 m alerta cinco cantones de Los Ríos; Balzar, Colimes, Palestina y Santa Lucía en vigilancia.",
       "base_legal": "Art. 61, 62 y 64.6",
-      "fuentes": ["063dd11c92", "1ca74f2fa6", "c8ccf5c31b", "6b2388250b", "333670d68a"]
+      "fuentes": [
+        "063dd11c92",
+        "1ca74f2fa6",
+        "c8ccf5c31b",
+        "6b2388250b",
+        "333670d68a"
+      ]
     },
     {
-      "accion": "Ofrecer apoyo subsidiario y registro de damnificados con MIES en San Vicente y Tabiazo.",
-      "porque": "San Vicente atiende a más de 100 damnificados en el mercado; Tabiazo (Esmeraldas) tiene cerca de 100 familias afectadas.",
+      "accion": "Ofrecer a COE de San Vicente y Esmeraldas apoyo subsidiario y registro de damnificados con MIES.",
+      "porque": "San Vicente entrega asistencia a 100 damnificados; en Tabiazo (Esmeraldas) hay cerca de 100 familias afectadas y desaparecidos.",
       "base_legal": "Art. 13, 14 y 68",
-      "fuentes": ["867dd606c1", "5ae2240c82", "3c52287208", "763e65fb44"]
+      "fuentes": [
+        "5ae2240c82",
+        "3c52287208",
+        "763e65fb44",
+        "c3065fad7a"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "Los ríos se desbordan en pueblos pequeños",
-      "explicacion": "Hoy la empujan San Vicente, Tosagua y Tabiazo, con Ecuavisa, El Universo, Extra y canales de YouTube de gran alcance. Riesgo de que se perciba ausencia del Estado si la ayuda no se ve en esos cantones.",
-      "ids": ["987f225acb", "2c98d27a3a", "3c0883bbd3", "33f628f274", "21165e2a04", "763e65fb44", "3c52287208", "ecb646c0bf", "c3065fad7a", "3465153741", "1cb2578a95", "e6dfedfecb", "ecf692aad9", "6f35e3847a"]
+      "explicacion": "Hoy la empujan San Vicente, Tabiazo y el sur de Esmeraldas, con Ecuavisa, El Universo, Extra, Teleamazonas y canales de YouTube de gran alcance. Riesgo de que se perciba ausencia del Estado si la ayuda no se ve en esos cantones.",
+      "ids": [
+        "987f225acb",
+        "2c98d27a3a",
+        "3c0883bbd3",
+        "33f628f274",
+        "21165e2a04",
+        "763e65fb44",
+        "3c52287208",
+        "ecb646c0bf",
+        "c3065fad7a",
+        "3465153741",
+        "1cb2578a95",
+        "e6dfedfecb",
+        "ecf692aad9",
+        "6f35e3847a",
+        "a6c615e20b",
+        "1435ee54ab",
+        "007ec15104"
+      ]
     },
     {
       "titulo": "El Niño ya dejó 36 muertos en el país",
       "explicacion": "Medios nacionales e internacionales replican el balance de la Secretaría (36 fallecidos, más de 151.000 personas), pero Infobae ya publica 38 y San Vicente suma víctimas. Oportunidad de fijar una sola cifra actualizada.",
-      "ids": ["817685cf1f", "c4d978ae8a", "6d8aa62958", "45f10a10bd", "580554106a", "fdc1e986db", "986a8a3b51", "b682a8051a", "243f42948a", "11ebdfcddd", "6c464d75c3", "c7bca12511"]
+      "ids": [
+        "817685cf1f",
+        "c4d978ae8a",
+        "6d8aa62958",
+        "45f10a10bd",
+        "580554106a",
+        "fdc1e986db",
+        "986a8a3b51",
+        "b682a8051a",
+        "243f42948a",
+        "11ebdfcddd",
+        "6c464d75c3",
+        "c7bca12511"
+      ]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
       "explicacion": "Medios difunden 105.000 personas asistidas, el bono de 305 dólares para 2.017 familias de Babahoyo, evacuaciones de Fuerzas Armadas y víveres de la Policía en Manabí. Ventana para mostrar resultados sin uso político de la ayuda.",
-      "ids": ["1295a67a79", "9e1f321d6e", "e3963257ea", "68c0260788", "ed92643a87", "fe0ac6057c", "8497f430a3", "a5e3f5f3e6", "10b02da1e9", "5a3d85261a", "89f99ca822", "5ae2240c82"]
+      "ids": [
+        "1295a67a79",
+        "9e1f321d6e",
+        "e3963257ea",
+        "68c0260788",
+        "ed92643a87",
+        "fe0ac6057c",
+        "8497f430a3",
+        "a5e3f5f3e6",
+        "10b02da1e9",
+        "5a3d85261a",
+        "89f99ca822",
+        "5ae2240c82"
+      ]
     },
     {
       "titulo": "Las represas Baba y Daule-Peripa amenazan a cantones",
       "explicacion": "Nueva: Vistazo, El Comercio, Teleamazonas y Metro difunden el nivel histórico del embalse Baba y las descargas del Daule-Peripa. Temor en Los Ríos y Guayas; exige información de evacuación clara y oportuna.",
-      "ids": ["063dd11c92", "9f6e7df58f", "e88d628cd8", "1ca74f2fa6", "48f10d3179", "c8ccf5c31b", "2665ec3aa1", "24ef21aa87", "63157b6ade", "6b2388250b", "333670d68a", "b15fb2cf26", "953b228a58"]
+      "ids": [
+        "063dd11c92",
+        "9f6e7df58f",
+        "e88d628cd8",
+        "1ca74f2fa6",
+        "48f10d3179",
+        "c8ccf5c31b",
+        "2665ec3aa1",
+        "24ef21aa87",
+        "63157b6ade",
+        "6b2388250b",
+        "333670d68a",
+        "b15fb2cf26",
+        "953b228a58"
+      ]
     },
     {
       "titulo": "Culpan a los municipios de inundarse cada año",
       "explicacion": "Apunta a los GAD: Teleamazonas y El Diario señalan baches, socavones y agua estancada; comentarios en YouTube ironizan sobre las alcantarillas de Guayaquil. Para la Secretaría es espacio para lineamientos, no para confrontar.",
-      "ids": ["8fff05383d", "ec5878e02d", "3b5117e8d8", "797035d252", "ad92b551f9", "9edf8336d7", "ce5bcebb9e"]
+      "ids": [
+        "8fff05383d",
+        "ec5878e02d",
+        "3b5117e8d8",
+        "797035d252",
+        "ad92b551f9",
+        "9edf8336d7",
+        "ce5bcebb9e"
+      ]
     },
     {
       "titulo": "Es un Superniño con cifras nunca vistas",
       "explicacion": "Medios y canales de YouTube replican a la OMM y a expertos de la ESPOL: el más intenso registrado y largo. Explica la magnitud, pero eleva la exigencia de preparación sostenida.",
-      "ids": ["a087c92168", "194c32bddd", "c583214c90", "86e48f3fa8", "9392f3b28d", "5e800e5255", "88b2c46d57"]
+      "ids": [
+        "a087c92168",
+        "194c32bddd",
+        "c583214c90",
+        "86e48f3fa8",
+        "9392f3b28d",
+        "5e800e5255",
+        "88b2c46d57"
+      ]
     }
   ],
   "rumores": [],
-  "hitos": [
-    {"dia": "2026-12-05", "titulo": "Aluvión en San Vicente deja fallecidos y desaparecidos", "ids": ["21165e2a04", "2eea4f2c07", "c7bca12511", "61f9de2903"]}
-  ]
+  "hitos": []
 }
