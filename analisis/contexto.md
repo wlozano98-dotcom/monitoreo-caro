@@ -1,28 +1,28 @@
-# Contexto para el análisis de fondo (2026-12-06 17:13, hora de Ecuador)
+# Contexto para el análisis de fondo (2026-12-07 10:40, hora de Ecuador)
 
 Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Cita las piezas por su [id].
 
 ## Cifras: últimas 24 h frente a las 24 h anteriores
 
-- hoy · medios · neutro: 174
-- hoy · medios · positivo: 12
-- hoy · youtube · critico: 23
-- hoy · youtube · neutro: 128
-- hoy · youtube · positivo: 10
-- ayer · medios · neutro: 156
-- ayer · medios · positivo: 8
-- ayer · youtube · critico: 5
-- ayer · youtube · neutro: 48
-- ayer · youtube · positivo: 1
+- hoy · medios · neutro: 121
+- hoy · medios · positivo: 6
+- hoy · youtube · critico: 15
+- hoy · youtube · neutro: 88
+- hoy · youtube · positivo: 7
+- ayer · medios · neutro: 183
+- ayer · medios · positivo: 12
+- ayer · youtube · critico: 15
+- ayer · youtube · neutro: 103
+- ayer · youtube · positivo: 3
 
 ## Narrativas de la corrida anterior
 
-- San Vicente, peor tragedia desde el terremoto — 13 piezas; 12 en 24 h vs 1 antes. El Universo, Vistazo, Primicias, Teleamazonas y canales de YouTube con más de 60.000 vistas muestran lodo, muertos y el cementerio arrasado; Teleamazonas ya habla de al menos cinco fallecidos. La respuesta en ese cantón será la vara con que se mida a la Secretaría.
-- Los ríos se desbordan en pueblos pequeños — 12 piezas; 12 en 24 h vs 0 antes. Teleamazonas, Ecuavisa, La Hora, Extra y El Diario suman Esmeraldas, Echeandía, Tosagua, Cotopaxi y Santo Domingo, donde se reporta un alud con cinco niños muertos. Riesgo de que se perciba ausencia del Estado si la ayuda no se ve en esos cantones.
-- El Gobierno llega con bonos y brigadas — 12 piezas; 12 en 24 h vs 0 antes. El Universo, TC y Teleamazonas difunden kits en nueve provincias, 9.000 atendidos en Manabí, bonos en San Vicente y Babahoyo y evacuaciones de Riesgos en El Tillal; Carolina Lozano habla del despliegue. Ventana para mostrar resultados sin uso político de la ayuda.
-- El Gobierno abandonó a los inundados — 11 piezas; 11 en 24 h vs 0 antes. La empuja el canal Hechos Ecuador Noticias y sus comentarios, que acusan al Gobierno central de ausencia y de ocuparse de las elecciones; uno pregunta qué hace Gestión de Riesgos. Riesgo de que alcance a la Secretaría si no se ve presencia.
-- El Niño ya dejó 36 muertos en el país — 9 piezas; 8 en 24 h vs 0 antes. La cifra oficial de 36 convive con 38 en France 24, Infobae, Diario Correo, Cubadebate y AmericaEconomica. Si la Secretaría no actualiza, otros fijan la cifra por ella.
-- Las represas Baba y Daule-Peripa amenazan a cantones — 8 piezas; 5 en 24 h vs 3 antes. Teleamazonas, Vistazo, Ecuavisa, Extra y Radio Pichincha difunden el nivel histórico del embalse Baba y la crecida del Quevedo; municipios de Buena Fe, Mocache y Quevedo activan medidas. Exige información de evacuación clara y única para Los Ríos.
+- El Gobierno abandonó a los inundados — 29 piezas; 15 en 24 h vs 14 antes. Críticos en redes sociales denuncian inacción, retrasos y abandono total del Estado frente a las familias afectadas. Representa un riesgo de desgaste reputacional profundo para la gestión gubernamental y la Secretaría.
+- Los ríos se desbordan en pueblos pequeños — 36 piezas; 13 en 24 h vs 13 antes. Reportes periodísticos y ciudadanos documentan el impacto devastador del invierno, con inundaciones y vías cerradas que aíslan a comunidades. Evidencia la vulnerabilidad estructural y presiona a las autoridades locales y nacionales a una respuesta integral.
+- Cinco niños sepultados en Santo Domingo — 14 piezas; 13 en 24 h vs 1 antes. Medios nacionales e internacionales reportan con conmoción la tragedia de la familia y los menores fallecidos por deslizamientos. Genera un clima de dolor nacional que exige respuestas urgentes en prevención de zonas de riesgo.
+- El Gobierno llega con bonos y brigadas — 32 piezas; 10 en 24 h vs 16 antes. Medios oficiales y redes destacan la entrega oportuna de kits, bonos y asistencia médica a los damnificados. Es una oportunidad para que la Secretaría de Riesgos y Carolina Lozano proyecten eficacia y cercanía en el territorio.
+- Las autoridades locales fallaron en prevención — 11 piezas; 3 en 24 h vs 1 antes. Sectores ciudadanos y comentarios en redes señalan que los municipios y prefecturas ignoraron advertencias y no hicieron obras preventivas. Representa una disputa de responsabilidades entre los niveles de gobierno sobre la crisis.
+- San Vicente, peor tragedia desde el terremoto — 3 piezas; 2 en 24 h vs 1 antes. Ciudadanos y medios locales enfatizan la magnitud de la destrucción en San Vicente, comparándola con desastres históricos. Esto pone a prueba la capacidad de reacción inmediata de la Secretaría de Riesgos.
 
 ## Hitos ya marcados (no los repitas)
 
@@ -75,11 +75,389 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 
 ## Piezas de los últimos 3 días (450, de la más reciente a la más antigua)
 
+[dd742c7809] 2026-12-07 03:26 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Deslaves y vías · Chimborazo · pide: Vías y puentes · 6 interacciones · 66 vistas
+    Vía E487 reabre con circulación controlada tras 48 horas cerrada por lluvias en Chimborazo
+    Reabren con paso controlado la vía E487 tras hundimiento por lluvias.
+    El hundimiento de la vía E 487 en Chaguarpata, tramo Pallatanga–Cumandá, cerró el tránsito por 48 horas y ahora opera con ...
+
+[b4f65532e2] 2026-12-07 03:25 UTC · youtube · @@fressiamangasgutierrez8476 (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Comentario de condolencia por las familias afectadas.
+    Dios mío que dolor para toda esa familia 😭
+
+[430ab2c238] 2026-12-07 03:23 UTC · youtube · @ (DD India) · neutro · Lluvias e inundaciones · Manabí · 1 vistas
+    El Niño-Linked Rainfall Causes Flooding in Ecuador's Manabí Province
+    Lluvias por El Niño provocan desbordamiento e inundaciones en San Vicente.
+    Heavy rains linked to El Niño caused a stream to overflow in Ecuador's coastal town of San Vicente, covering streets in mud and ...
+
+[dd3c5a7bf1] 2026-12-07 03:15 UTC · youtube · @ (LosLeonesPodcast) · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · 1 interacciones · 24 vistas
+    CINCO NIÑOS DE UNA FAMILIA MURIERON EN UN DESLAVE EN ECUADOR | Nuevo Israel, Santo Domingo
+    Cinco niños murieron tras un deslave en Santo Domingo.
+    La noche del sábado 5 de diciembre de 2026, cerca de las 11:00 p. m., un deslizamiento de tierra golpeó la habitación donde ...
+
+[ea5a54af76] 2026-12-07 03:08 UTC · youtube · @ (VISIÓN GEOLATAM) · neutro · Lluvias e inundaciones · 2 interacciones · 4 vistas
+    El norte de Perú y la costa Ecuatoriana afectada por el fenómeno del niño
+    El fenómeno de El Niño afecta la costa ecuatoriana con lluvias e inundaciones.
+    Perú y Ecuador están siendo afectados drásticamente por el fenómeno del niño con torrenciales lluvias que han inundado ...
+
+[9b9ccc9304] 2026-12-07 03:06 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Pichincha · pide: Vías y puentes
+    Kilómetro 83 de vía Alóag–Santo Domingo cumple un mes cerrado con nuevos derrumbes y hundimientos
+    Vía Alóag–Santo Domingo cumple un mes cerrada por hundimientos.
+
+[725b35297b] 2026-12-07 03:03 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
+    Paso vehicular se recupera en vía E15, tramo San Vicente–Jama, en Manabí
+    Recuperan paso vehicular en tramo San Vicente–Jama.
+
+[e6c0c89926] 2026-12-07 03:00 UTC · youtube · @ (Canal Antigua) · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · 22 vistas
+    CINCO MENORES MUEREN POR ALUD DE TIERRA EN ECUADOR
+    Cinco menores fallecieron por un alud generado por fuertes lluvias.
+    Cinco menores murieron tras un deslizamiento de tierra provocado por las fuertes lluvias en el centro de Ecuador.
+
+[166d0af106] 2026-12-07 02:55 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Los Ríos · pide: Vías y puentes
+    Crecida del río Quevedo inhabilita puente Camarones entre Buena Fe y Valencia tras descargas de Baba
+    Crecida del río Quevedo inhabilita puente entre Buena Fe y Valencia.
+
+[b5641d8398] 2026-12-07 02:53 UTC · youtube · @ (Los olvidados 🐶) · neutro · Afectados y damnificados · 9 interacciones · 377 vistas
+    Ecuador, tristemente vivieron intensas lluvias y perdieron todo.🙏🏻
+    Familias en Ecuador pierden sus pertenencias por intensas lluvias.
+
+[08fddb69c6] 2026-12-07 02:48 UTC · youtube · @@carloscisneros8887 (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Comentario lamentando la perdida.
+    No hubo angelito de la guarda
+
+[6db7dd4f06] 2026-12-07 02:48 UTC · youtube · @ (Edinson Lanche) · neutro · Lluvias e inundaciones · 3 interacciones · 208 vistas
+    lluvias en Ecuador.....devastador#viral
+    Video muestra el impacto devastador de las lluvias en Ecuador.
+
+[683815b86e] 2026-12-07 02:41 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas · pide: Vías y puentes
+    Desborde del río Baba afecta a más de 100 familias y arranca puente en San Gabriel del Baba
+    Desborde del río Baba destruye puente y afecta a cien familias.
+
+[1ac6f8eb4a] 2026-12-07 02:39 UTC · youtube · @ (Outsiders) · neutro · Lluvias e inundaciones · Manabí · 962 interacciones · 5597 vistas
+    TRAGEDIA EN SAN VICENTE POR EL NIÑO| RC SUSPENDIDA HASTA 2028 - DOMINGAZO
+    Tragedia por emergencias invernales ligadas a El Niño en San Vicente, Manabí.
+    EN VIVO | Edición especial de domingo en Los Outsiders — Emergencia invernal en Manabí y terremoto político en Ecuador.
+
+[d4534f8867] 2026-12-07 02:38 UTC · youtube · @@versus9462 (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Expresion de lamento por la situacion.
+    Oh, Dios...
+
+[7d47acdae8] 2026-12-07 02:36 UTC · youtube · @@felpedelrosario6577 (La República - LR+) · critico · Otro · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 4 interacciones · es respuesta/comentario
+    Culpa a la corrupcion del gobierno por el sufrimiento del pueblo.
+    idea: La corrupcion del gobierno causa el sufrimiento
+    Mientras sigan la corrupcion de este gobierno el pueblo sufre las consecuencias 🤬😡 tu vida sera por el anatema 👉💀☠️
+
+[5264bafd09] 2026-12-07 02:29 UTC · youtube · @@Eloisa-v8e (La República - LR+) · critico · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · pide: Dinero y créditos · 9 interacciones · es respuesta/comentario
+    Critica duramente al presidente por hacer campana en vez de atender la emergencia.
+    idea: Las autoridades se ausentan y hacen campana
+    Demanden a noboa no sean cobardes miedosos NOBOA es culpable no va al sitio de tragedias como todo presidente. Para salir de campaña ahí no le importa nada así deje votado el cargo se va a hacer campaña con fondos públicos y acá donde se necesita fondos y presencia no asoma las o
+
+[627e478e6b] 2026-12-07 02:29 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · pide: Evacuación y rescate · ALERTA
+    Alud sepulta vivienda en Nuevo Israel y deja cinco menores fallecidos en Santo Domingo
+    Cinco menores fallecidos por alud sobre vivienda en Nuevo Israel.
+
+[3d15519f1a] 2026-12-07 02:26 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Lluvias e inundaciones · Manabí · 21 interacciones · 635 vistas
+    Desbordamiento de quebradas en San Vicente deja más de 600 viviendas afectadas
+    Desbordamiento de quebradas en San Vicente afecta a más de 600 viviendas.
+    Más de 600 viviendas afectadas y un socavón dejó el desbordamiento de tres quebradas en San Vicente, Manabí. #SanVicente ...
+
+[504f66080b] 2026-12-07 02:23 UTC · youtube · @@TerminadoenAR (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Reaccion de tristeza por los hechos.
+    😖😣😞🖤🙏
+
+[71553b1e00] 2026-12-07 02:19 UTC · youtube · @@margaritacanduelasaponte3867 (Coordenadas Alerta) · neutro · Afectados y damnificados · es respuesta/comentario
+    Usuario expresa solidaridad con los damnificados.
+    😢😢😢mi solidaridad con todos los damnificados.
+
+[9dea8c29bc] 2026-12-07 02:17 UTC · youtube · @@GregoriaAlfaro-f3e (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Emoticons de apoyo a los afectados.
+    🙏🏻🕊🙏🏻🙏🏻😔
+
+[7608046b38] 2026-12-07 02:16 UTC · medios · El Diario Ecuador · neutro · Lluvias e inundaciones · Manabí
+    Aumenta a cinco la cifra de fallecidos por las inundaciones en San Vicente
+    Cinco fallecidos por inundaciones en San Vicente.
+
+[ee80393529] 2026-12-07 02:15 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Manabí · pide: Evacuación y rescate · ALERTA
+    Aluvión en San Vicente, Manabí, deja cinco fallecidos, 16 desaparecidos y 600 casas afectadas
+    Aluvión en San Vicente deja cinco muertos, desaparecidos y daños.
+
+[3bf2946189] 2026-12-07 02:13 UTC · youtube · @ (Datazo) · neutro · Afectados y damnificados · Manabí · pide: Evacuación y rescate
+    ¡ELLOS TAMBIÉN SON PARTE DE LA FAMILIA!
+    Evacuación de familias y mascotas tras inundación en San Vicente.
+    En medio de la emergencia por las inundaciones en San Vicente, Manabí, numerosas familias tuvieron que abandonar sus ...
+
+[92a4fe52a2] 2026-12-07 02:10 UTC · medios · La República EC · neutro · Afectados y damnificados · Manabí
+    Once muertes en una noche de lluvia: de San Vicente a Santo Domingo
+    Once muertes en una noche de lluvia en San Vicente y Santo Domingo.
+
+[4b7018ef47] 2026-12-07 02:00 UTC · medios · Infobae · positivo · Respuesta del Gobierno · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo)
+    Gobierno refuerza el apoyo a zonas afectadas por El Niño, que deja 45 muertos en Ecuador
+    Gobierno refuerza apoyo en zonas afectadas por El Niño.
+    idea: El gobierno refuerza la ayuda a zonas afectadas
+
+[1743e93152] 2026-12-07 01:59 UTC · youtube · @@yolandafernandez1398 (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Pide bendiciones ante la tragedia.
+    Que terrible Dios 😥 mio Bendito 🙏
+
+[707c271ffe] 2026-12-07 01:59 UTC · youtube · @ (GLORIA : BIENVENIDOS  A MI MUNDO CREATIVO ) · neutro · Lluvias e inundaciones · pide: Información y alertas · 8 interacciones · 587 vistas
+    ¡ALERTA! EL RÍO ESTÁ CRECIENDO Y LA NATURALEZA NOS DA UNA ADVERTENCIA
+    Imágenes muestran el incremento del caudal del río ante fuertes lluvias.
+    Impresionante imagen de la fuerza de la naturaleza. 🌧️ El río muestra una fuerte corriente y un nivel elevado de agua.
+
+[9a67b78167] 2026-12-07 01:58 UTC · medios · Ecuavisa · neutro · Afectados y damnificados · Esmeraldas
+    Esmeraldas suma 13 000 familias afectadas por las inundaciones en cuatro cantones
+    Esmeraldas registra 13.000 familias afectadas por inundaciones.
+
+[d7f83b5252] 2026-12-07 01:54 UTC · medios · Extra · neutro · Lluvias e inundaciones · Manabí · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Evacuación y rescate
+    San Vicente bajo el agua: las crudas imágenes difundidas por las Fuerzas Armadas
+    Fuerzas Armadas difunden imágenes de San Vicente inundado.
+
+[d51bea9280] 2026-12-07 01:53 UTC · medios · El Comercio · neutro · Deslaves y vías · Pichincha · dirigido a: Municipio o Prefectura (neutro) · pide: Vías y puentes
+    Prefectura pide no acceder a sitios de peligro en la vía Alóag-Santo Domingo y declara cierre en el km 82
+    Prefectura cierra vía Alóag-Santo Domingo por deslave en el km 82.
+    Un deslave obstruye la vía Alóag-Santo Domingo. La Prefectura mantiene el cierre por el riesgo de nuevos desprendimientos en la zona afectada
+
+[64092d702c] 2026-12-07 01:50 UTC · youtube · @@bufonsagrado3-vl1gw (La República - LR+) · neutro · Afectados y damnificados · 1 interacciones · es respuesta/comentario
+    Cuestiona el paradero de los padres.
+    Y los padres???
+
+[bb3148b909] 2026-12-07 01:45 UTC · youtube · @ (Red Contacto Sur ) · neutro · Agricultura y producción · Manabí
+    El+Niño+trae+inundaciones,+pérdidas+agrícolas+y+alza+de+precios+en+Ecuador+aa85eada769d4bb3bc4676208
+    El Niño provoca inundaciones, pérdidas en la agricultura y subida de precios.
+    Estas imágenes corresponden a Manabí, una provincia situada en el litoral del Pacífico, al oeste de Ecuador, y una de las más ...
+
+[2575158538] 2026-12-07 01:42 UTC · youtube · @ (Noti Shock) · neutro · Lluvias e inundaciones · Manabí · 4 interacciones · 5 vistas
+    ECUADOR vive horas críticas por las LLUVIAS. San Vicente quedó INUNDADO
+    San Vicente quedó bajo el agua por intensas precipitaciones.
+    ecuador #manabi #sanvicente #inundaciones #notishock #lluvias ¡ECUADOR BAJO EL AGUA! Las fuertes lluvias provocaron ...
+
+[ad1ad3e586] 2026-12-07 01:37 UTC · medios · Ecuavisa · neutro · Deslaves y vías · Manabí · pide: Evacuación y rescate · ALERTA
+    Siete muertos por el aluvión en San Vicente: así quedó El Tillal, la zona cero
+    Aluvión deja siete muertos en El Tillal, San Vicente.
+
+[e453712f54] 2026-12-07 01:31 UTC · medios · Línea Directa Portal · neutro · Afectados y damnificados
+    Lluvias por El Niño dejan 38 muertos y más de 155 mil afectados en Ecuador
+    Lluvias por El Niño dejan 38 muertos y 155 mil afectados en Ecuador.
+
+[092346fb6d] 2026-12-07 01:29 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza · ALERTA
+    Fallecidos en Santo Domingo y siete frentes de trabajo en San Vicente dejan las lluvias
+    Fallecidos y frentes de trabajo tras intensas lluvias en el país.
+
+[d22dd2bbb0] 2026-12-07 01:28 UTC · youtube · @ (CurioIdeas) · neutro · Lluvias e inundaciones · 8 interacciones · 411 vistas
+    ⚠️ PELIGRO: El Niño ya está en Ecuador 🌊 La ola invisible que lo trajo #shorts
+    Inundaciones y deslaves dejan familias damnificadas en Ecuador por El Niño.
+    Inundaciones, deslaves y familias que lo perdieron todo 🌧️ Detrás de todo esto hay una ola casi invisible que cruzó el océano ...
+
+[cfdda6aa4f] 2026-12-07 01:27 UTC · youtube · @@celiachichanda6797 (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Reaccion de tristeza.
+    😢😢
+
+[d8bca7b2da] 2026-12-07 01:25 UTC · youtube · @ (Coordenadas Alerta) · neutro · Lluvias e inundaciones · Manabí · 89 interacciones · 1612 vistas
+    🚨 Desastre en Ecuador: una noche bastó para cubrir San Vicente de lodo 🇪🇨
+    San Vicente resultó cubierto de lodo tras severas inundaciones.
+    Una noche bastó: San Vicente quedó bajo el lodo Descarga GRATIS la guía «Listos en 72 horas» (mochila de ...
+
+[28f158cdcd] 2026-12-07 01:08 UTC · medios · Ecuavisa · neutro · Afectados y damnificados · pide: Evacuación y rescate · ALERTA
+    Fin de semana de tragedia: 11 muertos y miles de afectados
+    Trágico fin de semana deja 11 fallecidos y miles de afectados.
+
+[5d94c81cee] 2026-12-07 01:04 UTC · youtube · @ (KL videos) · neutro · Lluvias e inundaciones · 1824 interacciones · 22627 vistas
+    URGENTE TIEMBLA FUERTE AHORA PREPÁRENSE AQUÍ | DILUVIO DEVASTA ECUADOR | ANALISIS SÍSMICO MUNDIAL
+    Informa sobre fuertes lluvias y evento sísmico en Ecuador.
+    URGENTE TIEMBLA FUERTE AHORA PREPÁRENSE AQUÍ | DILUVIO DEVASTA ECUADOR | ANALISIS SÍSMICO MUNDIAL ...
+
+[2b2ea674e7] 2026-12-07 01:00 UTC · medios · Extra · neutro · Ayuda humanitaria · pide: Alimentos
+    Editorial | Tragedias en Ecuador: la solidaridad también debe hacerse presente en diciembre
+    Llamado a la solidaridad nacional ante las tragedias invernales.
+
+[b7c935872b] 2026-12-07 00:59 UTC · youtube · @ (INGENIERIA Y COMUNIDAD) · neutro · Lluvias e inundaciones · 1 interacciones · 30 vistas
+    Efectos del FENÓMENO DE EL NIÑO 2026 ECUADOR
+    Recopilación de daños y evidencias por el Fenómeno de El Niño 2026.
+    En este video recopilamos y resumimos las evidencias de los efectos que esta causando el Fenómeno de El NIño 2026, ...
+
+[49300016f8] 2026-12-07 00:57 UTC · medios · Hora Cero Web · neutro · Afectados y damnificados
+    Lluvias asociadas a El Niño en Ecuador dejan 40 muertos y más de 165.000 afectados
+    Lluvias de El Niño dejan 40 muertos y 165.000 afectados en el país.
+
+[d925f66e09] 2026-12-07 00:54 UTC · youtube · @ (Siempre Verde) · neutro · Prevención y alertas · pide: Información y alertas · 2 interacciones · 136 vistas
+    ¿Cuándo llega lo peor de El Niño? 🌧️ Esto debes saber
+    Detalla las proyecciones y meses con mayor impacto de El Niño.
+    Ya estamos en plena temporada de lluvias. Lo más fuerte llega en febrero y marzo, y puede seguir hasta abril. ¿Estás en la Costa ...
+
+[364b71fc74] 2026-12-07 00:46 UTC · youtube · @@Ecuador-w6b (La República - LR+) · neutro · Afectados y damnificados · 5 interacciones · es respuesta/comentario
+    Mensaje de solidaridad con los afectados.
+    QUE DESGRACIA 😢😪😭😢😢😢😢. QUE DOLOR PARA SU FAMILIA 💔💔. SOLIDARIDAD Y UNIDOS CON SU DOLOR 😪💔.
+
+[8f53e7e788] 2026-12-07 00:43 UTC · youtube · @@jennycabrera162 (La República - LR+) · critico · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 3 interacciones · es respuesta/comentario
+    Critica a la falta de sensibilidad ante la tragedia.
+    idea: Las autoridades no muestran empatia
+    NADIE SÉ VE LLORARRRR!!!!….. NO HAY SENTIMIENTOSSS!!!!!.
+
+[dc6162fd55] 2026-12-07 00:40 UTC · medios · TuBarco · neutro · Afectados y damnificados
+    Ecuador enfrenta emergencia por lluvias: hay 45 muertos y más de 154.000 afectados
+    Ecuador enfrenta emergencia con 45 muertos y 154.000 afectados.
+
+[45a3ee4087] 2026-12-07 00:37 UTC · medios · El Diario Ecuador · neutro · Educación · Esmeraldas · dirigido a: Gobierno central (neutro)
+    Ministerio de Educación dispone clases no presenciales en cuatro cantones de Esmeraldas
+    Ministerio de Educación dispone clases no presenciales en cantones de Esmeraldas.
+
+[c85303da71] 2026-12-07 00:36 UTC · medios · Teleamazonas · neutro · Prevención y alertas · pide: Información y alertas
+    Embajada de EE.UU. pide registro a sus ciudadanos en Ecuador por el fenómeno de El Niño
+    Embajada de EE.UU. pide registro a sus ciudadanos por El Niño.
+
+[510346d5df] 2026-12-07 00:33 UTC · medios · Omnia · neutro · Deslaves y vías · pide: Evacuación y rescate
+    Mueren cinco menores de edad tras el deslizamiento de tierra causado por lluvias en Ecuador
+    Mueren cinco menores tras deslizamiento causado por lluvias.
+
+[fa6d120a4b] 2026-12-07 00:30 UTC · youtube · @ (Pasa Hoy) · neutro · Lluvias e inundaciones · 1 vistas
+    El Niño golpea a Ecuador
+    Reporte sobre el avance e impacto de El Niño en Ecuador.
+    El fenómeno de El Niño afecta a Ecuador con lluvias e inundaciones. El panorama y lo que advierten las autoridades. #Ecuador ...
+
+[a1643ab9e1] 2026-12-07 00:26 UTC · youtube · @@marilynrodriguez1560 (La República - LR+) · neutro · Afectados y damnificados · 5 interacciones · es respuesta/comentario
+    Comentario expresando dolor por la tragedia en el pais.
+    Dios tenga misericordia de Nuestro país. Da dolor , impotencia ver tanta tragedia en este bello Ecuador 😢
+
+[a78629e447] 2026-12-07 00:26 UTC · medios · El Mercurio · neutro · Deslaves y vías · Azuay · dirigido a: Bomberos y Cruz Roja (positivo) · pide: Evacuación y rescate
+    Bomberos hallan restos de automotor durante búsqueda de desaparecidos en Girón
+    Bomberos hallan restos de vehículo buscando desaparecidos en Girón.
+
+[60865a102c] 2026-12-07 00:18 UTC · medios · Xinhua Español · neutro · Afectados y damnificados · ALERTA
+    (Multimedia) Resumen: Lluvias asociadas a El Niño en Ecuador dejan 40 muertos y más de 165.000 afectados
+    El Niño deja 40 muertos y más de 165.000 afectados en Ecuador.
+
+[8a05cc8229] 2026-12-07 00:07 UTC · youtube · @@lourdesrivadeneira5917 (La República - LR+) · neutro · Afectados y damnificados · 11 interacciones · es respuesta/comentario
+    Comentario lamentando la tragedia de los menores.
+    Angelitos de Dios. QEPD 🙏🏻
+
+[f57aaa0767] 2026-12-07 00:07 UTC · medios · El País · neutro · Afectados y damnificados · ALERTA
+    Fenómeno de El Niño en Ecuador: van 45 muertos en Ecuador y más de 165.000 damnificadas tras intensas lluvias
+    Cifra de víctimas por El Niño sube a 45 muertos en Ecuador.
+
+[39e085b38f] 2026-12-06 23:56 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Esmeraldas · pide: Evacuación y rescate
+    Desbordamiento de ríos en Esmeraldas deja más de 200 personas evacuadas
+    Desbordamiento de ríos en Esmeraldas deja más de 200 evacuados.
+
+[7afb0e3dff] 2026-12-06 23:53 UTC · youtube · @ (Pulso Noticias) · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · 2 vistas
+    ¡Cinco niños mueren sepultados por un deslizamiento en Ecuador! #Noticias #Shorts
+    Cinco niños fallecieron sepultados por deslizamiento de tierra en Santo Domingo.
+    Cinco niños de una misma familia murieron en Santo Domingo, Ecuador, cuando un deslizamiento de tierra sepultó su casa por ...
+
+[50c660b02a] 2026-12-06 23:39 UTC · youtube · @@GabrielDeJesus0AD (La República - LR+) · neutro · Lluvias e inundaciones · 3 interacciones · es respuesta/comentario
+    Lamenta las lluvias intensas en el pais.
+    Lluvias Intensas, que penoso.
+
+[e83a64d93f] 2026-12-06 23:37 UTC · youtube · @ (Mundialidades) · neutro · Lluvias e inundaciones · Manabí · 59 interacciones · 3000 vistas
+    ¡Aluvión en Ecuador! San Vicente bajo el lodo
+    Aluvión de lodo y agua afectó a San Vicente en Manabí.
+    Un aluvión de lodo y agua arrasó San Vicente, en Manabí, Ecuador, tras el desbordamiento de tres quebradas. Al menos cinco ...
+
+[558acf49e9] 2026-12-06 23:30 UTC · youtube · @ (World News Today) · neutro · Afectados y damnificados · 1 interacciones · 8 vistas
+    El Niño deja 45 muertos por lluvias e inundaciones en Ecuador #Shorts
+    Lluvias de El Niño han dejado 45 fallecidos y 165 mil afectados en Ecuador.
+    Las lluvias de El Niño dejan ya 45 muertos en Ecuador desde finales de agosto y más de 165.000 personas afectadas.
+
+[471d734d02] 2026-12-06 23:28 UTC · youtube · @ (Muvifot) · neutro · Deslaves y vías · Pichincha · pide: Vías y puentes · 6 interacciones · 785 vistas
+    🌧️Emergencia invernal en Ecuador obliga a cerrar 9 carreteras mientras Quito celebra sus 492 años
+    Emergencia invernal obliga a cerrar nueve carreteras en el pais.
+    idea: Las vias estan cerradas por las lluvias
+    Emergencia invernal en Ecuador obliga a cerrar nueve carreteras mientras Quito celebra sus 492 años de fundación Las fuertes ...
+
+[a0e1b2bec1] 2026-12-06 23:21 UTC · youtube · @@zuleicacedeno5838 (La República - LR+) · neutro · Lluvias e inundaciones · Manabí · pide: Albergue · 8 interacciones · es respuesta/comentario
+    Aluvion en San Vicente deja muertos y multiples familias afectadas.
+    idea: El pais esta destruido por las lluvias
+    Dios nos proteja mi país está destruido más que todo Manabí , Esmeraldas y Los Ríos ayer en San Vicente Manabí hubo y aluvión en la madrugada parece que sunami haya pasado por ahí van 8 muertos y varios desaparecidos y 800 familias lo perdieron todo Dios protege a todos
+
+[b2dd8ab8af] 2026-12-06 23:20 UTC · medios · El Diario Ecuador · neutro · Agricultura y producción · Manabí
+    Más de 500 hectáreas de camaroneras destruidas por inundaciones en el estuario del río Chone
+    Más de 500 hectáreas de camaroneras destruidas por inundaciones en Chone.
+
+[15faeeeb17] 2026-12-06 23:12 UTC · youtube · @ (El Profe Juancho) · neutro · Prevención y alertas · pide: Información y alertas · 5 interacciones · 32 vistas
+    🛑 ALERTA AL FENÓMENO DEL NIÑO 📈⚡☔ #niño #fenomenodelniño #ecuador #alertanoticias #invierno
+    Alerta informativa sobre la temporada invernal y El Niño en Ecuador.
+    fenomenodelniño #viralvideo ✓ SUSCRIBETE A MI CANAL DE YOUTUBE: https://bit.ly/3TNyRiV ...
+
+[5197eb39a7] 2026-12-06 23:11 UTC · medios · El Diario Ecuador · neutro · Prevención y alertas
+    Lluvias y radiación ultravioleta muy alta: así estará el clima este lunes 7 de diciembre
+    Pronóstico de lluvias y alta radiación ultravioleta para el lunes.
+
+[2998522e6c] 2026-12-06 23:05 UTC · youtube · @@maricarmen9808 (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Reaccion de tristeza.
+    😢😢😢
+
+[d65b540a7d] 2026-12-06 23:03 UTC · medios · FM Mundo · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
+    Perros y gatos también son víctimas de las inundaciones en San Vicente
+    Mascotas y animales sufren por las inundaciones en San Vicente.
+
+[93529b7eac] 2026-12-06 23:02 UTC · youtube · @ (Lucho Noticias) · neutro · Deslaves y vías · pide: Evacuación y rescate · 7 vistas
+    TRAGEDIA POR FUERTES LLUVIAS EN ECUADOR
+    Cinco menores fallecieron por un deslizamiento de tierra en el pais.
+    idea: Hay victimas mortales por deslizamientos
+    Internacional// Cinco menores de edad fallecieron en Ecuador luego de que un deslizamiento de tierra sepultara parte de la ...
+
+[72176f01c6] 2026-12-06 23:01 UTC · medios · N+ · neutro · Deslaves y vías · ALERTA
+    Mueren al Menos Cinco Niños de una Familia en un Deslave en Ecuador por Lluvias
+    Mueren cinco niños de una familia tras deslave en Ecuador.
+
+[970e9c95e7] 2026-12-06 23:00 UTC · medios · El Universo · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
+    Impuestos del SRI: afectados por El Niño tendrán hasta el 30 de julio de 2027 para declarar y pagar
+    Prórroga tributaria para afectados por El Niño hasta 2027.
+    idea: El gobierno otorga facilidades tributarias a damnificados
+    Prórroga consta en el proyecto de ley y cubre los impuestos que venzan entre el levantamiento del registro de damnificados y mediados de 2027.
+
+[481d03c01e] 2026-12-06 22:56 UTC · youtube · @@ReneNecocheaserna (La República - LR+) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
+    Comentario expresando dolor por la tragedia.
+    Que dolór!
+
+[e9c1bd9b5e] 2026-12-06 22:42 UTC · medios · El Diario · neutro · Deslaves y vías · Manabí · dirigido a: Municipio o Prefectura (critico) · pide: Vías y puentes
+    Puente de la avenida 206, en Manta, sigue inhabilitado tras dieciocho meses de espera
+    Puente inhabilitado en Manta tras dieciocho meses de espera.
+    idea: El municipio no repara el puente
+
+[fb2eeef3ed] 2026-12-06 22:41 UTC · medios · LatinUS · neutro · Deslaves y vías · ALERTA
+    Mueren cinco menores de edad tras el deslizamiento de tierra causado por lluvias en Ecuador
+    Fallecen cinco menores de edad por deslave en Ecuador.
+
+[fefdc340b8] 2026-12-06 22:35 UTC · medios · Extra · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
+    Inundaciones en San Vicente: animales también esperan ser rescatados
+    Animales afectados esperan rescate tras inundaciones en San Vicente.
+
+[989dbf73cb] 2026-12-06 22:35 UTC · medios · Extra · neutro · Ayuda humanitaria · Pichincha · pide: Alimentos
+    Activan campaña de donaciones en Quito tras devastadoras inundaciones en San Vicente
+    Campaña de donaciones en Quito para los afectados en San Vicente.
+
+[734c15137b] 2026-12-06 22:25 UTC · youtube · @ (Volcan Magico) · neutro · Lluvias e inundaciones · Manabí · pide: Albergue · 9 interacciones · 650 vistas
+    ¡TRAGEDIA EN ECUADOR! FUERTES INUNDACIONES DEJAN FALLECIDOS Y MILES DE AFECTADOS
+    Fuertes inundaciones dejan fallecidos y afectados en San Vicente.
+    idea: Hay inundaciones devastadoras en Manabi
+    EMERGENCIA EN ECUADOR! Fuertes lluvias provocaron devastadoras inundaciones en San Vicente, provincia de Manabí, ...
+
+[ebad5f267b] 2026-12-06 22:23 UTC · youtube · @ (ShockFrontEarth) · neutro · Lluvias e inundaciones · 1 vistas
+    Ecuador Floods RIGHT NOW — El Niño Strongest on Record #shorts #flood
+    Fuertes lluvias desatan inundaciones y deslaves en todo Ecuador.
+    Heavy rains have triggered floods and landslides across Ecuador as the strongest El Niño on record peaks. The downpour began ...
+
+[0531d65bcc] 2026-12-06 22:18 UTC · youtube · @@AlinaRosell1 (La República - LR+) · neutro · Afectados y damnificados · 10 interacciones · es respuesta/comentario
+    Comentario de condolencia por las victimas de las lluvias.
+    Ay no😢😢😢😢 me muero con las señoras, paz para las almas de los niños y fuerza para ellas
+
+[7cc8806688] 2026-12-06 22:10 UTC · youtube · @ (La República - LR+) · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · 281 interacciones · 55782 vistas
+    Tragedia en Ecuador: cinco hermanos mueren tras alud que destruyó su casa mientras dormían #lr
+    Cinco hermanos fallecieron tras un alud que destruyó su vivienda.
+    Una tragedia enluta a Ecuador. Cinco hermanos, de entre apenas cuatro meses y 14 años, murieron luego de que un ...
+
+[986aced699] 2026-12-06 22:06 UTC · medios · El Diario · neutro · Afectados y damnificados · Santo Domingo de los Tsáchilas · dirigido a: Municipio o Prefectura (neutro)
+    Santo Domingo declara tres días de luto por la muerte de cinco niños en Nuevo Israel
+    Declaratoria de tres días de luto en Santo Domingo.
+
+[ad71baf4ad] 2026-12-06 21:48 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · Azuay · pide: Vías y puentes
+    Vía Cuenca-Molleturo-Naranjal cerrada, así está el estado de las carreteras este 6 de diciembre
+    Cierre de vía Cuenca-Molleturo-Naranjal y estado de carreteras.
+
 [c515ce95e9] 2026-12-06 21:40 UTC · youtube · @@laurenceverdiere390 (TF1 INFO) · neutro · Afectados y damnificados · es respuesta/comentario
     Comentario en francés de lamento hacia la situación de los afectados.
     C'est terrible... Pauvres gens..😰💔💔💔💔
 
-[0dbfedc30c] 2026-12-06 21:39 UTC · youtube · @ (Mundo Ahora) · neutro · Deslaves y vías · 20 vistas
+[0dbfedc30c] 2026-12-06 21:39 UTC · youtube · @ (Mundo Ahora) · neutro · Deslaves y vías · 19 interacciones · 1164 vistas
     Cinco niños muertos por un deslizamiento en Ecuador
     Deslizamiento de tierra sepulta una casa en Ecuador y mata a cinco hermanos.
     Cinco niños muertos en Ecuador. Un deslizamiento de tierra sepultó la casa donde dormían cinco hermanos, de cuatro meses a ...
@@ -93,13 +471,18 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Cooperativa de transporte habilita terminal provisional por inundaciones en El Laurel, Daule
     Habilitan terminal provisional en Daule debido a inundaciones.
 
-[4a8f8b990c] 2026-12-06 21:31 UTC · youtube · @@artesanalmvs8265 (DW Español) · neutro · Afectados y damnificados · es respuesta/comentario
+[4a8f8b990c] 2026-12-06 21:31 UTC · youtube · @@artesanalmvs8265 (DW Español) · neutro · Afectados y damnificados · 1 interacciones · es respuesta/comentario
     Emoji de lamento por la afectación del temporal.
     😢
 
 [9ef43bc931] 2026-12-06 21:25 UTC · medios · Panorama Ecuador · neutro · Prevención y alertas · Los Ríos · aspecto: Prevención y alertas · pide: Información y alertas
     Alerta invernal en Los Ríos y Manabí por lluvias y ríos
     Alerta en Los Ríos y Manabí por intensas lluvias e incremento de ríos.
+
+[cb0cc91295] 2026-12-06 21:25 UTC · medios · Panorama Ecuador · neutro · Prevención y alertas · Los Ríos · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Alerta invernal en Los Ríos y Manabí: embalse Baba, Tosagua y río Manta
+    Alerta invernal en Los Ríos y Manabí por embalses y ríos.
+    idea: Hay alertas invernales en las zonas vulnerables
 
 [19f39f5b4d] 2026-12-06 21:24 UTC · youtube · @@luisgermanmurusumbaydutan1802 (Diario Expreso) · critico · Política y críticas · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · es respuesta/comentario
     Usuario acusa al presidente de solo acudir a las zonas afectadas para campañas.
@@ -119,7 +502,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: La ayuda del gobierno no llega
     Dónde está la ayuda del gobierno
 
-[87771623ca] 2026-12-06 21:14 UTC · youtube · @ (secreto ) · neutro · Lluvias e inundaciones · 4 interacciones · 291 vistas
+[0dbdbf769f] 2026-12-06 21:17 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · Pichincha · pide: Vías y puentes
+    Vía Alóag-Santo Domingo cerrada, estas son las rutas alternas para viajar entre la Sierra y la Costa
+    Cierre de la vía Alóag-Santo Domingo y rutas alternas disponibles.
+
+[87771623ca] 2026-12-06 21:14 UTC · youtube · @ (secreto ) · neutro · Lluvias e inundaciones · 7 interacciones · 928 vistas
     Ecuador inundaciones. #acertijo #noticias #misterios #secreto
     Publicación breve etiquetada con inundaciones en Ecuador.
 
@@ -128,7 +515,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: Apoyo total al presidente
     VIVA NOBOA CARAJOOOOOOOOOOO
 
-[7e0b9ddda0] 2026-12-06 21:06 UTC · youtube · @ (Lo Más Viral) · neutro · Deslaves y vías
+[7e0b9ddda0] 2026-12-06 21:06 UTC · youtube · @ (Lo Más Viral) · neutro · Deslaves y vías · 4 vistas
     ¡DESLAVE MATA A 5 NIÑOS EN ECUADOR! Una casa sepultada por el lodo 😱 #LoViralHoy #noticias #fyp
     Cinco niños fallecen tras quedar su vivienda sepultada por lodo en Ecuador.
     DESLAVE MATA A 5 NIÑOS EN ECUADOR! Una casa sepultada por el lodo #LoViralHoy #noticias #fyp.
@@ -147,11 +534,19 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Gestión de Riesgos habilita albergues y entrega ayuda humanitaria en Esmeraldas.
     idea: La Secretaría está en el territorio
 
+[1e4c7fe63e] 2026-12-06 20:54 UTC · medios · La Prensa · neutro · Deslaves y vías · Chimborazo · pide: Vías y puentes
+    Vía Pallatanga Cumandá reabre el paso en Chaguarpata
+    Reabren el paso en Chaguarpata, vía Pallatanga Cumandá.
+
+[7d77eb3dbf] 2026-12-06 20:51 UTC · medios · radiza.com.mx · neutro · Deslaves y vías · pide: Evacuación y rescate
+    Deslave cobra la vida de cinco niños de una familia
+    Deslave cobra la vida de cinco niños de una familia.
+
 [618398a6d3] 2026-12-06 20:45 UTC · medios · Infobae · neutro · Deslaves y vías
     Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador
     Cinco niños fallecieron tras un deslizamiento de tierra por fuertes lluvias en Ecuador.
 
-[5dd3dd1bb5] 2026-12-06 20:44 UTC · youtube · @ (Suspense Stories) · neutro · Prevención y alertas · 1 interacciones · 95 vistas
+[5dd3dd1bb5] 2026-12-06 20:44 UTC · youtube · @ (Suspense Stories) · neutro · Prevención y alertas · 1 interacciones · 240 vistas
     El fenómeno que BORRÓ culturas enteras en Perú y Ecuador 🌊⚡
     Explicación histórica de cómo el fenómeno El Niño afectó a Perú y Ecuador.
     Mucho antes de los incas, un Mega Niño cambió el clima del Pacífico frente a Ecuador y Perú, desatando lluvias torrenciales y ...
@@ -178,11 +573,16 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     El Niño deja 45 fallecidos y más de 72.000 damnificados en Ecuador, según Secretaría de Gestión de Riesgos
     SNGR reporta 45 fallecidos y más de 72.000 damnificados por El Niño.
 
+[1f0e905306] 2026-12-06 20:35 UTC · medios · El Universo · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro)
+    El Niño deja 45 fallecidos y más de 72.000 damnificados en Ecuador, según la Secretaría de Gestión de Riesgos
+    Secretaría de Gestión de Riesgos informa 45 fallecidos y 72.000 damnificados.
+    idea: La Secretaría informa sobre las cifras de la emergencia
+
 [2649681c91] 2026-12-06 20:30 UTC · medios · Demócrata · neutro · Deslaves y vías
     Cinco niños fallecen por un deslizamiento de tierra durante fuertes tormentas en Ecuador
     Cinco menores mueren debido a un deslave provocado por tormentas en Ecuador.
 
-[76c4675974] 2026-12-06 20:30 UTC · youtube · @ (GIROGLOBALNEWS) · neutro · Lluvias e inundaciones · 6 vistas
+[76c4675974] 2026-12-06 20:30 UTC · youtube · @ (GIROGLOBALNEWS) · neutro · Lluvias e inundaciones · 1 interacciones · 30 vistas
     El Niño recorde causa enchentes e afeta 144 mil no Equador!
     Informan en portugués sobre inundaciones de El Niño que afectan a miles en Ecuador.
     Chuvas intensas ligadas ao El Niño mais forte desde 1950 provocaram enchentes e deslizamentos na costa do Equador neste ...
@@ -206,6 +606,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: Las advertencias previas ayudaron a reducir el daño
     Ya estaba anunciado, y pese a eso el golpe a sido fuerte. Pero de haberse ignorado las advertencias las cosas hubieran sido peor.
 
+[98c1cd4912] 2026-12-06 20:04 UTC · medios · La Prensa Ecuador · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas
+    El Niño en Ecuador | Tragedia en Santo Domingo, 7 ríos desbordados en Esmeraldas y más de 9.300 afectados en San Vicente, Manabí
+    Tragedia por desbordamiento de ríos y afectados en varias provincias.
+
 [2ef879bad8] 2026-12-06 20:00 UTC · youtube · @ (netnoticiasmx) · neutro · Afectados y damnificados · Manabí · 2 vistas
     Reportan un fąllɛc¡dø por desbordamiento en San Vicente, Ecuador
     Reportan un fallecido tras el desbordamiento provocado por lluvias en San Vicente.
@@ -215,7 +619,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     La delicada línea entre mantener vivo al río Portoviejo y salvar los cultivos de los agricultores
     Manejo del río Portoviejo busca proteger la cuenca y salvar cultivos.
 
-[0c87ffacc3] 2026-12-06 19:59 UTC · youtube · @ (Pablo TV Noticias) · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas · 1 interacciones · 4 vistas
+[0c87ffacc3] 2026-12-06 19:59 UTC · youtube · @ (Pablo TV Noticias) · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas · 1 interacciones · 11 vistas
     ÚLTIMA HORA: Ecuador: 8 muertos por lluvias de El Niño
     Reportan 8 muertos por lluvias de El Niño e inundaciones en la costa de Ecuador.
     Ecuador: 8 muertos por las lluvias de El Niño, con inundaciones en la costa y un deslizamiento en Santo Domingo. Suscríbete a ...
@@ -230,19 +634,31 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: El Gobierno responde y ayuda a los necesitados
     Excelente, en estos momentos es cuando el Gobierno trabaja con la gente que necesita. Gracias Sr. Presidente y autoridades
 
+[95d2bdb473] 2026-12-06 19:55 UTC · medios · Teletrece · neutro · Deslaves y vías · pide: Evacuación y rescate
+    Cinco menores mueren por alud de tierra en Ecuador
+    Cinco menores mueren por alud de tierra en Ecuador.
+
 [7c9ccfe8dc] 2026-12-06 19:52 UTC · youtube · @ (EN TIEMPO REAL ) · neutro · Afectados y damnificados · Manabí · dirigido a: Municipio o Prefectura (neutro) · 8 interacciones · 34 vistas
     INUNDACIONES EN ECUADOR: San Vicente, Manabí, 3 fallecidos y varios desaparecidos | En Tiempo Real
     Inundaciones en San Vicente dejan tres fallecidos, desaparecidos y miles de afectados.
     Inundaciones en San Vicente, Manabí (Ecuador): la Prefectura de Manabí reporta 3 fallecidos, varios desaparecidos y más de ...
 
-[7009714da1] 2026-12-06 19:51 UTC · youtube · @@nadinnecantonovoa113 (DW Español) · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Maquinaria y limpieza · 2 interacciones · es respuesta/comentario
+[7009714da1] 2026-12-06 19:51 UTC · youtube · @@nadinnecantonovoa113 (DW Español) · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Maquinaria y limpieza · 4 interacciones · es respuesta/comentario
     Menciona que se requieren obras públicas e infraestructura para mitigar el impacto.
     idea: Faltan obras e infraestructura para aminorar el impacto
     Necesitan obras públicas! Con infraestructura adecuada se puede aminorar el impacto
 
+[76f25c5053] 2026-12-06 19:47 UTC · medios · Radio Bicentenario · neutro · Deslaves y vías · pide: Evacuación y rescate
+    Tragedia en Ecuador: cinco hermanos murieron tras un alud que destruyó su vivienda
+    Cinco hermanos mueren tras alud que destruyó su vivienda.
+
 [e6d0eb5407] 2026-12-06 19:43 UTC · medios · Primicias · neutro · Afectados y damnificados · Esmeraldas · pide: Alimentos
     El Niño en Esmeraldas |La pesadilla se repite en el sector 50 Casas; las familias se quedaron sin comida, luz y agua tras inundación
     Familias de 50 Casas sin comida ni servicios tras inundación.
+
+[663055f037] 2026-12-06 19:41 UTC · medios · subrayado.com.uy · neutro · Deslaves y vías · pide: Evacuación y rescate
+    Cinco niños murieron tras un alud que arrasó su casa en Ecuador
+    Cinco niños mueren tras alud que arrasó su casa en Ecuador.
 
 [718aaebf6a] 2026-12-06 19:40 UTC · medios · LA17 · neutro · Afectados y damnificados
     Ecuador suma más de 144.000 damnificados por las lluvias asociadas a El Niño
@@ -283,7 +699,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: Las autoridades sacan provecho del desastre
     Seguro está sacando su parte de este desastre
 
-[fce8475638] 2026-12-06 19:09 UTC · youtube · @ (DW Español) · neutro · Deslaves y vías · 133 interacciones · 2637 vistas
+[fce8475638] 2026-12-06 19:09 UTC · youtube · @ (DW Español) · neutro · Deslaves y vías · 351 interacciones · 10119 vistas
     El Niño provoca trágicas inundaciones en Ecuador
     DW reporta cinco niños fallecidos por deslizamientos provocados por lluvias en Ecuador.
     Cinco menores murieron debido a un deslizamiento de tierra provocado por las lluvias en el centro de Ecuador, asociadas al ...
@@ -312,7 +728,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Casa de madera colapsó en el centro de Arenillas; inmueble estaba deshabitado
     Casa de madera deshabitada colapsó en el centro de Arenillas.
 
-[94238d68a9] 2026-12-06 18:58 UTC · youtube · @ (VANGUARDIA) · neutro · Deslaves y vías · 5 interacciones · 371 vistas
+[94238d68a9] 2026-12-06 18:58 UTC · youtube · @ (VANGUARDIA) · neutro · Deslaves y vías · 9 interacciones · 799 vistas
     Cinco menores murieron en Ecuador tras deslizamiento de tierra que sepultó parte de una vivienda
     Reportan la muerte de cinco menores tras un deslave sobre una vivienda en Ecuador.
     Una tragedia enluta a Ecuador. Cinco menores de edad murieron luego de que un deslizamiento de tierra sepultara parte de su ...
@@ -400,6 +816,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Deslizamiento de tierra deja cinco menores muertos en una vivienda en Ecuador.
     idea: Vivienda sepultada deja cinco menores muertos.
 
+[b7ed7b6919] 2026-12-06 18:17 UTC · medios · Diario Correo · neutro · Lluvias e inundaciones · pide: Maquinaria y limpieza
+    Maquinaria trabaja en el malecón
+    Trabajos de maquinaria en zona del malecón por emergencias.
+
 [6e315a8549] 2026-12-06 18:17 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones · ALERTA
     El Niño en Ecuador suma 45 víctimas mortales tras las recientes emergencias
     El Niño en Ecuador suma 45 víctimas mortales tras emergencias recientes.
@@ -415,7 +835,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Gobierno planifica solución habitacional y puente Bailey para damnificados en San Vicente.
     El ministro Roberto Luque anunció que se evaluará la incorporación de familias damnificadas al proyecto Casa 100.
 
-[60bdedfb69] 2026-12-06 18:09 UTC · youtube · @ (TVFANB MULTIMEDIA) · neutro · Afectados y damnificados · 7 interacciones · 52 vistas
+[60bdedfb69] 2026-12-06 18:09 UTC · youtube · @ (TVFANB MULTIMEDIA) · neutro · Afectados y damnificados · 9 interacciones · 69 vistas
     🇪🇨📢 EMERGENCIA POR LLUVIAS EN ECUADOR | Comunidades afectadas y llamado a la solidaridad este #06Dic
     Llamado a la solidaridad por emergencias y destrucción causadas por El Niño en Ecuador.
     06DIC26 Las intensas lluvias y el fenómeno de El Niño han dejado una estela de destrucción en Ecuador. Deslaves ...
@@ -430,7 +850,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Aumenta la cantidad de puentes dañados en Ecuador tras el incremento de lluvias.
     A mediados de octubre, Ecuador tenía 9 puentes dañados o destruidos. Al 26 de noviembre, 61. Y lo más fuerte de la lluvia ...
 
-[e1ef74ad67] 2026-12-06 18:00 UTC · youtube · @ (Sur y Sur - Toda América TV ) · positivo · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Evacuación y rescate · 1 interacciones
+[e1ef74ad67] 2026-12-06 18:00 UTC · youtube · @ (Sur y Sur - Toda América TV ) · positivo · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Evacuación y rescate · 3 interacciones · 11 vistas
     Sobrevuelo sobre Manabí: graves afectaciones por inundaciones
     Policía y socorristas realizan sobrevuelos de reconocimiento tras inundaciones en Manabí.
     idea: Las autoridades están en el territorio
@@ -445,7 +865,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: Apoyo al presidente ante las críticas
     El show lo hacen ustedes son como polillas viva mi presidente Noboa
 
-[60bc804905] 2026-12-06 17:58 UTC · youtube · @ (Cámara de Compañías de Seguros del Ecuador) · neutro · Prevención y alertas · 3 vistas
+[60bc804905] 2026-12-06 17:58 UTC · youtube · @ (Cámara de Compañías de Seguros del Ecuador) · neutro · Prevención y alertas · 5 vistas
     Riesgos catastróficos, prevención y sector asegurador | Conversatorio CAMSEG 2026
     Conversatorio sobre prevención de riesgos catastróficos y el sector asegurador en Ecuador.
     Resumen del conversatorio «Fenómenos naturales, riesgos catastróficos, prevención y el papel del sector asegurador», ...
@@ -469,6 +889,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: No permiten el paso de ayuda voluntaria
     Que abran la vía de charapoto!!!!! Muchísima gente de Manta quiere ir ayudar y no dejan pasar!!!!!!!!
 
+[1df659f399] 2026-12-06 17:53 UTC · medios · El Diario de Ciudad Victoria · neutro · Deslaves y vías · pide: Evacuación y rescate
+    Deslizamiento De Tierra En Ecuador Deja Cinco Menores Sin Vida
+    Deslizamiento de tierra en Ecuador deja cinco menores sin vida.
+
 [a15e8799cb] 2026-12-06 17:53 UTC · medios · Caracol Radio · neutro · Deslaves y vías · ALERTA
     Murieron cinco menores de edad en un deslizamiento de tierra por lluvias en Ecuador
     Cinco menores de edad mueren en un deslizamiento por lluvias en Ecuador.
@@ -484,7 +908,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lluvias intensas provocaron deslizamientos de lodo e inundaciones en San Vicente.
     Lluvias intensas entre la noche del viernes 4 y la madrugada del sábado 5 de diciembre de 2026 desbordaron las quebradas El ...
 
-[2c3728680b] 2026-12-06 17:44 UTC · youtube · @ (alertamundonews) · neutro · Lluvias e inundaciones · 13 interacciones · 744 vistas
+[2c3728680b] 2026-12-06 17:44 UTC · youtube · @ (alertamundonews) · neutro · Lluvias e inundaciones · 14 interacciones · 1131 vistas
     Horas decisivas en Israel, tornados en Texas y alerta en Ecuador
     Mención de la alerta en Ecuador en un resumen de noticias internacionales.
     El plazo para formar gobierno en Israel y el impacto de las tormentas en Gaza, los tornados en Texas y Arkansas, los efectos de ...
@@ -528,6 +952,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inundaciones en Ecuador: 1.200 kits de vestimenta se destinarán a familias damnificadas en Manabí
     Se destinarán 1.200 kits de ropa para damnificados por inundaciones en Manabí.
 
+[50deeb793a] 2026-12-06 17:20 UTC · medios · Diario Noticias De La Calle de Misiones · neutro · Deslaves y vías · pide: Evacuación y rescate
+    Ecuador: cinco hermanos, entre ellos un bebé de cuatro meses, murieron por un deslizamiento de tierra
+    Cinco hermanos mueren por deslizamiento de tierra en Ecuador.
+
 [9fd7d8cc72] 2026-12-06 17:16 UTC · youtube · @@LilaAhmed-l8s (TF1 INFO) · neutro · Afectados y damnificados · 1 interacciones · es respuesta/comentario
     Comentario en francés expresando solidaridad por la situación de los afectados.
     Quelle misère les pauvres courage que c'est triste 😢😢😢😢
@@ -547,6 +975,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Sospecha que funcionarios gubernamentales aprovechan la crisis.
     idea: Funcionarios sacan beneficio de la crisis
     No sé olviden que Luque fue progen seguro que está sacando provecho este individuo
+
+[585042ae34] 2026-12-06 17:07 UTC · medios · Infonews · neutro · Afectados y damnificados
+    El Niño agrava la situación en Ecuador: más de 144.000 afectados por lluvias y temporales
+    El Niño deja más de 144.000 afectados por lluvias en Ecuador.
 
 [802346ad9c] 2026-12-06 17:06 UTC · youtube · @@teresalopezsuarez1372 (Jimmy Jairala - Un Café con JJ) · neutro · Respuesta del Gobierno · 1 interacciones · es respuesta/comentario
     Expresa bendiciones ante la situación de emergencia.
@@ -572,7 +1004,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Comentario que ratifica lo informado por el medio.
     Es verdad 🥹🥹
 
-[f62c9e19cb] 2026-12-06 17:00 UTC · youtube · @ (Latido Terrestre) · neutro · Prevención y alertas · 15 interacciones · 810 vistas
+[f62c9e19cb] 2026-12-06 17:00 UTC · youtube · @ (Latido Terrestre) · neutro · Prevención y alertas · 15 interacciones · 1074 vistas
     El mar frente a Perú está 4,4 °C más caliente 🌡️ #ElNiño
     Datos sobre el aumento de la temperatura del mar frente a Perú y Ecuador.
     El mar frente a Perú y Ecuador está +4,4 °C por encima de lo normal (NOAA Coral Reef Watch, 3 dic. 2026). La NOAA da 60 % de ...
@@ -608,10 +1040,15 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Quito y Manabí abren centros de acopio para damnificados de San Vicente.
     idea: Los municipios habilitan acopio de ayuda
 
-[66c43bb707] 2026-12-06 16:33 UTC · youtube · @ (Diana Rodriguez,"Noticias y Temas de Extranjería" ) · neutro · Lluvias e inundaciones · Manabí · 7 interacciones · 267 vistas
+[66c43bb707] 2026-12-06 16:33 UTC · youtube · @ (Diana Rodriguez,"Noticias y Temas de Extranjería" ) · neutro · Lluvias e inundaciones · Manabí · 15 interacciones · 695 vistas
     🇪🇨 San Vicente, Manabí, vive una tragedia tras las inundaciones del 5 de diciembre. #noticias
     Inundaciones en San Vicente, Manabí, dejan tres personas fallecidas.
     San Vicente, Manabí, vive una tragedia tras las inundaciones del 5 de diciembre. El balance oficial confirma tres fallecidos.
+
+[14df63bb35] 2026-12-06 16:26 UTC · medios · El Diario · neutro · Educación · Manabí · dirigido a: Gobierno central (neutro)
+    Suspenden clases en San Vicente y disponen modalidad no presencial en Tosagua
+    Suspenden clases presenciales en San Vicente y Tosagua por lluvias.
+    El Ministerio de Educación mantiene suspendidas las clases en San Vicente y dispone actividades no presenciales en Tosagua debido a las afectaciones por las lluvias.
 
 [d1d9762eb6] 2026-12-06 16:17 UTC · youtube · @@maritzamora7757 (Diario Expreso) · neutro · Afectados y damnificados · pide: Evacuación y rescate · 5 interacciones · es respuesta/comentario
     Muestra dolor por las catástrofes y pide ayuda divina.
@@ -620,6 +1057,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [5a41bbef4e] 2026-12-06 16:17 UTC · medios · Primicias · neutro · Lluvias e inundaciones · Esmeraldas · pide: Evacuación y rescate
     Con el agua hasta el cuello y viviendas inundadas, así se vive la emergencia por el desbordamiento de siete ríos en Esmeraldas
     Desbordamiento de siete ríos genera inundaciones y emergencias en Esmeraldas.
+
+[025ad2409a] 2026-12-06 16:16 UTC · medios · El Diario · neutro · Lluvias e inundaciones · Manabí · ALERTA
+    Aumenta a cinco la cifra de fallecidos tras aluvión en San Vicente
+    Suben a cinco los fallecidos por aluvión en San Vicente.
+    La Policía confirmó el hallazgo de dos cuerpos este domingo en San Vicente, donde la cifra de fallecidos aumentó a cinco tras el desbordamiento de quebradas.
 
 [a17c36f12a] 2026-12-06 16:13 UTC · medios · La Voz del Interior · neutro · Deslaves y vías · ALERTA
     Tragedia en Ecuador: cinco hermanos de entre 4 meses y 14 años murieron tras un deslizamiento de tierra
@@ -817,6 +1259,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: El gobierno prefirió la campaña antes que la prevención
     SOLO SWOU HACE ESTE GOBIERNO NEFASTO DE NOBOA. SOLO PERSIGUEN A LOS PARTIDOS DE OPOSICIÓN Y NO TRABAJAN. PORQUE NO CONSTRUYERON BIQUES , LAGUNAS ARTIFICIALES PARA CONTENER EL AGUA. LA CAMPAÑA ELECTORAL LES IMPORTÓ MAS QUE EL PUEBLO ECUATORIANO.
 
+[887a4b7f3f] 2026-12-06 14:54 UTC · medios · El Diario · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
+    ¿Vas a viajar por Manabí? Revisa las 3 vías inhabilitadas y 6 con paso parcial hoy
+    Reporte de tres vías inhabilitadas y seis parciales en Manabí.
+
 [3df4ad55f6] 2026-12-06 14:52 UTC · youtube · @ (LAS TRES PALMAS - EC) · neutro · Lluvias e inundaciones · 12 vistas
     Ecuador 2016 terremoto, 2020 COVID y ahora 2026 fenómeno del niño
     Mención de crisis históricas en Ecuador junto al fenómeno de El Niño 2026.
@@ -824,6 +1270,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [ce1479d3df] 2026-12-06 14:47 UTC · youtube · @@abidinggaming (TF1 INFO) · neutro · Afectados y damnificados · 2 interacciones · es respuesta/comentario
     Envío de mensaje de fuerza a las víctimas.
     Force❤❤❤❤
+
+[e8803d8468] 2026-12-06 14:46 UTC · medios · Primicias · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · pide: Evacuación y rescate · ALERTA
+    Santo Domingo | Cinco niños mueren sepultados por deslizamiento en Nuevo Israel
+    Cinco niños mueren sepultados por deslizamiento en Nuevo Israel.
 
 [ff7d7d0a5c] 2026-12-06 14:44 UTC · medios · El Comercio · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · ALERTA
     Cinco niños mueren tras deslizamiento de tierra en Nuevo Israel, Santo Domingo
@@ -931,6 +1381,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Ecuador bajo agua: El Niño deja 144.000 damnificados
     Fenómeno de El Niño deja 144.000 damnificados en Ecuador por graves lluvias.
 
+[2545c9fcce] 2026-12-06 14:02 UTC · medios · El Diario · neutro · Deslaves y vías · Manabí · dirigido a: Gobierno central (neutro) · pide: Vías y puentes
+    Manabí: recuperan el paso entre San Vicente y Jama mientras otras vías mantienen restricciones
+    Habilitan paso entre San Vicente y Jama mientras otras vías siguen restringidas.
+    El Ministerio de Infraestructura recuperó el paso entre San Vicente y Jama, mientras otras carreteras de Manabí mantienen restricciones debido a deslizamientos, socavones y derrumbes.
+
 [a41e8fa8e5] 2026-12-06 13:57 UTC · medios · Cadena 3 Argentina · neutro · Afectados y damnificados · ALERTA
     Ecuador enfrenta crisis por lluvias: más de 144.000 damnificados y nuevo temporal en la costa
     Ecuador enfrenta crisis con más de 144.000 damnificados por temporales en la costa.
@@ -998,6 +1453,15 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lavinia Valbonesi lleva ayuda a familias damnificadas por las lluvias
     Lavinia Valbonesi entrega ayuda humanitaria a familias afectadas por inundaciones.
     idea: El Gobierno distribuye ayuda a familias afectadas
+
+[516fad56eb] 2026-12-06 12:07 UTC · medios · El Diario · neutro · Deslaves y vías · Manabí · dirigido a: Gobierno central (neutro) · pide: Maquinaria y limpieza
+    Habilitan la vía Junín-Pimpiguasí tras los deslaves registrados en Manabí
+    Vía Junín-Pimpiguasí habilitada tras trabajos de limpieza.
+    El Ministerio de Infraestructura mantiene habilitada la vía Junín-Pimpiguasí, donde maquinaria ejecuta trabajos de limpieza para garantizar la circulación vehicular tras los deslaves en Manabí.
+
+[a51015f875] 2026-12-06 12:01 UTC · medios · El Mercurio · neutro · Deslaves y vías · Azuay · pide: Vías y puentes
+    Así están las vías de Azuay y Cañar este 6 de diciembre
+    Estado de las vías en Azuay y Cañar el 6 de diciembre.
 
 [b12077e819] 2026-12-06 12:00 UTC · youtube · @ (El Garaje Latam) · neutro · Lluvias e inundaciones · Manabí · 16 interacciones · 543 vistas
     INUNDACIONES en Ecuador, túnel en llamas en China y Ormuz: las 5 noticias del 6 de diciembre #shorts
@@ -1123,7 +1587,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Comentario promocionando un video sobre personas en Manabí.
     ¿Conoces a alguien en Manabí? El siguiente Short ya está en el canal: https://youtube.com/shorts/l-_QwwhE7Io
 
-[c718945443] 2026-12-06 06:16 UTC · youtube · @ (NOTICIAS AL MINUTO) · neutro · Lluvias e inundaciones · Manabí · pide: Albergue · 4 interacciones · 57 vistas
+[c718945443] 2026-12-06 06:16 UTC · youtube · @ (NOTICIAS AL MINUTO) · neutro · Lluvias e inundaciones · Manabí · pide: Albergue · 7 interacciones · 123 vistas
     Inundaciones en Ecuador: 2 muertos y 450 casas dañadas
     Lluvias en el norte de Manabí dejan dos muertos y 450 casas dañadas.
     Las intensas lluvias del sábado inundaron el norte de Manabí, en Ecuador: al menos dos muertos, varias personas ...
@@ -1181,7 +1645,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lluvias en Cuenca aumentan caudal de ríos y benefician al sistema hidroeléctrico.
     Fuertes lluvias en Cuenca elevaron el caudal de sus cuatro ríos —principalmente el Tomebamba— y aportan cerca del 50 ...
 
-[b3b2833a43] 2026-12-06 03:46 UTC · youtube · @ (Lujo en Falla) · neutro · Afectados y damnificados · Esmeraldas · pide: Evacuación y rescate · 95 interacciones · 7388 vistas
+[b3b2833a43] 2026-12-06 03:46 UTC · youtube · @ (Lujo en Falla) · neutro · Afectados y damnificados · Esmeraldas · pide: Evacuación y rescate · 154 interacciones · 17990 vistas
     ESMERALDAS: tres ríos se desbordan y hay familias que acabaron en los TECHOS
     Desbordamiento de tres ríos en Esmeraldas deja familias atrapadas en los techos.
     El sábado 5 de diciembre de 2026, los ríos Teaone, Esmeraldas y Biche se desbordaron y dejaron familias esperando rescate en ...
@@ -1301,7 +1765,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Desbordamiento del río Toachi provocó colapso de vivienda
     Crecida del río Toachi provoca colapso de una vivienda.
 
-[dcb8462f14] 2026-12-06 02:04 UTC · youtube · @ (LosLeonesPodcast) · neutro · Lluvias e inundaciones · Manabí · 64 vistas
+[dcb8462f14] 2026-12-06 02:04 UTC · youtube · @ (LosLeonesPodcast) · neutro · Lluvias e inundaciones · Manabí · 95 vistas
     El agua hasta la cintura: inundaciones en San Vicente, Manabí, Ecuador
     Inundaciones en San Vicente por el desbordamiento de quebradas tras lluvias del fenómeno El Niño.
     Las lluvias del fenómeno de El Niño desbordaron las quebradas de San Vicente, Manabí, Ecuador, en la madrugada de este ...
@@ -1417,7 +1881,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lluvias por El Niño dejan fallecidos y desaparecidos en Manabí y Esmeraldas según datos de la SNGR.
     🚨 Emergencias por El Niño dejan dos fallecidos y tres desaparecidos en Ecuador Las intensas lluvias asociadas al fenómeno de El Niño provocaron inundaciones, deslaves y desbordamientos de ríos este sábado 5 de diciembre de 2026 en las provincias costeras de Manabí y Esmeraldas. S
 
-[2993900c94] 2026-12-06 01:08 UTC · youtube · @ (Muvifot) · neutro · Afectados y damnificados · Manabí · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Evacuación y rescate · 8 interacciones · 1841 vistas
+[2993900c94] 2026-12-06 01:08 UTC · youtube · @ (Muvifot) · neutro · Afectados y damnificados · Manabí · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Evacuación y rescate · 9 interacciones · 2235 vistas
     🚨 Emergencias por El Niño dejan dos fallecidos y tres desaparecidos en Ecuador
     Reporte de fallecidos y desaparecidos tras fuertes lluvias e inundaciones por El Niño en Ecuador.
     Emergencias por El Niño dejan dos fallecidos y tres desaparecidos en Ecuador Las intensas lluvias asociadas al fenómeno de El ...
@@ -1640,455 +2104,3 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [e47f16816e] 2026-12-05 22:24 UTC · medios · geniostv.pe · neutro · Lluvias e inundaciones · ALERTA
     Emergencia en Ecuador: reportan casi 40 fallecidos por el Fenómeno El Niño
     Reportan casi 40 muertos por emergencia del Fenómeno El Niño en Ecuador.
-
-[494c2a8bd5] 2026-12-05 22:21 UTC · medios · El Comercio · neutro · Deslaves y vías · Santa Elena · aspecto: Rapidez de la respuesta · pide: Vías y puentes
-    Socavón en la vía Santa Elena–Guayaquil moviliza a equipos de emergencia
-    Socavón en vía Santa Elena–Guayaquil moviliza a los equipos de emergencia.
-
-[155e127851] 2026-12-05 22:19 UTC · medios · Primicias · neutro · Lluvias e inundaciones · Manabí
-    'Es un desastre sin precedentes': San Vicente, en Manabí, sufre los estragos del fenómeno de El Niño
-    San Vicente sufre estragos sin precedentes por el fenómeno El Niño.
-
-[26fdd5db79] 2026-12-05 22:12 UTC · medios · El Universo · positivo · Respuesta del Gobierno · Manabí · aspecto: Liderazgo de Carolina Lozano · dirigido a: Carolina Lozano (positivo)
-    “Estamos evaluando la atención a las familias y el despliegue en territorio”, señala Carolina Lozano sobre San Vicente
-    Carolina Lozano informa sobre la evaluación y atención desplegada en San Vicente.
-    idea: La Secretaría está en el territorio
-
-[010a4403be] 2026-12-05 22:06 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Pichincha
-    Lluvias leves y calzada mojada en Quito: ECU 911 reporta carga vehicular al sur
-    Lluvias causan calzada mojada y carga vehicular al sur de Quito.
-
-[a68b2b744d] 2026-12-05 21:50 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Esmeraldas · dirigido a: Bomberos y Cruz Roja (positivo) · pide: Evacuación y rescate
-    Cuatro cantones de Esmeraldas afectados por inundaciones y deslizamientos de tierra: bomberos y marinos ayudan en evacuaciones
-    Bomberos y marinos ayudan a evacuar cuatro cantones afectados en Esmeraldas.
-
-[01d94e3ec9] 2026-12-05 21:49 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Santa Elena · pide: Vías y puentes
-    Emergencia vial en Santa Elena: socavón en Ayangue obliga a restringir el paso en la vía E15
-    Socavón en Ayangue restringe el paso vehicular en la vía E15.
-
-[e7d68f276c] 2026-12-05 21:48 UTC · medios · El Telégrafo (por eliminar) · positivo · Lluvias e inundaciones · Manabí · aspecto: Rapidez de la respuesta · dirigido a: Secretaría de Gestión de Riesgos (positivo) · pide: Evacuación y rescate
-    Lluvias en Manabí: Riesgos evacúa a familias de El Tillal y otros sectores de San Vicente
-    Secretaría de Riesgos evacúa a familias en El Tillal y San Vicente por lluvias.
-    idea: La Secretaría realiza evacuaciones en zonas afectadas
-
-[a14e53e234] 2026-12-05 21:41 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
-    Emergencia en San Vicente, Manabí, deja tres fallecidos y desaparecidos
-    Emergencia en San Vicente deja tres fallecidos y personas desaparecidas.
-
-[49a50b8068] 2026-12-05 21:40 UTC · youtube · @@rolandowilmersorianoduarte7028 (Teleamazonas Ecuador) · critico · Respuesta del Gobierno · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (critico) · pide: Dinero y créditos · es respuesta/comentario
-    Comentario crítico acusando al gobierno de usar el dinero para beneficio propio en lugar de la emergencia.
-    idea: El Gobierno no entrega dinero a los afectados
-    Ni piensen en dinero porque el gobierno lo necesitan para ellos les falta
-
-[5c9f40de0f] 2026-12-05 21:38 UTC · medios · El Universo · neutro · Ayuda humanitaria · Manabí · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Alimentos
-    Lavinia Valbonesi coordina ayuda para los afectados por las lluvias en Manabí
-    Lavinia Valbonesi coordina la entrega de ayuda para afectados en Manabí.
-    idea: El Gobierno central entrega ayuda a damnificados
-
-[9378f234b2] 2026-12-05 21:32 UTC · medios · El Universo · positivo · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Secretaría de Gestión de Riesgos (positivo) · pide: Evacuación y rescate
-    Personal de Gestión de Riesgos llega a El Tillal, en Manabí, para apoyar las evacuaciones
-    Personal de Gestión de Riesgos apoya las evacuaciones en El Tillal.
-    idea: La Secretaría está en el territorio
-
-[6e4395497f] 2026-12-05 21:23 UTC · medios · G5noticias · neutro · Lluvias e inundaciones
-    Lluvias generadas por «El Niño» provocan nuevas víctimas fatales en Ecuador
-    Temporales causados por El Niño dejan víctimas fatales en Ecuador.
-
-[2e1d888ded] 2026-12-05 21:14 UTC · medios · El Universo · positivo · Ayuda humanitaria · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Alimentos
-    Lluvias en Los Ríos: Gobierno entrega 200 kits de ayuda humanitaria y habilitan bono para 2.017 familias de Babahoyo
-    Gobierno entrega 200 kits y habilita bonos para familias en Babahoyo.
-    idea: El Gobierno entrega kits y bonos a familias afectadas
-
-[ed7c1793f3] 2026-12-05 21:06 UTC · medios · El Diario · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · pide: Vías y puentes
-    Cierre en el km. 83 y hundimiento en el km. 91 complican la vía Alóag-Santo Domingo
-    Hundimientos complicaron el paso en la vía Alóag-Santo Domingo.
-
-[97a5d160c4] 2026-12-05 21:01 UTC · medios · El Comercio Perú · neutro · Afectados y damnificados · Manabí · pide: Evacuación y rescate · ALERTA
-    Al menos un muerto y tres desaparecidos por inundaciones en la costa de Ecuador | VIDEOS
-    Medio internacional informa de fallecidos y desaparecidos por inundaciones en Ecuador.
-
-[e1578e5d7a] 2026-12-05 21:00 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Guayas
-    Las inundaciones frenan la venta de viviendas y alquileres en sectores del Gran Guayaquil
-    Inundaciones afectan la venta y alquiler de viviendas en el Gran Guayaquil.
-
-[4920d710fc] 2026-12-05 20:55 UTC · medios · El Tiempo · neutro · Lluvias e inundaciones
-    Super El Niño: muertos en Ecuador, calor extremo en Brasil y un noviembre récord en Montreal marcan la llegada del fenómeno más fuerte desde 1950
-    El fenómeno El Niño provoca fallecidos en Ecuador y eventos climáticos globales.
-
-[2df47e28af] 2026-12-05 20:51 UTC · medios · Primicias · neutro · Prevención y alertas · pide: Información y alertas
-    Lluvias fuertes se prevén en siete provincias de Ecuador durante la noche del 5 y madrugada del 6 de diciembre
-    Prevén lluvias fuertes en siete provincias de Ecuador.
-
-[c03c215455] 2026-12-05 20:49 UTC · medios · Ecuavisa · neutro · Afectados y damnificados · Esmeraldas · pide: Evacuación y rescate · ALERTA
-    Esmeraldas, con unas 10 000 viviendas inundadas y dos desaparecidos en alta mar
-    Esmeraldas reporta 10.000 viviendas inundadas y dos desaparecidos en el mar.
-
-[b4db3a4e12] 2026-12-05 20:49 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones · Esmeraldas · pide: Evacuación y rescate
-    Esmeraldas, con cinco ríos desbordados y dos desaparecidos en alta mar
-    Cinco ríos desbordados y dos pescadores desaparecidos en Esmeraldas.
-
-[999a587a40] 2026-12-05 20:46 UTC · medios · Radio Pichincha · neutro · Afectados y damnificados · Manabí · pide: Evacuación y rescate · ALERTA
-    “Mi niña”: una madre llora la muerte de su hija en medio de la emergencia en San Vicente
-    Fallece una niña de 8 años tras desbordamiento de quebrada en San Vicente.
-    La emergencia por las inundaciones y el desbordamiento de quebradas en el cantón San Vicente dejó una dolorosa pérdida. El hallazgo del cuerpo de la pequeña Ainoa enlutó a conmocionó a la comunidad en medio de la emergencia. El dolor marcó la mañana de este sábado 5 de diciembre 
-
-[47c4ad3394] 2026-12-05 20:41 UTC · medios · Ecuador 221 · neutro · Respuesta del Gobierno · Manabí · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Evacuación y rescate
-    FFAA evacúan a familias afectadas por inundaciones en San Vicente
-    FFAA evacúan a familias afectadas por inundaciones en San Vicente.
-
-[e00dc77b96] 2026-12-05 20:39 UTC · medios · El Horizonte · neutro · Lluvias e inundaciones · ALERTA
-    Ecuador reporta 38 muertos por El Niño y nuevas inundaciones
-    Reportan 38 muertos y nuevas inundaciones en Ecuador por el Fenómeno El Niño.
-
-[dccf90177a] 2026-12-05 20:33 UTC · medios · Seattle Post-Intelligencer · neutro · Lluvias e inundaciones
-    Aumenta a tres el número de muertos por una riada en el suroeste de Ecuador
-    Aumenta a tres el número de fallecidos por riada en el suroeste de Ecuador.
-
-[88ead5bcd9] 2026-12-05 20:33 UTC · youtube · @ (MANABA TV) · neutro · Afectados y damnificados · Manabí · pide: Evacuación y rescate
-    Localizada una tercera víctima en eSan Vicente #sanvicente #ecuador #manabi #lluvias #fenomenoelniño
-    Localizan una tercera víctima mortal tras lluvias en San Vicente.
-
-[f3a94d0dd2] 2026-12-05 20:29 UTC · medios · WPLG Local 10 · neutro · Afectados y damnificados · Manabí · ALERTA
-    Aumenta a tres el número de muertos por una riada en el suroeste de Ecuador
-    Aumenta a tres la cifra de fallecidos por riada en el suroeste de Ecuador.
-
-[23664fee92] 2026-12-05 20:29 UTC · medios · Independent en Español · neutro · Afectados y damnificados · Manabí · pide: Evacuación y rescate · ALERTA
-    Al menos un muerto y tres desaparecidos deja riada en el suroeste de Ecuador
-    Reportan un muerto y tres desaparecidos tras riada en la costa de Ecuador.
-
-[5a3d85261a] 2026-12-05 20:26 UTC · medios · El Universo · neutro · Ayuda humanitaria · Manabí · aspecto: Llegada de la ayuda · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Alimentos
-    Policía distribuye víveres a afectados en Manta, Rocafuerte, Chone y San Vicente
-    Policía distribuye víveres a damnificados por lluvias en varios cantones de Manabí.
-    Uno de los sectores más afectados este sábado es el cantón San Vicente, donde quebradas causaron inundaciones.
-
-[007ec15104] 2026-12-05 20:26 UTC · medios · Ecuador 221 · neutro · Afectados y damnificados · Esmeraldas · aspecto: Presencia en territorio · pide: Evacuación y rescate
-    Evacúan a damnificados por las inundaciones en Esmeraldas
-    Evacúan a familias damnificadas por crecidas de ríos en Esmeraldas.
-
-[0f803e400b] 2026-12-05 20:18 UTC · medios · El Universo · neutro · Deslaves y vías · Santa Elena · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo) · pide: Vías y puentes
-    Gobernación y Ministerio activan plan ante socavón en comuna Ayangue
-    Gobernación y Ministerio activan acciones ante socavón en Ayangue.
-
-[1812d21b81] 2026-12-05 20:18 UTC · youtube · @ (Aine Noticias ) · neutro · Deslaves y vías · Manabí · pide: Maquinaria y limpieza · 1 interacciones · 37 vistas
-    Ni los muertos perdonó el agua y lodo #ecuador #manabí
-    Desbordamiento de quebradas deja graves lodos y daños en San Vicente.
-    Las intensas lluvias golpearon con fuerza al cantón San Vicente, al norte de Manabí. El desbordamiento de quebradas dejó ...
-
-[bf294f6197] 2026-12-05 20:13 UTC · medios · Diario Extra · neutro · Deslaves y vías · Santa Elena · pide: Vías y puentes
-    Santa Elena: Socavón en la Ruta del Spondylus por torrenciales lluvias
-    Torrenciales lluvias provocan socavón en la Ruta del Spondylus en Santa Elena.
-
-[f86b2c5e01] 2026-12-05 20:07 UTC · youtube · @ (Latam Noticias ) · neutro · Lluvias e inundaciones · Manabí · 3 interacciones · 293 vistas
-    Inundaciones arrastran ataúdes de cementerio en Ecuador | Impactantes imágenes del desastre
-    Lluvias provocan daños en el cementerio de San Vicente.
-    Las intensas lluvias que azotaron la zona dejaron una escena desgarradora en el cementerio de San Vicente, en la provincia de ...
-
-[b8f0f73f1b] 2026-12-05 20:02 UTC · youtube · @ (LAS TRES PALMAS - EC) · neutro · Lluvias e inundaciones
-    las lluvias en ecuador
-    Video muestra el efecto de las lluvias en Ecuador.
-    las lluvias en ecuador.
-
-[6c464d75c3] 2026-12-05 20:02 UTC · medios · Infobae · neutro · Afectados y damnificados
-    Asciende a 38 el número de fallecidos desde el 29 de agosto por El Niño en Ecuador
-    Número de fallecidos por la época lluviosa en Ecuador asciende a 38.
-
-[c405cb621b] 2026-12-05 19:59 UTC · medios · El Diario Ecuador · neutro · Prevención y alertas · Manabí · dirigido a: Municipio o Prefectura (neutro) · pide: Información y alertas
-    Autoridades emiten alerta preventiva por inminente crecida del río Manta
-    Emiten alerta preventiva por crecida inminente del río Manta.
-
-[bd77caebb3] 2026-12-05 19:50 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · Azuay · pide: Vías y puentes
-    Lluvias en Cuenca mantienen activos los monitoreos, la vía Cuenca-Molleturo está parcialmente habilitada
-    Vía Cuenca-Molleturo parcialmente habilitada mientras continúan monitoreos por lluvias.
-
-[2eea4f2c07] 2026-12-05 19:48 UTC · medios · Ecuador 221 · neutro · Afectados y damnificados · Manabí · pide: Evacuación y rescate
-    San Vicente: Un fallecido y tres personas desaparecidas
-    San Vicente registra un fallecido y tres desaparecidos por desbordamiento.
-
-[c8ccf5c31b] 2026-12-05 19:43 UTC · medios · Radio Pichincha · neutro · Prevención y alertas · Los Ríos · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Alerta preventiva en cinco cantones de Los Ríos por el desbordamiento del río Quevedo
-    CELEC y COE Nacional activan alerta preventiva en Los Ríos por desbordamiento del río Quevedo.
-    Celec y el COE Nacional toman medidas de emergencia en cinco cantones por el aumento del caudal que ingresa al embalse Baba. La Corporación Eléctrica del Ecuador (CELEC EP) emitió una alerta preventiva por la crecida del río Quevedo. Las fuertes lluvias causaron un aumento inusua
-
-[6fe9bcd52e] 2026-12-05 19:38 UTC · medios · Teleamazonas · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · pide: Vías y puentes
-    Cierre total en la vía Alóag – Santo Domingo este sábado 5 de diciembre de 2026
-    Cierre total de la vía Alóag-Santo Domingo por afectaciones.
-
-[101784e7e1] 2026-12-05 19:27 UTC · youtube · @ (El Bochinche Global) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 3 interacciones · 1152 vistas
-    Tragedia en Ecuador: 2 muertos por las inundaciones de El Niño en Manabí
-    Dos fallecidos por inundaciones asociadas a El Niño en San Vicente, Manabí.
-    Dos personas murieron en Ecuador por las inundaciones de El Niño en San Vicente, Manabí. La corriente arrastró casas y carros ...
-
-[59f30a0d52] 2026-12-05 19:17 UTC · youtube · @@HechosEcuadorNoticias (Hechos Ecuador Noticias) · critico · Respuesta del Gobierno · Guayas · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (critico) · 2 interacciones · es respuesta/comentario
-    Medio consulta si autoridades responden a la emergencia o están distraídas.
-    idea: Las autoridades no atienden la emergencia con rapidez
-    ¡QUEREMOS LEERTE! Mientras el agua tapa las casas y las calles en Guayaquil, Babahoyo y Bolívar, ¿sientes que las autoridades están respondiendo a esta emergencia o están ocupadas en otros temas? Deja tu reporte desde tu ciudad
-
-[706d250f88] 2026-12-05 19:17 UTC · medios · Diario Libre · neutro · Afectados y damnificados · pide: Evacuación y rescate · ALERTA
-    Al menos un muerto y tres desaparecidos por inundaciones en la costa de Ecuador
-    Reportan al menos un muerto y tres desaparecidos por inundaciones en la costa ecuatoriana.
-
-[e2db2f9694] 2026-12-05 19:15 UTC · youtube · @ (Hechos Ecuador Noticias) · critico · Política y críticas · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · pide: Vías y puentes · 215 interacciones · 7948 vistas
-    CAOS Y DESESPERACIÓN Ciudades incomunicadas bajo el agua el invierno desnuda el abandono en Ecuador
-    Reporte denuncia el abandono estatal ante ciudades inundadas por lluvias.
-    idea: El gobierno abandona a las ciudades inundadas
-    Las lluvias intensas paralizaron el país. Con reportes de Alertageo, Vanessa Peralta, Jaime De La Cruz C y CRE Satelital, ...
-
-[9323deb29d] 2026-12-05 19:11 UTC · youtube · @@fernandoprado3019 (Teleamazonas Ecuador) · neutro · Afectados y damnificados · Esmeraldas · es respuesta/comentario
-    Usuario comenta que en Esmeraldas ya existen daños por lluvias.
-    En esmraldas ya hay daños
-
-[28061c224d] 2026-12-05 19:04 UTC · medios · La Hora · neutro · Lluvias e inundaciones · Esmeraldas
-    Esmeraldas bajo emergencia por las lluvias: ríos desbordados, viviendas inundadas y familias afectadas
-    Esmeraldas se encuentra en emergencia por desbordes e inundaciones.
-
-[5ae2240c82] 2026-12-05 19:03 UTC · medios · El Diario · neutro · Ayuda humanitaria · Manabí · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Alimentos
-    Asistencia humanitaria a 100 damnificados por lluvias en San Vicente
-    Entrega de asistencia humanitaria a 100 damnificados por lluvias en San Vicente.
-
-[797035d252] 2026-12-05 19:00 UTC · medios · El Diario · neutro · Lluvias e inundaciones · Manabí · dirigido a: Municipio o Prefectura (critico) · pide: Maquinaria y limpieza
-    Ciudadanos solicitan limpieza ante agua estancada en La Rotonda
-    Ciudadanos piden limpieza del agua estancada en sector La Rotonda.
-    idea: El municipio no limpia el agua estancada
-
-[26d8ab5791] 2026-12-05 19:00 UTC · medios · Teleamazonas · neutro · Prevención y alertas
-    ¿Tu mascota tiene miedo a los truenos? Consejos para protegerla durante las tormentas eléctricas
-    Consejos para cuidar mascotas durante tormentas eléctricas.
-
-[c7a8e1ee6f] 2026-12-05 18:52 UTC · youtube · @@irinafernandez88 (AL ROJO ECUADOR) · neutro · Lluvias e inundaciones · Manabí · pide: Información y alertas · es respuesta/comentario
-    Usuario pregunta por el estado de El Matal.
-    Como esta el Matal
-
-[3c0883bbd3] 2026-12-05 18:52 UTC · medios · Diario Extra · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza
-    San Vicente bajo el lodo y la tragedia: tres quebradas se desbordaron y dejaron muerte y destrucción
-    Desbordamiento de tres quebradas causa severas inundaciones y daños en San Vicente.
-
-[4cb81839f7] 2026-12-05 18:41 UTC · medios · Teleamazonas · neutro · Prevención y alertas · pide: Información y alertas
-    El Niño al Día EC | Alerta por lluvias intensas en 12 provincias y riesgo de desbordamientos
-    Alerta por lluvias intensas en 12 provincias y riesgo de desbordes.
-
-[ad5695177b] 2026-12-05 18:35 UTC · medios · La Hora · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas
-    Lluvias agravan las emergencias en Santo Domingo
-    Lluvias intensas agravan situaciones de emergencia en Santo Domingo.
-
-[8ca6cc3273] 2026-12-05 18:33 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Información y alertas · 80 interacciones · 26976 vistas
-    El Niño al Día EC | Alerta por lluvias intensas en 12 provincias y | Teleamazonas Noticias
-    Pronóstico prevé lluvias intensas en 12 provincias de Ecuador.
-    El pronóstico meteorológico advierte sobre nuevas lluvias intensas en 12 provincias del país, elevando el riesgo de inundaciones ...
-
-[4ad11623b1] 2026-12-05 18:32 UTC · medios · Vistazo · neutro · Lluvias e inundaciones · Manabí · pide: Albergue
-    Tragedia en San Vicente: dos fallecidos, 100 casas afectadas, ataúdes expuestos y un socavón tras inundación
-    San Vicente sufre graves daños, dos fallecidos y 100 viviendas afectadas tras inundación.
-
-[451abb9cbe] 2026-12-05 18:30 UTC · medios · ABC · neutro · Lluvias e inundaciones · Manabí
-    Fuertes lluvias causan inundaciones en la provincia de Manabí, en Ecuador
-    Intensas lluvias ocasionan severas inundaciones en Manabí.
-
-[9ae2107b77] 2026-12-05 18:28 UTC · youtube · @ (Canal Digital Zafiro Play) · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza · 1 vistas
-    Fuertes lluvias provocan inundaciones y daños en San Vicente, Manabí
-    San Vicente amanece con inundaciones tras intensas lluvias nocturnas.
-    SAN VICENTE AMANECE BAJO EL AGUA Las fuertes lluvias registradas durante la madrugada de este sábado 5 de ...
-
-[c3065fad7a] 2026-12-05 18:26 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Esmeraldas · pide: Evacuación y rescate
-    Lluvias en Esmeraldas desbordan ríos, afectan puente y dejan dos desaparecidos
-    Lluvias en Esmeraldas provocan desbordes de ríos y dejan desaparecidos.
-
-[68353dab5f] 2026-12-05 18:23 UTC · youtube · @ (Majestad Tv) · neutro · Lluvias e inundaciones · Manabí · 12 vistas
-    INSÓLITA ESCENA EN SAN VICENTE!
-    Escenas impactantes tras fuertes lluvias e inundaciones en San Vicente.
-    INSÓLITA ESCENA EN SAN VICENTE! Las fuertes lluvias registradas por la temporada invernal dejaron una escena que ha ...
-
-[957d582052] 2026-12-05 18:21 UTC · youtube · @ (castildaniel) · neutro · Lluvias e inundaciones · Manabí · 2 interacciones · 14 vistas
-    #Ecuador San Vicente sintió la fuerza del fenómeno de #ElNiño. #Manabí
-    San Vicente sintió el impacto del fenómeno de El Niño.
-
-[094b2e973e] 2026-12-05 18:10 UTC · medios · Primicias · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · pide: Vías y puentes
-    Nuevo hundimiento en la vía Alóag-Santo Domingo obliga al cierre vehicular este 5 de diciembre
-    Cierran vía Alóag-Santo Domingo por hundimiento en la calzada.
-
-[380f22db00] 2026-12-05 18:03 UTC · youtube · @ (Lo que pasa y no te dicen) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 3 interacciones · 151 vistas
-    ¡EL NIÑO DEVASTA MANABÍ! Inundaciones dejan muertos y desaparecidos
-    Inundaciones en San Vicente dejan muertos y desaparecidos.
-    San Vicente, en el norte de Manabí, amaneció bajo el agua este sábado 5 de diciembre de 2026: las lluvias intensas asociadas ...
-
-[66c59ba12c] 2026-12-05 18:03 UTC · medios · Primicias · neutro · Lluvias e inundaciones · Manabí
-    En imágenes | Así quedó San Vicente, el cantón de Manabí devastado por las lluvias de El Niño
-    Imágenes muestran los daños en San Vicente tras intensas lluvias.
-
-[8497f430a3] 2026-12-05 18:00 UTC · medios · La Prensa Ecuador · neutro · Ayuda humanitaria · dirigido a: Gobierno central (neutro) · pide: Dinero y créditos
-    El Bono de USD 305,27 ya se puede cobrar en Ecuador
-    Inicio del cobro del bono de contingencia para afectados en Ecuador.
-
-[ecb646c0bf] 2026-12-05 17:57 UTC · medios · Diario Extra · neutro · Lluvias e inundaciones · Esmeraldas · pide: Evacuación y rescate
-    El río Teaone desborda su cauce e inunda barrios del sur de Esmeraldas
-    Desbordamiento del río Teaone inunda sectores del sur de Esmeraldas.
-
-[3c52287208] 2026-12-05 17:52 UTC · medios · Metro Ecuador · neutro · Afectados y damnificados · Esmeraldas · pide: Evacuación y rescate
-    Lluvias en Esmeraldas dejan cerca de 100 familias afectadas en Tabiazo, reportan inundaciones en varios cantones
-    Lluvias e inundaciones dejan cerca de 100 familias afectadas en Tabiazo.
-
-[936b0026d9] 2026-12-05 17:47 UTC · medios · Panorama Ecuador · neutro · Lluvias e inundaciones · Manabí · pide: Albergue
-    Inundaciones en San Vicente dejan 2 muertos y 100 casas
-    Inundaciones en San Vicente dejan saldo de 2 fallecidos y 100 casas afectadas.
-
-[987f225acb] 2026-12-05 17:45 UTC · youtube · @ (AV.TV.Digital) · neutro · Deslaves y vías · Manabí · pide: Maquinaria y limpieza · 98 interacciones · 60901 vistas
-    ASÍ AMANECIÓ SAN VICENTE: LAS IMÁGENES QUE DEJÓ EL ALUVIÓN EN MANABÍ
-    Imágenes muestran los daños causados por un aluvión en San Vicente.
-    Las fuertes lluvias dejaron importantes consecuencias en el cantón San Vicente, provincia de Manabí. Un aluvión registrado ...
-
-[60b9013060] 2026-12-05 17:43 UTC · youtube · @@ElizabethTorres-po9sw (AL ROJO ECUADOR) · critico · Política y críticas · Manabí · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 1 interacciones · es respuesta/comentario
-    Usuario pide apoyo divino y critica la falta de presencia del gobierno.
-    idea: El gobierno no ayuda durante la emergencia
-    😢😢😢😢😢Dios mío ten piedad del Ecuador y el mundo. Solo tú puedes parar está desgracia. Pueblo a orar mucho solo así podremos parar toda esta desgracia. No tenemos a quien pedir ayuda ya sabemos que no tenemos presidente y menos gobierno. Fuerza mi Manabí querido. Saludos desde Qui
-
-[c7bca12511] 2026-12-05 17:38 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Manabí · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · ALERTA
-    Lluvias en el Litoral: dos personas fallecidas y una desaparecida en las últimas horas, según balance de Secretaría de Gestión de Riesgos
-    Riesgos reporta dos fallecidos y un desaparecido por lluvias en el Litoral.
-    En el cantón San Vicente, en Manabí, el desbordamiento de quebradas provocó inundaciones.
-
-[441afc1566] 2026-12-05 17:38 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Manabí
-    Agua arrasa con parte del cementerio de San Vicente tras desborde en Manabí
-    Agua destruye parte del cementerio de San Vicente tras desbordamiento.
-
-[5dc34de339] 2026-12-05 17:38 UTC · medios · El Universo · neutro · Afectados y damnificados · Manabí · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro)
-    Lluvias en el litoral dejan dos personas fallecidas y una desaparecida en las últimas horas, según balance de Secretaría de Gestión de Riesgos
-    Reporte de la SNGR registra dos fallecidos tras intensas lluvias en el Litoral.
-
-[db012f340d] 2026-12-05 17:32 UTC · medios · La Hora · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · pide: Vías y puentes
-    Nuevo hundimiento obliga a cerrar otro tramo de la vía Alóag-Santo Domingo
-    Nuevo hundimiento provoca el cierre de la vía Alóag-Santo Domingo.
-
-[11ebdfcddd] 2026-12-05 17:30 UTC · youtube · @ (PEGANDOYA) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 8 interacciones · 998 vistas
-    El Niño ya dejó 151.171 afectados en Ecuador: 36 muertos y el peor golpe viene ahora
-    SNGR reporta 151.171 afectados y 36 muertos por El Niño en Ecuador.
-    El Niño ya dejó 151.171 personas impactadas en Ecuador, según el balance oficial de la SNGR difundido el 4 de diciembre de ...
-
-[6c9274ee6b] 2026-12-05 17:29 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · Santo Domingo de los Tsáchilas · pide: Vías y puentes
-    Cierran un tramo de la vía Alóag-Santo Domingo por hundimiento de la calzada en el kilómetro 91
-    Cierran tramo de la vía Alóag-Santo Domingo por hundimiento.
-
-[727c3ac50d] 2026-12-05 17:23 UTC · medios · El Diario · neutro · Afectados y damnificados · Manabí
-    San Vicente de luto: encuentran sin vida a menor arrastrada por la corriente tras las intensas lluvias en Manabí
-    Encuentran sin vida a menor arrastrada por la corriente en San Vicente.
-
-[ba54e950e9] 2026-12-05 17:16 UTC · medios · Diario La Hora · neutro · Afectados y damnificados · Manabí · pide: Albergue · ALERTA
-    Manabí: lluvias dejan dos fallecidos, un desaparecido y 450 viviendas afectadas
-    Lluvias en Manabí dejan dos fallecidos, un desaparecido y 450 casas afectadas.
-
-[39af068452] 2026-12-05 17:12 UTC · youtube · @@RosarioChacónClaudio (AL ROJO ECUADOR) · neutro · Lluvias e inundaciones · Pichincha · pide: Información y alertas · 2 interacciones · es respuesta/comentario
-    Usuario consulta por el estado del barrio Peralbo.
-    Buenos días por favor como está el barrio peralbo
-
-[b444bbca73] 2026-12-05 17:04 UTC · medios · La Hora · neutro · Deslaves y vías · Los Ríos · pide: Vías y puentes
-    Los Ríos: Daños ponen en riesgo al puente Camarones, en Buena Fe
-    Daños por lluvias ponen en riesgo el puente Camarones en Buena Fe.
-
-[1435ee54ab] 2026-12-05 17:00 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Esmeraldas
-    Esmeraldas, Quinindé y Muisne en alerta por crecida de ríos e inundaciones
-    Esmeraldas, Quinindé y Muisne están en alerta por crecida de ríos e inundaciones.
-
-[1ca74f2fa6] 2026-12-05 16:55 UTC · medios · Vistazo · neutro · Prevención y alertas · Los Ríos · pide: Información y alertas
-    Alerta en cinco cantones de Los Ríos por nivel récord en embalse Baba y descargas al río Quevedo
-    Alerta en cinco cantones por nivel del embalse Baba y descargas de agua.
-
-[2665ec3aa1] 2026-12-05 16:39 UTC · medios · Diario Extra · neutro · Prevención y alertas · Los Ríos · pide: Información y alertas
-    Embalse Baba enciende las alertas en Los Ríos: cinco cantones están bajo vigilancia
-    Embalse Baba genera alertas en cinco cantones de Los Ríos por incremento de nivel.
-
-[78c625587e] 2026-12-05 16:39 UTC · medios · Metro Ecuador · neutro · Prevención y alertas · Guayas · pide: Información y alertas
-    Mayor pico de marea alta en Guayaquil se espera hoy sábado: a las 16:52 alcanzará los 4,25 metros
-    Se prevé marea alta en Guayaquil de hasta 4.25 metros.
-
-[0c720cbd35] 2026-12-05 16:37 UTC · medios · www.eldiario.ec · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza
-    San Vicente: 20 sectores afectados por lluvias y desbordamientos
-    San Vicente registra 20 sectores afectados tras fuertes lluvias.
-
-[63157b6ade] 2026-12-05 16:31 UTC · medios · La Hora · neutro · Lluvias e inundaciones · Los Ríos
-    Crecida del río Quevedo pone en alerta a varios cantones de Los Ríos
-    Crecida del río Quevedo genera alerta en varios cantones de Los Ríos.
-
-[a5e3f5f3e6] 2026-12-05 16:31 UTC · medios · El Universo · neutro · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Evacuación y rescate
-    Fuerzas Armadas y Policía realizan evacuaciones por inundaciones en San Vicente
-    Fuerzas Armadas y Policía evacúan a familias por inundaciones en San Vicente.
-    Según las Fuerzas Armadas, se reportaron más de 100 viviendas afectadas en el cantón.
-
-[10b02da1e9] 2026-12-05 16:31 UTC · medios · El Universo · neutro · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Evacuación y rescate
-    Fuerzas Armadas realizan evacuaciones por inundaciones en San Vicente
-    Fuerzas Armadas efectúan evacuaciones de familias en San Vicente.
-
-[2c98d27a3a] 2026-12-05 16:26 UTC · youtube · @ (AL ROJO ECUADOR) · neutro · Deslaves y vías · Manabí · pide: Maquinaria y limpieza · 137 interacciones · 31564 vistas
-    SAN VICENTE BAJO EL LODO: ALUVIÓN DEJA GRAVES AFECTACIONES EN MANABÍ
-    Aluvión provoca serios daños en el malecón de San Vicente.
-    ALUVIÓN EN SAN VICENTE, MANABÍ: SE REPORTAN DAÑOS EN EL MALECÓN Un aluvión registrado durante la noche del ...
-
-[333670d68a] 2026-12-05 16:18 UTC · medios · Metro Ecuador · neutro · Prevención y alertas · Guayas · aspecto: Prevención y alertas · pide: Información y alertas
-    Alerta en Guayas: Balzar, Colimes, Palestina y Santa Lucía
-    Emiten alerta por lluvias e incremento de ríos en cantones del Guayas.
-
-[6b2388250b] 2026-12-05 16:18 UTC · medios · Metro Ecuador · neutro · Prevención y alertas · Guayas · pide: Información y alertas
-    Alerta en la cuenca del Guayas: Balzar, Colimes, Palestina y Santa Lucía en vigilancia máxima por crecida del río Daule
-    Mantienen vigilancia máxima en cantones de Guayas por crecida del río Daule y represa Daule-Peripa.
-    Balzar, Colimes, Palestina y Santa Lucía están en alerta por la crecida del río Daule y las descargas de la represa Daule-Peripa este 5 de diciembre.
-
-[bdbd858295] 2026-12-05 16:14 UTC · youtube · @ (ONDAS FM) · neutro · Lluvias e inundaciones · Manabí · 5 interacciones · 747 vistas
-    Eñ impacto de las lluvias en Manabí, Ecuador: agua y lodo cubren un cementerio. #Ecuador #ElNiño
-    Lluvias y lodo afectan un cementerio en Manabí.
-
-[b515ce9e51] 2026-12-05 16:13 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Manabí · dirigido a: Municipio o Prefectura (neutro)
-    Ataúdes expuestos y bóvedas destruidas: la inundación también golpeó el cementerio de San Vicente
-    Inundación en San Vicente destruye bóvedas del cementerio; se activa Puesto de Mando.
-    Autoridades del cantón activan un Puesto de Mando Unificado
-
-[e88d628cd8] 2026-12-05 16:12 UTC · medios · Teleamazonas · neutro · Prevención y alertas · Los Ríos · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Celec: Alerta por crecida del río Quevedo tras récord en el embalse Baba
-    Celec emite alerta por crecida del río Quevedo tras aumento en embalse Baba.
-
-[61f9de2903] 2026-12-05 16:11 UTC · medios · Radio Pichincha · neutro · Deslaves y vías · Manabí · pide: Evacuación y rescate · ALERTA
-    Alerta en Manabí: un fallecido y tres desaparecidos por el desbordamiento de quebradas
-    San Vicente se declara en emergencia tras desbordamiento de quebradas que dejó un fallecido y desaparecidos.
-    Las intensas lluvias asociadas al fenómeno de El Niño desbordaron ríos y quebradas, inundaron viviendas y arrastraron vehículos en cantones como San Vicente, Chone y Manta. Durante la madrugada de este sábado 5 de diciembre de 2026, el cantón San Vicente, ubicado en el norte de M
-
-[d7a8f12086] 2026-12-05 16:11 UTC · medios · Ecuador 221 · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza
-    Cantón san Vicente quedó bajo el lodo al desbordarse una quebrada
-    San Vicente queda cubierto de lodo tras el desbordamiento de una quebrada.
-
-[d07fdff90b] 2026-12-05 16:10 UTC · medios · Diario Extra · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
-    El Niño golpea a Manabí: un fallecido, desaparecidos y devastación en San Vicente por inundaciones
-    Inundaciones en San Vicente dejan un fallecido, desaparecidos y graves daños.
-
-[89f99ca822] 2026-12-05 16:09 UTC · medios · Diario La Hora · neutro · Ayuda humanitaria · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Alimentos
-    Los Ríos: alertan por crecida del río Quevedo y entregan 136 kits humanitarios en Quinsaloma
-    Alertan crecida del río Quevedo y entregan 136 kits humanitarios en Quinsaloma.
-
-[76a8ea8632] 2026-12-05 16:05 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas · pide: Maquinaria y limpieza
-    Inundación genera daños en el malecón de San Gabriel del Baba y afectaciones en localidades de Santo Domingo de los Tsáchilas
-    Inundación causa daños en malecón de San Gabriel del Baba y zonas aledañas.
-
-[f136a4767c] 2026-12-05 15:58 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza
-    Cementerio afectado, vehículos bajo el agua y viviendas inundadas tras las fuertes lluvias en San Vicente, Manabí
-    San Vicente registra viviendas, cementerio y vehículos inundados tras intensas lluvias.
-
-[5080d4ec6b] 2026-12-05 15:58 UTC · medios · Metro Ecuador · neutro · Afectados y damnificados · Manabí · pide: Evacuación y rescate · ALERTA
-    Inundaciones en San Vicente dejan un fallecido, tres desaparecidos y 100 viviendas afectadas
-    Inundaciones en San Vicente provocan un fallecido, tres desaparecidos y daños en cien viviendas.
-    Las fuertes lluvias en San Vicente, Manabí, dejaron vehículos bajo el agua, viviendas inundadas, afectaciones en el cementerio y daños en las vías.
-
-[ae02184ac8] 2026-12-05 15:53 UTC · youtube · @ (BREAKINGFREE NEWS) · neutro · Prevención y alertas · 2 interacciones · 12 vistas
-    Fuertes Lluvias provocan caos en el País #bomberos #ecuador #formula1 #noticiasecuador
-    Ecuador se encuentra en alerta por intensas lluvias y desastres invernales.
-    NOTICIA NACIONAL | FENÓMENOS NATURALES **ECUADOR EN ALERTA POR INTENSAS LLUVIAS** Analizamos las ...
-
-[56d63c048e] 2026-12-05 15:47 UTC · medios · El Telégrafo (por eliminar) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
-    Desbordamiento de una quebrada inunda viviendas en San Vicente, Manabí
-    Desbordamiento de una quebrada afecta a varias viviendas en San Vicente.
-
-[48f10d3179] 2026-12-05 15:43 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Los Ríos
-    Embalse Baba alcanza un nivel histórico y alerta por crecida del río Quevedo
-    Embalse Baba alcanza nivel histórico y genera alerta por crecida del río Quevedo.
-
-[6b6f3f653c] 2026-12-05 15:40 UTC · medios · Prensa Latina · neutro · Política y críticas
-    Semana en Ecuador marcada por resultados electorales y El Niño
-    Resumen semanal del país aborda tema electoral y estragos por El Niño.
-
-[ed00deeeba] 2026-12-05 15:40 UTC · medios · El Universo · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
-    Deslizamientos e inundaciones en Manabí obligan a cerrar varias vías este sábado
-    Deslizamientos e inundaciones en Manabí obligan a cerrar varias vías.
