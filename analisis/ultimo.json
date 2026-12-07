@@ -1,73 +1,207 @@
 {
   "vinetas": [
-    "Cifra nacional de muertos difiere entre medios: 38 (France 24), 40 (Xinhua) y 45 (El Universo, citando a la SNGR).",
-    "San Vicente: Teleamazonas reporta cinco muertos y 16 desaparecidos; Ecuavisa, siete muertos. El COE pidió evitar cifras sin confirmar.",
-    "Sin datos de X, TikTok ni Facebook. En YouTube, 15 comentarios críticos, como ayer: Noboa no va y hace campaña.",
-    "La SNGR casi no aparece: una nota positiva (albergues en Esmeraldas, El Universo); el protagonismo en territorio es del ministro Luque."
+    "Cifras nacionales chocan: SNGR, según El Universo, 72.000 damnificados; El País habla de 165.000 damnificadas; LA17, de 144.000.",
+    "Muertos: 38 (France 24), 40 (Xinhua) y 45 (El Universo con la SNGR); San Vicente, cinco (Teleamazonas) o siete (Ecuavisa).",
+    "Medios bajan de 195 a 127 piezas; YouTube mantiene 15 críticas, sobre todo comentarios: Noboa ausente y en campaña.",
+    "La SNGR figura en pocas notas (albergues en Esmeraldas); la vocería en San Vicente la lleva el ministro Luque. Sin datos de X, TikTok ni Facebook."
   ],
   "fuentes_vinetas": [
-    ["65e2d710f5", "60865a102c", "0badbeb870"],
-    ["ee80393529", "ad1ad3e586", "d8460e48fe"],
-    ["5264bafd09", "19f39f5b4d", "21ab2ddec0", "f94d149433", "aec10be0d7", "c9350fe991"],
-    ["b73556da1b", "17c88de88e", "0abbc8d0d7", "e145ced509"]
+    [
+      "0badbeb870",
+      "f57aaa0767",
+      "718aaebf6a"
+    ],
+    [
+      "65e2d710f5",
+      "60865a102c",
+      "0badbeb870",
+      "ee80393529",
+      "ad1ad3e586"
+    ],
+    [
+      "5264bafd09",
+      "19f39f5b4d",
+      "f94d149433",
+      "aec10be0d7",
+      "c9350fe991",
+      "ca9ac87c5c"
+    ],
+    [
+      "b73556da1b",
+      "17c88de88e",
+      "b3c45ec95b",
+      "0abbc8d0d7"
+    ]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy un parte nacional único de fallecidos, desaparecidos y damnificados, con hora de corte.",
-      "porque": "Medios citan 38, 40 y 45 muertos; San Vicente aparece con cinco o siete; el COE pidió evitar cifras sin confirmar.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": ["65e2d710f5", "60865a102c", "0badbeb870", "ee80393529", "ad1ad3e586", "d8460e48fe"]
+      "accion": "Publicar hoy parte nacional único: fallecidos, desaparecidos, afectados y damnificados, con hora de corte.",
+      "porque": "Medios citan 38, 40 y 45 muertos y confunden afectados con damnificados (72.000 vs 165.000); el COE pidió evitar cifras sin confirmar.",
+      "base_legal": "Art. 61, 68 y 72",
+      "fuentes": [
+        "0badbeb870",
+        "f57aaa0767",
+        "718aaebf6a",
+        "65e2d710f5",
+        "60865a102c",
+        "d8460e48fe"
+      ]
     },
     {
-      "accion": "Coordinar con Celec e Inamhi un aviso público para cantones aguas abajo del embalse Baba.",
-      "porque": "Baba llegó a nivel histórico de 117,60 m; cinco cantones de Los Ríos se preparan para evacuar; crecida inhabilitó puente Camarones.",
+      "accion": "Coordinar con Celec e Inamhi aviso público diario para cantones aguas abajo del embalse Baba.",
+      "porque": "Baba llegó a nivel histórico de 117,60 m; cinco cantones de Los Ríos se preparan para evacuar; crecida inhabilitó el puente Camarones.",
       "base_legal": "Art. 23.4, 61 y 62",
-      "fuentes": ["86fa13a28e", "203c65ced8", "166d0af106"]
+      "fuentes": [
+        "86fa13a28e",
+        "203c65ced8",
+        "166d0af106"
+      ]
     },
     {
-      "accion": "Carolina informa desde San Vicente albergues, kits y registro de damnificados de la SNGR.",
-      "porque": "En YouTube se reclama ausencia de autoridades; la cobertura positiva la capitaliza el ministro Luque; la SNGR figura en una sola nota.",
+      "accion": "Carolina informa en San Vicente y Esmeraldas albergues, kits y registro de damnificados de la SNGR.",
+      "porque": "Comentarios en YouTube reclaman ausencia de autoridades; Esmeraldas suma 13.000 familias afectadas (Ecuavisa); la SNGR aparece en pocas notas.",
       "base_legal": "Art. 14, 61 y 68",
-      "fuentes": ["21ab2ddec0", "5264bafd09", "c9350fe991", "17c88de88e", "b73556da1b"]
+      "fuentes": [
+        "c9350fe991",
+        "aec10be0d7",
+        "9a67b78167",
+        "b73556da1b",
+        "17c88de88e"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno abandonó a los inundados",
       "explicacion": "Comentarios en YouTube (Expreso, La República, Jairala, Hechos Ecuador) acusan al presidente de no ir a las zonas afectadas y de hacer campaña. Riesgo de que el reclamo de ausencia alcance a la Secretaría si no tiene vocería visible.",
-      "ids": ["5264bafd09", "19f39f5b4d", "21ab2ddec0", "f94d149433", "c9350fe991", "aec10be0d7", "fae0948957", "882230da1b", "8f53e7e788", "7d47acdae8", "e86593e867", "6e3e97d665", "5f646a5c4a", "afcbc58c87", "06f4c5eeaf", "81d343cbe2", "8d8f094486", "dabd0d1443"]
+      "ids": [
+        "5264bafd09",
+        "19f39f5b4d",
+        "21ab2ddec0",
+        "f94d149433",
+        "c9350fe991",
+        "aec10be0d7",
+        "fae0948957",
+        "882230da1b",
+        "8f53e7e788",
+        "7d47acdae8",
+        "e86593e867",
+        "6e3e97d665",
+        "5f646a5c4a",
+        "afcbc58c87",
+        "06f4c5eeaf",
+        "81d343cbe2",
+        "8d8f094486",
+        "dabd0d1443"
+      ]
     },
     {
       "titulo": "Cinco niños sepultados en Santo Domingo",
       "explicacion": "La muerte de cinco hermanos en Nuevo Israel recorre medios nacionales e internacionales y videos de gran alcance (La República, 55.782 vistas; DW). Abre la pregunta por las viviendas en zonas de riesgo.",
-      "ids": ["7cc8806688", "fce8475638", "627e478e6b", "510346d5df", "986aced699", "e145ced509", "a1b2933621", "ff7d7d0a5c", "e8803d8468", "fd1034324f", "3c8178df12", "0dbfedc30c", "ec5e13c1a4", "72176f01c6", "b2b1ae8464"]
+      "ids": [
+        "7cc8806688",
+        "fce8475638",
+        "627e478e6b",
+        "510346d5df",
+        "986aced699",
+        "e145ced509",
+        "a1b2933621",
+        "ff7d7d0a5c",
+        "e8803d8468",
+        "fd1034324f",
+        "3c8178df12",
+        "0dbfedc30c",
+        "ec5e13c1a4",
+        "72176f01c6",
+        "b2b1ae8464"
+      ]
     },
     {
       "titulo": "San Vicente, peor tragedia desde el terremoto",
       "explicacion": "Medios y videos comparan el aluvión con el terremoto: 80 % de la zona urbana con lodo según Primicias y cifras de víctimas que cambian. Pone a prueba la capacidad de respuesta y la claridad de la información oficial.",
-      "ids": ["afb0918449", "1e3e7d833d", "36cb2e5acd", "05a659a542", "ee80393529", "ad1ad3e586", "2b6300a06d", "d8bca7b2da", "3d15519f1a", "fb33c2e3fb", "e83a64d93f", "a0e1b2bec1"]
+      "ids": [
+        "afb0918449",
+        "1e3e7d833d",
+        "36cb2e5acd",
+        "05a659a542",
+        "ee80393529",
+        "ad1ad3e586",
+        "2b6300a06d",
+        "d8bca7b2da",
+        "3d15519f1a",
+        "fb33c2e3fb",
+        "e83a64d93f",
+        "a0e1b2bec1"
+      ]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
       "explicacion": "Medios recogen kits, bonos, brigadas del IESS, carpas y la prórroga tributaria del SRI, y algunos comentarios defienden al presidente. La visibilidad la llevan el ministro Luque y el COE; la SNGR aparece poco.",
-      "ids": ["4ad7f9a37c", "db3e13bb6c", "306ad9fbf2", "17c88de88e", "0abbc8d0d7", "c18af36a5d", "fb08dea6bb", "7f7f531542", "9fe119ab0a", "0e74baa8db", "970e9c95e7", "4b7018ef47", "b73556da1b", "318ae5ebb8", "7d9815696f", "b3c45ec95b", "30ab3a7ee2", "dc639c0a61", "d15c8cc2df", "deadb81df9", "b6533a041a", "32120feaac"]
+      "ids": [
+        "4ad7f9a37c",
+        "db3e13bb6c",
+        "306ad9fbf2",
+        "17c88de88e",
+        "0abbc8d0d7",
+        "c18af36a5d",
+        "fb08dea6bb",
+        "7f7f531542",
+        "9fe119ab0a",
+        "0e74baa8db",
+        "970e9c95e7",
+        "4b7018ef47",
+        "b73556da1b",
+        "318ae5ebb8",
+        "7d9815696f",
+        "b3c45ec95b",
+        "30ab3a7ee2",
+        "dc639c0a61",
+        "d15c8cc2df",
+        "deadb81df9",
+        "b6533a041a",
+        "32120feaac"
+      ]
     },
     {
       "titulo": "Las autoridades locales fallaron en prevención",
       "explicacion": "Comentarios en redes y una nota sobre Manta señalan a alcaldes y GAD por no hacer obras ni atender advertencias. Disputa de responsabilidades que la Secretaría puede ordenar con información sobre competencias, sin confrontar.",
-      "ids": ["88b3870445", "e6fc23f22d", "28945d397a", "e9c1bd9b5e"]
+      "ids": [
+        "88b3870445",
+        "e6fc23f22d",
+        "28945d397a",
+        "e9c1bd9b5e"
+      ]
     },
     {
       "titulo": "Los ríos se desbordan en pueblos pequeños",
-      "explicacion": "Medios reportan desbordes en Esmeraldas (31.722 afectados según Panorama), Cotopaxi, Bolívar, Guayas y Santo Domingo, con familias incomunicadas o en techos. Presiona por respuesta en cantones con menos cobertura.",
-      "ids": ["5a41bbef4e", "1507d91842", "9a67b78167", "39e085b38f", "b3b2833a43", "3bf317e26b", "24212ff7c4", "a4d12241eb", "80a9da0f65", "0216d6cc88", "6f9c6f51be", "7d825a0b47", "683815b86e", "166d0af106", "e0c0a1fd63", "86ec4cc60a"]
+      "explicacion": "Medios reportan desbordes en Esmeraldas (13.000 familias afectadas en cuatro cantones, según Ecuavisa), Cotopaxi, Bolívar, Los Ríos y Santo Domingo, con familias incomunicadas o en techos. Presiona por respuesta en cantones con menos cobertura.",
+      "ids": [
+        "5a41bbef4e",
+        "1507d91842",
+        "9a67b78167",
+        "39e085b38f",
+        "b3b2833a43",
+        "3bf317e26b",
+        "24212ff7c4",
+        "a4d12241eb",
+        "80a9da0f65",
+        "0216d6cc88",
+        "6f9c6f51be",
+        "7d825a0b47",
+        "683815b86e",
+        "166d0af106",
+        "e0c0a1fd63",
+        "86ec4cc60a"
+      ]
     }
   ],
   "rumores": [
     {
       "titulo": "Video viral anuncia que tiembla fuerte ahora",
       "explicacion": "Un video de YouTube con 22.627 vistas titula 'Urgente tiembla fuerte ahora, prepárense' junto al diluvio, sin fuente oficial visible. Puede sumar pánico; responder remitiendo a la información sísmica y de alertas oficial (arts. 61 y 72).",
-      "ids": ["5d94c81cee"]
+      "ids": [
+        "5d94c81cee"
+      ]
     }
   ],
   "hitos": []
