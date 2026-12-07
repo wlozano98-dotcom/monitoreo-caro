@@ -2,65 +2,204 @@
   "vinetas": [
     "El Universo cita a Riesgos: 45 fallecidos y más de 72.000 damnificados; medios extranjeros difunden 144.000 damnificados y 40 muertos.",
     "Alud en Nuevo Israel, Santo Domingo, mató a cinco niños; Infobae, Clarín, Los Angeles Times y DW lo difunden.",
-    "Críticas en YouTube suben de 5 a 23; en videos de Expreso y Jairala apuntan al Gobierno central.",
+    "Críticas en YouTube suben de 5 a 23 en 24 h; comentarios en Expreso y Jairala culpan al Gobierno central.",
     "En San Vicente el vocero visible es el ministro Luque, presidente del COE; Carolina Lozano no figura desde el 5."
   ],
   "fuentes_vinetas": [
-    ["0badbeb870", "718aaebf6a", "6a19e3f89e", "cf54c85118"],
-    ["a1b2933621", "225292e47f", "990a73a493", "e45074238b", "1c73cc5f75", "fce8475638"],
-    ["2b6300a06d", "7701e7ee3d", "aec10be0d7", "f94d149433", "c9350fe991", "21ab2ddec0", "8d8f094486"],
-    ["17c88de88e", "b3c45ec95b", "e99f657b95", "26fdd5db79"]
+    [
+      "0badbeb870",
+      "718aaebf6a",
+      "6a19e3f89e",
+      "cf54c85118"
+    ],
+    [
+      "a1b2933621",
+      "225292e47f",
+      "990a73a493",
+      "e45074238b",
+      "1c73cc5f75",
+      "fce8475638"
+    ],
+    [
+      "2b6300a06d",
+      "7701e7ee3d",
+      "aec10be0d7",
+      "f94d149433",
+      "c9350fe991",
+      "21ab2ddec0",
+      "8d8f094486"
+    ],
+    [
+      "17c88de88e",
+      "b3c45ec95b",
+      "e99f657b95",
+      "26fdd5db79"
+    ]
   ],
   "acciones": [
     {
       "accion": "Publicar balance nacional con hora de corte, distinguiendo afectados y damnificados.",
       "porque": "El Universo cita a Riesgos: 45 fallecidos y 72.000 damnificados; LA17, C5N y Cadena 3 difunden 144.000 damnificados.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["0badbeb870", "718aaebf6a", "6a19e3f89e", "a41e8fa8e5", "6e315a8549"]
+      "fuentes": [
+        "0badbeb870",
+        "718aaebf6a",
+        "6a19e3f89e",
+        "a41e8fa8e5",
+        "6e315a8549"
+      ]
     },
     {
       "accion": "Emitir con Inamhi aviso nocturno de evacuación preventiva en laderas, por radio y redes.",
       "porque": "Alud de las 23:00 mató a cinco niños en Nuevo Israel; Inamhi prevé lluvias fuertes en siete provincias hasta el lunes.",
       "base_legal": "Art. 23.4, 61 y 62",
-      "fuentes": ["a1b2933621", "4870fbf386", "166887e72f"]
+      "fuentes": [
+        "a1b2933621",
+        "4870fbf386",
+        "166887e72f"
+      ]
     },
     {
       "accion": "Vocería de Carolina en Esmeraldas y Manabí: albergues, ayuda y evacuaciones de Riesgos.",
-      "porque": "Críticas en YouTube por ausencia estatal pasan de 5 a 23; El Universo registra albergues de Riesgos en Esmeraldas.",
+      "porque": "Críticas en YouTube pasan de 5 a 23 por ausencia estatal; El Universo registra dos albergues de Riesgos en Esmeraldas.",
       "base_legal": "Art. 61 y 73",
-      "fuentes": ["b73556da1b", "9378f234b2", "aec10be0d7", "882230da1b", "2b6300a06d"]
+      "fuentes": [
+        "b73556da1b",
+        "9378f234b2",
+        "aec10be0d7",
+        "882230da1b",
+        "2b6300a06d"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "San Vicente, peor tragedia desde el terremoto",
       "explicacion": "El Universo, Primicias, Metro Ecuador y videos de Expreso (26.861 vistas) muestran el 80 % urbano aún con lodo y dos víctimas más halladas. La respuesta en ese cantón sigue siendo la vara con que se mide al Estado y a la Secretaría.",
-      "ids": ["afb0918449", "36cb2e5acd", "378282030e", "1e3e7d833d", "05a659a542", "2b6300a06d", "60eed098c5", "21ac338bb0", "987f225acb", "2c98d27a3a", "96517f8d04", "b3c18c9936", "300b42abf8", "09380ee65d"]
+      "ids": [
+        "afb0918449",
+        "36cb2e5acd",
+        "378282030e",
+        "1e3e7d833d",
+        "05a659a542",
+        "2b6300a06d",
+        "60eed098c5",
+        "21ac338bb0",
+        "987f225acb",
+        "2c98d27a3a",
+        "96517f8d04",
+        "b3c18c9936",
+        "300b42abf8",
+        "09380ee65d"
+      ]
     },
     {
       "titulo": "Cinco niños sepultados en Santo Domingo",
       "explicacion": "Ecuavisa, Teleamazonas, El Universo y decenas de medios extranjeros repiten que el alud de Nuevo Israel mató a cinco hermanos mientras dormían; el ministro Luque anunció ayuda. Exige mensajes claros de prevención en laderas.",
-      "ids": ["2cb3ae5a5e", "a1b2933621", "ddbeb400e8", "225292e47f", "fd1034324f", "3be16ad563", "3c8178df12", "7c0bf1ce2c", "ff7d7d0a5c", "14e5de85fc", "1a7b0534c4", "2d07cbd251", "e145ced509", "fce8475638", "ec5e13c1a4", "990a73a493", "618398a6d3", "e45074238b", "1c73cc5f75"]
+      "ids": [
+        "2cb3ae5a5e",
+        "a1b2933621",
+        "ddbeb400e8",
+        "225292e47f",
+        "fd1034324f",
+        "3be16ad563",
+        "3c8178df12",
+        "7c0bf1ce2c",
+        "ff7d7d0a5c",
+        "14e5de85fc",
+        "1a7b0534c4",
+        "2d07cbd251",
+        "e145ced509",
+        "fce8475638",
+        "ec5e13c1a4",
+        "990a73a493",
+        "618398a6d3",
+        "e45074238b",
+        "1c73cc5f75"
+      ]
     },
     {
       "titulo": "Los ríos se desbordan en pueblos pequeños",
-      "explicacion": "Primicias, Metro Ecuador, Teleamazonas y El Universo suman siete ríos en Esmeraldas (31.722 afectados), el Balao en Guayas, Tosagua, Chone, Manta y Molleturo. Riesgo de percepción de ausencia del Estado donde la ayuda no se vea.",
-      "ids": ["5a41bbef4e", "1507d91842", "d061666c7d", "b3b2833a43", "3bf317e26b", "6f9c6f51be", "7d825a0b47", "e0c0a1fd63", "e1889012d6", "b0d18521b1", "86ec4cc60a", "e6d0eb5407"]
+      "explicacion": "Primicias, El Diario, Teleamazonas y El Universo suman ríos desbordados en Esmeraldas, el Balao en Guayas, Chone (770 familias afectadas en San Antonio), Tosagua y Molleturo. Riesgo de percepción de ausencia del Estado donde la ayuda no se vea.",
+      "ids": [
+        "5a41bbef4e",
+        "1507d91842",
+        "d061666c7d",
+        "b3b2833a43",
+        "3bf317e26b",
+        "6f9c6f51be",
+        "7d825a0b47",
+        "e0c0a1fd63",
+        "e1889012d6",
+        "b0d18521b1",
+        "86ec4cc60a",
+        "e6d0eb5407",
+        "9ef43bc931",
+        "0e737c7607"
+      ]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
       "explicacion": "El Universo, El Comercio y Metro Ecuador difunden 9.000 atendidos en San Vicente, carpas, kits, brigadas del IESS y el bono de contingencia; el rostro es el ministro Luque. Oportunidad para que la Secretaría muestre su parte sin uso político de la ayuda.",
-      "ids": ["4ad7f9a37c", "db3e13bb6c", "306ad9fbf2", "17c88de88e", "b3c45ec95b", "0e74baa8db", "9fe119ab0a", "a6cfd28516", "fb08dea6bb", "82d039bdbf", "cb3b1ec8fe", "7701e7ee3d", "b73556da1b", "af4962eca9", "7d9815696f"]
+      "ids": [
+        "4ad7f9a37c",
+        "db3e13bb6c",
+        "306ad9fbf2",
+        "17c88de88e",
+        "b3c45ec95b",
+        "0e74baa8db",
+        "9fe119ab0a",
+        "a6cfd28516",
+        "fb08dea6bb",
+        "82d039bdbf",
+        "cb3b1ec8fe",
+        "7701e7ee3d",
+        "b73556da1b",
+        "af4962eca9",
+        "7d9815696f"
+      ]
     },
     {
       "titulo": "El Gobierno abandonó a los inundados",
       "explicacion": "Comentarios en videos de Expreso, Jairala y Hechos Ecuador Noticias preguntan dónde está Noboa, acusan visitas solo para la foto y que la ayuda no llega; apuntan al Gobierno central. Riesgo de que alcance a la Secretaría si no se ve su presencia.",
-      "ids": ["e2db2f9694", "19f39f5b4d", "882230da1b", "f94d149433", "c9350fe991", "aec10be0d7", "fae0948957", "21ab2ddec0", "e86593e867", "6e3e97d665", "8d8f094486", "5f646a5c4a", "afcbc58c87", "1a753c535c", "ca9ac87c5c", "dabd0d1443"]
+      "ids": [
+        "e2db2f9694",
+        "19f39f5b4d",
+        "882230da1b",
+        "f94d149433",
+        "c9350fe991",
+        "aec10be0d7",
+        "fae0948957",
+        "21ab2ddec0",
+        "e86593e867",
+        "6e3e97d665",
+        "8d8f094486",
+        "5f646a5c4a",
+        "afcbc58c87",
+        "1a753c535c",
+        "ca9ac87c5c",
+        "dabd0d1443"
+      ]
     },
     {
       "titulo": "El Niño ya suma 45 muertos en el país",
       "explicacion": "La cifra de Riesgos subió a 45 fallecidos (El Universo, Metro Ecuador), pero circulan 36, 38 y 40 muertos y 144.000 damnificados en medios extranjeros. Si la Secretaría no fija una cifra con hora de corte, otros la fijan por ella.",
-      "ids": ["0badbeb870", "6e315a8549", "cf54c85118", "718aaebf6a", "6a19e3f89e", "a41e8fa8e5", "d58cd2d46f", "7d8259e872", "1c5854330e", "c645eaeaac", "65e2d710f5", "5ef8383a89", "a74e050c88", "11ebdfcddd"]
+      "ids": [
+        "0badbeb870",
+        "6e315a8549",
+        "cf54c85118",
+        "718aaebf6a",
+        "6a19e3f89e",
+        "a41e8fa8e5",
+        "d58cd2d46f",
+        "7d8259e872",
+        "1c5854330e",
+        "c645eaeaac",
+        "65e2d710f5",
+        "5ef8383a89",
+        "a74e050c88",
+        "11ebdfcddd"
+      ]
     }
   ],
   "rumores": [],
