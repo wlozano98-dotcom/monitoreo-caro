@@ -1,74 +1,76 @@
 {
   "vinetas": [
-    "Las cifras no cuadran: San Vicente con 4 muertos (Vistazo, Teleamazonas) o 7 (Extra, La Prensa); país 46, 47 o 49.",
-    "Hechos Ecuador Noticias (1.896 vistas) acusa 'silencio oficial' en San Vicente: dice que Gestión de Riesgos mantiene cuatro fallecidos.",
-    "Ministro Luque dice que lo de Manabí pudo prevenirse y pide albergues a municipios; ADN plantea sancionar GAD incumplidos.",
-    "El Universo y Teleamazonas destacan a la Secretaría: 14.361 bienes en Esmeraldas, kits en Molleturo y ayuda en once provincias."
+    "Noboa llegó a San Vicente; El Diario recalca que fue cuatro días después del aluvión. Críticas en YouTube bajan de 16 a 8.",
+    "San Vicente: los medios difieren, 4 a 7 muertos y 10 a 20 desaparecidos; Hechos Ecuador (12.917 vistas) acusa silencio oficial.",
+    "Medios destacan entregas de la Secretaría: 1.500 kits y bonos en San Vicente (TC) y 14.361 bienes en Esmeraldas.",
+    "Nuevo foco en Bolívar: crecida del río Caluma inunda recintos y arrastra una vivienda; Jimmy Jairala suma 2.458 vistas."
   ],
   "fuentes_vinetas": [
-    ["635a2e33bc", "89a24b28f7", "00be573e93", "6794240d5b", "a645d0938b", "bbdc91764a", "f010e109d0"],
-    ["dfe205a10d"],
-    ["402efed0ab", "99bf60a11d", "9e5b808e2d"],
-    ["3950abfb0c", "eaa721ca12", "3ea5212eff", "d044fe5a2e"]
+    ["aef52e4c14", "cfccb78f90", "2b49145e8f"],
+    ["1a81cc8eee", "cd5e398a86", "2ace5312ab", "4f22d13f59", "e1fc540d47", "dfe205a10d"],
+    ["79bcd90955", "3950abfb0c", "a6fe83df03", "eaa721ca12"],
+    ["8be2313114", "b11c9de303", "b156a1e1da", "fe18e98563"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy cifra única por cantón, con hora de corte, fallecidos y desaparecidos.",
-      "porque": "San Vicente aparece con 4 muertos (Vistazo, Teleamazonas) y 7 (Extra, La Prensa); Hechos Ecuador habla de silencio oficial.",
-      "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["635a2e33bc", "89a24b28f7", "00be573e93", "6794240d5b", "dfe205a10d", "420993424c"]
+      "accion": "Publicar con el COE cantonal un corte único y con hora de San Vicente.",
+      "porque": "Medios dan 4, 6 o 7 muertos y 10 a 20 desaparecidos; Hechos Ecuador (12.917 vistas) habla de silencio oficial.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["1a81cc8eee", "cd5e398a86", "2ace5312ab", "4f22d13f59", "dfe205a10d"]
     },
     {
-      "accion": "Pedir en el COE Nacional presencia policial y militar en El Tillal contra saqueos.",
-      "porque": "El Diario recoge denuncias de saqueos en la zona cero de San Vicente; los damnificados piden presencia policial y militar.",
-      "base_legal": "Art. 23.5 y 29",
-      "fuentes": ["756a5fe3a6", "76d7c9ab72"]
+      "accion": "Pedir al COE de San Vicente la ruta de ayuda a comunidades incomunicadas y difundirla.",
+      "porque": "Radio Pichincha recoge que varias comunidades siguen incomunicadas y hay dificultades para coordinar la entrega de ayuda.",
+      "base_legal": "Art. 13 y 14",
+      "fuentes": ["d6568cf981", "e4ce18f839"]
     },
     {
-      "accion": "Emitir lineamiento a GAD de Manabí: albergues equipados y evacuación de quebradas en San Vicente.",
-      "porque": "El Diario cita expertos: el aluvión podría repetirse; Luque pidió a municipios albergues totalmente equipados; alcalde estima cuatro meses de limpieza.",
-      "base_legal": "Art. 13, 23.4 y 62",
-      "fuentes": ["82baff0eae", "99bf60a11d", "3851f46b2a"]
+      "accion": "Ofrecer apoyo subsidiario al COE de Caluma y difundir la alerta por crecida.",
+      "porque": "La crecida del río Caluma inundó viviendas y arrastró una casa; lo reportan Teleamazonas, FM Mundo y Radio Pichincha.",
+      "base_legal": "Art. 13, 21.4 y 61",
+      "fuentes": ["b11c9de303", "b156a1e1da", "755a19be27", "8be2313114"]
     }
   ],
   "narrativas": [
     {
       "titulo": "San Vicente, peor tragedia desde el terremoto",
-      "explicacion": "Ecuavisa (29.093 vistas), DW (14.122) y medios nacionales e internacionales dimensionan el aluvión: muertos, desaparecidos, 9.300 afectados, sin agua y bajo lodo. Es el foco donde se juzgará la respuesta del Estado.",
-      "ids": ["e4ce18f839", "0fd305eaac", "e1fc540d47", "dbbf630da4", "62949e6f18", "cdcfee5c01", "758a159f7d", "45cd67c8aa", "dc6216eefa", "6794240d5b", "00be573e93", "2cce0034a9", "ad1ad3e586", "e83a64d93f", "ac43f12639", "fdce329153", "159571ce5c", "78f3643e6a"]
+      "explicacion": "Ecuavisa, AL ROJO ECUADOR, DW y medios nacionales dimensionan el aluvión; Radio Pichincha cita daños mayores que en 2016 y comunidades incomunicadas. Es el foco donde se juzga la respuesta del Estado.",
+      "ids": ["d6568cf981", "2ace5312ab", "4f22d13f59", "0fd305eaac", "e1fc540d47", "dbbf630da4", "58c9deb739", "0761271f0d", "9240f65cf8", "14beaeb5db", "2f336606a5"]
     },
     {
       "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "Medios publican distintos conteos de muertos en San Vicente (3 a 7) y en el país (40 a 49); Hechos Ecuador Noticias lo lee como silencio oficial. Riesgo directo para la credibilidad de la Secretaría como fuente.",
-      "ids": ["dfe205a10d", "420993424c", "635a2e33bc", "89a24b28f7", "ee80393529", "6794240d5b", "00be573e93", "a645d0938b", "f010e109d0", "5bb1791cdb", "bbdc91764a", "1de3c88c05"]
-    },
-    {
-      "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Comentarios en YouTube (Hechos Ecuador, La República, DW) preguntan dónde está el presidente y acusan campaña en vez de gestión. Bajó en 24 h, pero sigue apuntando al Gobierno central y arrastra a la Secretaría.",
-      "ids": ["dfe205a10d", "369b14b357", "6a2ea16ba9", "7c686173b1", "000fbcf361", "fb6bf36a78", "5264bafd09", "19f39f5b4d", "882230da1b", "c06b02213b", "2da0a42561", "92cca67132", "8f53e7e788", "e3f94c00b0", "d00dc69b31"]
+      "explicacion": "Medios dan entre 4 y 7 muertos en San Vicente y 46 o 47 en el país; Hechos Ecuador Noticias lo presenta como silencio oficial. Riesgo directo para la credibilidad de la Secretaría como fuente.",
+      "ids": ["dfe205a10d", "1a81cc8eee", "cd5e398a86", "2ace5312ab", "4f22d13f59", "a645d0938b", "d94ddbc501", "81c661dcef", "67cf54c364"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, Teleamazonas y Diario Extra difunden entregas de la Secretaría (Esmeraldas, Molleturo, once provincias), bono para 550 familias de San Vicente y médicos en Manabí. Oportunidad para mostrar presencia con datos verificables.",
-      "ids": ["d044fe5a2e", "5257effd6c", "3950abfb0c", "a6fe83df03", "eaa721ca12", "c8a5149a97", "8466806994", "3ea5212eff", "88132d84d7", "b73556da1b", "47a9d3d87a", "93566225c8", "31e5872fdf", "829f11abe7", "f70a3b15bc", "3ea5896b22"]
+      "explicacion": "El Universo, Extra, Metro, FM Mundo y TC difunden bono de contingencia para 550 familias de San Vicente, kits de la Secretaría y médicos en Manabí. Oportunidad de mostrar presencia con datos verificables.",
+      "ids": ["d044fe5a2e", "5257effd6c", "686ebf5a0a", "d3394a12a5", "94daf38f1c", "79bcd90955", "a6fe83df03", "3950abfb0c", "eaa721ca12", "3ea5212eff", "88132d84d7", "8466806994", "22c4cc4b4a", "1763b115e6"]
+    },
+    {
+      "titulo": "Noboa llega a San Vicente, cuatro días después",
+      "explicacion": "Primicias, La República y El Diario cubren la llegada del presidente a Manabí; El Diario subraya la demora. Puede cerrar el reclamo de ausencia o reavivar el de tardanza, que arrastra a todo el Gobierno.",
+      "ids": ["aef52e4c14", "cfccb78f90", "2b49145e8f"]
+    },
+    {
+      "titulo": "El Gobierno abandonó a los inundados",
+      "explicacion": "Comentarios en YouTube (Hechos Ecuador, DW, Ecuavisa, Coordenadas Alerta) preguntan por el presidente y acusan falta de prevención; El Mercurio reporta Molleturo sin recursos. Bajó en 24 h, pero apunta al Gobierno central y alcanza a la Secretaría.",
+      "ids": ["7348ce65a3", "1a8c3e4be5", "7c686173b1", "6a2ea16ba9", "000fbcf361", "fb6bf36a78", "369b14b357", "92cca67132", "fd20fbc1ee", "28518a2304", "ebdb594994"]
     },
     {
       "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "El ministro Luque y ADN señalan a municipios por planes y albergues; expertos citan ocupación de quebradas; vecinos reclaman agua y obras locales. Apunta a los GAD; la Secretaría no debe sumarse a la confrontación.",
-      "ids": ["402efed0ab", "99bf60a11d", "9e5b808e2d", "82baff0eae", "18e0c6947a", "c232c443b8", "e9c1bd9b5e", "e4059fbd1d", "7c02b1dc22"]
-    },
-    {
-      "titulo": "Cinco niños sepultados en Santo Domingo",
-      "explicacion": "La República (74.062 vistas) y medios internacionales llevaron el alud de Nuevo Israel; el 8 de diciembre El Universo cubre el sepelio. Conmoción alta y pedido de solidaridad, sin crítica directa a la Secretaría.",
-      "ids": ["7cc8806688", "07447d2e36", "5ea2ef5e85", "fff843b2a2", "627e478e6b", "b4b0bbce48", "952fe0f8c4", "674565950d", "bab4192f1f"]
+      "explicacion": "El ministro Luque pide a los municipios albergues y gestión de riesgos; expertos y vecinos citan quebradas ocupadas, falta de agua y obras locales. Apunta a los GAD; la Secretaría no debe sumarse a la confrontación.",
+      "ids": ["402efed0ab", "99bf60a11d", "82baff0eae", "18e0c6947a", "7c02b1dc22", "c232c443b8", "2472e4d538", "334bcaaf7d"]
     }
   ],
   "rumores": [
     {
-      "titulo": "Video viral anuncia 'tiembla fuerte ahora, prepárense'",
-      "explicacion": "KL videos (22.627 vistas) mezcla el diluvio con un supuesto sismo sin fuente oficial en el texto. Responder solo con información del Instituto Geofísico y de la Secretaría, sin amplificar el video (arts. 61 y 72).",
-      "ids": ["5d94c81cee"]
+      "titulo": "Un pueblo sepultado en San Vicente con más de 47 muertos",
+      "explicacion": "Comentario sin fuente en Coordenadas Alerta afirma que hay un pueblo sepultado y más muertos que los oficiales. Respuesta: balance oficial claro y con hora de fallecidos y desaparecidos en San Vicente (arts. 61 y 72).",
+      "ids": ["67cf54c364"]
     }
   ],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-08", "titulo": "Noboa llega a San Vicente tras el aluvión", "ids": ["aef52e4c14", "cfccb78f90", "2b49145e8f"]}
+  ]
 }
