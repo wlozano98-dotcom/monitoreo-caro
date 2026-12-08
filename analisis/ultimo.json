@@ -1,207 +1,73 @@
 {
   "vinetas": [
-    "Cifras nacionales chocan: SNGR, según El Universo, 72.000 damnificados; El País habla de 165.000 damnificadas; LA17, de 144.000.",
-    "Muertos: 38 (France 24), 40 (Xinhua) y 45 (El Universo con la SNGR); San Vicente, cinco (Teleamazonas) o siete (Ecuavisa).",
-    "Medios bajan de 195 a 127 piezas; YouTube mantiene 15 críticas, sobre todo comentarios: Noboa ausente y en campaña.",
-    "La SNGR figura en pocas notas (albergues en Esmeraldas); la vocería en San Vicente la lleva el ministro Luque. Sin datos de X, TikTok ni Facebook."
+    "Las cifras no cuadran: San Vicente con 4 muertos (Vistazo, Teleamazonas) o 7 (Extra, La Prensa); país 46, 47 o 49.",
+    "Hechos Ecuador Noticias (1.896 vistas) acusa 'silencio oficial' en San Vicente: dice que Gestión de Riesgos mantiene cuatro fallecidos.",
+    "Ministro Luque dice que lo de Manabí pudo prevenirse y pide albergues a municipios; ADN plantea sancionar GAD incumplidos.",
+    "El Universo y Teleamazonas destacan a la Secretaría: 14.361 bienes en Esmeraldas, kits en Molleturo y ayuda en once provincias."
   ],
   "fuentes_vinetas": [
-    [
-      "0badbeb870",
-      "f57aaa0767",
-      "718aaebf6a"
-    ],
-    [
-      "65e2d710f5",
-      "60865a102c",
-      "0badbeb870",
-      "ee80393529",
-      "ad1ad3e586"
-    ],
-    [
-      "5264bafd09",
-      "19f39f5b4d",
-      "f94d149433",
-      "aec10be0d7",
-      "c9350fe991",
-      "ca9ac87c5c"
-    ],
-    [
-      "b73556da1b",
-      "17c88de88e",
-      "b3c45ec95b",
-      "0abbc8d0d7"
-    ]
+    ["635a2e33bc", "89a24b28f7", "00be573e93", "6794240d5b", "a645d0938b", "bbdc91764a", "f010e109d0"],
+    ["dfe205a10d"],
+    ["402efed0ab", "99bf60a11d", "9e5b808e2d"],
+    ["3950abfb0c", "eaa721ca12", "3ea5212eff", "d044fe5a2e"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy parte nacional único: fallecidos, desaparecidos, afectados y damnificados, con hora de corte.",
-      "porque": "Medios citan 38, 40 y 45 muertos y confunden afectados con damnificados (72.000 vs 165.000); el COE pidió evitar cifras sin confirmar.",
-      "base_legal": "Art. 61, 68 y 72",
-      "fuentes": [
-        "0badbeb870",
-        "f57aaa0767",
-        "718aaebf6a",
-        "65e2d710f5",
-        "60865a102c",
-        "d8460e48fe"
-      ]
+      "accion": "Publicar hoy cifra única por cantón, con hora de corte, fallecidos y desaparecidos.",
+      "porque": "San Vicente aparece con 4 muertos (Vistazo, Teleamazonas) y 7 (Extra, La Prensa); Hechos Ecuador habla de silencio oficial.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["635a2e33bc", "89a24b28f7", "00be573e93", "6794240d5b", "dfe205a10d", "420993424c"]
     },
     {
-      "accion": "Coordinar con Celec e Inamhi aviso público diario para cantones aguas abajo del embalse Baba.",
-      "porque": "Baba llegó a nivel histórico de 117,60 m; cinco cantones de Los Ríos se preparan para evacuar; crecida inhabilitó el puente Camarones.",
-      "base_legal": "Art. 23.4, 61 y 62",
-      "fuentes": [
-        "86fa13a28e",
-        "203c65ced8",
-        "166d0af106"
-      ]
+      "accion": "Pedir en el COE Nacional presencia policial y militar en El Tillal contra saqueos.",
+      "porque": "El Diario recoge denuncias de saqueos en la zona cero de San Vicente; los damnificados piden presencia policial y militar.",
+      "base_legal": "Art. 23.5 y 29",
+      "fuentes": ["756a5fe3a6", "76d7c9ab72"]
     },
     {
-      "accion": "Carolina informa en San Vicente y Esmeraldas albergues, kits y registro de damnificados de la SNGR.",
-      "porque": "Comentarios en YouTube reclaman ausencia de autoridades; Esmeraldas suma 13.000 familias afectadas (Ecuavisa); la SNGR aparece en pocas notas.",
-      "base_legal": "Art. 14, 61 y 68",
-      "fuentes": [
-        "c9350fe991",
-        "aec10be0d7",
-        "9a67b78167",
-        "b73556da1b",
-        "17c88de88e"
-      ]
+      "accion": "Emitir lineamiento a GAD de Manabí: albergues equipados y evacuación de quebradas en San Vicente.",
+      "porque": "El Diario cita expertos: el aluvión podría repetirse; Luque pidió a municipios albergues totalmente equipados; alcalde estima cuatro meses de limpieza.",
+      "base_legal": "Art. 13, 23.4 y 62",
+      "fuentes": ["82baff0eae", "99bf60a11d", "3851f46b2a"]
     }
   ],
   "narrativas": [
     {
-      "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Comentarios en YouTube (Expreso, La República, Jairala, Hechos Ecuador) acusan al presidente de no ir a las zonas afectadas y de hacer campaña. Riesgo de que el reclamo de ausencia alcance a la Secretaría si no tiene vocería visible.",
-      "ids": [
-        "5264bafd09",
-        "19f39f5b4d",
-        "21ab2ddec0",
-        "f94d149433",
-        "c9350fe991",
-        "aec10be0d7",
-        "fae0948957",
-        "882230da1b",
-        "8f53e7e788",
-        "7d47acdae8",
-        "e86593e867",
-        "6e3e97d665",
-        "5f646a5c4a",
-        "afcbc58c87",
-        "06f4c5eeaf",
-        "81d343cbe2",
-        "8d8f094486",
-        "dabd0d1443"
-      ]
-    },
-    {
-      "titulo": "Cinco niños sepultados en Santo Domingo",
-      "explicacion": "La muerte de cinco hermanos en Nuevo Israel recorre medios nacionales e internacionales y videos de gran alcance (La República, 55.782 vistas; DW). Abre la pregunta por las viviendas en zonas de riesgo.",
-      "ids": [
-        "7cc8806688",
-        "fce8475638",
-        "627e478e6b",
-        "510346d5df",
-        "986aced699",
-        "e145ced509",
-        "a1b2933621",
-        "ff7d7d0a5c",
-        "e8803d8468",
-        "fd1034324f",
-        "3c8178df12",
-        "0dbfedc30c",
-        "ec5e13c1a4",
-        "72176f01c6",
-        "b2b1ae8464"
-      ]
-    },
-    {
       "titulo": "San Vicente, peor tragedia desde el terremoto",
-      "explicacion": "Medios y videos comparan el aluvión con el terremoto: 80 % de la zona urbana con lodo según Primicias y cifras de víctimas que cambian. Pone a prueba la capacidad de respuesta y la claridad de la información oficial.",
-      "ids": [
-        "afb0918449",
-        "1e3e7d833d",
-        "36cb2e5acd",
-        "05a659a542",
-        "ee80393529",
-        "ad1ad3e586",
-        "2b6300a06d",
-        "d8bca7b2da",
-        "3d15519f1a",
-        "fb33c2e3fb",
-        "e83a64d93f",
-        "a0e1b2bec1"
-      ]
+      "explicacion": "Ecuavisa (29.093 vistas), DW (14.122) y medios nacionales e internacionales dimensionan el aluvión: muertos, desaparecidos, 9.300 afectados, sin agua y bajo lodo. Es el foco donde se juzgará la respuesta del Estado.",
+      "ids": ["e4ce18f839", "0fd305eaac", "e1fc540d47", "dbbf630da4", "62949e6f18", "cdcfee5c01", "758a159f7d", "45cd67c8aa", "dc6216eefa", "6794240d5b", "00be573e93", "2cce0034a9", "ad1ad3e586", "e83a64d93f", "ac43f12639", "fdce329153", "159571ce5c", "78f3643e6a"]
+    },
+    {
+      "titulo": "Las cifras oficiales no cuadran",
+      "explicacion": "Medios publican distintos conteos de muertos en San Vicente (3 a 7) y en el país (40 a 49); Hechos Ecuador Noticias lo lee como silencio oficial. Riesgo directo para la credibilidad de la Secretaría como fuente.",
+      "ids": ["dfe205a10d", "420993424c", "635a2e33bc", "89a24b28f7", "ee80393529", "6794240d5b", "00be573e93", "a645d0938b", "f010e109d0", "5bb1791cdb", "bbdc91764a", "1de3c88c05"]
+    },
+    {
+      "titulo": "El Gobierno abandonó a los inundados",
+      "explicacion": "Comentarios en YouTube (Hechos Ecuador, La República, DW) preguntan dónde está el presidente y acusan campaña en vez de gestión. Bajó en 24 h, pero sigue apuntando al Gobierno central y arrastra a la Secretaría.",
+      "ids": ["dfe205a10d", "369b14b357", "6a2ea16ba9", "7c686173b1", "000fbcf361", "fb6bf36a78", "5264bafd09", "19f39f5b4d", "882230da1b", "c06b02213b", "2da0a42561", "92cca67132", "8f53e7e788", "e3f94c00b0", "d00dc69b31"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Medios recogen kits, bonos, brigadas del IESS, carpas y la prórroga tributaria del SRI, y algunos comentarios defienden al presidente. La visibilidad la llevan el ministro Luque y el COE; la SNGR aparece poco.",
-      "ids": [
-        "4ad7f9a37c",
-        "db3e13bb6c",
-        "306ad9fbf2",
-        "17c88de88e",
-        "0abbc8d0d7",
-        "c18af36a5d",
-        "fb08dea6bb",
-        "7f7f531542",
-        "9fe119ab0a",
-        "0e74baa8db",
-        "970e9c95e7",
-        "4b7018ef47",
-        "b73556da1b",
-        "318ae5ebb8",
-        "7d9815696f",
-        "b3c45ec95b",
-        "30ab3a7ee2",
-        "dc639c0a61",
-        "d15c8cc2df",
-        "deadb81df9",
-        "b6533a041a",
-        "32120feaac"
-      ]
+      "explicacion": "El Universo, Teleamazonas y Diario Extra difunden entregas de la Secretaría (Esmeraldas, Molleturo, once provincias), bono para 550 familias de San Vicente y médicos en Manabí. Oportunidad para mostrar presencia con datos verificables.",
+      "ids": ["d044fe5a2e", "5257effd6c", "3950abfb0c", "a6fe83df03", "eaa721ca12", "c8a5149a97", "8466806994", "3ea5212eff", "88132d84d7", "b73556da1b", "47a9d3d87a", "93566225c8", "31e5872fdf", "829f11abe7", "f70a3b15bc", "3ea5896b22"]
     },
     {
-      "titulo": "Las autoridades locales fallaron en prevención",
-      "explicacion": "Comentarios en redes y una nota sobre Manta señalan a alcaldes y GAD por no hacer obras ni atender advertencias. Disputa de responsabilidades que la Secretaría puede ordenar con información sobre competencias, sin confrontar.",
-      "ids": [
-        "88b3870445",
-        "e6fc23f22d",
-        "28945d397a",
-        "e9c1bd9b5e"
-      ]
+      "titulo": "Culpan a los GAD de no prevenir",
+      "explicacion": "El ministro Luque y ADN señalan a municipios por planes y albergues; expertos citan ocupación de quebradas; vecinos reclaman agua y obras locales. Apunta a los GAD; la Secretaría no debe sumarse a la confrontación.",
+      "ids": ["402efed0ab", "99bf60a11d", "9e5b808e2d", "82baff0eae", "18e0c6947a", "c232c443b8", "e9c1bd9b5e", "e4059fbd1d", "7c02b1dc22"]
     },
     {
-      "titulo": "Los ríos se desbordan en pueblos pequeños",
-      "explicacion": "Medios reportan desbordes en Esmeraldas (13.000 familias afectadas en cuatro cantones, según Ecuavisa), Cotopaxi, Bolívar, Los Ríos y Santo Domingo, con familias incomunicadas o en techos. Presiona por respuesta en cantones con menos cobertura.",
-      "ids": [
-        "5a41bbef4e",
-        "1507d91842",
-        "9a67b78167",
-        "39e085b38f",
-        "b3b2833a43",
-        "3bf317e26b",
-        "24212ff7c4",
-        "a4d12241eb",
-        "80a9da0f65",
-        "0216d6cc88",
-        "6f9c6f51be",
-        "7d825a0b47",
-        "683815b86e",
-        "166d0af106",
-        "e0c0a1fd63",
-        "86ec4cc60a"
-      ]
+      "titulo": "Cinco niños sepultados en Santo Domingo",
+      "explicacion": "La República (74.062 vistas) y medios internacionales llevaron el alud de Nuevo Israel; el 8 de diciembre El Universo cubre el sepelio. Conmoción alta y pedido de solidaridad, sin crítica directa a la Secretaría.",
+      "ids": ["7cc8806688", "07447d2e36", "5ea2ef5e85", "fff843b2a2", "627e478e6b", "b4b0bbce48", "952fe0f8c4", "674565950d", "bab4192f1f"]
     }
   ],
   "rumores": [
     {
-      "titulo": "Video viral anuncia que tiembla fuerte ahora",
-      "explicacion": "Un video de YouTube con 22.627 vistas titula 'Urgente tiembla fuerte ahora, prepárense' junto al diluvio, sin fuente oficial visible. Puede sumar pánico; responder remitiendo a la información sísmica y de alertas oficial (arts. 61 y 72).",
-      "ids": [
-        "5d94c81cee"
-      ]
+      "titulo": "Video viral anuncia 'tiembla fuerte ahora, prepárense'",
+      "explicacion": "KL videos (22.627 vistas) mezcla el diluvio con un supuesto sismo sin fuente oficial en el texto. Responder solo con información del Instituto Geofísico y de la Secretaría, sin amplificar el video (arts. 61 y 72).",
+      "ids": ["5d94c81cee"]
     }
   ],
   "hitos": []
