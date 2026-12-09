@@ -1,76 +1,76 @@
 {
   "vinetas": [
-    "Cifras de San Vicente difieren: medios dan 4, 6, 7 o 9 muertos; Ecuavisa recoge familias que reportan más víctimas.",
-    "Nuevo frente en Santa Elena: cuatro muertos arrastrados por un río; Extra dice que eran trabajadores de la salud.",
-    "Primicias: 7 de cada 10 albergues evaluados en Guayas incumplen condiciones mínimas; hay más de 690 albergados (El Universo).",
-    "Medios positivos suben de 17 a 35 y YouTube crítico baja de 12 a 3; sin X, TikTok ni Facebook."
+    "Fallecidos pasan de 47 (corte de Carolina, 07:20) a 55 según El Universo; medios extranjeros ya replican el 55.",
+    "Ecuavisa: familias de San Vicente reportan más víctimas que el registro oficial; medios difunden afectados entre 110.000 y 184.450.",
+    "Tres menores murieron en deslizamiento en Balerio Estacio, Guayaquil; Metro y Radio Pichincha: Riesgos evalúa reubicar 15 familias.",
+    "Primicias: 7 de cada 10 albergues evaluados en Guayas no cumplen condiciones mínimas; 645 personas siguen albergadas en San Vicente."
   ],
   "fuentes_vinetas": [
-    ["4b0ced3cbb", "cd5e398a86", "2ace5312ab", "5bd722f277", "e3b190a3d7"],
-    ["4988234849", "d6d8624c51", "595b9c6ba6"],
-    ["ffd9f8a322", "97b0fa5a19"],
-    []
+    ["bff2af3055", "dbe87712eb", "d6e35d406a", "9e3954ea91", "80233ed0a4"],
+    ["e3b190a3d7", "e62f6f6dbb", "ac277fdfd4", "cd7f48024c"],
+    ["e3e200efa5", "69da62bdb5", "c91142923f", "e86f9a8f47"],
+    ["ffd9f8a322", "ad2398832f"]
   ],
   "acciones": [
     {
-      "accion": "Mensaje 'no cruce ríos crecidos' en radios de El Oro, Azuay, Loja, Santa Elena.",
-      "porque": "Cuatro muertos en auto arrastrado por río en Santa Elena; pronóstico de lluvias más intensas hoy en El Oro, Azuay y Loja.",
-      "base_legal": "Art. 61",
-      "fuentes": ["595b9c6ba6", "4988234849", "d6d8624c51", "8ffa4c6e8b", "f5004b7e9c"]
-    },
-    {
-      "accion": "Publicar fallecidos y desaparecidos de San Vicente con hora de corte, en web SNGR.",
-      "porque": "Medios dan 4, 6, 7 o 9 muertos y de 12 a 20 desaparecidos; Ecuavisa: familias reportan más víctimas.",
+      "accion": "Publicar hoy en web y redes de la SNGR la cifra consolidada con hora de corte.",
+      "porque": "Circulan 47 fallecidos (corte 07:20) y 55; Ecuavisa recoge que familias de San Vicente reportan más víctimas que el registro.",
       "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["4b0ced3cbb", "cd5e398a86", "2ace5312ab", "5bd722f277", "4f22d13f59", "92a3425bb8", "e3b190a3d7", "dfe205a10d"]
+      "fuentes": ["bff2af3055", "d6e35d406a", "e3b190a3d7"]
     },
     {
-      "accion": "Emitir lineamiento de condiciones mínimas y verificar albergues de Guayas con COE provincial.",
-      "porque": "Primicias: 7 de cada 10 albergues evaluados en Guayas incumplen mínimos; más de 690 personas siguen albergadas en Guayas y Manabí.",
-      "base_legal": "Art. 13, 14 y 23.4",
-      "fuentes": ["ffd9f8a322", "97b0fa5a19"]
+      "accion": "Emitir lineamientos de condiciones mínimas de albergues y apoyar subsidiariamente a Guayas.",
+      "porque": "Primicias: 7 de cada 10 albergues evaluados en Guayas no cumplen condiciones mínimas; Riesgos evalúa reubicar 15 familias en Balerio Estacio.",
+      "base_legal": "Art. 13, 14 y 21.4",
+      "fuentes": ["ffd9f8a322", "69da62bdb5", "c91142923f"]
+    },
+    {
+      "accion": "Campaña con medios costeros sobre el repunte de lluvias previsto desde el 17 de diciembre.",
+      "porque": "Erfen prevé repunte en la Costa desde el 17 de diciembre y El Niño fuerte hasta marzo; Inamhi alerta 41 cantones de 12 provincias.",
+      "base_legal": "Art. 61 y 62",
+      "fuentes": ["d4aa8e6b79", "7c595f0c29", "70b824efda"]
     }
   ],
   "narrativas": [
     {
-      "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "Medios dan de 4 a 9 muertos en San Vicente y de 45 a 49 en el país; Ecuavisa recoge familias que reportan más víctimas que el registro oficial. Es el principal riesgo para la credibilidad de la Secretaría como fuente.",
-      "ids": ["e3b190a3d7", "dfe205a10d", "67cf54c364", "4b0ced3cbb", "cd5e398a86", "2ace5312ab", "4f22d13f59", "5bd722f277", "92a3425bb8", "f010e109d0", "8d35858e44", "82528363b5"]
-    },
-    {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, Metro, FM Mundo, TC y Teleamazonas difunden el bono para 550 familias de San Vicente, 1.500 kits de la Secretaría y la coordinación de Carolina con las Fuerzas Armadas. Oportunidad de mostrar presencia con datos verificables.",
-      "ids": ["7ad595e1f2", "33a0f1e1f7", "60555ef7df", "14307b01f3", "686ebf5a0a", "5b3dac2dff", "79bcd90955", "1daedbd7af", "d7a9577dfa", "f056b8841d", "634dc328b7", "6a229c7ddf", "d72be0453b", "99fb319e7d", "a6fe83df03", "d044fe5a2e", "f55202d4f9", "4bb9bce9f9", "5257effd6c"]
-    },
-    {
-      "titulo": "San Vicente, peor tragedia desde el terremoto",
-      "explicacion": "Radio Pichincha cita daños mayores que en 2016 y comunidades incomunicadas; Teleamazonas dice que el 80 % del cantón quedó bajo lodo y AL ROJO ECUADOR y Ecuavisa suman miles de vistas. Es donde se juzga la respuesta del Estado.",
-      "ids": ["d6568cf981", "4563222607", "6a2eef686c", "a7742802eb", "2f336606a5", "62949e6f18", "dbbf630da4", "0761271f0d", "956ed04ce7", "538f35c193", "4ea098ad91", "a0dff401d9", "17b0b70ba1"]
+      "explicacion": "La empujan El Universo, TC Televisión y FM Mundo con kits, bonos, brigadas médicas y el plan de vivienda para San Vicente. Oportunidad para la Secretaría si muestra su papel en la coordinación.",
+      "ids": ["1592371c95", "f7b42257df", "616c95866a", "f4111b0f31", "5d65efb4ed", "32043deb2f", "919c9f7b41", "7ad595e1f2", "33a0f1e1f7", "a2d32649bb", "634dc328b7", "6a229c7ddf", "055c7a02ee", "4e169ab73c", "0e72cd8b9b", "99fb319e7d", "d72be0453b", "f0bce7753f", "d7a9577dfa", "1daedbd7af"]
     },
     {
       "titulo": "Noboa llega a San Vicente, cuatro días después",
-      "explicacion": "Más de una decena de medios cubren la visita y el anuncio de viviendas si el Municipio dona terreno; El Diario subraya la demora. Arrastra a todo el Gobierno; la Secretaría gana si muestra lo que ya estaba en territorio.",
-      "ids": ["cfccb78f90", "7bc5afc271", "aef52e4c14", "805134219c", "e0e7334af2", "6baab222ec", "a9f436be35", "ef1cc62eea", "688f473315", "7a14682bac", "c1ec8c2d46", "2b49145e8f", "c8d090caad", "a24fa157ce", "b19869dc6c", "d72be0453b", "99fb319e7d"]
+      "explicacion": "La prensa nacional cubrió el recorrido presidencial; El Diario subrayó que llegó cuatro días después del aluvión. Da visibilidad de alto nivel pero instala la pregunta por la oportunidad de la respuesta.",
+      "ids": ["cfccb78f90", "7bc5afc271", "805134219c", "b19869dc6c", "a24fa157ce", "c8d090caad", "2b49145e8f", "c1ec8c2d46", "d5aa48b421", "aef52e4c14", "7a14682bac", "688f473315", "a9f436be35", "ef1cc62eea", "638889a76f", "e0e7334af2", "6baab222ec", "46fb3ff577"]
     },
     {
       "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Comentarios en YouTube acusan falta de planes de contingencia; El Mercurio reporta Molleturo sin recursos y El Diario familias de Tosagua que salen en canoa por comida. Bajó en redes, pero apunta al Gobierno central y alcanza a la Secretaría.",
-      "ids": ["28518a2304", "6a2ea16ba9", "1a8c3e4be5", "7348ce65a3", "7c686173b1", "ebdb594994", "eb73b3fac0", "afbf91c604", "fc39699a3c"]
+      "explicacion": "Viene de canales de YouTube y comentarios críticos al Gobierno central (falta de plan de prevención, reconstrucción). Aún no apunta a la Secretaría por nombre, pero puede trasladarse a ella.",
+      "ids": ["efd4e149a4", "28518a2304", "4c07d1e080", "e90501c9ac", "37a13169f6", "7348ce65a3", "1251713083"]
     },
     {
       "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "Teleamazonas, El Mercurio y Extra cubren propuestas en la Asamblea para sancionar o fiscalizar a alcaldes sin planes de riesgo; vecinos reclaman agua en Cuenca y un paso sobre el río Rircay. Apunta a los GAD; la Secretaría no debe sumarse a la confrontación.",
-      "ids": ["eeebe83fd9", "b5cb8a480f", "9e5b808e2d", "2472e4d538", "334bcaaf7d", "fd57241b14", "ca547ff8b2"]
+      "explicacion": "El oficialismo propone en la Asamblea sancionar a alcaldes sin planes de gestión de riesgos, mientras municipios alegan falta de recursos. La Secretaría debe mantenerse en rol técnico y no tomar partido.",
+      "ids": ["eeebe83fd9", "6f0267894f", "e497bcf666", "b5875200b2", "053167d536"]
+    },
+    {
+      "titulo": "Las cifras oficiales no cuadran",
+      "explicacion": "Ecuavisa recogió familias de San Vicente que reportan más víctimas que el registro oficial, y un comentario afirma que hay más muertos. Riesgo directo para la credibilidad de los reportes de Carolina.",
+      "ids": ["e3b190a3d7", "e6f38c65a0", "baa4a1797c"]
+    },
+    {
+      "titulo": "Municipios y ciudadanía activan la solidaridad",
+      "explicacion": "Quito, Cuenca, Guayaquil, fundaciones y comercios organizan acopio para Manabí, Esmeraldas y Molleturo. Oportunidad de canalizar la ayuda con lineamientos de la Secretaría.",
+      "ids": ["172c658b58", "c387826369", "7b4ab567f3", "b5d094588c", "1d2bb37101", "8d197b5209", "5e607454ba", "d873bb1183", "7d8a20118f", "6225ba1390", "871980cc0a", "993746ea3f"]
     }
   ],
   "rumores": [
     {
-      "titulo": "Un pueblo sepultado en San Vicente con muchos más muertos",
-      "explicacion": "Un comentario en YouTube afirma sin fuente que hay un pueblo sepultado y que los muertos superan los 47. Respuesta sugerida: cifra oficial de fallecidos y desaparecidos de San Vicente con hora de corte (arts. 61 y 72).",
-      "ids": ["67cf54c364"]
+      "titulo": "Hay un pueblo sepultado en San Vicente",
+      "explicacion": "Comentario en YouTube de Teleamazonas sin fuente, de alcance bajo. Respuesta: publicar el corte oficial de fallecidos y desaparecidos de San Vicente con hora (arts. 61 y 72).",
+      "ids": ["e6f38c65a0"]
     }
   ],
   "hitos": [
-    {"dia": "2026-12-08", "titulo": "Cuatro muertos arrastrados por río en Santa Elena", "ids": ["4988234849", "d6d8624c51", "595b9c6ba6"]}
+    {"dia": "2026-12-09", "titulo": "Deslizamiento mata a tres menores en Guayaquil", "ids": ["e3e200efa5", "69da62bdb5", "c91142923f"]}
   ]
 }
