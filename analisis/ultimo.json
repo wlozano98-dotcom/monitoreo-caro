@@ -1,28 +1,28 @@
 {
   "vinetas": [
-    "Noboa llegó a San Vicente; El Diario recalca que fue cuatro días después del aluvión. Críticas en YouTube bajan de 16 a 8.",
-    "San Vicente: los medios difieren, 4 a 7 muertos y 10 a 20 desaparecidos; Hechos Ecuador (12.917 vistas) acusa silencio oficial.",
-    "Medios destacan entregas de la Secretaría: 1.500 kits y bonos en San Vicente (TC) y 14.361 bienes en Esmeraldas.",
-    "Nuevo foco en Bolívar: crecida del río Caluma inunda recintos y arrastra una vivienda; Jimmy Jairala suma 2.458 vistas."
+    "San Vicente: Secretaría citada con 4 muertos; alcalde y El Universo dan 7 y unos 20 desaparecidos.",
+    "Hechos Ecuador (12.917 vistas) titula 'silencio oficial'; críticas en YouTube bajan de 16 a 8 en 24 h.",
+    "Noboa llegó a San Vicente; El Diario subraya que fue cuatro días después del aluvión.",
+    "Nuevo foco en Bolívar: crecida del río Caluma inunda recintos y arrastra una vivienda; Jairala suma 2.458 vistas."
   ],
   "fuentes_vinetas": [
+    ["dfe205a10d", "4f22d13f59", "2ace5312ab", "cd5e398a86", "1a81cc8eee"],
+    ["dfe205a10d"],
     ["aef52e4c14", "cfccb78f90", "2b49145e8f"],
-    ["1a81cc8eee", "cd5e398a86", "2ace5312ab", "4f22d13f59", "e1fc540d47", "dfe205a10d"],
-    ["79bcd90955", "3950abfb0c", "a6fe83df03", "eaa721ca12"],
     ["8be2313114", "b11c9de303", "b156a1e1da", "fe18e98563"]
   ],
   "acciones": [
     {
-      "accion": "Publicar con el COE cantonal un corte único y con hora de San Vicente.",
-      "porque": "Medios dan 4, 6 o 7 muertos y 10 a 20 desaparecidos; Hechos Ecuador (12.917 vistas) habla de silencio oficial.",
+      "accion": "Publicar hoy con el COE cantonal un corte único y con hora de San Vicente.",
+      "porque": "Hechos Ecuador dice que la Secretaría mantiene 4 fallecidos; alcalde y medios ya dan 6 o 7 y 12 a 20 desaparecidos.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["1a81cc8eee", "cd5e398a86", "2ace5312ab", "4f22d13f59", "dfe205a10d"]
+      "fuentes": ["dfe205a10d", "4f22d13f59", "2ace5312ab", "cd5e398a86", "1a81cc8eee"]
     },
     {
       "accion": "Pedir al COE de San Vicente la ruta de ayuda a comunidades incomunicadas y difundirla.",
       "porque": "Radio Pichincha recoge que varias comunidades siguen incomunicadas y hay dificultades para coordinar la entrega de ayuda.",
       "base_legal": "Art. 13 y 14",
-      "fuentes": ["d6568cf981", "e4ce18f839"]
+      "fuentes": ["d6568cf981"]
     },
     {
       "accion": "Ofrecer apoyo subsidiario al COE de Caluma y difundir la alerta por crecida.",
@@ -35,32 +35,32 @@
     {
       "titulo": "San Vicente, peor tragedia desde el terremoto",
       "explicacion": "Ecuavisa, AL ROJO ECUADOR, DW y medios nacionales dimensionan el aluvión; Radio Pichincha cita daños mayores que en 2016 y comunidades incomunicadas. Es el foco donde se juzga la respuesta del Estado.",
-      "ids": ["d6568cf981", "2ace5312ab", "4f22d13f59", "0fd305eaac", "e1fc540d47", "dbbf630da4", "58c9deb739", "0761271f0d", "9240f65cf8", "14beaeb5db", "2f336606a5"]
+      "ids": ["d6568cf981", "2ace5312ab", "4f22d13f59", "0fd305eaac", "e1fc540d47", "dbbf630da4", "58c9deb739", "0761271f0d", "9240f65cf8", "14beaeb5db", "2f336606a5", "a7742802eb", "62949e6f18"]
     },
     {
       "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "Medios dan entre 4 y 7 muertos en San Vicente y 46 o 47 en el país; Hechos Ecuador Noticias lo presenta como silencio oficial. Riesgo directo para la credibilidad de la Secretaría como fuente.",
-      "ids": ["dfe205a10d", "1a81cc8eee", "cd5e398a86", "2ace5312ab", "4f22d13f59", "a645d0938b", "d94ddbc501", "81c661dcef", "67cf54c364"]
+      "explicacion": "Medios dan entre 4 y 7 muertos en San Vicente y 46 o 47 en el país; Hechos Ecuador Noticias dice que la Secretaría se quedó en cuatro y lo llama silencio oficial. Riesgo directo para la credibilidad de la Secretaría como fuente.",
+      "ids": ["dfe205a10d", "1a81cc8eee", "cd5e398a86", "2ace5312ab", "4f22d13f59", "6feb50cafc", "a645d0938b", "d94ddbc501", "81c661dcef", "67cf54c364"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, Extra, Metro, FM Mundo y TC difunden bono de contingencia para 550 familias de San Vicente, kits de la Secretaría y médicos en Manabí. Oportunidad de mostrar presencia con datos verificables.",
+      "explicacion": "El Universo, Extra, Metro, FM Mundo y TC difunden bono de contingencia para 550 familias de San Vicente, 1.500 kits de la Secretaría y 14.361 bienes en Esmeraldas. Oportunidad de mostrar presencia con datos verificables.",
       "ids": ["d044fe5a2e", "5257effd6c", "686ebf5a0a", "d3394a12a5", "94daf38f1c", "79bcd90955", "a6fe83df03", "3950abfb0c", "eaa721ca12", "3ea5212eff", "88132d84d7", "8466806994", "22c4cc4b4a", "1763b115e6"]
     },
     {
       "titulo": "Noboa llega a San Vicente, cuatro días después",
       "explicacion": "Primicias, La República y El Diario cubren la llegada del presidente a Manabí; El Diario subraya la demora. Puede cerrar el reclamo de ausencia o reavivar el de tardanza, que arrastra a todo el Gobierno.",
-      "ids": ["aef52e4c14", "cfccb78f90", "2b49145e8f"]
+      "ids": ["aef52e4c14", "cfccb78f90", "2b49145e8f", "dcbabb8ccc"]
     },
     {
       "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Comentarios en YouTube (Hechos Ecuador, DW, Ecuavisa, Coordenadas Alerta) preguntan por el presidente y acusan falta de prevención; El Mercurio reporta Molleturo sin recursos. Bajó en 24 h, pero apunta al Gobierno central y alcanza a la Secretaría.",
-      "ids": ["7348ce65a3", "1a8c3e4be5", "7c686173b1", "6a2ea16ba9", "000fbcf361", "fb6bf36a78", "369b14b357", "92cca67132", "fd20fbc1ee", "28518a2304", "ebdb594994"]
+      "explicacion": "Comentarios en YouTube (Hechos Ecuador, DW, Ecuavisa) acusan falta de prevención y desinterés; El Mercurio reporta Molleturo sin recursos. Bajó en 24 h, pero apunta al Gobierno central y alcanza a la Secretaría.",
+      "ids": ["7348ce65a3", "1a8c3e4be5", "7c686173b1", "6a2ea16ba9", "28518a2304", "ebdb594994", "3c4bdbea72"]
     },
     {
       "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "El ministro Luque pide a los municipios albergues y gestión de riesgos; expertos y vecinos citan quebradas ocupadas, falta de agua y obras locales. Apunta a los GAD; la Secretaría no debe sumarse a la confrontación.",
-      "ids": ["402efed0ab", "99bf60a11d", "82baff0eae", "18e0c6947a", "7c02b1dc22", "c232c443b8", "2472e4d538", "334bcaaf7d"]
+      "explicacion": "ADN plantea sanciones a GAD que incumplieron sus planes; vecinos reclaman agua en Cuenca y un paso sobre el río Rircay. Apunta a los GAD; la Secretaría no debe sumarse a la confrontación.",
+      "ids": ["9e5b808e2d", "2472e4d538", "334bcaaf7d", "ca547ff8b2"]
     }
   ],
   "rumores": [
