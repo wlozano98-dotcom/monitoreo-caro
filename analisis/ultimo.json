@@ -1,76 +1,68 @@
 {
   "vinetas": [
-    "El Universo da 55 fallecidos y 88.073 damnificados; el corte de Carolina (07:20) decía 47. Medios extranjeros replican 55.",
-    "Afectados difieren según el medio: 110.000 (CRprensa), 184.450 (El Diario Ecuador); Ecuavisa: familias de San Vicente reportan más víctimas.",
-    "Tres menores murieron en Balerio Estacio, Guayaquil; Metro y Radio Pichincha: Gestión de Riesgos evalúa reubicar 15 familias.",
-    "San Vicente sigue inundado: 645 personas en albergue del mercado y 250 familias de Salinas piden maquinaria, agua y techo."
+    "Fallecidos: El Universo, Xinhua y Exitosa (citando a la SNGR) dicen 55; el editorial de Radio Pichincha aún usa 47.",
+    "En redes, Hechos Ecuador (2.212 vistas) instala que en Puerto López las autoridades brillan por su ausencia; apunta al Gobierno central.",
+    "Piezas críticas en medios suben de 3 a 7; Radio Pichincha editorializa las responsabilidades del Gobierno a cuatro meses de la alerta roja.",
+    "Erfen: El Niño en fase madura y repunte de lluvias costeras desde el 17; Ecuavisa: 2.500 familias aisladas en Cotopaxi."
   ],
   "fuentes_vinetas": [
-    ["d6e35d406a", "bff2af3055", "dbe87712eb", "9e3954ea91", "80233ed0a4"],
-    ["e62f6f6dbb", "ac277fdfd4", "e3b190a3d7"],
-    ["e3e200efa5", "69da62bdb5", "c91142923f", "e86f9a8f47"],
-    ["e514405400", "ad2398832f", "c4c9540f29"]
+    ["d6e35d406a", "9a36390141", "6c5a036692", "80ebc57f28", "bff2af3055"],
+    ["6ea5d9b860", "09a6906eb6", "a2264b6029"],
+    ["80ebc57f28", "6da574f606", "815045bc35"],
+    ["d4aa8e6b79", "1c835e5c74", "500383aed7", "5cfbcda3b6"]
   ],
   "acciones": [
     {
-      "accion": "Publicar esta noche en web y redes la cifra consolidada de fallecidos y afectados con hora.",
-      "porque": "Circulan 47 (corte 07:20) y 55 fallecidos, y afectados entre 110.000 y 184.450; Ecuavisa: familias reportan más víctimas.",
+      "accion": "Publicar hoy en web y redes un corte único de fallecidos, afectados y damnificados, con hora.",
+      "porque": "Coexisten 47 (corte de Carolina, 07:20 del 9) y 55 (El Universo, Xinhua); Ecuavisa: familias de San Vicente reportan más víctimas.",
       "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["bff2af3055", "d6e35d406a", "e62f6f6dbb", "ac277fdfd4", "e3b190a3d7"]
+      "fuentes": ["bff2af3055", "d6e35d406a", "9a36390141", "80ebc57f28", "e3b190a3d7"]
     },
     {
-      "accion": "Ofrecer al COE cantonal de San Vicente apoyo subsidiario para Salinas: agua, botas, albergue.",
-      "porque": "El Comercio: 250 familias de Salinas piden maquinaria, agua, botas y espacio; 645 personas siguen en el albergue del mercado.",
-      "base_legal": "Art. 13, 14 y 21.4",
-      "fuentes": ["c4c9540f29", "ad2398832f", "e514405400"]
+      "accion": "Ofrecer al COE de Puerto López apoyo subsidiario y difundir la presencia técnica SNGR.",
+      "porque": "Tormenta de casi cinco horas desbordó ríos en Puerto López y Ayampe; video de Hechos Ecuador (2.212 vistas) denuncia ausencia de autoridades.",
+      "base_legal": "Art. 13, 21.4 y 61",
+      "fuentes": ["6ea5d9b860", "393366cda1", "eb0c45b3e5", "8554c88b0f"]
     },
     {
-      "accion": "Emitir lineamientos de albergues y laderas a GAD de Guayas antes del repunte del 17.",
-      "porque": "Primicias: 7 de 10 albergues evaluados en Guayas no cumplen mínimos; Erfen prevé repunte costero desde el 17 de diciembre.",
-      "base_legal": "Art. 13, 14, 23.4 y 61",
-      "fuentes": ["ffd9f8a322", "69da62bdb5", "d4aa8e6b79", "7c595f0c29"]
+      "accion": "Pedir al COE de Cotopaxi plan de abastecimiento para familias aisladas; ofrecer apoyo subsidiario.",
+      "porque": "Ecuavisa: 2.500 familias aisladas por colapso de puentes en Cotopaxi; El Universo: activan puesto de comando en La Maná.",
+      "base_legal": "Art. 13, 14, 21.4 y 29",
+      "fuentes": ["5cfbcda3b6", "42bae1d282", "dc1b5310f5"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "La empujan El Universo, TC Televisión y FM Mundo con kits, planta potabilizadora para Esmeraldas, maquinaria para Ayampe y ayuda en Rocafuerte y Portoviejo. Oportunidad si la Secretaría muestra su papel coordinador.",
-      "ids": ["1592371c95", "f7b42257df", "616c95866a", "f4111b0f31", "5d65efb4ed", "32043deb2f", "919c9f7b41", "7ad595e1f2", "33a0f1e1f7", "a2d32649bb", "634dc328b7", "6a229c7ddf", "055c7a02ee", "4e169ab73c", "0e72cd8b9b", "99fb319e7d", "d72be0453b", "f0bce7753f", "d7a9577dfa", "1daedbd7af"]
-    },
-    {
-      "titulo": "Noboa llega a San Vicente, cuatro días después",
-      "explicacion": "La prensa nacional cubrió el recorrido presidencial; El Diario subrayó que llegó cuatro días después del aluvión. Da visibilidad de alto nivel pero instala la pregunta por la oportunidad de la respuesta.",
-      "ids": ["cfccb78f90", "7bc5afc271", "805134219c", "b19869dc6c", "a24fa157ce", "c8d090caad", "2b49145e8f", "c1ec8c2d46", "d5aa48b421", "aef52e4c14", "7a14682bac", "688f473315", "a9f436be35", "ef1cc62eea", "638889a76f", "e0e7334af2", "6baab222ec", "46fb3ff577"]
+      "explicacion": "El Universo, TC Televisión, Ecuavisa y El Comercio cubren albergues en San Vicente, puentes Bailey en Ayampe y la toma de la vía Alóag–Santo Domingo. Oportunidad si la Secretaría muestra su papel coordinador.",
+      "ids": ["1592371c95", "f7b42257df", "616c95866a", "f4111b0f31", "5d65efb4ed", "32043deb2f", "919c9f7b41", "634dc328b7", "6a229c7ddf", "055c7a02ee", "4e169ab73c", "0e72cd8b9b", "99fb319e7d", "d72be0453b", "1daedbd7af", "52917532ea", "3793e5a6b8", "5bd9f3737d", "91da0405ad", "ee03cc0575", "a99a0589dd", "c4897b3f93", "42bae1d282", "39beb5221f", "a1f28f4036", "6f9ab622e2", "d6bdfb7a52"]
     },
     {
       "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Viene de canales de YouTube y comentarios críticos al Gobierno central (falta de prevención, obras paralizadas). Aún no apunta a la Secretaría por nombre, pero puede trasladarse a ella.",
-      "ids": ["efd4e149a4", "28518a2304", "4c07d1e080", "e90501c9ac", "37a13169f6", "7348ce65a3", "1251713083"]
+      "explicacion": "Crece en YouTube (Hechos Ecuador, Ecuador En Directo) y en el editorial de Radio Pichincha: ausencia de autoridades, falta de prevención, censura en un canal incautado. Apunta al Gobierno central; puede trasladarse a la Secretaría.",
+      "ids": ["efd4e149a4", "4c07d1e080", "e90501c9ac", "37a13169f6", "1251713083", "6ea5d9b860", "09a6906eb6", "a2264b6029", "9de87cf285", "35502285bc", "80ebc57f28", "6da574f606", "815045bc35", "45fd3e9db2"]
     },
     {
       "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "El oficialismo propone en la Asamblea sancionar a alcaldes sin planes de gestión de riesgos, mientras municipios alegan falta de recursos. La Secretaría debe mantenerse en rol técnico y no tomar partido.",
-      "ids": ["eeebe83fd9", "6f0267894f", "e497bcf666", "b5875200b2", "053167d536"]
+      "explicacion": "El oficialismo propone sancionar a alcaldes sin planes, y moradores de Rocafuerte y Charapotó reclaman atención municipal. La Secretaría debe mantenerse en rol técnico y no tomar partido.",
+      "ids": ["6f0267894f", "e497bcf666", "b5875200b2", "053167d536", "8ace75c40b", "72091d8811", "47ef3caed9", "be0ec481ad", "8f1a8b6ab3"]
     },
     {
       "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "Ecuavisa recogió familias de San Vicente que reportan más víctimas que el registro oficial, y un comentario afirma que hay más muertos. Riesgo directo para la credibilidad de los reportes de Carolina.",
-      "ids": ["e3b190a3d7", "e6f38c65a0", "baa4a1797c"]
+      "explicacion": "Circulan 47 y 55 fallecidos al mismo tiempo, y Ecuavisa recogió familias de San Vicente que reportan más víctimas que el registro. Riesgo directo para la credibilidad de los reportes de Carolina.",
+      "ids": ["e3b190a3d7", "e6f38c65a0", "baa4a1797c", "d6e35d406a", "bff2af3055", "6c5a036692", "80ebc57f28"]
+    },
+    {
+      "titulo": "Lo peor de El Niño está por venir",
+      "explicacion": "Erfen y expertos citados por Ecuavisa, El Universo y Primicias dicen que el fenómeno está en su fase más intensa y que las lluvias repuntan desde el 17. Oportunidad para que la Secretaría lidere la preparación.",
+      "ids": ["d4aa8e6b79", "1c835e5c74", "500383aed7", "d90a1adbb6", "0c17e6ed49", "659d9b7aa2", "9d5b50d1ad", "ee5c9b9bbd"]
     },
     {
       "titulo": "Municipios y ciudadanía activan la solidaridad",
-      "explicacion": "Quito, Cuenca, Guayaquil, fundaciones y comercios organizan acopio para Manabí, Esmeraldas y Molleturo. Oportunidad de canalizar la ayuda con lineamientos de la Secretaría.",
-      "ids": ["172c658b58", "c387826369", "7b4ab567f3", "b5d094588c", "1d2bb37101", "8d197b5209", "5e607454ba", "d873bb1183", "7d8a20118f", "6225ba1390", "871980cc0a", "993746ea3f"]
+      "explicacion": "Quito prepara 2.000 kits para Manabí y fundaciones y comercios organizan acopio. Oportunidad de canalizar la ayuda con lineamientos de la Secretaría.",
+      "ids": ["172c658b58", "c387826369", "7b4ab567f3", "b5d094588c", "1d2bb37101", "d873bb1183", "7d8a20118f", "6225ba1390", "245e12d8ad", "94cbad5d34"]
     }
   ],
-  "rumores": [
-    {
-      "titulo": "Hay un pueblo sepultado en San Vicente",
-      "explicacion": "Comentario en YouTube de Teleamazonas sin fuente, de alcance bajo. Respuesta: publicar el corte oficial de fallecidos y desaparecidos de San Vicente con hora (arts. 61 y 72).",
-      "ids": ["e6f38c65a0"]
-    }
-  ],
-  "hitos": [
-    {"dia": "2026-12-09", "titulo": "Deslizamiento mata a tres menores en Guayaquil", "ids": ["e3e200efa5", "69da62bdb5", "c91142923f"]}
-  ]
+  "rumores": [],
+  "hitos": []
 }
