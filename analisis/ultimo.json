@@ -1,40 +1,40 @@
 {
   "vinetas": [
-    "Fallecidos pasan de 47 (corte de Carolina, 07:20) a 55 según El Universo; medios extranjeros ya replican el 55.",
-    "Ecuavisa: familias de San Vicente reportan más víctimas que el registro oficial; medios difunden afectados entre 110.000 y 184.450.",
-    "Tres menores murieron en deslizamiento en Balerio Estacio, Guayaquil; Metro y Radio Pichincha: Riesgos evalúa reubicar 15 familias.",
-    "Primicias: 7 de cada 10 albergues evaluados en Guayas no cumplen condiciones mínimas; 645 personas siguen albergadas en San Vicente."
+    "El Universo da 55 fallecidos y 88.073 damnificados; el corte de Carolina (07:20) decía 47. Medios extranjeros replican 55.",
+    "Afectados difieren según el medio: 110.000 (CRprensa), 184.450 (El Diario Ecuador); Ecuavisa: familias de San Vicente reportan más víctimas.",
+    "Tres menores murieron en Balerio Estacio, Guayaquil; Metro y Radio Pichincha: Gestión de Riesgos evalúa reubicar 15 familias.",
+    "San Vicente sigue inundado: 645 personas en albergue del mercado y 250 familias de Salinas piden maquinaria, agua y techo."
   ],
   "fuentes_vinetas": [
-    ["bff2af3055", "dbe87712eb", "d6e35d406a", "9e3954ea91", "80233ed0a4"],
-    ["e3b190a3d7", "e62f6f6dbb", "ac277fdfd4", "cd7f48024c"],
+    ["d6e35d406a", "bff2af3055", "dbe87712eb", "9e3954ea91", "80233ed0a4"],
+    ["e62f6f6dbb", "ac277fdfd4", "e3b190a3d7"],
     ["e3e200efa5", "69da62bdb5", "c91142923f", "e86f9a8f47"],
-    ["ffd9f8a322", "ad2398832f"]
+    ["e514405400", "ad2398832f", "c4c9540f29"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy en web y redes de la SNGR la cifra consolidada con hora de corte.",
-      "porque": "Circulan 47 fallecidos (corte 07:20) y 55; Ecuavisa recoge que familias de San Vicente reportan más víctimas que el registro.",
+      "accion": "Publicar esta noche en web y redes la cifra consolidada de fallecidos y afectados con hora.",
+      "porque": "Circulan 47 (corte 07:20) y 55 fallecidos, y afectados entre 110.000 y 184.450; Ecuavisa: familias reportan más víctimas.",
       "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["bff2af3055", "d6e35d406a", "e3b190a3d7"]
+      "fuentes": ["bff2af3055", "d6e35d406a", "e62f6f6dbb", "ac277fdfd4", "e3b190a3d7"]
     },
     {
-      "accion": "Emitir lineamientos de condiciones mínimas de albergues y apoyar subsidiariamente a Guayas.",
-      "porque": "Primicias: 7 de cada 10 albergues evaluados en Guayas no cumplen condiciones mínimas; Riesgos evalúa reubicar 15 familias en Balerio Estacio.",
+      "accion": "Ofrecer al COE cantonal de San Vicente apoyo subsidiario para Salinas: agua, botas, albergue.",
+      "porque": "El Comercio: 250 familias de Salinas piden maquinaria, agua, botas y espacio; 645 personas siguen en el albergue del mercado.",
       "base_legal": "Art. 13, 14 y 21.4",
-      "fuentes": ["ffd9f8a322", "69da62bdb5", "c91142923f"]
+      "fuentes": ["c4c9540f29", "ad2398832f", "e514405400"]
     },
     {
-      "accion": "Campaña con medios costeros sobre el repunte de lluvias previsto desde el 17 de diciembre.",
-      "porque": "Erfen prevé repunte en la Costa desde el 17 de diciembre y El Niño fuerte hasta marzo; Inamhi alerta 41 cantones de 12 provincias.",
-      "base_legal": "Art. 61 y 62",
-      "fuentes": ["d4aa8e6b79", "7c595f0c29", "70b824efda"]
+      "accion": "Emitir lineamientos de albergues y laderas a GAD de Guayas antes del repunte del 17.",
+      "porque": "Primicias: 7 de 10 albergues evaluados en Guayas no cumplen mínimos; Erfen prevé repunte costero desde el 17 de diciembre.",
+      "base_legal": "Art. 13, 14, 23.4 y 61",
+      "fuentes": ["ffd9f8a322", "69da62bdb5", "d4aa8e6b79", "7c595f0c29"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "La empujan El Universo, TC Televisión y FM Mundo con kits, bonos, brigadas médicas y el plan de vivienda para San Vicente. Oportunidad para la Secretaría si muestra su papel en la coordinación.",
+      "explicacion": "La empujan El Universo, TC Televisión y FM Mundo con kits, planta potabilizadora para Esmeraldas, maquinaria para Ayampe y ayuda en Rocafuerte y Portoviejo. Oportunidad si la Secretaría muestra su papel coordinador.",
       "ids": ["1592371c95", "f7b42257df", "616c95866a", "f4111b0f31", "5d65efb4ed", "32043deb2f", "919c9f7b41", "7ad595e1f2", "33a0f1e1f7", "a2d32649bb", "634dc328b7", "6a229c7ddf", "055c7a02ee", "4e169ab73c", "0e72cd8b9b", "99fb319e7d", "d72be0453b", "f0bce7753f", "d7a9577dfa", "1daedbd7af"]
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Viene de canales de YouTube y comentarios críticos al Gobierno central (falta de plan de prevención, reconstrucción). Aún no apunta a la Secretaría por nombre, pero puede trasladarse a ella.",
+      "explicacion": "Viene de canales de YouTube y comentarios críticos al Gobierno central (falta de prevención, obras paralizadas). Aún no apunta a la Secretaría por nombre, pero puede trasladarse a ella.",
       "ids": ["efd4e149a4", "28518a2304", "4c07d1e080", "e90501c9ac", "37a13169f6", "7348ce65a3", "1251713083"]
     },
     {
