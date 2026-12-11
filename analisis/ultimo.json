@@ -1,29 +1,79 @@
 {
   "vinetas": [
-    "Cifra de fallecidos dispar: Carolina dio 47 el 9 de diciembre; El Universo y Xinhua ya reportan 55.",
-    "Medios críticos suben de 3 a 7 en 24 h y positivos bajan de 37 a 25; Radio Pichincha editorializa contra el Gobierno.",
-    "En YouTube, Hechos Ecuador Noticias denuncia autoridades ausentes en Puerto López (2.212 vistas). Sin datos de X, TikTok ni Facebook.",
-    "Erfen prevé repunte de lluvias en la Costa desde el 17 de diciembre; Manabí, entre las provincias señaladas."
+    "Medios difunden a la vez 55 y 56 fallecidos; el SitRep de la SNGR dice 56 y 199.077 impactados.",
+    "Cobertura de medios cae: 193 piezas en 24 h frente a 300 antes; las críticas en medios bajan de 7 a 3.",
+    "En YouTube, El Estilete (4.926 vistas) denuncia una contratación de USD 3 millones en publicidad gubernamental durante la emergencia.",
+    "ADN propone sancionar a alcaldes y prefectos; Radio Pichincha recoge críticas por falta de recursos para municipios y prefecturas."
   ],
   "fuentes_vinetas": [
-    ["bff2af3055", "d6e35d406a", "9a36390141"],
-    ["80ebc57f28", "815045bc35", "1251713083"],
-    ["6ea5d9b860", "09a6906eb6"],
-    ["d4aa8e6b79", "1c835e5c74"]
+    ["d47e9cef15", "806ec41b4b", "54de0241b8"],
+    [],
+    ["a46ad8dc86", "458f73bee1"],
+    ["9d8e91c7cd", "3d13e22b27"]
   ],
   "acciones": [
-    {"accion": "Publicar hoy balance único con hora de corte y explicar el paso de 47 a 55.", "porque": "Carolina reportó 47 el 9-dic; El Universo y Xinhua difunden 55; La República habla de casi 200.000 afectados.", "base_legal": "Art. 61 y 72", "fuentes": ["bff2af3055", "d6e35d406a", "9a36390141", "7939dec26f"]},
-    {"accion": "Cruzar con el COE de San Vicente las víctimas que reportan las familias.", "porque": "Ecuavisa: familias de San Vicente reportan más víctimas que el registro oficial; Primicias relata cinco días de búsqueda.", "base_legal": "Art. 68 y 72", "fuentes": ["e3b190a3d7", "b78ca80643"]},
-    {"accion": "Campaña con radios costeras sobre laderas y crecidas antes del repunte del 17-dic.", "porque": "Erfen prevé repunte desde el 17-dic; tres menores murieron en ladera de Guayaquil y cuatro por crecida en Santa Elena.", "base_legal": "Art. 61 y 64.6", "fuentes": ["d4aa8e6b79", "913ccf4f54", "d050bd0c9b"]}
+    {
+      "accion": "Publicar hoy cifra única del SitRep con hora de corte en web y redes",
+      "porque": "Medios difunden a la vez 55 y 56 fallecidos, y 47 en piezas del 9 y 10 de diciembre.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["d47e9cef15", "806ec41b4b", "54de0241b8", "ccec8b0221", "80ebc57f28"]
+    },
+    {
+      "accion": "Aclarar con el COE de San Vicente cuántos desaparecidos hay y difundirlo",
+      "porque": "DNews (1.425 vistas) dice 20 desaparecidos; Radio Pichincha y Teleamazonas hablan de una menor desaparecida.",
+      "base_legal": "Art. 29 y 61",
+      "fuentes": ["b6fb3104ee", "5844fe0791", "1aa3de1a59"]
+    },
+    {
+      "accion": "Publicar en web recursos de la emergencia y ayuda entregada por provincia",
+      "porque": "Radio Pichincha cuestiona falta de recursos para GAD; El Estilete (4.926 vistas) critica gasto en publicidad.",
+      "base_legal": "Art. 73 y 76.1",
+      "fuentes": ["3d13e22b27", "a46ad8dc86", "458f73bee1"]
+    }
   ],
   "narrativas": [
-    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "El Universo, Ecuavisa, El Comercio y TC Televisión cubren bonos, kits, albergues en San Vicente, puentes Bailey y la toma de la vía Alóag–Santo Domingo. La Secretaría aparece poco; oportunidad de mostrar su papel coordinador, como en San Vicente con FF. AA. y en Cotopaxi.", "ids": ["1592371c95", "b273d64e94", "f7b42257df", "5bd9f3737d", "91da0405ad", "616c95866a", "f4111b0f31", "52917532ea", "3793e5a6b8", "055c7a02ee", "4e169ab73c", "ee03cc0575", "c4897b3f93", "a99a0589dd", "39beb5221f", "6f9ab622e2", "a1f28f4036", "42bae1d282", "1daedbd7af", "dc1b5310f5"]},
-    {"titulo": "El Gobierno abandonó a los inundados", "explicacion": "La empujan Hechos Ecuador Noticias (Puerto López), Ecuador En Directo y comentarios en YouTube, más el editorial de Radio Pichincha y el geólogo Toulkeridis en El Diario. Apunta al Presidente y al Gobierno central; puede alcanzar a la Secretaría si no se ve su trabajo en territorio.", "ids": ["6ea5d9b860", "09a6906eb6", "a2264b6029", "9de87cf285", "80ebc57f28", "e90501c9ac", "37a13169f6", "efd4e149a4", "4c07d1e080", "35502285bc", "6da574f606"]},
-    {"titulo": "Municipios y ciudadanía activan la solidaridad", "explicacion": "Quito prepara 2.000 kits para Manabí, abre puntos de acopio y convoca voluntarios; la Gobernación de Manabí entrega ayuda en San Vicente. Oportunidad de que la Secretaría dé lineamientos para canalizar donaciones.", "ids": ["245e12d8ad", "94cbad5d34", "172c658b58", "c387826369", "6225ba1390", "1d2bb37101", "7312aa4a03"]},
-    {"titulo": "Culpan a los GAD de no prevenir", "explicacion": "El oficialismo propone sancionar a alcaldes sin planes de contingencia y vecinos de Rocafuerte y Charapotó reclaman a sus municipios; los GAD alegan falta de recursos. Ecuador Chequea explica qué toca a cada nivel: la Secretaría debe mantenerse técnica.", "ids": ["6f0267894f", "8f1a8b6ab3", "e497bcf666", "8ace75c40b", "72091d8811", "47ef3caed9", "be0ec481ad", "e23883cfbf"]},
-    {"titulo": "Las cifras oficiales no cuadran", "explicacion": "Circulan a la vez 47 fallecidos (Carolina, 9-dic) y 55 (El Universo, Xinhua), y afectados entre 180.000 y casi 200.000; Ecuavisa recogió familias de San Vicente que reportan más víctimas. Riesgo directo para la credibilidad de los reportes de Carolina.", "ids": ["e3b190a3d7", "bff2af3055", "d6e35d406a", "9a36390141", "7939dec26f", "125132ca5e", "80ebc57f28"]},
-    {"titulo": "Callan las críticas al Gobierno en TV", "explicacion": "Radio Pichincha y La Fuente Ec difunden el video de un reportero de un canal incautado que interrumpe a una moradora de Guayaquil que criticaba al Gobierno. Riesgo de que se lea como ocultamiento; la respuesta es más información pública, no menos.", "ids": ["45fd3e9db2", "1251713083"]}
+    {
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "La empujan El Universo, Metro Ecuador, Vistazo y TC con bonos de contingencia, albergues en San Vicente y kits. Oportunidad, aunque la SNGR casi no aparece como protagonista.",
+      "ids": ["956ef9e89e", "f053cd309c", "e62f3893a1", "9f13e0238d", "863749d9d7", "5bd9f3737d", "91da0405ad", "616c95866a", "f4111b0f31", "f7b42257df", "1592371c95", "b273d64e94", "4443606a76", "97fac4b54a", "52917532ea", "3793e5a6b8", "90c72bfbf6"]
+    },
+    {
+      "titulo": "Culpan a los GAD de no prevenir",
+      "explicacion": "ADN propone sanciones a alcaldes y prefectos, y en comentarios del video de Posorja culpan a municipios por permisos en zonas de riesgo. Desvía presión de la Secretaría, pero puede leerse como confrontación.",
+      "ids": ["d29bfab423", "9d8e91c7cd", "ddec73c493", "90da30e9a1", "6f0267894f", "e497bcf666", "27b7a2287e", "64ed76e0b8", "5b417775ed"]
+    },
+    {
+      "titulo": "El Gobierno exige a municipios pero no da recursos",
+      "explicacion": "Radio Pichincha recoge el reclamo de legisladores, Paola Pabón responde al Gobierno por la vía Alóag–Santo Domingo; se mencionan USD 9 millones pendientes para Portoviejo. Riesgo de que la ofensiva contra los GAD se vuelva contra el Ejecutivo.",
+      "ids": ["3d13e22b27", "6f0267894f", "ad4c5e7cce", "7e4e724a2f"]
+    },
+    {
+      "titulo": "El Gobierno abandonó a los inundados",
+      "explicacion": "Hechos Ecuador Noticias (Puerto López, 2.212 vistas), un editorial de Radio Pichincha y comentarios denuncian ausencia y lentitud; la familia de Balerio Estacio pide ayuda. Riesgo directo para la imagen de respuesta del Estado.",
+      "ids": ["6ea5d9b860", "a612b4c68e", "80ebc57f28", "41ca8e3a9e", "09a6906eb6", "a2264b6029", "9de87cf285", "3fe85647f4", "90afa3b8a5"]
+    },
+    {
+      "titulo": "Callan las críticas al Gobierno en TV",
+      "explicacion": "Canales de YouTube acusan a TC de cortar denuncias de inundados y El Estilete suma la crítica al gasto en publicidad. Siembra desconfianza en la información oficial; se contrarresta con transparencia.",
+      "ids": ["cf87c646b8", "1251713083", "45fd3e9db2", "a46ad8dc86", "458f73bee1"]
+    },
+    {
+      "titulo": "Municipios y ciudadanía activan la solidaridad",
+      "explicacion": "Jombriel con Esmeraldas, Fundación ANA, Portoviejo y Quito con centros de acopio y kits. Puede opacar la respuesta estatal o servir de aliado para canalizar ayuda con lineamientos.",
+      "ids": ["4efc148cc9", "30066e0e59", "947c89b212", "2e32be0809", "b38deb35cb", "3ed81756bd", "69338a577a", "88f2436fd8", "dddab5f12c", "f867a72361", "41441bd811", "1a5063b73f", "8f3f4fb369", "245e12d8ad", "94cbad5d34", "c387826369"]
+    }
   ],
-  "rumores": [],
+  "rumores": [
+    {
+      "titulo": "Buscan a 20 desaparecidos en San Vicente",
+      "explicacion": "DNews (1.425 vistas) lo afirma; Radio Pichincha y Teleamazonas hablan de una menor desaparecida. Responder con el dato oficial del COE y la SNGR (arts. 61 y 72).",
+      "ids": ["b6fb3104ee", "5844fe0791", "1aa3de1a59"]
+    },
+    {
+      "titulo": "Cuatro trabajadores de la salud murieron por lluvias",
+      "explicacion": "Solo lo dice Radio Ecuantena en YouTube (206 vistas); ninguna otra pieza lo confirma. Verificar con el MSP y aclarar con información oficial si no es cierto (arts. 61 y 72).",
+      "ids": ["6a639acd3d"]
+    }
+  ],
   "hitos": []
 }
