@@ -1,175 +1,173 @@
 {
   "vinetas": [
-    "Datos con 17 h de atraso (corte 01:07): medios dan a la vez 55 y 56 fallecidos; SitRep SNGR dice 56.",
-    "Medios bajan de 300 a 193 piezas en 24 h y sus críticas de 7 a 3; en YouTube suben de 7 a 9.",
-    "En YouTube, El Estilete (4.926 vistas) denuncia contratación de USD 3 millones en publicidad gubernamental durante la emergencia.",
-    "ADN propone sancionar a alcaldes y prefectos; Radio Pichincha recoge reclamos por falta de recursos para municipios y prefecturas."
+    "Deslave en campamento minero de Paquisha domina los medios: unas 20 notas; SNGR reporta dos muertos, FM Mundo dice tres.",
+    "Asamblea fiscaliza: 20 GAD sin planes de contingencia (El Universo, TC); Radio Pichincha: Gobierno exige sin transferir recursos.",
+    "En redes, la crítica más vista es El Estilete (5.653 vistas): acusa gasto de 3 millones en publicidad durante la emergencia.",
+    "Manabí presiona: más de 600 damnificados duermen en el mercado de San Vicente y Tosagua suma 12.000 afectados (Ecuavisa)."
   ],
   "fuentes_vinetas": [
     [
-      "d47e9cef15",
-      "806ec41b4b",
-      "54de0241b8"
+      "40e573e815",
+      "61c61b87a9",
+      "617971fb04",
+      "ddfca77ac6",
+      "a905ae6747"
     ],
-    [],
+    [
+      "151f0cedce",
+      "5ab4226672",
+      "3d13e22b27"
+    ],
     [
       "a46ad8dc86",
       "458f73bee1"
     ],
     [
-      "9d8e91c7cd",
-      "3d13e22b27"
+      "56c05cbb4c",
+      "947794863d",
+      "602651ccc8"
     ]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy cifra única del SitRep con hora de corte en web y redes",
-      "porque": "Medios difunden a la vez 55 y 56 fallecidos, y 47 en piezas del 9 y 10 de diciembre.",
+      "accion": "Publicar hoy balance actualizado con Paquisha y aclarar la cifra nacional de fallecidos",
+      "porque": "Medios difieren: SNGR dos muertos en Paquisha, FM Mundo tres; el SitRep dice 56 fallecidos y losandes.com.pe publica 59.",
       "base_legal": "Art. 61 y 72",
       "fuentes": [
+        "40e573e815",
+        "61c61b87a9",
         "d47e9cef15",
-        "806ec41b4b",
-        "54de0241b8",
-        "ccec8b0221",
-        "80ebc57f28"
+        "bc192a1a0e"
       ]
     },
     {
-      "accion": "Aclarar con el COE de San Vicente cuántos desaparecidos hay y difundirlo",
-      "porque": "DNews (1.425 vistas) dice 20 desaparecidos; Radio Pichincha y Teleamazonas hablan de una menor desaparecida.",
-      "base_legal": "Art. 29 y 61",
+      "accion": "Pedir al COE de San Vicente albergue digno para quienes duermen en el mercado",
+      "porque": "Ecuavisa: más de 600 damnificados duermen en el mercado de San Vicente; familias piden ayuda en Televistazo.",
+      "base_legal": "Art. 13, 14 y 29",
       "fuentes": [
-        "b6fb3104ee",
-        "5844fe0791",
-        "1aa3de1a59"
+        "56c05cbb4c",
+        "602651ccc8"
       ]
     },
     {
-      "accion": "Publicar en web recursos de la emergencia y ayuda entregada por provincia",
-      "porque": "Radio Pichincha cuestiona falta de recursos para GAD; El Estilete (4.926 vistas) critica gasto en publicidad.",
-      "base_legal": "Art. 73 y 76.1",
+      "accion": "Enviar a la Comisión de la Asamblea estado de planes GAD y apoyo técnico ofrecido",
+      "porque": "El Universo y TC: Asamblea fiscaliza y 20 GAD sin planes aprobados; Radio Pichincha acusa al Gobierno de exigir sin dar recursos.",
+      "base_legal": "Art. 23.4 y 23.21",
       "fuentes": [
-        "3d13e22b27",
-        "a46ad8dc86",
-        "458f73bee1"
+        "151f0cedce",
+        "5ab4226672",
+        "3d13e22b27"
       ]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "La empujan El Universo, Metro Ecuador, Vistazo y TC con bonos de contingencia, albergues en San Vicente y kits. Oportunidad, aunque la SNGR casi no aparece como protagonista.",
+      "explicacion": "Medios replican el bono de contingencia de USD 305, kits en Caluma y El Triunfo, brigadas médicas y la palizada retirada por la SNGR en Los Ríos. Oportunidad para mostrar presencia en territorio con datos verificables.",
       "ids": [
+        "162a73b686",
+        "dd8b5d72bd",
+        "d0a58a85c2",
+        "9b51ca6af5",
+        "b2a35ef766",
+        "6b4748795a",
+        "29ba1af87a",
+        "3877260d58",
         "956ef9e89e",
-        "f053cd309c",
         "e62f3893a1",
         "9f13e0238d",
         "863749d9d7",
-        "5bd9f3737d",
-        "91da0405ad",
-        "616c95866a",
-        "f4111b0f31",
-        "f7b42257df",
-        "1592371c95",
-        "b273d64e94",
         "4443606a76",
+        "69c2a764ac",
+        "4c4dbd06e5",
+        "38080603a8",
+        "52f030325c",
+        "526c0a1404",
         "97fac4b54a",
-        "52917532ea",
-        "3793e5a6b8",
+        "fc52cdc499",
+        "d28cf70a31",
         "90c72bfbf6"
       ]
     },
     {
       "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "ADN propone sanciones a alcaldes y prefectos, y en comentarios del video de Posorja culpan a municipios por permisos en zonas de riesgo. Desvía presión de la Secretaría, pero puede leerse como confrontación.",
+      "explicacion": "La empujan la bancada de ADN y la fiscalización de la Asamblea (20 GAD sin planes), más reclamos locales por dragas y vías. Riesgo: los planes de contingencia son materia de la Secretaría y pueden preguntarle qué hizo.",
       "ids": [
+        "151f0cedce",
+        "5ab4226672",
+        "ef6bc1ee31",
+        "3188641273",
+        "3c993a95d3",
         "d29bfab423",
-        "9d8e91c7cd",
         "ddec73c493",
         "90da30e9a1",
-        "6f0267894f",
-        "e497bcf666",
-        "27b7a2287e",
-        "64ed76e0b8",
-        "5b417775ed"
-      ]
-    },
-    {
-      "titulo": "El Gobierno exige a municipios pero no da recursos",
-      "explicacion": "Radio Pichincha recoge el reclamo de legisladores, Paola Pabón responde al Gobierno por la vía Alóag–Santo Domingo; se mencionan USD 9 millones pendientes para Portoviejo. Riesgo de que la ofensiva contra los GAD se vuelva contra el Ejecutivo.",
-      "ids": [
-        "3d13e22b27",
-        "6f0267894f",
-        "ad4c5e7cce",
-        "7e4e724a2f"
+        "3f98e128f1",
+        "4d937669b8",
+        "cfae965466",
+        "3c40584ee4",
+        "9944fb87b3"
       ]
     },
     {
       "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Hechos Ecuador Noticias (Puerto López, 2.212 vistas), un editorial de Radio Pichincha y comentarios denuncian ausencia y lentitud; la familia de Balerio Estacio pide ayuda. Riesgo directo para la imagen de respuesta del Estado.",
+      "explicacion": "Familias de San Vicente y de Balerio Estacio piden ayuda, pacientes renales denuncian suspensión de diálisis y Ecuavisa pregunta si la crisis se podía prevenir. Riesgo directo para la imagen de respuesta del Estado.",
       "ids": [
-        "6ea5d9b860",
-        "a612b4c68e",
-        "80ebc57f28",
+        "602651ccc8",
         "41ca8e3a9e",
-        "09a6906eb6",
-        "a2264b6029",
-        "9de87cf285",
+        "a612b4c68e",
+        "9c37faef16",
+        "b62001045a",
+        "436cf4a423",
+        "90afa3b8a5",
         "3fe85647f4",
-        "90afa3b8a5"
+        "138e69a6af",
+        "a27de6fc9d"
+      ]
+    },
+    {
+      "titulo": "El Estado no debe asumir construcciones irresponsables",
+      "explicacion": "Comentarios en YouTube sobre construcciones exclusivas dañadas piden que paguen dueños, constructores y alcaldías que dieron permisos. Alivia presión al Estado, pero exige criterios claros de a quién llega la ayuda.",
+      "ids": [
+        "27b7a2287e",
+        "64ed76e0b8",
+        "5b417775ed",
+        "2bbdf9d57c",
+        "93e40ffea0",
+        "fe11e5cfed",
+        "e4bc6bbf5e",
+        "8371bc4777",
+        "8691b6b015"
       ]
     },
     {
       "titulo": "Callan las críticas al Gobierno en TV",
-      "explicacion": "Canales de YouTube acusan a TC de cortar denuncias de inundados y El Estilete suma la crítica al gasto en publicidad. Siembra desconfianza en la información oficial; se contrarresta con transparencia.",
+      "explicacion": "Canales digitales (El Estilete, Hechos Ecuador) acusan gasto en publicidad oficial y un reportero que cortó una denuncia ciudadana. Riesgo de que la comunicación oficial se lea como propaganda y no como información.",
       "ids": [
-        "cf87c646b8",
-        "1251713083",
-        "45fd3e9db2",
         "a46ad8dc86",
-        "458f73bee1"
+        "458f73bee1",
+        "cf87c646b8"
       ]
     },
     {
-      "titulo": "Municipios y ciudadanía activan la solidaridad",
-      "explicacion": "Jombriel con Esmeraldas, Fundación ANA, Portoviejo y Quito con centros de acopio y kits. Puede opacar la respuesta estatal o servir de aliado para canalizar ayuda con lineamientos.",
+      "titulo": "Gobierno exige a municipios pero no da recursos",
+      "explicacion": "Radio Pichincha y reclamos de Portoviejo (USD 9 millones pendientes) contraponen las sanciones a alcaldes con fondos no transferidos. Riesgo para el Gobierno central y la Secretaría si la fiscalización a GAD se lee como traslado de culpas.",
       "ids": [
-        "4efc148cc9",
-        "30066e0e59",
-        "947c89b212",
-        "2e32be0809",
-        "b38deb35cb",
-        "3ed81756bd",
-        "69338a577a",
-        "88f2436fd8",
-        "dddab5f12c",
-        "f867a72361",
-        "41441bd811",
-        "1a5063b73f",
-        "8f3f4fb369",
-        "245e12d8ad",
-        "94cbad5d34",
-        "c387826369"
+        "3d13e22b27",
+        "7e4e724a2f"
       ]
     }
   ],
-  "rumores": [
+  "rumores": [],
+  "hitos": [
     {
-      "titulo": "Buscan a 20 desaparecidos en San Vicente",
-      "explicacion": "DNews (1.425 vistas) lo afirma; Radio Pichincha y Teleamazonas hablan de una menor desaparecida. Responder con el dato oficial del COE y la SNGR (arts. 61 y 72).",
+      "dia": "2026-12-11",
+      "titulo": "Deslave sepulta campamento minero en Paquisha",
       "ids": [
-        "b6fb3104ee",
-        "5844fe0791",
-        "1aa3de1a59"
-      ]
-    },
-    {
-      "titulo": "Cuatro trabajadores de la salud murieron por lluvias",
-      "explicacion": "Solo lo dice Radio Ecuantena en YouTube (206 vistas); ninguna otra pieza lo confirma. Verificar con el MSP y aclarar con información oficial si no es cierto (arts. 61 y 72).",
-      "ids": [
-        "6a639acd3d"
+        "40e573e815",
+        "617971fb04",
+        "ddfca77ac6",
+        "61c61b87a9"
       ]
     }
-  ],
-  "hitos": []
+  ]
 }
