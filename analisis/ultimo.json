@@ -1,173 +1,31 @@
 {
   "vinetas": [
-    "Deslave en campamento minero de Paquisha domina los medios: unas 20 notas; SNGR reporta dos muertos, FM Mundo dice tres.",
-    "Asamblea fiscaliza: 20 GAD sin planes de contingencia (El Universo, TC); Radio Pichincha: Gobierno exige sin transferir recursos.",
-    "La crítica más vista en redes: El Estilete (5.653 vistas): acusa gasto de 3 millones en publicidad durante la emergencia.",
-    "Manabí presiona: más de 600 damnificados duermen en el mercado de San Vicente y Tosagua suma 12.000 afectados (Ecuavisa)."
+    "Crítica más vista: Ecuador En Directo (44.215 vistas, 1.642 interacciones) responsabiliza a Noboa de apagones e inundaciones.",
+    "Cifras dispares en medios: SNGR reporta 56 fallecidos y 199.077 impactadas; El Universo, 59; ANSA, más de 60.",
+    "Papa León XIV pide ayuda para damnificados: 10 notas y videos en 24 h (El Comercio, Primicias, Teleamazonas, El Universo).",
+    "Inocar prevé marea alta en Guayaquil del 12 al 14 de diciembre, pleamar de hasta 4,28 m, y oleaje de 2,2 m."
   ],
   "fuentes_vinetas": [
-    [
-      "40e573e815",
-      "61c61b87a9",
-      "617971fb04",
-      "ddfca77ac6",
-      "a905ae6747"
-    ],
-    [
-      "151f0cedce",
-      "5ab4226672",
-      "3d13e22b27"
-    ],
-    [
-      "a46ad8dc86",
-      "458f73bee1"
-    ],
-    [
-      "56c05cbb4c",
-      "947794863d",
-      "602651ccc8"
-    ]
+    ["aa586f9418"],
+    ["d47e9cef15", "30d222c9bc", "bc192a1a0e", "b2218d6796"],
+    ["661a7101e0", "5df50f3a91", "3303e33dc4", "eb12de55e6", "604673b39c", "d1ba7a5fc7", "faee11b56a", "97c7f1ad6e", "bd43984058", "317efc841e"],
+    ["b36fcb1aba", "6b59a2213c", "9b58bdca2b", "34f427f368", "af2cb24080"]
   ],
   "acciones": [
-    {
-      "accion": "Publicar hoy balance actualizado con Paquisha y aclarar la cifra nacional de fallecidos",
-      "porque": "Medios difieren: SNGR dos muertos en Paquisha, FM Mundo tres; el SitRep dice 56 fallecidos y losandes.com.pe publica 59.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "40e573e815",
-        "61c61b87a9",
-        "d47e9cef15",
-        "bc192a1a0e"
-      ]
-    },
-    {
-      "accion": "Pedir al COE de San Vicente albergue digno para quienes duermen en el mercado",
-      "porque": "Ecuavisa: más de 600 damnificados duermen en el mercado de San Vicente; familias piden ayuda en Televistazo.",
-      "base_legal": "Art. 13, 14 y 29",
-      "fuentes": [
-        "56c05cbb4c",
-        "602651ccc8"
-      ]
-    },
-    {
-      "accion": "Enviar a la Comisión de la Asamblea estado de planes GAD y apoyo técnico ofrecido",
-      "porque": "El Universo y TC: Asamblea fiscaliza y 20 GAD sin planes aprobados; Radio Pichincha acusa al Gobierno de exigir sin dar recursos.",
-      "base_legal": "Art. 23.4 y 23.21",
-      "fuentes": [
-        "151f0cedce",
-        "5ab4226672",
-        "3d13e22b27"
-      ]
-    }
+    {"accion": "Difundir hoy con Inocar e Inamhi aviso por aguaje en Guayaquil, sábado a lunes.", "porque": "Inocar prevé pleamar de 4,28 m; El Universo advierte inundaciones si coincide con lluvias intensas y oleaje.", "base_legal": "Art. 61 y 62", "fuentes": ["b36fcb1aba", "9b58bdca2b", "34f427f368"]},
+    {"accion": "Publicar en canales SNGR cifra oficial única de fallecidos con hora de corte.", "porque": "Circulan 56 (SNGR), 59 (El Universo, Los Andes) y más de 60 (ANSA); El Nacional habla de 180.000 afectados.", "base_legal": "Art. 61 y 72", "fuentes": ["d47e9cef15", "30d222c9bc", "bc192a1a0e", "b2218d6796", "e3cc75e6c5"]},
+    {"accion": "Publicar en la web SNGR la ayuda entregada por provincia, con cifras verificables.", "porque": "Video de 44.215 vistas culpa al Gobierno; El Universo reporta bonos y asistencia en 13 provincias.", "base_legal": "Art. 73 y 76.1", "fuentes": ["aa586f9418", "66320bd1c7", "a46ad8dc86"]}
   ],
   "narrativas": [
-    {
-      "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Medios replican el bono de contingencia de USD 305, kits en Caluma y El Triunfo, brigadas médicas y la palizada retirada por la SNGR en Los Ríos. Oportunidad para mostrar presencia en territorio con datos verificables.",
-      "ids": [
-        "162a73b686",
-        "dd8b5d72bd",
-        "d0a58a85c2",
-        "9b51ca6af5",
-        "b2a35ef766",
-        "6b4748795a",
-        "29ba1af87a",
-        "3877260d58",
-        "956ef9e89e",
-        "e62f3893a1",
-        "9f13e0238d",
-        "863749d9d7",
-        "4443606a76",
-        "69c2a764ac",
-        "4c4dbd06e5",
-        "38080603a8",
-        "52f030325c",
-        "526c0a1404",
-        "97fac4b54a",
-        "fc52cdc499",
-        "d28cf70a31",
-        "90c72bfbf6"
-      ]
-    },
-    {
-      "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "La empujan la bancada de ADN y la fiscalización de la Asamblea (20 GAD sin planes), más reclamos locales por dragas y vías. Riesgo: los planes de contingencia son materia de la Secretaría y pueden preguntarle qué hizo.",
-      "ids": [
-        "151f0cedce",
-        "5ab4226672",
-        "ef6bc1ee31",
-        "3188641273",
-        "3c993a95d3",
-        "d29bfab423",
-        "ddec73c493",
-        "90da30e9a1",
-        "3f98e128f1",
-        "4d937669b8",
-        "cfae965466",
-        "3c40584ee4",
-        "9944fb87b3"
-      ]
-    },
-    {
-      "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Familias de San Vicente y de Balerio Estacio piden ayuda, pacientes renales denuncian suspensión de diálisis y Ecuavisa pregunta si la crisis se podía prevenir. Riesgo directo para la imagen de respuesta del Estado.",
-      "ids": [
-        "602651ccc8",
-        "41ca8e3a9e",
-        "a612b4c68e",
-        "9c37faef16",
-        "b62001045a",
-        "436cf4a423",
-        "90afa3b8a5",
-        "3fe85647f4",
-        "138e69a6af",
-        "a27de6fc9d"
-      ]
-    },
-    {
-      "titulo": "El Estado no debe asumir construcciones irresponsables",
-      "explicacion": "Comentarios en YouTube sobre construcciones exclusivas dañadas piden que paguen dueños, constructores y alcaldías que dieron permisos. Alivia presión al Estado, pero exige criterios claros de a quién llega la ayuda.",
-      "ids": [
-        "27b7a2287e",
-        "64ed76e0b8",
-        "5b417775ed",
-        "2bbdf9d57c",
-        "93e40ffea0",
-        "fe11e5cfed",
-        "e4bc6bbf5e",
-        "8371bc4777",
-        "8691b6b015"
-      ]
-    },
-    {
-      "titulo": "Callan las críticas al Gobierno en TV",
-      "explicacion": "Canales digitales (El Estilete, Hechos Ecuador) acusan gasto en publicidad oficial y un reportero que cortó una denuncia ciudadana. Riesgo de que la comunicación oficial se lea como propaganda y no como información.",
-      "ids": [
-        "a46ad8dc86",
-        "458f73bee1",
-        "cf87c646b8"
-      ]
-    },
-    {
-      "titulo": "Gobierno exige a municipios pero no da recursos",
-      "explicacion": "Radio Pichincha y reclamos de Portoviejo (USD 9 millones pendientes) contraponen las sanciones a alcaldes con fondos no transferidos. Riesgo para el Gobierno central y la Secretaría si la fiscalización a GAD se lee como traslado de culpas.",
-      "ids": [
-        "3d13e22b27",
-        "7e4e724a2f"
-      ]
-    }
+    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "Medios tradicionales y cuentas oficiales difunden bonos, kits, plantas de agua y brigadas médicas en Manabí, Bolívar, Guayas y Esmeraldas. Oportunidad para que la SNGR muestre resultados con cifras verificables.", "ids": ["66320bd1c7", "97eabe2bcb", "162a73b686", "d0a58a85c2", "dd8b5d72bd", "b2a35ef766", "6b4748795a", "9b51ca6af5", "526c0a1404", "38080603a8", "52f030325c", "36f0bdbb81", "d28cf70a31", "90c72bfbf6", "476a34d455"]},
+    {"titulo": "El Gobierno abandonó a los inundados", "explicacion": "La empujan canales de YouTube críticos (Ecuador En Directo, El Estilete) y comentarios que acusan indolencia y falta de prevención; también diálisis suspendidas. Riesgo reputacional alto para el Gobierno y, por arrastre, para la Secretaría.", "ids": ["aa586f9418", "a46ad8dc86", "4d4e9a425a", "936534e07b", "9b4140819e", "602651ccc8", "edd5eb5d65", "9c37faef16", "b62001045a", "436cf4a423", "90afa3b8a5", "3fe85647f4", "40dbc032b5", "a27de6fc9d"]},
+    {"titulo": "Culpan a los GAD de no prevenir", "explicacion": "La Asamblea fiscaliza a 20 GAD sin planes de contingencia y ADN propone sanciones a alcaldes; vecinos reclaman a municipios por socavones, calles y alcantarillas. Apunta a los GAD; la Secretaría debe sostener la coordinación sin parecer que se lava las manos.", "ids": ["151f0cedce", "5ab4226672", "ef6bc1ee31", "3188641273", "3c993a95d3", "d29bfab423", "9d8e91c7cd", "ddec73c493", "90da30e9a1", "cfae965466", "4bec966021", "5c17880e9e", "3c40584ee4", "39746217d3"]},
+    {"titulo": "El Estado no debe asumir construcciones irresponsables", "explicacion": "Comentarios en redes piden no pagar con fondos públicos casas construidas en zonas de riesgo y señalan a alcaldías que dieron permisos. Oportunidad para explicar criterios del bono de reparación y del ordenamiento territorial.", "ids": ["27b7a2287e", "64ed76e0b8", "5b417775ed", "fe11e5cfed", "e4bc6bbf5e", "7b99c283bc"]},
+    {"titulo": "Gobierno exige a municipios pero no da recursos", "explicacion": "Radio Pichincha y legisladores contrastan las sanciones propuestas a GAD con transferencias pendientes, como los 9 millones pendientes en Portoviejo. Riesgo de desgastar la relación con los GAD en plena emergencia.", "ids": ["3d13e22b27", "7e4e724a2f"]},
+    {"titulo": "La ley de El Niño la pagan los trabajadores", "explicacion": "La UNE rechaza descuentos a los décimos de docentes y la Asamblea debate el aporte al IESS dentro de la ley urgente. Apunta a la Presidencia y la Asamblea; la Secretaría debe evitar quedar asociada al financiamiento.", "ids": ["ddfdfc273a", "fd74cafa5e", "da134189c4", "a46ad8dc86"]}
   ],
   "rumores": [],
   "hitos": [
-    {
-      "dia": "2026-12-11",
-      "titulo": "Deslave sepulta campamento minero en Paquisha",
-      "ids": [
-        "40e573e815",
-        "617971fb04",
-        "ddfca77ac6",
-        "61c61b87a9"
-      ]
-    }
+    {"dia": "2026-12-11", "titulo": "Papa León XIV pide ayuda para Ecuador", "ids": ["661a7101e0", "5df50f3a91", "3303e33dc4"]}
   ]
 }
