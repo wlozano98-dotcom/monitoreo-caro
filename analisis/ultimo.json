@@ -1,70 +1,73 @@
 {
   "vinetas": [
-    "Baja el volumen: 125 notas de medios en 24 h frente a 211 antes; las críticas en medios pasan de 4 a 2.",
-    "Las cifras de víctimas no coinciden: 56 fallecidos (Radio Pichincha), 59 (El Universo) y más de 60 (ANSA).",
-    "En YouTube, Ecuador En Directo culpa a Noboa de los apagones y las inundaciones: 44.215 vistas, la crítica de mayor alcance.",
-    "La Asamblea fiscaliza la respuesta: 20 GAD sin planes de contingencia aprobados (El Universo, TC); ADN propone sancionar a alcaldes."
+    "Inocar prevé marea alta de más de 4 metros en Guayaquil hasta el lunes 14; Inamhi anuncia lluvias menores este domingo.",
+    "Medios replican el balance de la Secretaría: 60 fallecidos y 82 heridos (Teleamazonas); más de 225.000 impactados (Infobae, El Dictamen).",
+    "Persisten cifras viejas: videos del 13 de diciembre dicen 47 muertos y 180.000 afectados; La Voz del Interior, 59 muertos.",
+    "114 piezas en 24 h (265 antes), sin X, TikTok ni Facebook; la crítica apunta a Noboa, no a Carolina."
   ],
   "fuentes_vinetas": [
-    [],
-    ["d02aee9499", "30d222c9bc", "b2218d6796"],
-    ["aa586f9418"],
-    ["151f0cedce", "5ab4226672", "90da30e9a1", "ddec73c493"]
+    ["676b2096aa", "b36fcb1aba", "9b58bdca2b", "caf8549afc"],
+    ["266c214cb2", "163e17b1ff", "e48806a6ed"],
+    ["83d8f60e76", "a4852843f3", "56ffb8f682"],
+    ["aa586f9418", "936534e07b"]
   ],
   "acciones": [
     {
-      "accion": "Difundir hoy en redes SNGR una cifra única de fallecidos con hora de corte.",
-      "porque": "Los medios publican 56, 59 y más de 60 fallecidos; sobre Paquisha reportan uno, dos o al menos tres muertos.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": ["d02aee9499", "30d222c9bc", "b2218d6796", "617971fb04", "61c61b87a9", "db69ca54f1"]
-    },
-    {
-      "accion": "Difundir con Inocar aviso de aguaje en Guayaquil y costa hasta el lunes 14.",
-      "porque": "Inocar advierte marea alta en Guayaquil del 12 al 14, hasta 4,28 m, y oleaje de 2,2 m.",
+      "accion": "Difundir con Inocar y el COE de Guayaquil aviso de aguaje hasta el lunes 14.",
+      "porque": "Inocar prevé pleamar sobre 4 metros en Guayaquil del 12 al 14; si coincide con lluvia puede inundar. Oleaje de 2,2 metros.",
       "base_legal": "Art. 61 y 62",
-      "fuentes": ["b36fcb1aba", "9b58bdca2b", "34f427f368", "af2cb24080"]
+      "fuentes": ["676b2096aa", "b36fcb1aba", "9b58bdca2b", "34f427f368", "7c2ea2cbf3"]
     },
     {
-      "accion": "Ofrecer al COE de San Vicente apoyo subsidiario para albergue digno de 600 damnificados.",
-      "porque": "Ecuavisa: más de 600 damnificados duermen en el mercado; en Tosagua 15 comunidades siguen bajo agua tras tres semanas.",
-      "base_legal": "Art. 13, 14 y 21.4",
-      "fuentes": ["56c05cbb4c", "947794863d", "6a9d687c02"]
+      "accion": "Publicar tarjeta del balance con fecha de corte y enviarla a medios y canales.",
+      "porque": "Videos del 13 de diciembre aún dicen 47 muertos y 180.000 afectados; otros medios dan 59 muertos y 112.000 damnificados.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["83d8f60e76", "a4852843f3", "56ffb8f682", "266c214cb2", "2c64d7f030"]
+    },
+    {
+      "accion": "Pedir al COE de San Vicente necesidades pendientes y publicar la ayuda entregada allí.",
+      "porque": "A una semana del aluvión, Teleamazonas, Ecuavisa y El Universo reportan emergencia vigente; comerciantes perdieron 80 % de su inversión navideña.",
+      "base_legal": "Art. 68 y 73",
+      "fuentes": ["d86581e66e", "8c99698fb0", "398972b479", "288f59ea3f", "fd25212808", "602651ccc8"]
     }
   ],
   "narrativas": [
     {
-      "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "La empujan medios como El Universo, Teleamazonas y Ecuador 221 con el bono de 305 USD, kits y atención médica en 13 provincias. Oportunidad para que la Secretaría muestre cobertura con datos verificables.",
-      "ids": ["66320bd1c7", "97eabe2bcb", "162a73b686", "d0a58a85c2", "dd8b5d72bd", "b2a35ef766", "6b4748795a", "29ba1af87a", "9b51ca6af5", "526c0a1404", "3877260d58", "9f13e0238d", "e62f3893a1", "97fac4b54a", "956ef9e89e"]
+      "titulo": "El Gobierno abandonó a los inundados",
+      "explicacion": "La empujan canales críticos de YouTube (Ecuador En Directo, 44.215 vistas; El Estilete) y comentarios que acusan indolencia, gasto en publicidad y ayuda que no llega. Apunta a Noboa y al Gobierno central; riesgo de arrastre hacia la Secretaría.",
+      "ids": ["aa586f9418", "a46ad8dc86", "458f73bee1", "936534e07b", "4d4e9a425a", "9b4140819e", "3fe85647f4", "90afa3b8a5", "33823e37d0"]
     },
     {
-      "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Canales críticos de YouTube (Ecuador En Directo, El Estilete) y comentarios acusan indolencia, gasto en publicidad y ayuda que no llega. Apunta sobre todo al Gobierno central; riesgo de arrastre hacia la Secretaría.",
-      "ids": ["aa586f9418", "a46ad8dc86", "458f73bee1", "4d4e9a425a", "936534e07b", "9b4140819e", "602651ccc8", "90afa3b8a5", "3fe85647f4", "138e69a6af", "40dbc032b5"]
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "El Universo, El Diario, La Hora y TC Televisión cuentan bonos, plantas potabilizadoras en San Vicente y atención médica en 13 provincias; algunos comentarios agradecen al Presidente. Oportunidad para que la Secretaría muestre cobertura con datos verificables.",
+      "ids": ["66320bd1c7", "39498c0a93", "5c2583d6bb", "765b943d0d", "4b55bdbc56", "97eabe2bcb", "eb6b1b3faa", "2395b37017", "b25508e258", "27149be51c", "3a08b20011", "c972c5a25f", "d2e89e6264", "cdb679240b"]
+    },
+    {
+      "titulo": "San Vicente sigue esperando a una semana",
+      "explicacion": "Teleamazonas, Ecuavisa, El Universo y Extra muestran a San Vicente aún en emergencia, con familias que piden ayuda y comerciantes con pérdidas. Riesgo de que se lea como abandono si no hay información visible de la respuesta.",
+      "ids": ["d86581e66e", "8c99698fb0", "398972b479", "288f59ea3f", "fd25212808", "602651ccc8", "21ee90df71"]
     },
     {
       "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "La impulsan la bancada ADN con su propuesta de sanciones y la Asamblea al señalar 20 GAD sin planes aprobados; en redes se suman reclamos a municipios. Riesgo de que la disputa política tape la coordinación con los GAD.",
-      "ids": ["151f0cedce", "5ab4226672", "3188641273", "d29bfab423", "ddec73c493", "90da30e9a1", "3c993a95d3", "cfae965466", "4bec966021"]
+      "explicacion": "La Asamblea señala 20 GAD sin planes de contingencia aprobados y ADN propone sancionar a alcaldes; en redes se suman reclamos a municipios y a la Prefectura de Manabí por las dragas. Riesgo de que la disputa política tape la coordinación con los GAD.",
+      "ids": ["151f0cedce", "5ab4226672", "3188641273", "3c993a95d3", "cfae965466", "4d937669b8"]
     },
     {
-      "titulo": "Gobierno exige a municipios pero no da recursos",
-      "explicacion": "Radio Pichincha recoge a legisladores que cuestionan la falta de recursos para GAD mientras se plantean sanciones; un video menciona 9 millones pendientes para Portoviejo. Desgasta la relación con los GAD que la Secretaría necesita.",
-      "ids": ["3d13e22b27", "7e4e724a2f"]
+      "titulo": "Nadie previene, solo reaccionan",
+      "explicacion": "Un video de Mundo en Caos (1.158 vistas), una columna en Ecuavisa y comentarios preguntan si la crisis se podía prevenir y dónde está el plan del COE Nacional. Toca a la Secretaría como ente rector: oportunidad para mostrar lo hecho antes de las lluvias.",
+      "ids": ["edd5eb5d65", "18035a8b0d", "9c37faef16", "9b4140819e"]
     },
     {
       "titulo": "El Estado no debe asumir construcciones irresponsables",
       "explicacion": "Comentarios en YouTube piden no pagar con dinero público viviendas en zonas de riesgo y culpan a constructores y alcaldías por los permisos. Oportunidad para explicar reglas de reparación y uso del suelo.",
-      "ids": ["fe11e5cfed", "e4bc6bbf5e", "27b7a2287e", "64ed76e0b8", "5b417775ed"]
+      "ids": ["27b7a2287e", "64ed76e0b8", "5b417775ed", "6c868aa629"]
     },
     {
       "titulo": "La ley de El Niño se paga con los décimos",
-      "explicacion": "La UNE rechaza descuentos de 150 a 290 USD anuales a docentes y la Asamblea debate el aporte al IESS en la ley urgente. Apunta al Gobierno central y a la Asamblea, no a la Secretaría.",
-      "ids": ["ddfdfc273a", "fd74cafa5e", "da134189c4"]
+      "explicacion": "La UNE rechaza descuentos de 150 a 290 USD anuales a docentes y se debate el aporte al IESS dentro de la ley urgente. Apunta al Gobierno central y a la Asamblea, no a la Secretaría.",
+      "ids": ["ddfdfc273a", "da134189c4"]
     }
   ],
   "rumores": [],
-  "hitos": [
-    {"dia": "2026-12-11", "titulo": "Papa León XIV se solidariza con Ecuador", "ids": ["317efc841e", "5df50f3a91", "3303e33dc4", "604673b39c", "eb12de55e6"]}
-  ]
+  "hitos": []
 }
