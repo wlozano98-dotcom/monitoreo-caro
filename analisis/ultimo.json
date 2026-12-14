@@ -1,32 +1,30 @@
 {
   "vinetas": [
-    "Santa Elena domina el día: mujer y niña mueren en taxi en La Libertad; socavón en la E40.",
-    "Cifras de muertos difieren: 60 según la Secretaría (Teleamazonas), 62 (El Universo, Metro); teleSUR suma dengue: 120.",
-    "Reclamos de abandono: Extra reporta familias aisladas dos semanas en Daule; Playas pide auxilio en video de 2.638 vistas.",
-    "Medios: 124 piezas en 24 h (83 antes); críticas en YouTube bajan de 7 a 4; sin X, TikTok ni Facebook."
+    "Ojo: el contexto de las 09:35 no trae piezas posteriores a las 18:39 del 13 dic; nada del lunes 14.",
+    "Santa Elena sigue al frente: mujer y niña ahogadas en taxi en La Libertad, socavón en la E40, clases no presenciales.",
+    "Cifras difieren: Secretaría 60 fallecidos (Teleamazonas), El Universo y Metro 62; teleSUR y Juventud Rebelde dicen 120 sumando dengue.",
+    "YouTube: 4 comentarios críticos en 24 h (1 antes), todos al Gobierno central, ninguno a Carolina; Playas pide auxilio (6.719 vistas)."
   ],
   "fuentes_vinetas": [
-    ["316eb07f66", "85a29ce8df", "d6c7a5d533", "d856b5592b", "e7e3e92852"],
-    ["266c214cb2", "2d7bd1d43d", "b8b07de5e3", "ff3d1db3a5"],
-    ["424cbc7c9f", "a777fed304", "269576ffc5"],
-    []
+    [],
+    ["316eb07f66", "c5530967c4", "d856b5592b", "e7e3e92852", "c89d1efd4a"],
+    ["266c214cb2", "2d7bd1d43d", "b8b07de5e3", "ff3d1db3a5", "de62509f85"],
+    ["236177e720", "86f4d21e9f", "0bba2fca40", "4e33095336", "a777fed304"]
   ],
   "acciones": [
-    {"accion": "Publicar hoy en redes de la Secretaría la cifra oficial de fallecidos, con corte y fuente.", "porque": "Circulan 60 (Teleamazonas), 62 (El Universo, Metro) y 120 sumando dengue (teleSUR, Juventud Rebelde).", "base_legal": "Art. 61 y 72", "fuentes": ["266c214cb2", "2d7bd1d43d", "b8b07de5e3", "ff3d1db3a5", "de62509f85"]},
-    {"accion": "Difundir con Inamhi en Santa Elena: no cruzar canales ni calles inundadas en auto.", "porque": "Mujer y niña murieron en un taxi arrastrado a un canal en La Libertad; Inamhi midió unos 107 mm en una noche.", "base_legal": "Art. 61 y 62", "fuentes": ["85a29ce8df", "316eb07f66", "011977337c"]},
-    {"accion": "Pedir al COE cantonal de Daule informe de familias aisladas y ofrecer apoyo subsidiario.", "porque": "Diario Extra reporta familias aisladas dos semanas en Daule; en Playas moradores piden auxilio urgente (2.638 vistas).", "base_legal": "Art. 14, 21.4 y 29", "fuentes": ["424cbc7c9f", "a777fed304", "269576ffc5"]}
+    {"accion": "Publicar en redes de la Secretaría la cifra oficial de fallecidos, con corte, separada del dengue.", "porque": "Circulan 60 (Teleamazonas), 62 (El Universo, Metro) y 120 sumando dengue (teleSUR, Juventud Rebelde).", "base_legal": "Art. 61 y 72", "fuentes": ["266c214cb2", "2d7bd1d43d", "b8b07de5e3", "ff3d1db3a5", "de62509f85"]},
+    {"accion": "Difundir con Inamhi en Santa Elena y Playas: no cruzar canales ni calles inundadas en vehículo.", "porque": "Mujer y niña murieron en taxi arrastrado a un canal en La Libertad; Inamhi midió unos 107 mm en una noche.", "base_legal": "Art. 61 y 62", "fuentes": ["85a29ce8df", "316eb07f66", "011977337c", "269576ffc5"]},
+    {"accion": "Pedir a los COE cantonales de Daule y Playas informe de familias aisladas; ofrecer apoyo subsidiario.", "porque": "Diario Extra: familias aisladas dos semanas en Daule; moradores de Playas piden auxilio urgente en video de 6.719 vistas.", "base_legal": "Art. 14, 21.4 y 29", "fuentes": ["424cbc7c9f", "a777fed304", "269576ffc5"]}
   ],
   "narrativas": [
-    {"titulo": "El Gobierno abandonó a los inundados", "explicacion": "Hoy la empujan Diario Extra (familias aisladas en Daule), el pedido de auxilio de Playas en el canal de Jimmy Jairala y comentarios que acusan ausencia de autoridades. Apunta al Gobierno central, no a Carolina; las críticas en YouTube bajaron de 7 a 4 en 24 h.", "ids": ["424cbc7c9f", "a777fed304", "aa586f9418", "936534e07b", "4d4e9a425a", "602651ccc8", "4e33095336", "0bba2fca40", "86f4d21e9f", "236177e720", "33823e37d0"]},
-    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "El Diario y El Diario Ecuador publican guías para cobrar el Bono de Contingencia de USD 305; El Universo cuenta útiles y apoyo psicológico a niños y Teleamazonas ayuda en Esmeraldas. Oportunidad para que la Secretaría muestre cobertura con datos verificables.", "ids": ["82d9b2da30", "6303bc5a4e", "765b943d0d", "c972c5a25f", "a314d351ba", "cdb679240b"]},
-    {"titulo": "La ley de El Niño se paga con los décimos", "explicacion": "La Comisión de Desarrollo Económico aprobó con 7 votos el informe para primer debate y la UNE exige retirar los descuentos a décimos y las reformas al IESS. Riesgo de que el malestar por la ley tape la atención de la emergencia.", "ids": ["387a910e97", "ddfdfc273a", "c19a56102f", "b767581904", "51e0730860", "21f137c8bd"]},
-    {"titulo": "Culpan a los GAD de no prevenir", "explicacion": "La Asamblea señaló 20 GAD sin planes de contingencia aprobados, ADN propone sancionar a alcaldes y en redes se reclama a municipios por socavones y ríos desbordados. Apunta a los GAD; riesgo de que la disputa política dificulte la coordinación.", "ids": ["5ab4226672", "3188641273", "3c993a95d3", "cfae965466", "4bec966021", "5c17880e9e", "60f9aa0222", "39746217d3"]},
-    {"titulo": "Nadie previene, solo reaccionan", "explicacion": "Un video de Mundo en Caos (1.158 vistas) y comentarios preguntan dónde está el plan de prevención del COE Nacional. Toca a la Secretaría como ente rector: oportunidad para mostrar lo hecho antes de las lluvias.", "ids": ["edd5eb5d65", "18035a8b0d", "9b4140819e", "40dbc032b5"]}
+    {"titulo": "El Gobierno abandonó a los inundados", "explicacion": "La sostienen Diario Extra (familias aisladas en Daule), el pedido de auxilio de Playas en el canal de Jimmy Jairala y comentarios que acusan ausencia de autoridades; el video de Ecuador En Directo (44.215 vistas) culpa a Noboa. Apunta al Gobierno central, no a Carolina.", "ids": ["424cbc7c9f", "a777fed304", "aa586f9418", "936534e07b", "4d4e9a425a", "602651ccc8", "4e33095336", "0bba2fca40", "86f4d21e9f", "236177e720", "33823e37d0"]},
+    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "El Diario y El Diario Ecuador publican guías para cobrar el Bono de Contingencia de USD 305; El Universo cuenta 102 toneladas de la Senae entregadas y útiles a niños; Teleamazonas, ayuda en Esmeraldas. Oportunidad para que la Secretaría muestre cobertura con datos verificables.", "ids": ["82d9b2da30", "6303bc5a4e", "5c2583d6bb", "765b943d0d", "97eabe2bcb", "c972c5a25f", "3a08b20011", "cdb679240b", "d2e89e6264", "526c0a1404"]},
+    {"titulo": "La ley de El Niño se paga con los décimos", "explicacion": "La Comisión de Desarrollo Económico aprobó con siete votos el informe para primer debate y la UNE exige retirar descuentos a décimos y reformas al IESS. Riesgo de que el malestar por la ley tape la atención de la emergencia.", "ids": ["387a910e97", "ddfdfc273a", "c19a56102f", "b767581904", "51e0730860", "21f137c8bd"]},
+    {"titulo": "Culpan a los GAD de no prevenir", "explicacion": "La Asamblea señaló 20 GAD sin planes de contingencia aprobados, ADN propone sancionar a alcaldes y en redes se reclama a municipios por socavones y ríos desbordados. Apunta a los GAD; la Secretaría puede ofrecer lineamientos sin asumir la culpa ajena.", "ids": ["5ab4226672", "3188641273", "3c993a95d3", "cfae965466", "4bec966021", "5c17880e9e", "60f9aa0222", "39746217d3"]},
+    {"titulo": "Nadie previene, solo reaccionan", "explicacion": "Un video de Mundo en Caos (1.158 vistas) y comentarios preguntan dónde está el plan de prevención del COE Nacional. Toca a la Secretaría como ente rector: oportunidad para mostrar lo hecho antes de la emergencia.", "ids": ["edd5eb5d65", "18035a8b0d", "9b4140819e", "40dbc032b5", "fa7913db71"]}
   ],
   "rumores": [
-    {"titulo": "120 muertos por El Niño y dengue", "explicacion": "teleSUR, Juventud Rebelde y un canal de YouTube suman muertes por dengue y por lluvias en una sola cifra, que puede leerse como 120 muertos por inundaciones; la Secretaría reporta 60. Respuesta: cifra oficial separada por causa, con corte y fuente (arts. 61 y 72).", "ids": ["ff3d1db3a5", "de62509f85", "ba3ec2788d", "11996e1d88"]}
+    {"titulo": "120 muertos por El Niño y dengue", "explicacion": "teleSUR, Juventud Rebelde y un canal de YouTube suman muertes por dengue y por lluvias en una sola cifra, que puede leerse como 120 muertos por inundaciones; la Secretaría reporta 60. Respuesta: cifra oficial con corte, separada de la de dengue.", "ids": ["ff3d1db3a5", "de62509f85", "ba3ec2788d", "11996e1d88"]}
   ],
-  "hitos": [
-    {"dia": "2026-12-13", "titulo": "Mujer y niña mueren en taxi en La Libertad", "ids": ["316eb07f66", "85a29ce8df", "c5530967c4", "d6c7a5d533"]}
-  ]
+  "hitos": []
 }
