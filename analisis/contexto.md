@@ -1,28 +1,25 @@
-# Contexto para el análisis de fondo (2026-12-13 18:56, hora de Ecuador)
+# Contexto para el análisis de fondo (2026-12-14 09:35, hora de Ecuador)
 
 Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Cita las piezas por su [id].
 
 ## Cifras: últimas 24 h frente a las 24 h anteriores
 
-- hoy · medios · neutro: 121
-- hoy · medios · positivo: 3
+- hoy · medios · neutro: 83
+- hoy · medios · positivo: 1
 - hoy · youtube · critico: 4
-- hoy · youtube · neutro: 54
-- hoy · youtube · positivo: 1
-- ayer · medios · neutro: 76
-- ayer · medios · positivo: 7
-- ayer · youtube · critico: 7
-- ayer · youtube · neutro: 49
-- ayer · youtube · positivo: 2
+- hoy · youtube · neutro: 34
+- ayer · medios · neutro: 74
+- ayer · medios · positivo: 6
+- ayer · youtube · critico: 1
+- ayer · youtube · neutro: 38
+- ayer · youtube · positivo: 3
 
 ## Narrativas de la corrida anterior
 
-- El Gobierno abandonó a los inundados — 16 piezas; 4 en 24 h vs 6 antes. Empujada por canales digitales críticos y damnificados que cuestionan la falta de presencia oficial, el gasto publicitario y la lentitud del auxilio. Constituye un alto riesgo para la Secretaría al debilitar la confianza institucional y posicionar la idea de indolencia estatal.
-- El Gobierno llega con bonos y brigadas — 30 piezas; 3 en 24 h vs 11 antes. Narrativa impulsada por medios oficiales y ciudadanos en redes que destacan el despliegue de bonos de contingencia, asistencia médica y plantas potabilizadoras. Representa una oportunidad para la Secretaría y Carolina Lozano de legitimar la capacidad operativa y de respuesta rápida del Estado.
-- Culpan a los GAD de no prevenir — 8 piezas; 0 en 24 h vs 0 antes. Movilizada por medios de comunicación y actores políticos que responsabilizan a municipios y prefecturas por la falta de limpieza de alcantarillas y planes de contingencia. Representa una oportunidad para la Secretaría de desplazar el costo político hacia las autoridades locales.
-- El Estado no debe asumir construcciones irresponsables — 7 piezas; 0 en 24 h vs 0 antes. Promovida por usuarios en redes sociales que atribuyen los daños a asentamientos informales y malas decisiones privadas. Es una oportunidad para la Secretaría de deslindar responsabilidad financiera estatal y enfatizar el cumplimiento del ordenamiento territorial.
-- Nadie previene, solo reaccionan — 4 piezas; 0 en 24 h vs 3 antes. Sostenida por analistas y ciudadanos en YouTube que cuestionan la improvisación del Estado y la preferencia por actos reactivos. Es un riesgo para la gestión de Carolina Lozano ya que descalifica el trabajo técnico y preventivo de la Secretaría.
-- La ley de El Niño se paga con los décimos — 2 piezas; 0 en 24 h vs 1 antes. Impulsada por gremios y sectores críticos en medios y redes ante el proyecto de ley gubernamental para financiar la emergencia. Supone un riesgo para la Secretaría si el malestar social hacia las medidas económicas opaca la atención de los desastres.
+- El Gobierno abandonó a los inundados — 10 piezas; 3 en 24 h vs 1 antes. Críticas ciudadanas en redes sociales impulsadas por usuarios que señalan indolencia y falta de presencia estatal, representando un riesgo reputacional directo para la Secretaría y Carolina Lozano si no se contrarresta.
+- Nadie previene, solo reaccionan — 8 piezas; 2 en 24 h vs 1 antes. Reflexiones críticas en redes y reportes sobre la falta crónica de planificación preventiva frente a los desastres, cuestionando la efectividad a largo plazo de las autoridades nacionales y locales.
+- Culpan a los GAD de no prevenir — 11 piezas; 1 en 24 h vs 2 antes. Impulsado por el oficialismo y replicado en medios sobre la falta de planes de contingencia y la omisión municipal en limpieza de alcantarillas, trasladando la presión política hacia los alcaldes.
+- El Gobierno llega con bonos y brigadas — 22 piezas; 0 en 24 h vs 11 antes. Difundido por medios oficiales y tradicionales destacando la entrega oportuna de kits, atención médica, plantas potabilizadoras y bonos de contingencia, lo que representa una gran oportunidad para consolidar la gestión de la Secretaría.
 
 ## Hitos ya marcados (no los repitas)
 
@@ -78,10 +75,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 - 2026-12-11: Deslave sepulta campamento minero en Paquisha
 - 2026-12-11: Papa León XIV pide ayuda para Ecuador
 - 2026-12-11: Papa León XIV se solidariza con Ecuador
+- 2026-12-13: Mujer y niña mueren en taxi en La Libertad
 
 ## Piezas de los últimos 3 días (450, de la más reciente a la más antigua)
 
-[2737a7f431] 2026-12-13 23:39 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados
+[2737a7f431] 2026-12-13 23:39 UTC · youtube · @ (Noticias al Día) · neutro · Afectados y damnificados · 13 vistas
     Ecuador: El Niño deja más de 60 muertos | Noticias al Día
     Inundaciones por El Niño causan la muerte de más de 60 personas en Ecuador.
     Las lluvias vinculadas al fenómeno de El Niño han provocado en Ecuador inundaciones, desbordamientos de ríos y ...
@@ -91,7 +89,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Proyecto de ley de alivio por El Niño va al pleno del Legislativo.
     a Comisión de Desarrollo Económico aprobó el informe para primer debate del proyecto de alivio financiero por El Niño y las reformas al IESS.
 
-[6d87395e99] 2026-12-13 23:09 UTC · youtube · @ (Carlos Calle) · neutro · Prevención y alertas · 1 vistas
+[6d87395e99] 2026-12-13 23:09 UTC · youtube · @ (Carlos Calle) · neutro · Prevención y alertas · 8 vistas
     Fenómeno de El Niño en Ecuador: qué significa la fase madura y qué viene después del 17 de diciembre
     Explicación sobre la fase madura de El Niño en Ecuador y proyecciones.
     Fenómeno de El Niño en Ecuador: qué significa la fase madura y qué viene después del 17 de diciembre 🌧️ Desde el jueves ...
@@ -113,7 +111,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Fenómeno de El Niño: así estará el clima durante este domingo 13 de diciembre en Ecuador
     Pronóstico del clima en Ecuador por el fenómeno de El Niño.
 
-[a2e5e53b48] 2026-12-13 22:51 UTC · youtube · @ (Lazaro Batule) · neutro · Lluvias e inundaciones · Los Ríos · 11 interacciones · 228 vistas
+[a2e5e53b48] 2026-12-13 22:51 UTC · youtube · @ (Lazaro Batule) · neutro · Lluvias e inundaciones · Los Ríos · 59 interacciones · 1421 vistas
     Una tormenta, tres ciudades: Babahoyo, Yaguachi y La Libertad bajo el agua · domingo 13 de diciembre
     Línea de tormentas causa inundaciones en Babahoyo, Yaguachi y La Libertad.
     Una tormenta, tres ciudades ⚡🌧️ Esta madrugada, domingo 13 de diciembre, una línea de tormentas cruzó la Costa de este a ...
@@ -175,7 +173,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Estudiantes de Quito se unen para ayudar a afectados por El Niño.
     La solidaridad también se hizo presente en el Festival de Bandas de Paz y Batucadas de Quito.
 
-[119c277106] 2026-12-13 21:58 UTC · youtube · @ (Código Rojo Mundial) · neutro · Lluvias e inundaciones · Santa Elena · 4 vistas
+[119c277106] 2026-12-13 21:58 UTC · youtube · @ (Código Rojo Mundial) · neutro · Lluvias e inundaciones · Santa Elena · 1 interacciones · 74 vistas
     Emergencia en Ecuador: inundaciones dejan dos fallecidas 🚨 #codigorojomundial #ecuador
     Inundaciones en Santa Elena provocan la muerte de dos personas y afectaciones en viviendas.
     Las lluvias de El Niño inundaron calles y viviendas en La Libertad, Salinas y Montañita, en la provincia de Santa Elena, Ecuador.
@@ -189,7 +187,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inundaciones por El Niño han causado 60 fallecidos y miles de afectados en Ecuador.
     Ecuador floods update: El Niño rains have now killed 60 people in Ecuador and affected more than 225000, according to the ...
 
-[35ccf6d628] 2026-12-13 21:32 UTC · youtube · @ (AlertaQueCuida) · neutro · Lluvias e inundaciones · Santa Elena · 3 interacciones · 370 vistas
+[35ccf6d628] 2026-12-13 21:32 UTC · youtube · @ (AlertaQueCuida) · neutro · Lluvias e inundaciones · Santa Elena · 4 interacciones · 742 vistas
     Ecuador: inundaciones en La Libertad, una mujer y una niña fallecieron
     Reporte de fallecidas e inundaciones en La Libertad tras fuertes lluvias.
     Inundaciones hoy, domingo 13 de diciembre, en el cantón La Libertad, provincia de Santa Elena, Ecuador, tras las fuertes lluvias ...
@@ -325,7 +323,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     idea: Los políticos solo aparecen en campaña electoral
     Solo salen en campaña
 
-[4e33095336] 2026-12-13 18:42 UTC · youtube · @@miguelcevallos4876 (Jimmy Jairala - Un Café con JJ) · critico · Política y críticas · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 1 interacciones · es respuesta/comentario
+[4e33095336] 2026-12-13 18:42 UTC · youtube · @@miguelcevallos4876 (Jimmy Jairala - Un Café con JJ) · critico · Política y críticas · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 2 interacciones · es respuesta/comentario
     Usuario reclama la ausencia de figuras políticas del oficialismo durante la emergencia.
     idea: Las autoridades no aparecen durante las emergencias
     Donde estan la Wendy de ADN
@@ -334,7 +332,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     El Superniño y un brote de dengue dejan 120 fallecidos en Ecuador
     El fenómeno El Niño y dengue dejan 120 fallecidos en Ecuador.
 
-[03329268aa] 2026-12-13 18:36 UTC · youtube · @ (Global WeatherUS) · neutro · Afectados y damnificados · pide: Vías y puentes · 2 interacciones · 241 vistas
+[03329268aa] 2026-12-13 18:36 UTC · youtube · @ (Global WeatherUS) · neutro · Afectados y damnificados · pide: Vías y puentes · 15 interacciones · 1614 vistas
     ECUADOR FLOOD CRISIS: 17 Bridges Collapse & 112,000 Lose Homes
     Noticia internacional sobre colapso de puentes, muertos y miles de damnificados en Ecuador.
     Ecuador is confronting the deadliest week yet of its historic El Niño flood emergency, with 59 people confirmed dead, 81 injured, ...
@@ -357,7 +355,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Socavón provoca el hundimiento de la vía E40 en Santa Elena
     Socavón en vía E40 afecta el tránsito en Santa Elena.
 
-[a777fed304] 2026-12-13 18:20 UTC · youtube · @ (Jimmy Jairala - Un Café con JJ) · neutro · Lluvias e inundaciones · Guayas · pide: Evacuación y rescate · 57 interacciones · 2638 vistas
+[a777fed304] 2026-12-13 18:20 UTC · youtube · @ (Jimmy Jairala - Un Café con JJ) · neutro · Lluvias e inundaciones · Guayas · pide: Evacuación y rescate · 102 interacciones · 6719 vistas
     EMERGENCIA EN PLAYAS POR LLUVIAS
     Moradores de Playas piden auxilio urgente ante el riesgo por inundaciones.
     Moradores del Barrio Ecuador #4, en el cantón General Villamil Playas, lanzaron un pedido de auxilio urgente ante el riesgo de ...
@@ -385,7 +383,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Santa Elena amanece inundada tras fuerte tormenta eléctrica nocturna.
     La noche del sábado 12 de diciembre, una tormenta con lluvia fuerte y rayos golpeó el norte de la provincia de Santa Elena ...
 
-[be721cfc2c] 2026-12-13 18:00 UTC · youtube · @ (Dato Verificado) · neutro · Lluvias e inundaciones · Santa Elena · 2 interacciones · 148 vistas
+[be721cfc2c] 2026-12-13 18:00 UTC · youtube · @ (Dato Verificado) · neutro · Lluvias e inundaciones · Santa Elena · 3 interacciones · 350 vistas
     ¿Qué pasó en la Costa? Dos fallecidas y 13 desbordamientos por las lluvias #Shorts
     Lluvias e inundaciones provocan dos fallecidos y 13 desbordamientos en Santa Elena, Guayas y Los Ríos.
     Tormentas eléctricas inundaron sectores de Santa Elena, Guayas y Los Ríos entre el 12 y el 13 de diciembre. La Libertad: un taxi ...
@@ -473,7 +471,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inundaciones en Caluma: 16 familias permanecen en alojamiento temporal
     Dieciséis familias permanecen en alojamientos temporales tras inundaciones en Caluma.
 
-[e20fb586ef] 2026-12-13 17:00 UTC · youtube · @ (Coordenadas Alerta) · neutro · Lluvias e inundaciones · Manabí · 2 interacciones · 140 vistas
+[e20fb586ef] 2026-12-13 17:00 UTC · youtube · @ (Coordenadas Alerta) · neutro · Lluvias e inundaciones · Manabí · 9 interacciones · 2014 vistas
     Así empezó el aluvión de San Vicente 🇪🇨
     Cámara capta el inicio de un aluvión en San Vicente, Manabí.
     Sábado 5 de diciembre de 2026, 1:08 de la madrugada. Una cámara de vigilancia de San Vicente (Manabí, Ecuador) graba, ...
@@ -483,7 +481,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Tres personas fallecieron en Naranjito y La Libertad por tormentas y ahogamiento.
     Desde la mañana del sábado 12 de diciembre, el temporal de El Niño dejó tres muertos más en la Costa. Un rayo mató a un joven en Naranjito (Guayas) y un canal se tragó un [...] The post El Niño: un joven muerto por un rayo en Naranjito, y una mujer y una niña ahogadas en un taxi 
 
-[c1027fb908] 2026-12-13 16:53 UTC · youtube · @ (Weather Report) · neutro · Afectados y damnificados · 1 interacciones · 15 vistas
+[c1027fb908] 2026-12-13 16:53 UTC · youtube · @ (Weather Report) · neutro · Afectados y damnificados · 1 interacciones · 21 vistas
     ECUADOR FLOOD DISASTER! 59 DEAD as Heavy Rain Returns | Latest Update
     Reporte sobre las inundaciones y víctimas mortales causadas por las intensas lluvias en Ecuador.
     ECUADOR FLOOD DISASTER! 59 DEAD as Heavy Rain Returns | Latest Update Ecuador is facing a devastating flood disaster ...
@@ -702,7 +700,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Artesanos buscan alternativas para vender monigotes ante las lluvias.
     La asociación prevé publicar catálogos con precios y medidas para facilitar las entregas a domicilio.
 
-[7d5ee79c1b] 2026-12-13 11:00 UTC · youtube · @ (Conexion Global) · neutro · Afectados y damnificados · 12 vistas
+[7d5ee79c1b] 2026-12-13 11:00 UTC · youtube · @ (Conexion Global) · neutro · Afectados y damnificados · 34 vistas
     El Niño deja 60 muertos en Ecuador: más de 225 mil afectados por las lluvias #Shorts
     El fenómeno de El Niño deja 60 fallecidos y más de 225 mil afectados en Ecuador.
     Las lluvias asociadas al fenómeno de El Niño ya dejan 60 personas fallecidas y 82 heridas en Ecuador, según el balance de la ...
@@ -829,7 +827,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     A una semana del aluvión, continúa la emergencia en San Vicente, Manabí
     San Vicente continúa en emergencia a una semana del aluvión.
 
-[6ad3218c2b] 2026-12-13 01:11 UTC · youtube · @ (CurioMente Ec) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 14 interacciones · 221 vistas
+[6ad3218c2b] 2026-12-13 01:11 UTC · youtube · @ (CurioMente Ec) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 14 interacciones · 239 vistas
     ¿Cuántos muertos lleva ya El Niño en Ecuador?
     Reporte de cifras de fallecidos por El Niño en Ecuador según la Secretaría de Gestión de Riesgos.
     Cuántos muertos lleva ya El Niño en Ecuador? Entre el 29 de agosto y el 10 de diciembre, la Secretaría de Gestión de Riesgos ...
@@ -843,7 +841,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Con sacos de arena se refuerza la protección de sectores vulnerables a inundaciones en San Vicente
     Colocan sacos de arena para proteger zonas vulnerables de San Vicente.
 
-[d35c6b9dc5] 2026-12-13 01:01 UTC · youtube · @ (NoticiasEn30) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 8 interacciones · 729 vistas
+[d35c6b9dc5] 2026-12-13 01:01 UTC · youtube · @ (NoticiasEn30) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 8 interacciones · 789 vistas
     Ya son 60 muertos por El Niño en Ecuador: más de 225 mil personas impactadas
     La cifra de muertos por El Niño asciende a 60 según datos de la Secretaría de Gestión de Riesgos.
     Las muertes por las lluvias de El Niño en Ecuador subieron este sábado a 60, según la Secretaría Nacional de Gestión de ...
@@ -910,7 +908,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inamhi pronostica lluvias en varias provincias de Ecuador este fin de semana
     Inamhi prevé precipitaciones en varias provincias durante el fin de semana.
 
-[af47f56c0a] 2026-12-12 23:30 UTC · youtube · @ (BioFrenesí) · neutro · Respuesta del Gobierno · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos · 85 vistas
+[af47f56c0a] 2026-12-12 23:30 UTC · youtube · @ (BioFrenesí) · neutro · Respuesta del Gobierno · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos · 89 vistas
     🇪🇨 ¿Tienes un CRÉDITO en Ecuador? La ley de El Niño que podría ayudarte 💸
     Proyecto de Ley de Alivio Financiero urgente ante El Niño enviado por el Ejecutivo a la Asamblea.
     idea: El Gobierno busca alivio financiero para afectados
@@ -937,7 +935,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Calles convertidas en río desbordamiento del río baba en san Gabriel sto Dgo #viral #ecuador
     Desbordamiento del río Baba convierte calles en ríos en San Gabriel, Santo Domingo.
 
-[aa0c9a08f3] 2026-12-12 22:35 UTC · youtube · @ (Lo bueno de hoy con Radamés) · neutro · Afectados y damnificados · 7 vistas
+[aa0c9a08f3] 2026-12-12 22:35 UTC · youtube · @ (Lo bueno de hoy con Radamés) · neutro · Afectados y damnificados · 8 vistas
     ¡59 MUERTOS! EL NIÑO GOLPEA A ECUADOR
     Subió a 59 la cifra de muertos por las intensas lluvias asociadas al fenómeno de El Niño.
     59 MUERTOS! EL NIÑO GOLPEA A ECUADOR Subió a 59 el número de muertos por las lluvias asociadas a El Niño en Ecuador.
