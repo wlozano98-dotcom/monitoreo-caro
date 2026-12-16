@@ -1,74 +1,49 @@
 {
   "vinetas": [
-    "La Gaceta: la SNGR tiene equipamiento para albergues y los municipios aún no lo piden; Carolina habló de cero alojamientos.",
-    "Cifras chocan: FM Mundo publica 66 fallecidos y 245.000 impactados; Ecuavisa, 63 fallecidos y 286 o 288 casas destruidas.",
-    "Ecuavisa: comunidades rurales de San Vicente siguen esperando ayuda, pese a la potabilizadora del Gobierno que destaca El Universo.",
-    "Redes solo YouTube: lideran Franklin Ormaza, 'lo peor está por venir' (9.469 vistas), y el desborde en Echeandía (5.875)."
+    "Tormenta del 16 de diciembre anega Guayaquil: El Universo cuenta 61 calles; Educación suspende clases presenciales desde las 10:00.",
+    "Cifras oficiales llegan dispersas: medios publican 63 o 66 fallecidos, 237.000 o 245.000 afectados; Ecuavisa da 286 y 288 casas.",
+    "Ninguna pieza crítica de 24 h apunta a la Secretaría; Radio Pichincha critica al MIT por USD 1,96 millones en publicidad.",
+    "Santa Elena y Manabí: Libertador Bolívar inundado, comuna aislada, vía San Vicente-Canoa cerrada; Ecuavisa muestra comunidades rurales sin ayuda."
   ],
   "fuentes_vinetas": [
-    ["04ebb45b24", "63bbb99fe1"],
-    ["56528733db", "c98ba83dda", "9495646bca"],
-    ["7ab89dffdf", "cb702c1d36"],
-    ["e6f9ed3403", "c0490d335d"]
+    ["ebcf617990", "3d488622b7", "24916b41cc"],
+    ["56528733db", "78bd1c4167", "8c7ed08d90", "c98ba83dda", "9495646bca"],
+    ["91df85bd37", "0b8995416c", "fe217e1165", "b62e8bcf7e"],
+    ["f882b62ebf", "c6869e9b16", "e24aeb4c36", "7ab89dffdf"]
   ],
   "acciones": [
     {
-      "accion": "Enviar hoy a los COE cantonales el procedimiento para solicitar equipamiento de albergues",
-      "porque": "La Gaceta: la SNGR tiene equipamiento y los municipios aún no lo piden; Inamhi alerta lluvias fuertes hasta el 19.",
-      "base_legal": "Art. 13, 14 y 21.4",
-      "fuentes": ["04ebb45b24", "63bbb99fe1", "177f446071"]
+      "accion": "Publicar hoy un parte oficial único SNGR: fallecidos, afectados, viviendas y puentes.",
+      "porque": "Medios citan 63 y 66 fallecidos, 237.000 y 245.000 afectados; Ecuavisa publicó 286 y 288 casas destruidas.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["56528733db", "78bd1c4167", "c98ba83dda", "9495646bca", "8c7ed08d90"]
     },
     {
-      "accion": "Verificar con el COE de San Vicente qué comunidades rurales siguen sin ayuda",
-      "porque": "Ecuavisa reporta comunidades rurales de San Vicente aún esperando ayuda; El Universo: 48 familias regresan y siguen búsquedas.",
-      "base_legal": "Art. 14, 21.4 y 68",
-      "fuentes": ["7ab89dffdf", "7cac797853"]
+      "accion": "Enviar a municipios de Santa Elena, Guayas y Bolívar la ruta para pedir equipamiento de albergues.",
+      "porque": "La Gaceta: la SGR tiene equipamiento y municipios no lo piden; viviendas afectadas en Libertador Bolívar y Echeandía.",
+      "base_legal": "Art. 13, 14 y 23.4",
+      "fuentes": ["04ebb45b24", "63bbb99fe1", "f882b62ebf", "b32beb80b1"]
     },
     {
-      "accion": "Publicar hoy un parte único con fallecidos, impactados y viviendas, citando el SitRep",
-      "porque": "FM Mundo publica 66 fallecidos y 245.000 impactados; Ecuavisa, 63 fallecidos y 286 o 288 casas destruidas en dos notas.",
-      "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["56528733db", "c98ba83dda", "9495646bca"]
+      "accion": "Pedir al COE de San Vicente registro y entrega a comunidades rurales sin ayuda.",
+      "porque": "Ecuavisa: comunidades rurales de San Vicente siguen esperando ayuda; nuevo socavón cerró la vía San Vicente-Canoa.",
+      "base_legal": "Art. 14, 29 y 68",
+      "fuentes": ["7ab89dffdf", "e24aeb4c36", "5b5908c0b4"]
     }
   ],
   "narrativas": [
-    {
-      "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "La empujan medios nacionales y boletines: 53 mil familias con bono, cerca de USD 4 millones en ayuda, potabilizadoras en San Vicente y Esmeraldas. Oportunidad para la Secretaría si las cifras coinciden entre instituciones.",
-      "ids": ["38387ccf84", "ab4241a342", "c3f8fcc919", "1e548766b1", "b3b35dc68a", "13fded2031", "c6d0618aa4", "cb702c1d36", "085f5ce57e", "590d08374e", "6400ac650c", "de6f91e7f1", "474ec3b988", "5de0366619", "0fb6ccf8a7", "22c08c5f1a", "938f076dea", "6b4ef6a54c", "0aeff65e76"]
-    },
-    {
-      "titulo": "Lo peor llega en enero",
-      "explicacion": "Noboa, Carolina, Carlos Perugachi y el oceanógrafo Franklin Ormaza coinciden en que lo más fuerte viene en enero y febrero. Da margen para preparar albergues, pero eleva la exigencia de resultados visibles antes de esa fecha.",
-      "ids": ["797d40c7bc", "56179c222b", "0d8bd2d9a8", "c70ed1a955", "4271362f24", "731e5b5644", "e6f9ed3403", "120f1b47e3", "26b00aae46", "3c42620fbe", "88d97e4e57", "0a87de9d84"]
-    },
-    {
-      "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Ecuavisa, El Diario y Hechos Ecuador muestran familias que siguen esperando ayuda u obras en San Vicente, Santa Elena y Los Ríos. Es el contraste más dañino con la narrativa de bonos.",
-      "ids": ["7ab89dffdf", "ff1e7234ce", "c0dcb7d01d", "aaf049ce49", "fccd0bfc69"]
-    },
-    {
-      "titulo": "Nadie previene, solo reaccionan",
-      "explicacion": "Comentarios en YouTube y notas de El Comercio y Diario Correo reclaman falta de plan y vías sin intervenir. Apunta sobre todo al Gobierno central y al MTOP; la Secretaría aparece en pocas críticas, de cuentas pequeñas.",
-      "ids": ["d55e7294b1", "8e4371c8ac", "f9db52bf50", "b465933b2b", "0b8995416c", "156e6f409b"]
-    },
-    {
-      "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "Medios locales y videos critican al Municipio de Guayaquil por alcantarillas y socavones, a Cuenca por su gestión de riesgos, y señalan que municipios no piden el equipamiento de albergues. Riesgo de choque con GAD si la Secretaría lo usa como escudo.",
-      "ids": ["04ebb45b24", "86f9a038d7", "fdedf2b74c", "a5b366a6c1", "2aaa92ca56", "c6ec7c34e3"]
-    },
-    {
-      "titulo": "La ley de alivio nos cobra el décimo",
-      "explicacion": "El PSC advierte inconstitucionalidad y videos critican el aporte sobre los décimos incluido en la ley de alivio por El Niño. Apunta al Gobierno central y la Asamblea, no a la Secretaría, pero puede contaminar la percepción de la ayuda.",
-      "ids": ["0f33a1600f", "02b7364298", "1978160df8", "625050bd93"]
-    }
+    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "La empujan medios nacionales: más de 53 mil familias con bono, cerca de USD 4 millones en ayuda, potabilizadoras en San Vicente y Esmeraldas. Oportunidad si las cifras coinciden entre instituciones.", "ids": ["38387ccf84", "ab4241a342", "b3b35dc68a", "085f5ce57e", "53ff72be30", "cb702c1d36", "c3f8fcc919", "590d08374e", "0aeff65e76"]},
+    {"titulo": "Lo peor llega en enero", "explicacion": "Noboa, Carolina, Carlos Perugachi y Franklin Ormaza coinciden en que lo más fuerte viene en enero y febrero; Gestión de Riesgos habla de emergencia hasta marzo de 2027. Da margen para preparar, pero sube la exigencia de resultados.", "ids": ["c70ed1a955", "88d97e4e57", "4271362f24", "e6f9ed3403", "731e5b5644", "0a87de9d84", "56528733db", "e62c30dd19"]},
+    {"titulo": "Nadie previene, solo reaccionan", "explicacion": "Comentarios en YouTube y notas de Radio Pichincha, El Comercio y Diario Correo reclaman vías sin intervenir y gasto en publicidad del MIT. Apunta al Gobierno central, no a la Secretaría.", "ids": ["d55e7294b1", "8e4371c8ac", "0b8995416c", "156e6f409b", "91df85bd37"]},
+    {"titulo": "El Gobierno abandonó a los inundados", "explicacion": "Ecuavisa, El Diario y medios de Los Ríos y Santa Elena muestran comunidades sin ayuda, familias que alquilan bombas y sectores aislados. Es el contraste más dañino con la narrativa de bonos.", "ids": ["7ab89dffdf", "ff1e7234ce", "f6878d9bd5", "fccd0bfc69", "c6869e9b16"]},
+    {"titulo": "Culpan a los GAD de no prevenir", "explicacion": "Comentarios en videos culpan al Municipio de Guayaquil por alcantarillas y dragado; medios critican al Plan 70K y a Cuenca, y La Gaceta dice que municipios no piden equipamiento de albergues. Riesgo de choque si la Secretaría lo usa como escudo.", "ids": ["fe217e1165", "b62e8bcf7e", "eb180b545e", "04ebb45b24", "86f9a038d7", "fdedf2b74c", "a5b366a6c1", "2aaa92ca56"]},
+    {"titulo": "La ley de alivio nos cobra el décimo", "explicacion": "El PSC advierte inconstitucionalidad y videos critican el aporte sobre los décimos en la ley de alivio, que el Pleno debate el 16 de diciembre. Apunta al Gobierno central y la Asamblea, no a la Secretaría.", "ids": ["02b7364298", "0f33a1600f", "625050bd93", "3ebb2f07a5", "1401cec216"]}
   ],
   "rumores": [
-    {
-      "titulo": "Video de San Vicente bajo el agua hecho con IA",
-      "explicacion": "La República y un video de YouTube desmienten un video viral de San Vicente completamente inundado: fue creado con inteligencia artificial. Responder con la situación oficial de San Vicente y fotos verificadas (arts. 61 y 72).",
-      "ids": ["65456b8345", "5faaa6fbd3"]
-    }
+    {"titulo": "Mareas de más de seis metros en enero", "explicacion": "Inocar descartó pronósticos de mareas superiores a seis metros, según El Universo. Difundir la aclaración oficial con las fechas reales de aguajes (arts. 61 y 72).", "ids": ["12215b663e"]},
+    {"titulo": "Video de San Vicente completamente inundado", "explicacion": "Un video viral de San Vicente bajo el agua fue creado con inteligencia artificial, según un video aclaratorio. Responder con imágenes y datos oficiales del cantón (arts. 61 y 72).", "ids": ["5faaa6fbd3"]}
   ],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-16", "titulo": "Tormenta anega Guayaquil y suspende clases presenciales", "ids": ["ebcf617990", "3d488622b7", "f3052a312e"]}
+  ]
 }
