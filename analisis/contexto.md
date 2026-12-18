@@ -1,29 +1,29 @@
-# Contexto para el análisis de fondo (2026-12-17 18:49, hora de Ecuador)
+# Contexto para el análisis de fondo (2026-12-18 00:56, hora de Ecuador)
 
 Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Cita las piezas por su [id].
 
 ## Cifras: últimas 24 h frente a las 24 h anteriores
 
 - hoy · medios · critico: 3
-- hoy · medios · neutro: 98
-- hoy · medios · positivo: 13
+- hoy · medios · neutro: 106
+- hoy · medios · positivo: 12
 - hoy · youtube · critico: 2
-- hoy · youtube · neutro: 69
+- hoy · youtube · neutro: 101
 - hoy · youtube · positivo: 1
-- ayer · medios · critico: 4
-- ayer · medios · neutro: 220
-- ayer · medios · positivo: 3
-- ayer · youtube · critico: 2
-- ayer · youtube · neutro: 89
+- ayer · medios · critico: 2
+- ayer · medios · neutro: 213
+- ayer · medios · positivo: 6
+- ayer · youtube · critico: 1
+- ayer · youtube · neutro: 95
 
 ## Narrativas de la corrida anterior
 
-- El Gobierno llega con bonos y brigadas — 11 piezas; 10 en 24 h vs 1 antes. Medios difunden guías del bono de contingencia de USD 305, plantas potabilizadoras en Esmeraldas y más de diez mil atenciones de salud. Oportunidad si se aclaran las dudas de quién queda fuera del bono.
-- El mundo ayuda a Ecuador — 9 piezas; 9 en 24 h vs 0 antes. Teleamazonas, FM Mundo, Ecuavisa, Infobae y Extra difunden el millón de euros de la UE; Teleamazonas suma China y Alemania. Oportunidad de mostrar transparencia en el uso de esa ayuda.
-- La ley de alivio nos cobra el décimo — 7 piezas; 5 en 24 h vs 2 antes. PSC y correísmo objetan el aporte al IESS sobre los décimos; la ley regresó a comisión tras el primer debate y Radio Pichincha reporta vallas a trabajadores. Apunta al Gobierno central y la Asamblea, no a la Secretaría.
-- El Gobierno abandonó a los inundados — 6 piezas; 2 en 24 h vs 4 antes. Ecuavisa muestra comunidades rurales de San Vicente que siguen esperando ayuda; El Diario, familias de Jaramijó que alquilan bombas; La Granja dice que el Gobierno no hace nada. Es el contraste más dañino frente a las cifras de entrega.
-- Culpan a los GAD de no prevenir — 6 piezas; 1 en 24 h vs 5 antes. Comentarios en el canal de Jimmy Jairala culpan al Municipio de Guayaquil por alcantarillas y dragado; en Bellavista y Nueva Concordia reclaman agua y obras locales. La Gaceta dice que municipios no piden el equipamiento de albergues de la Secretaría: riesgo de choque si se usa como escudo.
-- Nadie previene, solo reaccionan — 3 piezas; 0 en 24 h vs 3 antes. Radio Pichincha critica que el MIT prevé USD 1,96 millones en publicidad con más de 90 km de vías afectadas; El Comercio pide obras rápidas en la Alóag-Santo Domingo. Apunta al Gobierno central, no a la Secretaría.
+- El mundo ayuda a Ecuador — 13 piezas; 6 en 24 h vs 7 antes. La ayuda de la Unión Europea (Machala Móvil ya habla de 1,2 millones de euros) y los recursos no reembolsables de China y Alemania se repiten en Teleamazonas, FM Mundo, Ecuavisa e Infobae. Oportunidad de mostrar en qué se usa esa ayuda.
+- El Gobierno llega con bonos y brigadas — 14 piezas; 5 en 24 h vs 9 antes. Vistazo, Primicias y Extra difunden guías del bono de contingencia de USD 305; FM Mundo y El Universo, agua potable en Esmeraldas; El Universo, 10.270 atenciones médicas. Revista Mercado orienta a quien no aparece en la consulta: la oportunidad depende de aclarar quién queda fuera.
+- Sin clases presenciales pierden alumnos y comercio — 5 piezas; 5 en 24 h vs 0 antes. Más de 1,2 millones de estudiantes pasan a clases virtuales en 15 provincias; Al Día reporta golpe al comercio y transporte y Primicias, expertos que ven brechas educativas. Apunta al Ministerio de Educación, no a la Secretaría.
+- La ley de alivio nos cobra el décimo — 9 piezas; 4 en 24 h vs 5 antes. RC propone archivar la ley o votarla en bloque por el aporte al IESS sobre los décimos; El Universo recoge que la AME la respalda. Apunta al Gobierno central y a la Asamblea, no a la Secretaría.
+- Culpan a los GAD de no prevenir — 6 piezas; 3 en 24 h vs 3 antes. Teleamazonas recoge críticas a la inversión municipal por socavones en Santo Domingo y TC Televisión muestra lodo en Jujan; comentarios culpan al Municipio de Guayaquil. Noboa insta a los GAD a actuar: riesgo de choque si la Secretaría aparece trasladando culpas.
+- El Gobierno abandonó a los inundados — 3 piezas; 2 en 24 h vs 1 antes. La Granja dice que el Gobierno no hace nada (82 interacciones) y comentarios en Ecuavisa reclaman que las autoridades no entienden el caos. La Voz del Tomebamba reporta fallas de articulación entre municipios y la Secretaría en Azuay: es la única crítica que nombra a la Secretaría.
 
 ## Hitos ya marcados (no los repitas)
 
@@ -83,10 +83,334 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 - 2026-12-13: Mujer y niña mueren en taxi en La Libertad
 - 2026-12-16: Tormenta anega Guayaquil y suspende clases presenciales
 - 2026-12-16: Unión Europea anuncia ayuda humanitaria para Ecuador
+- 2026-12-17: Machala declara emergencia por 60 días
+- 2026-12-17: Noboa declara prioridad nacional la emergencia
 
 ## Piezas de los últimos 3 días (450, de la más reciente a la más antigua)
 
-[f02a90db06] 2026-12-17 23:30 UTC · youtube · @ (LA 96.9 FM) · neutro · Ayuda humanitaria · pide: Dinero y créditos
+[7e92559819] 2026-12-18 04:58 UTC · youtube · @@elliot-del-temu-XD (Gran Zetta) · neutro · Educación · es respuesta/comentario
+    Menciona que suspendieron clases dos días en su escuela.
+    En mi escuela nos dejaron 2 días sin ir a escu w 👀
+
+[485fb7145c] 2026-12-18 04:53 UTC · youtube · @@KarlynTorres-n6n (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Reporta que vive en la costa ecuatoriana y las calles están anegadas.
+    Oye yo vivo en Ecuador en la costa Y sí obviamente toda la calle está inundada😅
+
+[3af4e8ce5a] 2026-12-18 04:52 UTC · medios · El Universo · positivo · Afectados y damnificados · Manabí · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Albergue
+    Terrenos de Inmobiliar y donación de $ 500.000 se destinarán a la construcción de casas para los damnificados por el aluvión en San Vicente
+    Destinan terrenos de Inmobiliar y donación de 500.000 dólares para viviendas de damnificados por aluvión en San Vicente.
+    idea: El Gobierno entrega terrenos y fondos para viviendas de damnificados
+
+[3b0aad8c0f] 2026-12-18 04:31 UTC · youtube · @@Nicoláspereroperero (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Comenta con tristeza que su vivienda casi se inunda.
+    Mi casa casi se inunda 💔
+
+[10f709b7c9] 2026-12-18 04:30 UTC · youtube · @@thejostynsuarez2314 (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Comenta que su casa resultó inundada.
+    Mi casa se inundó yo literal
+
+[aef5c38aaa] 2026-12-18 04:25 UTC · youtube · @@JasmanySaltos (Gran Zetta) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Comentario coloquial sobre fuertes lluvias.
+    Q verga oe por acá si q llueve
+
+[1342aaaa2c] 2026-12-18 04:23 UTC · youtube · @@LymaycolMoran (Gran Zetta) · neutro · Lluvias e inundaciones · Guayas · es respuesta/comentario
+    Reporte de lluvia nocturna en Guayaquil.
+    idea: Llueve fuertemente por la noche
+    Ahorita en Guayaquil a las 11:23 pm está lloviendo
+
+[eb63487d21] 2026-12-18 03:43 UTC · youtube · @@MayleeAspiazu-i1s (Gran Zetta) · neutro · Prevención y alertas · es respuesta/comentario
+    Comentario humorístico sobre la intensidad de El Niño.
+    idea: El fenómeno climático es muy fuerte
+    Ya no es niño es adolescente
+
+[b1dd26ad1a] 2026-12-18 03:37 UTC · medios · El Universo · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Pronóstico del clima para este viernes, 18 de diciembre: lluvias fuertes se prevén en ocho provincias
+    Pronostican lluvias fuertes en ocho provincias.
+    idea: Hay alertas meteorológicas vigentes
+
+[d822b9298c] 2026-12-18 03:33 UTC · youtube · @@AnaliaPinargote-l2x (Gran Zetta) · neutro · Lluvias e inundaciones · 2 interacciones · es respuesta/comentario
+    Comentario sobre la situación horrible del clima.
+    "Dylan se levantó con hambre" El que entendió entendio🤣 y si soy de Ecuador y la verdad es uq esi esta horrible 😢
+
+[d3ab10c296] 2026-12-18 03:30 UTC · medios · El Debate · neutro · Lluvias e inundaciones
+    El Niño golpea con fuerza a Perú y Ecuador: emergencia, daños millonarios y alerta sanitaria
+    El Niño golpea con fuerza a Perú y Ecuador con emergencias y daños.
+    idea: El fenómeno de El Niño causa estragos
+
+[0be7293c36] 2026-12-18 03:15 UTC · youtube · @@WalterOswaldoRezabalaAsunción (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Anécdota sobre diluvio y tormenta eléctrica rumbo a la escuela.
+    Literalmente ayer cuando iba a la escuela en el carro de mi papá en el viaje mientras observaba la ventana observé que estaba cayendo tremendo diluvio y cuando ya nos íbamos porque no había clases en el viaje que caché tres rayos no tan lejos
+
+[ce09c05076] 2026-12-18 03:13 UTC · medios · El Comercio · neutro · Educación · dirigido a: Gobierno central (neutro)
+    Las clases no presenciales en Ecuador se mantienen este viernes
+    Suspensión de clases presenciales en Ecuador se mantiene por el temporal.
+
+[03bfdb917e] 2026-12-18 03:06 UTC · youtube · @@scarletcouffaine04 (Gran Zetta) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Comentario comparando la ciudad inundada con Venecia.
+    idea: Las calles parecen canales por las inundaciones
+    Necesitamos el arca de Noé, mi gente ⚡. Parecemos Venecia 😂.
+
+[12172ee29f] 2026-12-18 03:01 UTC · medios · El Universo · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Alerta meteorológica: tormentas y fuertes lluvias se prevén en seis provincias de la Costa hasta la medianoche de este jueves
+    Alerta meteorológica por tormentas en seis provincias de la Costa.
+    idea: Se emiten alertas meteorológicas
+
+[099a7837ee] 2026-12-18 02:53 UTC · youtube · @@DaniloBriones-b7r (Gran Zetta) · neutro · Lluvias e inundaciones · Guayas · es respuesta/comentario
+    Ironiza sobre la inundación en Guayaquil señalando que entraron peces a su casa.
+    Soy de Guayaquil (sonido de disparo)ay típico de Guayaquil siempre adelantados y celebran fin de año pero los pescados están en mi casa
+
+[74bbe3f686] 2026-12-18 02:51 UTC · youtube · @ (Wagner Moreno) · neutro · Lluvias e inundaciones · Guayas · 1 interacciones · 1 vistas
+    Cuando llueve en Guayaquil y te toca ir al CityMall en canoa 😂🛶🇪🇨 #Shorts
+    Video con humor mostrando calles inundadas en Guayaquil tras las fuertes lluvias.
+    Bienvenidos a la Venecia del Ecuador! 🌧️ Llueve en Guayaquil y El Chiro aprovecha para inaugurar su propio negocio de ...
+
+[32caaec560] 2026-12-18 02:50 UTC · youtube · @@davidosebastianods (Gran Zetta) · neutro · Lluvias e inundaciones · Santa Elena · es respuesta/comentario
+    Expresa preocupación al escuchar Santa Elena porque allí viven sus abuelos.
+    Cuando dijo santa elena me asuste ya que mis abuelos son de allá y yo vivo en una provincia cercana
+
+[9979072a16] 2026-12-18 02:49 UTC · medios · Teleamazonas · neutro · Prevención y alertas · Esmeraldas · dirigido a: Gobierno central (neutro)
+    Inamhi alerta tormentas y lluvias fuertes en Esmeraldas, Santo Domingo y Los Ríos
+    Inamhi emite alerta de tormentas y lluvias intensas para Esmeraldas, Santo Domingo y Los Ríos.
+
+[b1a38c0c83] 2026-12-18 02:49 UTC · youtube · @@IsaacDumes-C (Gran Zetta) · neutro · Lluvias e inundaciones · Guayas · es respuesta/comentario
+    Mención de zonas inundadas en Guayaquil.
+    idea: Hay sectores inundados en la ciudad
+    Si acá en Guayaquil ciertas zonas se inundan
+
+[3db8afeb6e] 2026-12-18 02:42 UTC · youtube · @ (Lazaro Batule) · neutro · Lluvias e inundaciones · 21 interacciones · 672 vistas
+    7.000 rayos en una tarde: dónde cayó la tormenta y qué puede pasar esta noche | 17 de diciembre
+    Registro de más de 7.000 rayos e intensas tormentas sobre territorio ecuatoriano.
+    Jueves 17 de diciembre de 2026. Esta tarde y esta noche cayeron más de 7.000 rayos sobre Ecuador, y la tormenta todavía no ...
+
+[43105e0bdd] 2026-12-18 02:35 UTC · youtube · @@JorgeChasi-w8h (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Bromea diciendo que su casa se inundó como una piscina.
+    En mi casa se hizo piscina,pero lo bueno que piscina gratis.
+
+[e74e8baeca] 2026-12-18 02:33 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
+    Lluvia intermitente se registra en sectores de Guayaquil
+    Pronostican precipitaciones moderadas en Guayaquil.
+    El Inamhi pronostica precipitaciones moderadas en la ciudad entre la noche de este jueves y la madrugada del viernes.
+
+[cc1cc08eda] 2026-12-18 02:32 UTC · medios · Metro Ecuador · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Inamhi advierte aumento de lluvias esta noche: estas son las zonas con precipitaciones fuertes y tormentas
+    Inamhi advierte aumento de lluvias y tormentas.
+    idea: Hay advertencias de tormentas
+
+[2ab9a9d6f3] 2026-12-18 02:29 UTC · youtube · @@LizbethYépez-c4d (Gran Zetta) · neutro · Otro · Imbabura · 3 interacciones · es respuesta/comentario
+    Comentario sobre calor en un aula en Ibarra.
+    En Ibarra en la tarde el aula es un horno 💥
+
+[8278c8c37e] 2026-12-18 02:28 UTC · youtube · @@ChristianHerrera-c6b (Gran Zetta) · neutro · Lluvias e inundaciones · El Oro · es respuesta/comentario
+    Afirma que en Machala llevan cerca de un mes con inundaciones.
+    En machala ya se nos inundó como un mes
+
+[fec2716721] 2026-12-18 02:22 UTC · youtube · @ (Ecuavisa) · neutro · Deslaves y vías · Santa Elena · pide: Vías y puentes · 5 interacciones · 1780 vistas
+    Emergencia por El Niño en Ecuador: vías colapsadas en Santa Elena y Manabí | Televistazo | Ecuavisa
+    Vías colapsadas en Santa Elena y Manabí debido a las fuertes lluvias por El Niño.
+    Noticias de Ecuador 17 de diciembre del 2026 – Los estragos del fenómeno de El Niño golpean con fuerza a la Costa ...
+
+[05029b5e4e] 2026-12-18 02:22 UTC · youtube · @@SuperSpace_Es (Gran Zetta) · neutro · Educación · es respuesta/comentario
+    Bromea con alivio por la culminación de las clases.
+    Almenos ya se acaban las clases 😂
+
+[b0b284549f] 2026-12-18 02:10 UTC · medios · El Comercio Ecuador · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Inamhi pronostica lluvias fuertes en varias provincias de Ecuador este viernes 18 de diciembre
+    Inamhi pronostica lluvias fuertes en varias provincias.
+    idea: Se pronostican lluvias fuertes
+
+[51cd1dc2a2] 2026-12-18 02:06 UTC · youtube · @ (Dato Verificado) · neutro · Educación · dirigido a: Gobierno central (neutro) · 1 interacciones · 55 vistas
+    Viernes 18 de diciembre: sin clases presenciales en 15 provincias
+    Informativo sobre la suspensión de clases presenciales en 15 provincias del país.
+    Mañana, viernes 18 de diciembre, tampoco habrá clases presenciales en los planteles fiscales de 15 provincias del Ecuador.
+
+[a080760921] 2026-12-18 02:04 UTC · medios · Metro Ecuador · neutro · Prevención y alertas · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Extranjeros podrán registrarse en la app ECU 911 con su pasaporte y número internacional para reportar emergencias
+    La app ECU 911 permite registro de extranjeros para reportar emergencias.
+    idea: Hay herramientas para reportar emergencias
+    La app ECU 911 permite a visitantes extranjeros registrarse con su pasaporte y número internacional para reportar emergencias en Ecuador.
+
+[8a2017a005] 2026-12-18 02:00 UTC · youtube · @@Edwuardgamerroblox (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Dice ser de Ecuador e identifica que un video de inundaciones muestra su zona.
+    Oye de donde eres se También soy de Ecuador y uno de los video q mostrarte es por mi casa 😩😩😩😩
+
+[daf573eead] 2026-12-18 01:58 UTC · youtube · @@PabloAlonsoVelozBurgos-m3f (Gran Zetta) · neutro · Lluvias e inundaciones · Santa Elena · pide: Vías y puentes · 1 interacciones · es respuesta/comentario
+    Reporte de formación de río en carretera de Santa Elena.
+    idea: Las carreteras se convierten en ríos por las lluvias
+    Amigo en santa Elena salió un rio en la carretera😞🥶 y eso que resien empieza
+
+[927fb181be] 2026-12-18 01:55 UTC · youtube · @@SantiBVP (Gran Zetta) · neutro · Lluvias e inundaciones · Guayas · es respuesta/comentario
+    Dice que vive en Guayaquil y visitó el malecón hace cuatro días.
+    Hola soy ecuatoriano y vivo en Guayaquil y hace 4 días fui al malecón
+
+[60ba83f9eb] 2026-12-18 01:52 UTC · medios · Ecuavisa · neutro · Educación
+    Colegios fiscales de más de 70 cantones continuarán sin clases presenciales
+    Colegios fiscales de más de 70 cantones continúan sin clases presenciales.
+
+[3bb0b21392] 2026-12-18 01:48 UTC · youtube · @@Firebooxs (Gran Zetta) · neutro · Lluvias e inundaciones · Chimborazo · es respuesta/comentario
+    Informa que en Riobamba la situación climática permanece tranquila.
+    aqui en riobamba normalito no pasa nada aqui estamos tranquilo pe
+
+[a7a9597cf4] 2026-12-18 01:41 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Lluvias e inundaciones · Santa Elena · 43 interacciones · 1195 vistas
+    Bajan reservas hoteleras y cierran locales en Santa Elena por lluvias y oleaje
+    Sector hotelero y comercios de Santa Elena sufren pérdidas por lluvias y oleajes.
+    La incertidumbre alcanza al sector hotelero y al comercio en Montañita, Olón y otras comunas de #SantaElena por las lluvias.
+
+[c210fbeadc] 2026-12-18 01:32 UTC · medios · El Universo · neutro · Educación · dirigido a: Gobierno central (neutro)
+    Clases no presenciales se mantienen en planteles fiscales de 15 provincias para este viernes, 18 de diciembre
+    Planteles fiscales de 15 provincias continuarán en modalidad no presencial por las lluvias.
+
+[fb319e0c17] 2026-12-18 01:30 UTC · medios · Teleamazonas · neutro · Educación · dirigido a: Gobierno central (neutro)
+    Clases no presenciales se extienden hasta el viernes 18 de diciembre en 15 provincias de Ecuador
+    Extensión de clases no presenciales en 15 provincias debido a las condiciones climáticas.
+
+[503e06488b] 2026-12-18 01:26 UTC · youtube · @@BeatrizMatabay (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Dice en tono de broma que nada con una llanta en la calle inundada.
+    Yo me voy con mi llanta vieja a nadar en la calle con agua
+
+[e761bfa308] 2026-12-18 01:26 UTC · youtube · @@claudiabaquerizo1964 (Gran Zetta) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Comenta que casi se ahoga por una inundación en su barrio.
+    ese chamaco esta terco yo una vez me aogue poor la culpa de la indundasion soy de la 5 de diciembre
+
+[9dc84451d5] 2026-12-18 01:23 UTC · medios · Diario Extra · neutro · Educación
+    Clases no presenciales en 15 provincias de Ecuador este 18 de diciembre: revisa la lista
+    Clases no presenciales en 15 provincias del país.
+
+[805c410688] 2026-12-18 01:21 UTC · youtube · @@LiaLópez-s9v (Gran Zetta) · neutro · Prevención y alertas · 23 interacciones · es respuesta/comentario
+    Comentario sobre el inicio del fenómeno de El Niño.
+    Pero el fenómeno del niño recién está empezando acá alguien llame a la policía
+
+[30d9c84674] 2026-12-18 01:20 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones · Santa Elena · pide: Vías y puentes
+    Bajan reservas hoteleras y cierran locales en Santa Elena por lluvias, oleaje y cortes viales
+    Lluvias, oleaje y cortes viales provocan baja en reservas hoteleras y cierre de locales en Santa Elena.
+
+[225cf4bd00] 2026-12-18 01:19 UTC · youtube · @@KarlaCriollo-l8n (Gran Zetta) · neutro · Otro · Pichincha · es respuesta/comentario
+    Mención de clima caluroso en Pichincha.
+    En Pichincha. Un poco de calor 🌄
+
+[64ca40d9ec] 2026-12-18 01:19 UTC · youtube · @@FactorySssH (Gran Zetta) · neutro · Educación · 3 interacciones · es respuesta/comentario
+    Aviso sobre suspensión de clases.
+    idea: Se suspenden las clases por el invierno
+    me mandaron mensaje que no hay clases
+
+[bf300a1aa2] 2026-12-18 01:18 UTC · youtube · @@camera_simXD_67 (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Expresa preocupación coloquial ante el fuerte impacto del temporal.
+    Ono vamos a valer ñaño vamos a valer......
+
+[1b172e5567] 2026-12-18 01:17 UTC · medios · Ecuavisa · neutro · Deslaves y vías · Esmeraldas · pide: Vías y puentes
+    Socavón en la vía E15 amenaza la conexión entre Esmeraldas y Manabí
+    Socavón en la vía E15 amenaza conexión entre Esmeraldas y Manabí.
+    idea: Hay daños viales graves por las lluvias
+
+[929692bf46] 2026-12-18 01:16 UTC · youtube · @@johannarivadeneira3227 (Gran Zetta) · neutro · Prevención y alertas · 1 interacciones · es respuesta/comentario
+    Mención al fenómeno de El Niño.
+    Es de el fenómeno del niño 😮😮
+
+[0f2d0e4ee0] 2026-12-18 01:14 UTC · youtube · @@marielazambrano1739 (Gran Zetta) · neutro · Lluvias e inundaciones · 1 interacciones · es respuesta/comentario
+    Comentario sobre lluvias diarias en la ciudad.
+    idea: Llueve todos los días con intensidad
+    En Ecuador en mi ciudad ya está lloviendo pero muy diario en serio
+
+[6c9bd22060] 2026-12-18 01:11 UTC · youtube · @@Leo-g8n2o (Gran Zetta) · neutro · Lluvias e inundaciones · es respuesta/comentario
+    Relata que en una inundación tuvieron que flotar para llegar al vehículo.
+    Mi amiga un día se fue a la casa de su tía y estaba tan inundado q cuando se ibán a ir tuvieron q flotar para llegar al carro xd
+
+[00026037fa] 2026-12-18 01:11 UTC · youtube · @ (Ingobernables) · neutro · Política y críticas · dirigido a: Gobierno central (neutro) · 1265 interacciones · 10698 vistas
+    Análisis entre copas | ¿Hacia dónde va Ecuador? | Análisis con Carla Haro
+    Análisis político de la coyuntura del país frente a El Niño y estado de excepción.
+    Análisis con Carla Haro: ¿hacia dónde va Ecuador tras el nuevo estado de excepción, el fenómeno de El Niño y el tablero ...
+
+[dd972da877] 2026-12-18 01:09 UTC · youtube · @@MishelleQuijije-hp3rf (Gran Zetta) · neutro · Educación · 17 interacciones · es respuesta/comentario
+    Mensaje escolar informando que no hay clases.
+    idea: Se suspenden las clases por las condiciones climáticas
+    Me llegó un mensaje de la escuela que no hay clases mañana viernes
+
+[b50785694a] 2026-12-18 01:09 UTC · medios · El Telégrafo (por eliminar) · neutro · Educación · Guayas
+    Planteles públicos de Guayaquil, Durán y Samborondón no tendrán clases presenciales este 18 de diciembre
+    Planteles públicos sin clases presenciales en Guayaquil, Durán y Samborondón.
+
+[c0628ca26d] 2026-12-18 01:08 UTC · youtube · @@madeleyndelgado7727 (Gran Zetta) · neutro · Lluvias e inundaciones · Manabí · 2 interacciones · es respuesta/comentario
+    Indica que en Manta hay zonas inundadas aunque su vivienda no se afectó.
+    Aca en manta también hay partes indundadas gracias a dios mi casa no esta indundado❤
+
+[bb9ee61f11] 2026-12-18 01:06 UTC · youtube · @@VictoriaGiron-s6v3g (Gran Zetta) · neutro · Lluvias e inundaciones · pide: Albergue · 7 interacciones · es respuesta/comentario
+    Reporte de ingreso de agua a la vivienda.
+    idea: El agua se mete a las casas por las lluvias
+    Yo soy Ecuador y se metió el agua en la casa
+
+[c06e994e66] 2026-12-18 01:06 UTC · medios · El Universo · neutro · Educación · Guayas
+    Clases no presenciales se disponen en planteles fiscales de Guayaquil, Durán y Samborondón para este viernes, 18 de diciembre
+    Clases no presenciales en Guayaquil, Durán y Samborondón por lluvias.
+    Para estos tres cantones se prevén lluvias moderadas entre la noche de este jueves y la madrugada del viernes.
+
+[b24cd02711] 2026-12-18 01:05 UTC · youtube · @ (Guillermo Hoyos.) · neutro · Lluvias e inundaciones · Guayas · 7 interacciones · 459 vistas
+    Diciembre 17,y siguen las lluvias,Guayaquil.Ecuador
+    Reporte de la continuidad de las fuertes lluvias en la ciudad de Guayaquil.
+
+[301f998cd7] 2026-12-18 01:04 UTC · youtube · @@SamTerpel (Gran Zetta) · neutro · Otro · Napo · es respuesta/comentario
+    Saluda y aconseja cuidarse desde la provincia de Napo.
+    Mantente seguro para que te cuides carnal, yo soy de la provincia de Napo
+
+[fb9d929177] 2026-12-18 01:00 UTC · youtube · @ (Gran Zetta) · neutro · Lluvias e inundaciones · 1312 interacciones · 15180 vistas
+    NUEVO PELIGRO En ECUADOR 🇪🇨 #ecuador #ecuatoriano #shorts #humor
+    Video de humor sobre la situación del fenómeno de El Niño en Ecuador.
+    FENOMENO DEL NIÑO EN ECUADOR Redes Sociales: https://www.instagram.com/gran_zetta/ ecuador,cosas tipicas de ecuador ...
+
+[b3fdd6d98c] 2026-12-18 01:00 UTC · youtube · @ (Crónicas Olvidadas TV) · neutro · Lluvias e inundaciones
+    ¡ÚLTIMA HORA! El Niño 2026 golpea a toda América: inundaciones, deslaves y muertos
+    Reporte sobre el impacto de El Niño 2026 en América con inundaciones y víctimas mortales.
+    El fenómeno de El Niño 2026 ya es el más fuerte de la era moderna, según la Organización Meteorológica Mundial. En este ...
+
+[4222c6ea24] 2026-12-18 00:54 UTC · medios · Metro Ecuador · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
+    Guayaquil, Durán y Samborondón tendrán clases no presenciales en planteles públicos este viernes 18 de diciembre
+    Clases no presenciales en planteles públicos de Guayaquil, Durán y Samborondón por lluvias.
+
+[e37a0cc32c] 2026-12-18 00:54 UTC · medios · Metro Ecuador · neutro · Educación · dirigido a: Gobierno central (neutro)
+    Clases no presenciales continúan este viernes 18 de diciembre: estas son las provincias y zonas incluidas
+    Detalle de provincias y zonas que mantienen clases no presenciales por la emergencia climática.
+
+[5db91754e2] 2026-12-18 00:48 UTC · youtube · @ (ReportesTV.) · neutro · Lluvias e inundaciones · 19 interacciones · 980 vistas
+    🌧️🇪🇨 #ATENCIÓN | ¡Ecuador continúa bajo la lluvia! Las emergencias no dan tregua en el país.
+    Lluvias de El Niño continúan provocando emergencias e inundaciones en todo Ecuador.
+    Las precipitaciones asociadas al fenómeno de El Niño siguen generando inundaciones, deslizamientos, desbordamientos de ...
+
+[474e6ac5e5] 2026-12-18 00:41 UTC · youtube · @ (Diana Huacón) · neutro · Lluvias e inundaciones · 11 interacciones · 1171 vistas
+    Lo que deja el invierno: cancha bajo el agua de noche #Shorts
+    Cancha inundada por la noche debido a lluvias intensas.
+    idea: Las lluvias intensas inundan los espacios públicos
+    Así cambia un espacio conocido cuando llegan las lluvias intensas. Un recordatorio para cuidar los desagües, evitar el agua ...
+
+[fa0119f886] 2026-12-18 00:30 UTC · youtube · @ (Radio Fuego 106.5 FM) · neutro · Prevención y alertas · 160 vistas
+    ¿LO PEOR de el NIÑO ESTÁ por VENIR?
+    Análisis sobre la evolución del fenómeno de El Niño en Ecuador.
+    idea: Se analiza el impacto futuro del fenómeno
+    Byron Sanmiguel Marín y @ricardomortolav analizan la evolución del fenómeno de El Niño en Ecuador. El exdirector del ...
+
+[9f7b0c619d] 2026-12-18 00:28 UTC · medios · La iguana TV · neutro · Deslaves y vías
+    VIDEO | Fenómeno de El Niño deja socavón y deslizamientos en Ecuador
+    Video reporta socavón y deslizamientos en Ecuador atribuidos al fenómeno de El Niño.
+
+[1362246ad8] 2026-12-18 00:21 UTC · medios · Primicias · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Inamhi alerta por tormentas y lluvias fuertes en la Costa la noche del 17 de diciembre
+    Inamhi alerta por tormentas y lluvias en la Costa.
+    idea: Se emiten alertas oportunas
+
+[bfb05367ed] 2026-12-18 00:03 UTC · youtube · @ (Minuto y Margen) · neutro · Deslaves y vías · Manabí · pide: Vías y puentes · 11 interacciones · 1081 vistas
+    Buses patinan en el lodo en la vía Tosagua–Bahía de Caráquez #Shorts
+    Buses patinan en el lodo en la vía Tosagua-Bahía de Caráquez.
+    idea: Las vías están en mal estado por el lodo
+    Así están las vías en Manabí: buses patinando en el lodo en la carretera Tosagua–Bahía de Caráquez. El video muestra un bus ...
+
+[2d7679ed78] 2026-12-18 00:00 UTC · youtube · @ (JEFFTEEXPLICA) · neutro · Afectados y damnificados · 4 interacciones · 103 vistas
+    De 12 a 47 muertos en menos de un mes: las lluvias en Ecuador ⚠️ #ElNiño
+    Cifra de fallecidos por lluvias de El Niño en Ecuador asciende a 47 personas.
+    En menos de un mes, las muertes por las lluvias de El Niño en Ecuador pasaron de 12 a 47. Hasta el 7 de diciembre se habían ...
+
+[0a1ba6c9f0] 2026-12-18 00:00 UTC · youtube · @ (DNews) · neutro · Afectados y damnificados · 19 interacciones · 2061 vistas
+    🌎 El Niño golpea a Latinoamérica: más de 200 muertos y miles de familias damnificadas | DNews
+    El Niño golpea a Latinoamérica con más de 200 muertos y damnificados en Ecuador y Perú.
+    ElNiño #Perú #Ecuador #LatinoamericaNoticias #Lluvias #Dnews 00:00 El Niño en Perú: aluvión mortal en Huancavelica y ...
+
+[f02a90db06] 2026-12-17 23:30 UTC · youtube · @ (LA 96.9 FM) · neutro · Ayuda humanitaria · pide: Dinero y créditos · 45 vistas
     Las personas afectadas por el fenómeno de El Niño deberán registrarse para acceder a los beneficios
     Afectados por El Niño deben registrarse para acceder a beneficios financieros.
     La ABG. Nabila Gárate explicó que las personas naturales, microempresas, pequeñas y medianas empresas, productores, ...
@@ -100,16 +424,21 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lluvias dificultan las labores de limpieza en las comunas afectadas del norte de Santa Elena
     Precipitaciones complican tareas de limpieza en sectores afectados de Santa Elena.
 
+[a2e7942335] 2026-12-17 23:09 UTC · medios · Ministerio de Desarrollo Humano · positivo · Ayuda humanitaria · Los Ríos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
+    El Gobierno Nacional responde a las familias afectadas por las lluvias: 23.003 hogares de Los Ríos cuentan con el Bono de Contingencia – Ministerio de Desarrollo Humano
+    Gobierno entrega Bono de Contingencia a familias afectadas en Los Ríos.
+    idea: El Gobierno entrega ayuda a los afectados
+
 [3dad8dab38] 2026-12-17 23:07 UTC · medios · El Diario · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
     Moradores temen que el puente El Alcatraz colapse por las lluvias en San Vicente
     Temor por posible colapso del puente El Alcatraz en San Vicente.
 
-[222b5cda3b] 2026-12-17 23:00 UTC · youtube · @ (Curiosidad Ecuatoriana) · neutro · Respuesta del Gobierno · pide: Dinero y créditos · 1 interacciones · 60 vistas
+[222b5cda3b] 2026-12-17 23:00 UTC · youtube · @ (Curiosidad Ecuatoriana) · neutro · Respuesta del Gobierno · pide: Dinero y créditos · 8 interacciones · 473 vistas
     Fenómeno de El Niño: pausa tu préstamo 90 días #shorts
     Afectados por El Niño pueden solicitar diferimiento de créditos por 90 días.
     Si el fenómeno de El Niño afectó tus ingresos, tu negocio o tu capacidad de pago, puedes pedir a tu banco, cooperativa o ...
 
-[78953eaff3] 2026-12-17 22:53 UTC · youtube · @ (dinoxworld17) · neutro · Lluvias e inundaciones · 1 vistas
+[78953eaff3] 2026-12-17 22:53 UTC · youtube · @ (dinoxworld17) · neutro · Lluvias e inundaciones · 2 vistas
     ECUADOR EN EMERGENCIA, EL NIÑO prt 2 #dengue #ecuador #lluvias #noticias #fyp
     Reporte sobre la situación de emergencia por El Niño y dengue en Ecuador.
 
@@ -118,7 +447,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Debate en la Asamblea sobre la propuesta de ley de alivio por El Niño.
     La Comisión de Desarrollo Económico escuchó a la AME, a representante de los trabajadores y al economista Augusto de la Torre en el trámite de la ley urgente.
 
-[fe1aeb3bb1] 2026-12-17 22:46 UTC · youtube · @ (Cristhian Vecherel Andrade) · neutro · Lluvias e inundaciones · 8 interacciones · 519 vistas
+[fe1aeb3bb1] 2026-12-17 22:46 UTC · youtube · @ (Cristhian Vecherel Andrade) · neutro · Lluvias e inundaciones · 11 interacciones · 986 vistas
     Lluvias torrenciales en Ecuador 🇪🇨
     Video que muestra lluvias torrenciales causadas por El Niño en Ecuador.
     lluvias torrenciales sobre el ecuador por el fenómeno del niño.
@@ -127,10 +456,14 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Palizada afecta la playa de Olón tras las fuertes lluvias asociadas a El Niño
     Llegada de palizada a la playa de Olón por lluvias de El Niño.
 
-[ea7b7902c2] 2026-12-17 22:28 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Educación · Esmeraldas · 4 interacciones · 145 vistas
+[ea7b7902c2] 2026-12-17 22:28 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Educación · Esmeraldas · 5 interacciones · 372 vistas
     Inundaciones golpean a la escuela Río Teaone en Esmeraldas
     Inundaciones dañan escuelas y suspenden clases en la provincia de Esmeraldas.
     Varias escuelas en #Esmeraldas registran daños por inundaciones y suspenden clases fiscales este jueves. Informa Gustavo ...
+
+[9ac3d48246] 2026-12-17 22:18 UTC · youtube · @ (Edinson Lanche) · neutro · Lluvias e inundaciones · 4 vistas
+    fuertes lluvias en Ecuador #ecuatorianosenelmundo #fyp
+    Muestra video de fuertes lluvias en Ecuador.
 
 [2dee746d8b] 2026-12-17 22:17 UTC · medios · El Comercio · neutro · Educación · dirigido a: Gobierno central (neutro) · pide: Información y alertas
     ¿Qué alternativas tienen los alumnos que no pueden conectarse a clases por El Niño en Ecuador?
@@ -144,12 +477,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inundaciones golpean a la escuela Río Teaone y a 50 Casas en Esmeraldas y adelantan cierre escolar
     Inundaciones dañan escuela y viviendas en Esmeraldas obligando el cierre escolar.
 
-[cacfe1bc58] 2026-12-17 22:00 UTC · youtube · @ (Ecuavisa) · neutro · Lluvias e inundaciones · Guayas · pide: Vías y puentes · 19 interacciones · 1146 vistas
+[cacfe1bc58] 2026-12-17 22:00 UTC · youtube · @ (Ecuavisa) · neutro · Lluvias e inundaciones · Guayas · pide: Vías y puentes · 51 interacciones · 19166 vistas
     Inundaciones en Guayaquil y vías colapsadas en Manabí y Santa Elena | El Niño Televistazo | Ecuavisa
     Estragos por El Niño causan inundaciones y vías colapsadas en varias provincias.
     El fenómeno de El Niño deja estragos en varias provincias del Ecuador este 17 de diciembre de 2026: inundaciones en Santa ...
 
-[76cae70936] 2026-12-17 21:50 UTC · youtube · @ (Edinson Lanche) · neutro · Lluvias e inundaciones · 5 interacciones · 279 vistas
+[76cae70936] 2026-12-17 21:50 UTC · youtube · @ (Edinson Lanche) · neutro · Lluvias e inundaciones · 8 interacciones · 1120 vistas
     construyendo despues de las fuertes lluvias en Ecuador #ecuatorianosenelmundo
     Muestra de trabajos de reconstrucción tras las fuertes lluvias en Ecuador.
 
@@ -161,7 +494,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Las lluvias golpean a Ecuador: 298 viviendas quedaron destruidas
     Inundaciones y lluvias dejan 298 viviendas destruidas en el país.
 
-[ba49f5bc9b] 2026-12-17 21:23 UTC · youtube · @ (Edinson Lanche) · neutro · Lluvias e inundaciones · 10 interacciones · 617 vistas
+[ba49f5bc9b] 2026-12-17 21:23 UTC · youtube · @ (Edinson Lanche) · neutro · Lluvias e inundaciones · 15 interacciones · 1109 vistas
     fuertes lluvias en Ecuador #viral #ecuatorianosenelmundo
     Imágenes de las intensas precipitaciones registrando estragos en Ecuador.
 
@@ -183,7 +516,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     La Unión Europea eleva a 1,2 millones de euros ayuda humanitaria a Ecuador.
     idea: Cooperación internacional apoya la emergencia en Ecuador
 
-[e357f0eae8] 2026-12-17 20:59 UTC · youtube · @ (CORAPE Digital TV) · neutro · Afectados y damnificados · Esmeraldas · 1 interacciones · 4 vistas
+[e357f0eae8] 2026-12-17 20:59 UTC · youtube · @ (CORAPE Digital TV) · neutro · Afectados y damnificados · Esmeraldas · 2 interacciones · 53 vistas
     48 mil personas estarían afectadas por el fenómeno de El Niño en Esmeraldas
     Estimación indica 48 mil afectados por el fenómeno de El Niño en Esmeraldas.
     https://digitaltv.corape.org.ec/ ✆Canal WhatsApp: https://whatsapp.com/channel/0029VaKbD8eHgZWYJctQjx3s Canal de ...
@@ -192,7 +525,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Fenómeno de El Niño: doce cuerpos hídricos desborados provocan peligro
     Desbordamiento de doce cuerpos hídricos genera peligro por El Niño.
 
-[6db5de0e63] 2026-12-17 20:38 UTC · youtube · @ (Radio Fuego 106.5 FM) · neutro · Prevención y alertas · pide: Información y alertas · 2 interacciones · 186 vistas
+[6db5de0e63] 2026-12-17 20:38 UTC · youtube · @ (Radio Fuego 106.5 FM) · neutro · Prevención y alertas · pide: Información y alertas · 4 interacciones · 393 vistas
     EL FENÓMENO DE EL NIÑO SE PONDRÁ PEOR EN ENERO
     Expertos advierten que el fenómeno de El Niño se intensificará en enero.
     Byron Sanmiguel Marín y Ricardo Mórtola (@ricardomortolav) analizan la evolución del fenómeno de El Niño en Ecuador.
@@ -210,7 +543,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Cómo consultar y cobrar el bono de contingencia en Ecuador: guía paso a paso
     Guía paso a paso sobre cómo consultar y cobrar el bono de contingencia.
 
-[ddce20db60] 2026-12-17 20:12 UTC · youtube · @ (RTP ECUADOR) · neutro · Ayuda humanitaria · 2 interacciones · 243 vistas
+[ddce20db60] 2026-12-17 20:12 UTC · youtube · @ (RTP ECUADOR) · neutro · Ayuda humanitaria · 2 interacciones · 355 vistas
     UNIÓN EUROPEA DESTINA USD 1,06 MILLONES PARA AYUDAR A DAMNIFICADOS POR LAS INUNDACIONES EN ECUADOR.
     Unión Europea destina más de un millón de dólares para ayuda en Ecuador.
 
@@ -263,6 +596,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Riesgos: Doce ríos y esteros desbordados en Ecuador
     Reporte sobre doce ríos y esteros desbordados en Ecuador.
 
+[2ad040123f] 2026-12-17 19:32 UTC · medios · ElOriente.com · neutro · Prevención y alertas · Guayas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
+    Clima en Ecuador. INAMHI alerta sobre lluvias fuertes en Guayas, El Oro, Esmeraldas y otras provincias de la Costa
+    INAMHI alerta sobre lluvias fuertes en varias provincias costeras.
+    idea: El Inamhi emite alertas para la Costa
+
 [775bccc0e4] 2026-12-17 19:28 UTC · medios · ElOriente.com · neutro · Prevención y alertas · Guayas · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · pide: Información y alertas
     Clima en Ecuador. INAMHI alerta sobre lluvias fuertes en Guayas, El Oro, Esmeraldas y otras provinci…
     Inamhi alerta sobre fuertes lluvias en Guayas, El Oro y Esmeraldas.
@@ -281,7 +619,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Más de 1,2 millones de estudiantes en Ecuador tienen clases virtuales por las lluvias
     Más de un millón de estudiantes pasan a clases virtuales por temporal.
 
-[660fb7ddf7] 2026-12-17 18:56 UTC · youtube · @ (Fm Mundo Live) · neutro · Lluvias e inundaciones · Manabí · 76 vistas
+[a4b70b437a] 2026-12-17 18:57 UTC · medios · FM Mundo · neutro · Agricultura y producción
+    El crecimiento económico de Ecuador en 2027 podría caer del 2,5% al 1,1% por el impacto del fenómeno de El Niño, advierte especialista
+    Crecimiento económico podría caer por impacto de El Niño.
+    idea: El fenómeno climático afecta la economía
+
+[660fb7ddf7] 2026-12-17 18:56 UTC · youtube · @ (Fm Mundo Live) · neutro · Lluvias e inundaciones · Manabí · 124 vistas
     San Vicente siente con fuerza los efectos del fenómeno de El Niño
     San Vicente registra fuertes impactos por los efectos de El Niño.
     Invitado: Romina Gómez NotiMundo a la Carta con Andrea Báez Mira la entrevista completa aquí.
@@ -304,7 +647,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Socavones en Santo Domingo causan alarma y críticas a la gestión municipal.
     idea: El municipio no invirtió adecuadamente en prevención
 
-[4dfb6cd53f] 2026-12-17 18:32 UTC · youtube · @ (Be Ingeniis) · neutro · Política y críticas · dirigido a: Gobierno central (neutro) · pide: Dinero y créditos · 1 vistas
+[4dfb6cd53f] 2026-12-17 18:32 UTC · youtube · @ (Be Ingeniis) · neutro · Política y críticas · dirigido a: Gobierno central (neutro) · pide: Dinero y créditos · 2 interacciones · 4 vistas
     Alivio de deudas: 6 meses sin pagar tus créditos | BE INGENIIS #Shorts
     Asamblea aprueba debate sobre alivio de deudas por El Niño.
     El 2026 te dejó ahogado en deudas? El alivio de deudas por el fenómeno de El Niño ya pasó su primer debate en la Asamblea ...
@@ -314,7 +657,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Noboa declara prioridad la atención de lluvias de El Niño.
     idea: El gobierno prioriza la emergencia
 
-[c6c696e88d] 2026-12-17 18:04 UTC · youtube · @ (Minuto y Margen) · neutro · Lluvias e inundaciones · Guayas · pide: Maquinaria y limpieza · 1 vistas
+[c6c696e88d] 2026-12-17 18:04 UTC · youtube · @ (Minuto y Margen) · neutro · Lluvias e inundaciones · Guayas · pide: Maquinaria y limpieza · 2 vistas
     Ecuador bajo el agua: lluvias y oleaje golpean Guayas y Santa Elena | Minuto y Margen
     Inundaciones por lluvias y oleaje en Guayas y Santa Elena.
     El mar cruzó el malecón de Salinas, el centro de Guayaquil volvió a inundarse y en Libertador Bolívar y Playa Bruja las calles se ...
@@ -323,7 +666,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Gina López rompe en llanto tras ayudar a familias afectadas por lluvias en Manabí
     Gina López ayuda a familias afectadas por las lluvias en Manabí.
 
-[f36fd4d325] 2026-12-17 18:03 UTC · youtube · @ (RADAR 24-7) · neutro · Prevención y alertas · 7 interacciones · 75 vistas
+[f36fd4d325] 2026-12-17 18:03 UTC · youtube · @ (RADAR 24-7) · neutro · Prevención y alertas · 11 interacciones · 172 vistas
     EL NIÑO llega a su pico y traerá lluvias, sequías y calor, debemos prepararnos para el impacto
     Advierten que El Niño llega a su pico con lluvias y sequías, pidiendo prepararse.
     EL NIÑO llega a su pico y traerá lluvias, sequías y calor, debemos prepararnos para el impacto ...
@@ -345,12 +688,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Moradores de Turubamba Alto temen el colapso de sus viviendas tras hallar socavones
     Habitantes de Turubamba Alto temen colapso de casas por socavones.
 
-[60cff95276] 2026-12-17 17:44 UTC · youtube · @ (GlobaLAT) · neutro · Deslaves y vías · Manabí · pide: Vías y puentes · 75 vistas
+[60cff95276] 2026-12-17 17:44 UTC · youtube · @ (GlobaLAT) · neutro · Deslaves y vías · Manabí · pide: Vías y puentes · 2 interacciones · 265 vistas
     Intensas lluvias en Ecuador provocan socavón en la carretera costera E15
     Intensas lluvias generan un gran socavón en la carretera costera E15 cerca de Ayampe.
     Las intensas lluvias provocaron graves daños en la carretera costera E15 de Ecuador, cerca de #Ayampe, donde un enorme ...
 
-[209b15268d] 2026-12-17 17:41 UTC · youtube · @ (DNews) · neutro · Prevención y alertas · dirigido a: Gobierno central (neutro) · 14 interacciones · 577 vistas
+[209b15268d] 2026-12-17 17:41 UTC · youtube · @ (DNews) · neutro · Prevención y alertas · dirigido a: Gobierno central (neutro) · 15 interacciones · 827 vistas
     🇪🇨 Ecuador declara prioridad nacional la emergencia por El Niño ante las intensas lluvias | DNews
     Ecuador declara prioridad nacional la emergencia por El Niño ante intensas lluvias.
     Ecuador #ElNiño #Inundaciones 0:00 - El impacto de El Niño y la suspensión de clases 1:19 - Las advertencias del Instituto de ...
@@ -375,7 +718,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Ministerio de Educación suspende clases presenciales en 15 provincias por fuertes lluvias.
     El Ministerio de Educación dispuso clases no presenciales este jueves 17 de diciembre en escuelas públicas de zonas de 15 ...
 
-[6e69122204] 2026-12-17 17:28 UTC · youtube · @ (Noticias Oromar) · neutro · Agricultura y producción · 5 vistas
+[6e69122204] 2026-12-17 17:28 UTC · youtube · @ (Noticias Oromar) · neutro · Agricultura y producción · 6 vistas
     #NoticiasEcuador | Impacto económico por fenómeno El Niño, ¿está preparado el Ecuador? 17/12/2026
     Analizan el impacto económico provocado por el fenómeno de El Niño en varias provincias de Ecuador.
     Noticias Oromar | Las afectaciones provocadas por el fenómeno de El Niño, en varias provincias del país, también tendrán ...
@@ -440,11 +783,16 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Socavón causado por lluvias bloquea la vía San Vicente-Jama en Manabí.
     Un nuevo socavón interrumpió durante varias horas el paso entre San Vicente y Jama, en el norte de Manabí; las lluvias ...
 
+[2d55e48e3d] 2026-12-17 16:10 UTC · medios · El Diario · neutro · Educación
+    ¿Tu cantón está en la lista? Estos son las provincias donde no habrá clases presenciales
+    Suspenden clases presenciales en varias provincias por lluvias intensas.
+    La medida, que se aplica por segundo día consecutivo, responde al pronóstico de lluvias intensas y busca reducir los riesgos para la comunidad educativa.
+
 [5ea34481e1] 2026-12-17 16:08 UTC · medios · AP News · neutro · Educación · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · ALERTA
     Ecuador suspende las clases en 15 provincias por fuertes lluvias provocadas por El Niño
     Ecuador suspende clases presenciales en 15 provincias debido a lluvias por El Niño.
 
-[a4c9ba196e] 2026-12-17 16:07 UTC · youtube · @ (Primera Plana ECU) · neutro · Respuesta del Gobierno
+[a4c9ba196e] 2026-12-17 16:07 UTC · youtube · @ (Primera Plana ECU) · neutro · Respuesta del Gobierno · 78 interacciones · 1995 vistas
     Ecuador bajo emergencia nacional por El Niño
     Análisis sobre la declaratoria de emergencia nacional por El Niño en Ecuador.
     Ecuador bajo emergencia nacional por El Niño ReVELAciones con Fabricio Vela, jueves 17 de diciembre de 2026 Invitados: ...
@@ -471,6 +819,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [598b11ca8c] 2026-12-17 15:59 UTC · medios · Ecuavisa · neutro · Prevención y alertas · Guayas · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · pide: Información y alertas
     ¿Mareas de seis metros en Guayaquil? Lo que dice el Inocar sobre el aguaje de enero
     Inocar aclara datos sobre aguaje y mareas en Guayaquil.
+
+[3eb2838c14] 2026-12-17 15:50 UTC · medios · El Diario · neutro · Salud · Guayas · dirigido a: Municipio o Prefectura (positivo)
+    Dengue y proliferación de roedores: Municipio de Guayaquil intervino más de 144.000 espacios
+    Municipio de Guayaquil intervino espacios por dengue y temporada de lluvias.
+    idea: El municipio realiza fumigación y limpieza
+    Los mosquitos y roedores mantienen en alerta a varios sectores de Guayaquil ante la circulación del dengue y la temporada de lluvias y los efectos del fenómeno de El Niño.
 
 [7bfe362b03] 2026-12-17 15:50 UTC · medios · El Comercio · neutro · Ayuda humanitaria · pide: Alimentos
     Cruz Azul y Pharmacy’s activan plan solidario para las familias afectadas por las inundaciones
@@ -509,7 +863,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Intensas lluvias inundan las calles del centro de Guayaquil.
     Las intensas lluvias provocaron inundaciones en pleno centro de Guayaquil, Ecuador. Las calles quedaron bajo el agua y el ...
 
-[855f25ee2c] 2026-12-17 15:11 UTC · youtube · @ (ReportesTV.) · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas · 3 interacciones · 43 vistas
+[855f25ee2c] 2026-12-17 15:11 UTC · youtube · @ (ReportesTV.) · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas · 3 interacciones · 95 vistas
     🌊🇪🇨 #ECUADOR | El fenómeno de El Niño continúa activo y mantiene en alerta al país.
     Autoridades monitorean condiciones marinas por El Niño.
     Las condiciones cálidas del océano Pacífico siguen bajo vigilancia de las autoridades. En Ecuador, el fenómeno ya fue ...
@@ -531,7 +885,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Doce ríos y esteros desbordados en Ecuador este 17 de diciembre
     Reportan doce ríos y esteros desbordados en Ecuador este 17 de diciembre.
 
-[6e5263466a] 2026-12-17 14:59 UTC · youtube · @ (RTP ECUADOR) · neutro · Agricultura y producción · 55 vistas
+[6e5263466a] 2026-12-17 14:59 UTC · youtube · @ (RTP ECUADOR) · neutro · Agricultura y producción · 1 interacciones · 82 vistas
     EL FENÓMENO DE EL NIÑO Y LOS PRECIOS DEL CAMARÓN PONEN EN ALERTA AL SECTOR CAMARONERO
     Sector camaronero en alerta por el fenómeno de El Niño y variación en los precios.
 
@@ -557,7 +911,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Explicación del alcance de la declaratoria de emergencia nacional por El Niño.
     idea: La declaratoria de emergencia establece medidas para la crisis
 
-[b9057303b0] 2026-12-17 14:13 UTC · youtube · @ (Radio Centro 101.3 FM) · neutro · Afectados y damnificados · pide: Dinero y créditos · 3 interacciones · 178 vistas
+[b9057303b0] 2026-12-17 14:13 UTC · youtube · @ (Radio Centro 101.3 FM) · neutro · Afectados y damnificados · pide: Dinero y créditos · 4 interacciones · 194 vistas
     La magnitud de los estragos provocados por El Niño obliga a revisar las condiciones
     Estragos de El Niño obligan a revisar condiciones de obligaciones financieras para afectados.
     La magnitud de los estragos provocados por El Niño obliga a revisar las condiciones y los plazos de las obligaciones financieras ...
@@ -576,7 +930,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Mareas en Guayaquil: el río Guayas alcanzará los 3,79 metros este jueves 17 de diciembre
     Pronóstico de marea alta en el río Guayas.
 
-[c997eec7c8] 2026-12-17 14:00 UTC · youtube · @ (EWTN News Español) · neutro · Afectados y damnificados · Guayas · 15 interacciones · 574 vistas
+[c997eec7c8] 2026-12-17 14:00 UTC · youtube · @ (EWTN News Español) · neutro · Afectados y damnificados · Guayas · 24 interacciones · 982 vistas
     Ecuador en emergencia por el fenómeno El Niño
     Obispo auxiliar de Guayaquil relata la difícil situación por las inundaciones del fenómeno El Niño.
     Mons. John Cudjoe, obispo auxiliar de Guayaquil, relata la difícil situación que vive Ecuador por las inundaciones y comparte ...
@@ -590,7 +944,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lluvias fuertes en Manabí, Santa Elena y Guayas se mantendrán hasta el fin de semana
     Pronóstico de fuertes lluvias continuas en Manabí, Santa Elena y Guayas durante el fin de semana.
 
-[da509431db] 2026-12-17 13:57 UTC · youtube · @ (Radio Visión Manabí) · neutro · Agricultura y producción · pide: Alimentos · 1 vistas
+[da509431db] 2026-12-17 13:57 UTC · youtube · @ (Radio Visión Manabí) · neutro · Agricultura y producción · pide: Alimentos · 4 vistas
     LEONARDO ESCOBAR: EL FENÓMENO DE EL NIÑO AMENAZA LAS COSECHAS Y ENCARECERÍA LOS ALIMENTOS EN ECUADOR
     Exministro advierte que El Niño afectará cosechas y encarecerá alimentos.
     El exministro de Agricultura, Leonardo Escobar Bravo, analiza las consecuencias del fenómeno de El Niño sobre la producción ...
@@ -605,7 +959,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inundaciones en Guayaquil tras fuertes tormentas bajo estado de emergencia.
     Floodwater filled the streets of Guayaquil, Ecuador's largest city, on Wednesday, Dec 16, 2026, as a thunderstorm left water in 69 ...
 
-[43640c7c5e] 2026-12-17 13:18 UTC · youtube · @ (Ecuavisa) · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro) · 7 interacciones · 980 vistas
+[43640c7c5e] 2026-12-17 13:18 UTC · youtube · @ (Ecuavisa) · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro) · 7 interacciones · 1025 vistas
     Álex Anchundia: Guayaquil y las lluvias por el fenómeno de El Niño | Contacto Directo
     Gerente de Segura EP analiza las inundaciones y lluvias por El Niño en Guayaquil.
     Noticias de Ecuador 17 de diciembre del 2026 – El gerente de Segura EP, Álex Anchundia, analizó en Contacto Directo la ...
@@ -613,6 +967,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [b634c1c1f4] 2026-12-17 13:11 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
     Guayas concentra el 75 % de los desbordamientos de ríos y esteros reportados en Ecuador
     Guayas concentra el 75% de los desbordamientos de ríos reportados en Ecuador.
+
+[6626e498d9] 2026-12-17 13:07 UTC · medios · El Diario · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
+    Moradores temen que el puente Alcatraz colapse por las lluvias en San Vicente
+    Moradores temen colapso del puente Alcatraz en San Vicente por lluvias.
+    idea: Las vías y puentes corren peligro
+    El puente Alcatraz, que une a San Vicente con Jama, Pedernales y San Isidro, vuelve a preocupar a vecinos y autoridades de Manabí por las lluvias.
 
 [a556cfc2d5] 2026-12-17 13:00 UTC · youtube · @ (Dato Verificado) · neutro · Prevención y alertas · Guayas · dirigido a: Gobierno central (neutro) · 1 vistas
     Lluvias fuertes en la Costa este jueves 17 #Shorts
@@ -623,7 +983,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Aguajes en Guayaquil: Inocar aclara qué pasará con las mareas en enero de 2027
     Inocar aclara la situación de las mareas y aguajes en Guayaquil para enero.
 
-[40f3d2f36e] 2026-12-17 12:56 UTC · youtube · @ (PlayTv) · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo) · 3 interacciones · 617 vistas
+[40f3d2f36e] 2026-12-17 12:56 UTC · youtube · @ (PlayTv) · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo) · 3 interacciones · 675 vistas
     🟠#NewsOnline -#Ecuador🇪🇨▶️ NOBOA DECLARA PRIORIDAD NACIONAL LA ATENCIÓN DE LA EMERGENCIA POR EL NIÑO
     El presidente Noboa declara prioridad nacional la atención por El Niño.
     idea: El Gobierno prioriza la atención de la emergencia
@@ -678,7 +1038,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Teleamazonas emite pronóstico con alerta por fuertes lluvias en la Costa.
     Visita nuestra web oficial en: ▻ http://www.teleamazonas.com/ ...
 
-[426c357922] 2026-12-17 11:59 UTC · youtube · @ (Radio Centro Ecuador 97.7 fm) · neutro · Lluvias e inundaciones · Manabí · dirigido a: Municipio o Prefectura (neutro) · 4 interacciones · 71 vistas
+[426c357922] 2026-12-17 11:59 UTC · youtube · @ (Radio Centro Ecuador 97.7 fm) · neutro · Lluvias e inundaciones · Manabí · dirigido a: Municipio o Prefectura (neutro) · 4 interacciones · 75 vistas
     Situación de Manabí tras los daños del Fenómeno de El Niño
     Alcaldesa de Junín analiza los daños provocados por el fenómeno de El Niño en Manabí.
     entrevistanotihoy Cinthia Carbo Medranda - Alcaldesa de Junín-Situación de Manabí tras los daños del Fenómeno de El Niño ...
@@ -697,12 +1057,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Suspendidas clases presenciales en 15 provincias y el Gobierno instala potabilizadora.
     En ese contexto, el Gobierno informó que puso en funcionamiento una planta potabilizadora en Esmeraldas, ante los problemas de abastecimiento de agua potable. Las instituciones educativas fiscales de 15 provincias de Ecuador se mantendrán en modalidad no presencial debido a las f
 
-[9f0452c24d] 2026-12-17 11:44 UTC · youtube · @ (DNews) · neutro · Política y críticas · dirigido a: Gobierno central (neutro) · 7 interacciones · 981 vistas
+[9f0452c24d] 2026-12-17 11:44 UTC · youtube · @ (DNews) · neutro · Política y críticas · dirigido a: Gobierno central (neutro) · 11 interacciones · 2176 vistas
     🇪🇨 Ecuador: el correísmo condiciona su voto a la ley de alivio por El Niño | DNews
     El correísmo condiciona apoyo a la ley de alivio financiero por El Niño.
     Dnews #Ecuador #DanielNoboa #FenómenoDelNiño #IESS #AsambleaNacional #Correísmo 00:00 El correísmo condiciona su ...
 
-[3b785a657d] 2026-12-17 11:40 UTC · youtube · @ (La Granja) · critico · Política y críticas · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (critico) · 82 interacciones · 576 vistas
+[3b785a657d] 2026-12-17 11:40 UTC · youtube · @ (La Granja) · critico · Política y críticas · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (critico) · 84 interacciones · 615 vistas
     El fenómeno del niño avanza y el niño fenómeno no hace nada.
     Crítica política al Gobierno por la inacción ante el avance de El Niño.
     idea: El Gobierno no hace nada ante las lluvias
@@ -784,7 +1144,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     ¿Bono por inundaciones en Ecuador? #Familias #Lluvia #Ecuador
     Video informativo sobre posible entrega de bono por inundaciones en Ecuador.
 
-[31357647d0] 2026-12-17 03:42 UTC · youtube · @ (PrimeraPlanaEcu) · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza · 19 interacciones · 1043 vistas
+[31357647d0] 2026-12-17 03:42 UTC · youtube · @ (PrimeraPlanaEcu) · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza · 20 interacciones · 1143 vistas
     Lluvias en Ecuador hoy: socavón en Manabí, muro cedido en Quevedo e inundaciones en Posorja
     Resumen de lluvias con socavón en Manabí, muro cedido en Quevedo e inundaciones en Posorja.
     Resumen de las lluvias en Ecuador este 16 de diciembre de 2026. En Manabí, un nuevo socavón obligó a cerrar la vía entre San ...
@@ -815,7 +1175,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Aumenta caudal de encañada en Santa Cruz y continúan los trabajos de recuperación vial
     Aumenta caudal de encañada en Santa Cruz y continúan trabajos viales.
 
-[ba9fb406d8] 2026-12-17 02:30 UTC · youtube · @ (Ecuavisa) · neutro · Lluvias e inundaciones · Guayas · pide: Evacuación y rescate · 38 interacciones · 7105 vistas
+[ba9fb406d8] 2026-12-17 02:30 UTC · youtube · @ (Ecuavisa) · neutro · Lluvias e inundaciones · Guayas · pide: Evacuación y rescate · 40 interacciones · 7908 vistas
     Guayaquil bajo el agua y alerta de marea alta del INOCAR por el fenómeno de El Niño | Televistazo
     Guayaquil bajo el agua tras intensas lluvias y alerta de marea alta por El Niño.
     Noticias de Ecuador 16 de diciembre del 2026 – Las intensas lluvias ligadas al fenómeno de El Niño dejaron 69 sectores ...
@@ -955,7 +1315,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Piden evitar ríos y quebradas tras aluvión en San Vicente.
     idea: Se deben evitar zonas de riesgo
 
-[6e81bcfb06] 2026-12-16 23:15 UTC · youtube · @ (Ecuavisa) · neutro · Salud · 17 interacciones · 528 vistas
+[6e81bcfb06] 2026-12-16 23:15 UTC · youtube · @ (Ecuavisa) · neutro · Salud · 20 interacciones · 560 vistas
     Las lluvias y la humedad afectan a la salud de los ecuatorianos | En Contacto
     Especialista explica impactos de lluvias y humedad en la salud.
     En este episodio de En Contacto, el neumólogo Dr. Daniel Larriva explica cómo las lluvias, las inundaciones y la humedad ...
@@ -1445,7 +1805,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Cáritas y la Iglesia habilitan 14 centros de acopio para recibir donaciones destinadas a los damnificados por las lluvias de El Niño
     Cáritas e Iglesia habilitan centros de acopio para afectados por El Niño.
 
-[7ef218aefb] 2026-12-16 17:42 UTC · youtube · @ (La Voz del Tomebamba) · critico · Respuesta del Gobierno · Azuay · aspecto: Coordinación entre instituciones · dirigido a: Secretaría de Gestión de Riesgos (critico) · pide: Maquinaria y limpieza · 2 interacciones · 128 vistas
+[7ef218aefb] 2026-12-16 17:42 UTC · youtube · @ (La Voz del Tomebamba) · critico · Respuesta del Gobierno · Azuay · aspecto: Coordinación entre instituciones · dirigido a: Secretaría de Gestión de Riesgos (critico) · pide: Maquinaria y limpieza · 2 interacciones · 140 vistas
     Persisten fallas entre municipios y Gestión de Riesgos para atender inundaciones en Azuay
     Persisten fallas de articulación entre municipios y Gestión de Riesgos en Azuay.
     idea: Falta coordinación entre la Secretaría y municipios
@@ -1762,342 +2122,3 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     🌧️🇪🇨 #ECUADOR | Ecuador entra en emergencia nacional por 90 días tras meses de intensas lluvias.
     Ecuador decreta estado de emergencia nacional por 90 días ante intensas lluvias.
     El país enfrenta una compleja situación por las precipitaciones asociadas al fenómeno de El Niño, que han provocado ...
-
-[2c3a9162d7] 2026-12-16 14:22 UTC · medios · La Prensa Ecuador · neutro · Educación · Guayas
-    Clases en Guayaquil se suspenden por las fuertes lluvias
-    Se suspenden las clases en Guayaquil debido a las fuertes lluvias.
-
-[4c191e3c49] 2026-12-16 14:22 UTC · youtube · @ (RTP ECUADOR) · neutro · Lluvias e inundaciones · Guayas · 3 interacciones · 761 vistas
-    FUERTES LLUVIAS PROVOCAN ANEGACIONES EN VARIOS SECTORES DE GUAYAQUIL
-    Fuertes lluvias causan anegaciones en Guayaquil.
-
-[9beb063068] 2026-12-16 14:21 UTC · medios · Vistazo · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Tarde y noche de tormentas en Ecuador: ocho provincias en alerta por lluvias este 16 de diciembre
-    Ocho provincias en alerta por lluvias y tormentas durante tarde y noche.
-
-[dddf5a37c9] 2026-12-16 14:19 UTC · medios · Diario La Hora · neutro · Lluvias e inundaciones · Guayas
-    Guayaquil amanece con calles inundadas y lluvias intensas continuarán hasta el 19 de diciembre
-    Guayaquil reporta calles inundadas y pronóstico de lluvias continuas.
-
-[de722748cf] 2026-12-16 14:19 UTC · medios · Diario La Hora · neutro · Educación · dirigido a: Gobierno central (neutro)
-    Gilda Alvizar dispone clases no presenciales este 17 de diciembre en varios cantones de 16 provincias
-    Disposición de clases no presenciales el 17 de diciembre en cantones de 16 provincias.
-
-[93e1e2e17a] 2026-12-16 14:15 UTC · medios · La Hora · neutro · Lluvias e inundaciones · Los Ríos · pide: Maquinaria y limpieza
-    Los Ríos: Erosión amenaza el malecón de Quevedo
-    La erosión amenaza la estructura del malecón en el cantón Quevedo.
-
-[91fc6646e7] 2026-12-16 14:13 UTC · medios · Diario Extra · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Alerta por fuertes lluvias en Ecuador: las provincias bajo vigilancia del Inamhi este miércoles
-    Inamhi mantiene bajo vigilancia varias provincias por alerta de fuertes lluvias.
-
-[d8ed45a981] 2026-12-16 14:13 UTC · medios · El Universo · neutro · Deslaves y vías · Esmeraldas · pide: Vías y puentes
-    Un nuevo socavón restringe el tránsito en la carretera Muisne-Chamanga
-    Nuevo socavón obstaculiza el paso en la vía Muisne-Chamanga.
-
-[4e5c0edf99] 2026-12-16 14:12 UTC · medios · Diario Extra · neutro · Lluvias e inundaciones · Manabí
-    Lluvias en Manabí: las zonas de Manta y Portoviejo bajo vigilancia
-    Manta y Portoviejo bajo vigilancia por lluvias en Manabí.
-
-[834647496c] 2026-12-16 14:05 UTC · medios · Diario Extra · neutro · Deslaves y vías · Azuay · pide: Vías y puentes
-    Vía Cuenca-Girón-Pasaje seguirá cerrada este 16 de diciembre: rutas alternas
-    Vía Cuenca-Girón-Pasaje permanece cerrada y se habilitan rutas alternas.
-
-[803985c172] 2026-12-16 14:05 UTC · medios · Teleamazonas · neutro · Afectados y damnificados
-    Aníbal Coronel: '187 eventos adversos: deslaves, inundaciones, pérdidas de medios de producción'
-    Aníbal Coronel reporta 187 eventos adversos entre deslaves, inundaciones y pérdidas productivas.
-
-[8cd215e976] 2026-12-16 14:05 UTC · medios · EWTN News · neutro · Ayuda humanitaria · pide: Alimentos
-    Iglesia en Ecuador activa 14 centros de acopio para ayudar a los afectados por las inundaciones
-    Iglesia habilita centros de acopio para damnificados por lluvias.
-
-[0b14a307fe] 2026-12-16 14:05 UTC · medios · EWTN News · neutro · Ayuda humanitaria · Guayas · aspecto: Llegada de la ayuda · pide: Alimentos
-    La Iglesia en Guayaquil moviliza a sus parroquias tras inundaciones que dejan más de 60 muertos
-    Iglesia en Guayaquil moviliza ayuda tras inundaciones.
-    idea: La sociedad civil apoya con ayuda humanitaria
-
-[fc9417c670] 2026-12-16 14:03 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
-    Intensa lluvia deja acumulación de agua en varios barrios de Posorja
-    Lluvia intensa causa acumulación de agua en sectores de Posorja.
-
-[e133bfdb1f] 2026-12-16 14:02 UTC · youtube · @ (RTP ECUADOR) · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro) · 1 interacciones · 350 vistas
-    ¡ATENCIÓN GUAYAQUIL! CLASES PRESENCIALES TERMINAN A LAS 10:00 POR FUERTES LLUVIAS
-    Clases terminan a las 10:00 por fuertes lluvias en Guayaquil.
-
-[ae23087f11] 2026-12-16 14:01 UTC · youtube · @ (MakroDigital Televisión) · neutro · Lluvias e inundaciones · Guayas · 4 interacciones · 730 vistas
-    GUAYAQUIL BAJO EL AGUA LLUVIA INUNDA LAS CALLES DEL CENTRO
-    Inundaciones en las calles del centro de Guayaquil.
-    Guayaquil bajo el agua! Imágenes difundidas en redes sociales muestran varias calles del centro de la ciudad inundadas, ...
-
-[b62e8bcf7e] 2026-12-16 14:01 UTC · youtube · @@estebanvera1404 (Jimmy Jairala - Un Café con JJ) · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (critico) · pide: Maquinaria y limpieza · 5 interacciones · es respuesta/comentario
-    Comentario critica falta de obras y limpieza de alcantarillas por administraciones locales.
-    idea: El municipio no limpió las alcantarillas
-    Hay que dar las gracias a la politiquería La lista 5 tubo la prefectura Y NO DRAGO el río Luego su compadre la 6 y el slogan fué el dragado va porque va TAMPOCO DRAGO el río Y nuevamente la five y no se acuerda la gente Guayaquil no se le que limpia las alcantarillas a la empresa
-
-[6492d920b3] 2026-12-16 13:56 UTC · medios · Extra · neutro · Lluvias e inundaciones · Guayas
-    Avenida Víctor Emilio Estrada, en Urdesa, una de las zonas anegadas por lluvia en Guayaquil
-    Avenida Víctor Emilio Estrada en Urdesa resulta anegada por lluvias.
-
-[2d9795c994] 2026-12-16 13:50 UTC · medios · ECOticias.com · neutro · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (neutro)
-    Ecuador declara emergencia nacional por El Niño y 63 muertos
-    Reportes sobre declaratoria de emergencia y víctimas por El Niño.
-    idea: La situación por El Niño es grave
-
-[425bfbaf79] 2026-12-16 13:49 UTC · medios · Diario Extra · neutro · Lluvias e inundaciones · Guayas · pide: Maquinaria y limpieza
-    Videos: Así amaneció Guayaquil tras las fuertes lluvias de este 16 de diciembre
-    Imágenes muestran acumulación de agua en Guayaquil tras lluvias.
-
-[e7dd98b93b] 2026-12-16 13:48 UTC · medios · El Diario Ecuador · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
-    Nuevo socavón en San Vicente impide el paso a Jama y Pedernales; estas son las vías cerradas en Manabí
-    Nuevo socavón en San Vicente corta el paso hacia Jama y Pedernales.
-
-[01309319cb] 2026-12-16 13:46 UTC · medios · Ecuador 221 · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro) · pide: Maquinaria y limpieza
-    Fuertes lluvias inundan 37 puntos de Guayaquil
-    Intensas lluvias provocan acumulación de agua e inundaciones en 37 puntos de Guayaquil.
-
-[5d9305bcb3] 2026-12-16 13:44 UTC · medios · Vistazo · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
-    Lluvias provocan socavón en la vía a San Vicente, Manabí: cierran tramo y recomiendan vías alternas
-    Cierre de tramo en vía a San Vicente por socavamiento.
-
-[f4612a2662] 2026-12-16 13:41 UTC · youtube · @ (Jimmy Jairala - Un Café con JJ) · neutro · Lluvias e inundaciones · Guayas · 73 interacciones · 1374 vistas
-    GUAYAQUIL NUEVAMENTE BAJO EL AGUA
-    Intenso aguacero deja nuevamente a Guayaquil bajo el agua.
-    GUAYAQUIL VUELVE A QUEDAR BAJO EL AGUA Un intenso aguacero, acompañado de tormentas eléctricas, golpea desde la ...
-
-[90053f9028] 2026-12-16 13:40 UTC · medios · Diario Extra · neutro · Deslaves y vías · Esmeraldas · pide: Maquinaria y limpieza
-    Esmeraldas: daños en una tubería de alcantarilla provocan un socavón en la vía E15, en Muisne
-    Daño en tubería genera socavón en la vía E15 en Muisne.
-
-[8b5d5067b8] 2026-12-16 13:37 UTC · youtube · @ (DEMOCRACIATV) · neutro · Agricultura y producción · 161 vistas
-    ¿El fenómeno de El Niño afectará la economía de Ecuador en el primer trimestre de 2027?
-    Análisis sobre el posible impacto económico de El Niño en Ecuador para 2027.
-    DemocraciaTV: Revista de Opinión Democracia Tema: ¿El fenómeno de El Niño afectará la economía de Ecuador en el primer ...
-
-[a60d86682b] 2026-12-16 13:31 UTC · medios · Metro Ecuador · neutro · Educación · Guayas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro)
-    Clases en Guayaquil: estudiantes de la jornada matutina saldrán a las 10:00 debido a las lluvias
-    Educación ajusta horario escolar matutino en Guayaquil debido a intensas lluvias.
-    Educación modifica las jornadas escolares en Guayaquil por las lluvias. Conozca las disposiciones para este miércoles 16 de diciembre de 2026.
-
-[b9173aed91] 2026-12-16 13:27 UTC · medios · El Mercurio · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Las lluvias intensas obligan a finalizar las clases en Guayaquil más pronto este 16 de diciembre
-    Intensas lluvias obligan a adelantar fin de clases en Guayaquil.
-
-[fda2efd76f] 2026-12-16 13:26 UTC · youtube · @ (@GlobeNowWorld) · neutro · Respuesta del Gobierno · dirigido a: Gobierno central (neutro) · 1 interacciones · 3 vistas
-    Ecuador's Strongest El Niño Triggers State of Emergency
-    El fenómeno de El Niño provoca estado de emergencia en Ecuador.
-    Ecuador's Strongest El Niño Triggers State of Emergency.
-
-[6060b09a2d] 2026-12-16 13:21 UTC · medios · Extra · neutro · Lluvias e inundaciones · Guayas
-    Lluvias en Guayaquil: calles inundadas y vías afectadas este 16 de diciembre
-    Inundaciones causan afectaciones en calles y vías de Guayaquil.
-
-[4aaddb1ad8] 2026-12-16 13:20 UTC · medios · Teleamazonas · neutro · Educación · Guayas
-    Universidad de Guayaquil dispone teletrabajo para personal administrativo por intensas lluvias
-    Universidad de Guayaquil dispone teletrabajo administrativo debido a las lluvias.
-
-[e7b9c9116c] 2026-12-16 13:20 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
-    Cuatro inundaciones y tres hundimientos se reportan este miércoles en el Litoral
-    Reportan cuatro inundaciones y tres hundimientos en el Litoral ecuatoriano.
-
-[f6c8016c80] 2026-12-16 13:18 UTC · medios · TC Televisión · neutro · Educación · dirigido a: Gobierno central (neutro)
-    Ministra de Eduación anuncia cambios en las jornadas matutina, vespertina y nocturna por fuertes lluvias
-    Ministra de Educación anuncia cambios en jornadas escolares por lluvias.
-
-[2afe10739f] 2026-12-16 13:14 UTC · medios · Diario Extra · neutro · Deslaves y vías · Manabí · pide: Vías y puentes
-    Socavones y cierres viales en Manabí: el estado de las vías este miércoles 16 de diciembre
-    Reportan socavones y cierres viales en Manabí por temporal.
-
-[7aa6945aac] 2026-12-16 13:13 UTC · medios · Diario Extra · neutro · Respuesta del Gobierno · Guayas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Teletrabajo por lluvias en Guayaquil: ¿qué recomiendan las autoridades?
-    Recomendaciones oficiales sobre teletrabajo por lluvias en Guayaquil.
-
-[cfa3118570] 2026-12-16 13:13 UTC · medios · El Universo · neutro · Ayuda humanitaria · Manabí
-    Gina López y Loco Living lideran una jornada solidaria para ayudar a familias de Manabí
-    Jornada solidaria privada ayuda a familias afectadas en Manabí.
-
-[3517f344aa] 2026-12-16 13:12 UTC · medios · Primicias · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Inundaciones en Guayaquil: ¿Cómo funcionarán las clases este 16 de diciembre?
-    Información sobre el funcionamiento de clases por inundaciones en Guayaquil.
-
-[81052334d8] 2026-12-16 13:12 UTC · medios · Diario Digital Manabí Noticias · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · pide: Información y alertas
-    URGENTE | Inamhi activa alerta para cuatro provincias este 16 de diciembre por lluvias en Ecuador
-    Inamhi activa alerta para cuatro provincias por lluvias.
-    idea: Se emiten alertas por lluvias
-
-[5090ff8d6b] 2026-12-16 13:10 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro)
-    Se restablece la circulación en tramo de la avenida del Bombero, en Ceibos, tras bajar el nivel del agua por tormenta eléctrica en Guayaquil
-    Se restablece tránsito en avenida del Bombero tras bajar agua acumulada por tormenta.
-    La acumulación de agua afectó distintos sectores de la ciudad durante las primeras horas de la mañana.
-
-[7f737dc6b4] 2026-12-16 13:10 UTC · medios · Exitosa Noticias · neutro · Lluvias e inundaciones · Guayas
-    Ecuador: Guayaquil registra nuevas inundaciones por lluvias extremas relacionadas al fenómeno El Niño
-    Nuevas inundaciones en Guayaquil asociadas al fenómeno de El Niño.
-
-[8f03809d0e] 2026-12-16 13:10 UTC · medios · El Comercio · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Clases en Guayaquil cambian por las lluvias este 16 de diciembre
-    Modifican jornada escolar en planteles fiscales de Guayaquil por lluvias.
-    Las clases en planteles fiscales en Guayaquil tienen modificaciones en su jornada por las lluvias de este miércoles 16 de diciembre.
-
-[b91754d056] 2026-12-16 13:09 UTC · youtube · @ (Aine Noticias ) · neutro · Lluvias e inundaciones · Guayas · 8 interacciones · 366 vistas
-    Centro de Guayaquil inundado #ecuador #guayaquil
-    Centro de Guayaquil inundado por intensas lluvias.
-    El centro de Guayaquil vuelve a quedar bajo el agua. Las intensas lluvias de este miércoles provocaron inundaciones en varias ...
-
-[5546d8075b] 2026-12-16 13:08 UTC · medios · El Telégrafo (por eliminar) · neutro · Lluvias e inundaciones · Guayas
-    Lluvias inundan al menos 17 puntos de Guayaquil y obligan a modificar las clases
-    Inundaciones en 17 puntos de Guayaquil obligan a modificar horario de clases.
-
-[0656ec0525] 2026-12-16 13:08 UTC · medios · Extra · neutro · Lluvias e inundaciones · Guayas
-    Videos muestran a Los Ceibos bajo el agua: calles inundadas complican la salida de vecinos
-    Videos muestran calles inundadas en Los Ceibos complicando la movilidad.
-
-[e2271009d2] 2026-12-16 13:07 UTC · youtube · @ (Veinticuatro Siete) · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro) · 1 interacciones · 17 vistas
-    🌊 SEGURA EP ACTUALIZA LOS SECTORES CON INUNDACIONES EN GUAYAQUIL
-    Segura EP actualiza sectores con acumulación de agua.
-    A las 07:30 de este miércoles 16 de diciembre, Segura EP reportó nuevos puntos con acumulación de agua e inundaciones en ...
-
-[d59a0d06fa] 2026-12-16 13:04 UTC · medios · El Diario Ecuador · neutro · Educación · Guayas
-    Guayaquil: jornada escolar matutina finalizará a las 10h00 este miércoles 16 de diciembre
-    Guayaquil finaliza jornada escolar matutina a las 10h00 por lluvias.
-
-[87b6467305] 2026-12-16 13:03 UTC · medios · FM Mundo · neutro · Lluvias e inundaciones · Guayas · pide: Maquinaria y limpieza
-    Siete puntos de Guayaquil registran acumulación de agua por las lluvias
-    Reportan anegamientos en siete sectores de Guayaquil.
-
-[3010afd04d] 2026-12-16 12:58 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas · aspecto: Comunicación e información · dirigido a: Municipio o Prefectura (neutro) · pide: Información y alertas
-    Estas son las avenidas de Guayaquil con acumulación de agua por la fuerte lluvia de la mañana de este miércoles
-    Reportan avenidas anegadas en Guayaquil tras intensa lluvia y solicitan precaución vial.
-    Las autoridades pidieron a los conductores desplazarse con precaución y evitar transitar por vías anegadas.
-
-[23bb37c90e] 2026-12-16 12:53 UTC · medios · Diario Extra · neutro · Prevención y alertas · pide: Información y alertas
-    Lluvias fuertes en Ecuador: Inamhi activa alerta para cuatro provincias este 16 de diciembre
-    Inamhi activa alerta meteorológica para cuatro provincias costeras.
-
-[30e34f7813] 2026-12-16 12:52 UTC · medios · Teleamazonas · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Clases presenciales se suspenden en planteles públicos de Guayaquil este miércoles 16 de diciembre
-    Se suspenden clases presenciales en planteles públicos de Guayaquil.
-
-[3d827b9ed1] 2026-12-16 12:51 UTC · medios · Extra · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Lluvias en Guayaquil: clases presenciales terminarán a las 10:00 este 16 de diciembre
-    Clases presenciales en Guayaquil terminarán a las 10:00 por lluvias.
-
-[3d488622b7] 2026-12-16 12:50 UTC · medios · El Universo · neutro · Educación · Guayas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Clases presenciales de la jornada matutina finalizarán a las 10:00 de este miércoles en planteles fiscales de Guayaquil por las fuertes lluvias
-    Ministerio de Educación dispone clases no presenciales en Guayaquil por temporales.
-    La ministra de Educación, Gilda Alcívar, anunció que las jornadas vespertinas y nocturnas serán no presenciales.
-
-[174903e6a6] 2026-12-16 12:46 UTC · medios · Ecuavisa · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Planteles fiscales de Guayaquil suspenden clases presenciales desde las 10:00 por lluvias
-    Suspenden clases presenciales en planteles fiscales de Guayaquil por lluvias.
-
-[4044166055] 2026-12-16 12:45 UTC · youtube · @ (Entrelinhas.H264) · neutro · Lluvias e inundaciones · 3 interacciones · 17 vistas
-    Super El Niño põe Peru em emergência e parte o Brasil
-    Información internacional sobre impacto de El Niño en la región.
-    O Peru decretou emergência por falta de água em 14/12/2026, o Equador soma 60 mortos até 12/12 e o Brasil se divide entre ...
-
-[913d5642a9] 2026-12-16 12:39 UTC · medios · Vistazo · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Lluvias en Guayaquil: Ministerio de Educación adelanta salida de estudiantes y suspende clases presenciales en la tarde y noche
-    Ministerio de Educación adelanta salida y suspende clases presenciales en Guayaquil.
-
-[9ba9ed6694] 2026-12-16 12:36 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones · Guayas
-    Intensas lluvias se concentran en Guayas, Manabí, Santa Elena y Los Ríos
-    Intensas lluvias afectan provincias del litoral ecuatoriano.
-
-[6fe8cf6af9] 2026-12-16 12:36 UTC · medios · Radio Pichincha · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro)
-    Fuerte aguacero inunda calles de Guayaquil; Segura EP recomienda teletrabajo y clases virtuales
-    Aguacero inunda calles en Guayaquil y Segura EP recomienda teletrabajo y clases virtuales.
-
-[8a03e7c1cd] 2026-12-16 12:35 UTC · medios · Teleamazonas · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Clases en Guayaquil cambian de horario y modalidad este miércoles 16 de diciembre por lluvias
-    Cambian horario y modalidad de clases en Guayaquil por fuertes lluvias.
-
-[7ebe7c8b4b] 2026-12-16 12:35 UTC · medios · Teleamazonas · neutro · Educación · Guayas · dirigido a: Gobierno central (neutro)
-    Clases en Guayaquil cambian a modalidad no presencial desde las 10 am este miércoles 16 de diciembre
-    Clases en Guayaquil pasan a modalidad no presencial por lluvias.
-
-[21fc5d1f6d] 2026-12-16 12:33 UTC · medios · El Diario Ecuador · neutro · Prevención y alertas · Manabí · pide: Información y alertas
-    Lluvias intensas en Manabí: estos son los sectores que deben mantenerse alerta
-    Lluvias intensas en Manabí requieren mantener sectores en alerta.
-
-[b5d3e40a7f] 2026-12-16 12:31 UTC · medios · El Comercio · neutro · Lluvias e inundaciones · Guayas
-    Lluvias y tormentas eléctricas causan acumulación de agua en varios sectores de Guayaquil
-    Lluvias y tormentas eléctricas causan acumulaciones de agua en Guayaquil.
-
-[f8d2b50ef9] 2026-12-16 12:31 UTC · medios · El Universo · neutro · Prevención y alertas · pide: Información y alertas
-    Inamhi alerta sobre fuertes lluvias y tormentas dispersas en cuatro provincias de la Costa hasta las 11:00 de este miércoles, 16 de diciembre
-    Inamhi emite alerta por fuertes lluvias y tormentas en la Costa.
-
-[597b857aed] 2026-12-16 12:30 UTC · medios · El Universo · neutro · Afectados y damnificados · Manabí · pide: Salud
-    El miedo a dormir y el duelo por las mascotas, otras secuelas que deja el aluvión en San Vicente
-    Familias afectadas por aluvión en San Vicente enfrentan estrés y traumas psicológicos.
-    A diez días de la tragedia, las familias afectadas por el aluvión en esta localidad manabita enfrentan alteraciones del sueño, estrés postraumático y duelo.
-
-[8c8098d16d] 2026-12-16 12:29 UTC · youtube · @ (Veinticuatro Siete) · neutro · Lluvias e inundaciones · Guayas · 1 interacciones · 8 vistas
-    🌧️ LLUVIAS GENERAN ACUMULACIÓN DE AGUA EN CALLES DE GUAYAQUIL
-    Acumulación de agua en calles de Guayaquil por lluvias.
-    Las lluvias registradas durante esta mañana provocan acumulación de agua en distintos sectores de Guayaquil. En un reporte ...
-
-[2d37f419e6] 2026-12-16 12:29 UTC · youtube · @ (Corrientes Viral) · neutro · Lluvias e inundaciones
-    EFectos de El Niño: Se despertó flotando en un colchón en plena inundación
-    Efectos extremos de inundaciones en video viral.
-    Un hombre se despertó desorientado mientras flotaba sobre su colchón en medio de una calle inundada. Aunque el video volvió ...
-
-[4168e2b166] 2026-12-16 12:25 UTC · medios · Diario La Hora · neutro · Prevención y alertas
-    Pronostican lluvias fuertes hasta el 19 de diciembre
-    Pronostican fuertes lluvias en el país hasta el 19 de diciembre.
-
-[ca5b51110f] 2026-12-16 12:22 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
-    Pronóstico del clima en Guayaquil hoy, 16 de diciembre: siga en vivo cómo avanza para la tarde y noche
-    Guayaquil amaneció con tormenta eléctrica y pronóstico de fuertes lluvias.
-    El Puerto Principal amaneció con tormenta eléctrica.
-
-[d037080fc9] 2026-12-16 12:20 UTC · medios · El Diario · neutro · Afectados y damnificados · Manabí · dirigido a: Municipio o Prefectura (neutro) · pide: Dinero y créditos
-    Familias de Portoviejo piden facilidades para pagar predios urbanos tras lluvias y El Niño
-    Habitantes de Portoviejo solicitan facilidades de pago predial tras impacto de lluvias.
-    Contribuyentes de predios urbanos en Portoviejo piden facilidades de pago ante el impacto de las lluvias y El Niño.
-
-[7bc58631d7] 2026-12-16 12:16 UTC · medios · Primicias · neutro · Deslaves y vías · Pichincha · pide: Maquinaria y limpieza
-    Quito: Camión se volcó y derramó ácido nítrico en una vía de Nanegalito
-    Camión volcado derramó ácido nítrico en vía de Nanegalito.
-
-[12215b663e] 2026-12-16 12:11 UTC · medios · El Universo · neutro · Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas · RUMOR: Desmiente pronóstico de mareas superiores a seis metros
-    Inocar aclara cuándo serán los aguajes de enero de 2027 y descarta pronósticos de mareas superiores a seis metros
-    Inocar aclara fechas de aguajes y descarta mareas superiores a seis metros.
-
-[1237d42107] 2026-12-16 12:00 UTC · medios · El Universo · neutro · Respuesta del Gobierno · dirigido a: Gobierno central (neutro) · pide: Dinero y créditos
-    Diferimiento crediticio de hasta seis meses sobresale entre los alivios por El Niño
-    Asamblea tramita diferimiento crediticio de hasta seis meses por El Niño.
-    El informe para el primer debate del proyecto será analizado este miércoles por el Pleno de la Asamblea Nacional.
-
-[f3052a312e] 2026-12-16 12:00 UTC · medios · Vistazo · neutro · Lluvias e inundaciones · Guayas · dirigido a: Municipio o Prefectura (neutro)
-    Fuertes lluvias inundan 37 puntos de Guayaquil: Segura EP recomienda activar el teletrabajo
-    Segura EP recomienda teletrabajo tras inundación de 37 puntos en Guayaquil.
-
-[05f9438791] 2026-12-16 11:58 UTC · youtube · @ (Veinticuatro Siete) · neutro · Lluvias e inundaciones · Guayas · 6 interacciones · 1084 vistas
-    🌧️ LOS CEIBOS VUELVE A 1NUND4RS3 POR LAS FUERTES LLUVIAS EN GUAYAQUIL
-    Sector de Los Ceibos inundado por nuevas precipitaciones.
-    A esta hora se reportan calles 1inundadasen el sector de Los Ceibos, debido a las intensas precipitaciones que continúan en ...
-
-[57ff843ec2] 2026-12-16 11:58 UTC · medios · El Diario · neutro · Deslaves y vías · Manabí · dirigido a: Municipio o Prefectura (positivo) · pide: Vías y puentes
-    El Cady de Portoviejo: desmontaje del viejo puente tendrá un plazo de 45 días
-    Prefectura de Manabí retira puente antiguo en El Cady para evitar inundaciones.
-    La Prefectura de Manabí contrató el retiro del antiguo puente de El Cady, obra esperada por una comunidad preocupada ante posibles crecientes e inundaciones.
-
-[6d81428beb] 2026-12-16 11:56 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Guayas
-    Tormenta eléctrica y fuerte lluvia en Guayaquil este miércoles, 16 de diciembre
-    Tormenta eléctrica y fuertes lluvias afectan varios sectores de Guayaquil.
-    Las precipitaciones se registran en distintos sectores del norte, centro y sur de la ciudad.
-
-[31d427c4fc] 2026-12-16 11:49 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones · Guayas · pide: Maquinaria y limpieza
-    Aguacero con tormenta eléctrica anega Guayaquil este 16 de diciembre
-    Fuerte aguacero anega varios sectores de Guayaquil.
-
-[956a29f1ad] 2026-12-16 11:46 UTC · youtube · @ (Teleamazonas Ecuador) · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Información y alertas · 23 interacciones · 1163 vistas
-    Reporte del clima para este miércoles 16 advierte lluvias en la Costa y Sierra centro
-    Reporte del clima advierte lluvias en Costa y Sierra.
-    idea: Hay pronósticos de lluvias en varias regiones
-    Visita nuestra web oficial en: ▻ http://www.teleamazonas.com/ ...
-
-[04a434847a] 2026-12-16 11:45 UTC · medios · Extra · neutro · Lluvias e inundaciones · Guayas
-    Lluvia en Guayaquil hoy, 16 de diciembre: tormenta sorprende a ciudadanos desde temprano
-    Tormenta matutina sorprende a ciudadanos en Guayaquil.
