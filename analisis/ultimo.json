@@ -1,79 +1,82 @@
 {
   "vinetas": [
-    "Alerta roja sigue hoy: Inamhi prevé lluvias intensas en Esmeraldas, Manabí, Santa Elena, Los Ríos y Galápagos; 15 provincias sin clases presenciales.",
-    "Balance dispar: Diario Extra y videos de YouTube repiten 63 fallecidos; FM Mundo, citando a Gestión de Riesgos, da 66 y 245.000 impactados.",
-    "Crítica directa a la Secretaría casi nula: 6 piezas críticas en 24 h; la de más interacciones (La Granja, YouTube) apunta al Gobierno.",
-    "Sin datos de X, TikTok ni Facebook en tres días. Lo positivo lo llevan la ayuda de la UE, China y Alemania."
+    "Medios bajan de 227 a 114 piezas en 24 h; las positivas suben de 3 a 13 y las críticas siguen marginales.",
+    "El dato de Riesgos de doce ríos y esteros desbordados lo replican El Comercio, Ecuador 221 y El Telégrafo; Guayas concentra 75 %.",
+    "Ecuavisa y El Diario difunden 298 viviendas destruidas; en YouTube, Canal 26 repite 63 muertos con 6.905 vistas.",
+    "San Vicente sigue como foco: El Universo titula tragedia anunciada, continúan dos desaparecidos y temen colapso del puente El Alcatraz."
   ],
   "fuentes_vinetas": [
-    ["1d65a12b4b", "5d784895cc", "05957d882f", "63163b7aff"],
-    ["5c4d552636", "1af8a61a34", "56528733db"],
-    ["3b785a657d", "7ef218aefb"],
-    ["032db08756", "64febbbf83", "648793c0d1"]
+    [],
+    ["e704ba801b", "63e145330f", "00efba4cae", "b634c1c1f4"],
+    ["01987dc95e", "779d0594d3", "7ad0c70df1"],
+    ["1948331519", "a1ddc51c71", "3dad8dab38"]
   ],
   "acciones": [
     {
-      "accion": "Difundir hoy en radios de Santa Elena y Manabí: no cruzar ríos ni quebradas crecidas.",
-      "porque": "Lluvias intensas previstas hoy; quebrada desbordada en Libertador Bolívar y nuevo socavón cerró la vía San Vicente-Canoa.",
-      "base_legal": "Art. 61 y 64.6",
-      "fuentes": ["5d784895cc", "ad89c41700", "b6eac419f8", "cfac376133"]
-    },
-    {
-      "accion": "Publicar en web y redes de la SNGR un balance único con fecha y hora de corte.",
-      "porque": "Circulan 63 fallecidos (Diario Extra), 63 y 237.000 afectados (YouTube) y 66 y 245.000 (FM Mundo, citando a la Secretaría).",
+      "accion": "Publicar hoy un corte oficial único de fallecidos, viviendas destruidas y afectados por provincia",
+      "porque": "Circulan 63 muertos (Canal 26, 6.905 vistas), 298 viviendas destruidas (Ecuavisa) y 48 mil afectados en Esmeraldas sin cifra consolidada.",
       "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["5c4d552636", "1af8a61a34", "56528733db"]
+      "fuentes": ["7ad0c70df1", "01987dc95e", "e357f0eae8"]
     },
     {
-      "accion": "Con Cancillería, publicar en la web montos y destino de la ayuda de UE, China y Alemania.",
-      "porque": "Teleamazonas y FM Mundo informan un millón de euros de la UE y recursos no reembolsables de China y Alemania.",
-      "base_legal": "Art. 41 y 73",
-      "fuentes": ["032db08756", "64febbbf83", "648793c0d1"]
+      "accion": "Ofrecer al COE de San Vicente apoyo técnico subsidiario y vocería conjunta sobre riesgos",
+      "porque": "El Universo titula tragedia anunciada; siguen dos desaparecidos y moradores temen que colapse el puente El Alcatraz con las lluvias.",
+      "base_legal": "Art. 13, 21.4 y 61",
+      "fuentes": ["1948331519", "a1ddc51c71", "3dad8dab38", "4f473a55f4"]
+    },
+    {
+      "accion": "Emitir lineamientos a GAD de Guayas para contingencia ante aguajes y descargas de enero",
+      "porque": "El Universo y Primicias anticipan lluvias, mareas altas y descargas de Daule-Peripa; mesas técnicas de Guayas piden maquinaria y medicamentos.",
+      "base_legal": "Art. 13 y 23.4",
+      "fuentes": ["869f6614b3", "afb63878d0", "80b31d4dbf"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Medios difunden guías del bono de contingencia de USD 305, plantas potabilizadoras en Esmeraldas y más de diez mil atenciones de salud. Oportunidad si se aclaran las dudas de quién queda fuera del bono.",
-      "ids": ["d6d5d01efe", "f3e2ae3888", "082a7e1bde", "cebf56962e", "085f5ce57e", "24d7aea17d", "63163b7aff", "35ca6dfdda", "e0d9ece09f", "9b2817083f", "280588466e"]
+      "explicacion": "Vistazo, Primicias y Extra difunden guías del bono de contingencia de USD 305; FM Mundo y El Universo, agua potable en Esmeraldas; El Universo, 10.270 atenciones médicas. Revista Mercado orienta a quien no aparece en la consulta: la oportunidad depende de aclarar quién queda fuera.",
+      "ids": ["1dbdb3428e", "f3e2ae3888", "4e408e0b84", "082a7e1bde", "a775f03966", "783cd1955d", "d6d5d01efe", "6dc11ea3f6", "24d7aea17d", "cebf56962e", "63163b7aff", "35ca6dfdda", "908971fc09", "9b2817083f"]
     },
     {
       "titulo": "El mundo ayuda a Ecuador",
-      "explicacion": "Teleamazonas, FM Mundo, Ecuavisa, Infobae y Extra difunden el millón de euros de la UE; Teleamazonas suma China y Alemania. Oportunidad de mostrar transparencia en el uso de esa ayuda.",
-      "ids": ["032db08756", "64febbbf83", "3985c391a9", "7ced227793", "b2a275cca7", "a0ba51d28b", "fcdd922a7d", "648793c0d1", "661f8e7638"]
-    },
-    {
-      "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "Comentarios en el canal de Jimmy Jairala culpan al Municipio de Guayaquil por alcantarillas y dragado; en Bellavista y Nueva Concordia reclaman agua y obras locales. La Gaceta dice que municipios no piden el equipamiento de albergues de la Secretaría: riesgo de choque si se usa como escudo.",
-      "ids": ["fe217e1165", "b62e8bcf7e", "eb180b545e", "3bdfdceb7d", "2aaa92ca56", "04ebb45b24"]
-    },
-    {
-      "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "Ecuavisa muestra comunidades rurales de San Vicente que siguen esperando ayuda; El Diario, familias de Jaramijó que alquilan bombas; La Granja dice que el Gobierno no hace nada. Es el contraste más dañino frente a las cifras de entrega.",
-      "ids": ["7ab89dffdf", "f6878d9bd5", "fccd0bfc69", "3b785a657d", "d55e7294b1", "97d85a19a5"]
-    },
-    {
-      "titulo": "Nadie previene, solo reaccionan",
-      "explicacion": "Radio Pichincha critica que el MIT prevé USD 1,96 millones en publicidad con más de 90 km de vías afectadas; El Comercio pide obras rápidas en la Alóag-Santo Domingo. Apunta al Gobierno central, no a la Secretaría.",
-      "ids": ["91df85bd37", "156e6f409b", "8e4371c8ac"]
+      "explicacion": "La ayuda de la Unión Europea (Machala Móvil ya habla de 1,2 millones de euros) y los recursos no reembolsables de China y Alemania se repiten en Teleamazonas, FM Mundo, Ecuavisa e Infobae. Oportunidad de mostrar en qué se usa esa ayuda.",
+      "ids": ["99fb2dc1aa", "ddce20db60", "64febbbf83", "fcdd922a7d", "032db08756", "b2a275cca7", "a0ba51d28b", "3985c391a9", "7ced227793", "f5f043a0fe", "d4f4180019", "ba7fe3fcca", "648793c0d1"]
     },
     {
       "titulo": "La ley de alivio nos cobra el décimo",
-      "explicacion": "PSC y correísmo objetan el aporte al IESS sobre los décimos; la ley regresó a comisión tras el primer debate y Radio Pichincha reporta vallas a trabajadores. Apunta al Gobierno central y la Asamblea, no a la Secretaría.",
-      "ids": ["02b7364298", "0f33a1600f", "fcd840ba5a", "5f6ca002fc", "fb47c0b540", "de7cea7d9b", "89cfed63d8"]
+      "explicacion": "RC propone archivar la ley o votarla en bloque por el aporte al IESS sobre los décimos; El Universo recoge que la AME la respalda. Apunta al Gobierno central y a la Asamblea, no a la Secretaría.",
+      "ids": ["91e417c6c4", "76a2cecf9a", "9f0452c24d", "fcd840ba5a", "5f6ca002fc", "89cfed63d8", "fb47c0b540", "f5c65d0991", "289ae09bfe"]
+    },
+    {
+      "titulo": "El Gobierno abandonó a los inundados",
+      "explicacion": "La Granja dice que el Gobierno no hace nada (82 interacciones) y comentarios en Ecuavisa reclaman que las autoridades no entienden el caos. La Voz del Tomebamba reporta fallas de articulación entre municipios y la Secretaría en Azuay: es la única crítica que nombra a la Secretaría.",
+      "ids": ["3b785a657d", "97d85a19a5", "7ef218aefb"]
+    },
+    {
+      "titulo": "Culpan a los GAD de no prevenir",
+      "explicacion": "Teleamazonas recoge críticas a la inversión municipal por socavones en Santo Domingo y TC Televisión muestra lodo en Jujan; comentarios culpan al Municipio de Guayaquil. Noboa insta a los GAD a actuar: riesgo de choque si la Secretaría aparece trasladando culpas.",
+      "ids": ["b3929b3276", "e0d80657eb", "fe217e1165", "b62e8bcf7e", "3bdfdceb7d", "287579559d"]
+    },
+    {
+      "titulo": "Sin clases presenciales pierden alumnos y comercio",
+      "explicacion": "Más de 1,2 millones de estudiantes pasan a clases virtuales en 15 provincias; Al Día reporta golpe al comercio y transporte y Primicias, expertos que ven brechas educativas. Apunta al Ministerio de Educación, no a la Secretaría.",
+      "ids": ["13cab379af", "d974ae8798", "1c361a697e", "c9e759fa9b", "2dee746d8b"]
     }
   ],
   "rumores": [
     {
-      "titulo": "Mareas de más de seis metros en enero",
-      "explicacion": "El Inocar descartó mareas superiores a seis metros y que Guayaquil viva el peor aguaje del año en enero; Extra vuelve a publicarlo hoy. Respuesta: replicar la aclaración oficial del Inocar en canales de la SNGR.",
-      "ids": ["12215b663e", "cf635f39dd", "e45b175143"]
+      "titulo": "Mareas de más de seis metros en Guayaquil",
+      "explicacion": "Inocar descartó mareas superiores a seis metros y que enero traiga el peor aguaje del año, según El Universo, Primicias, Ecuavisa y Extra. Respuesta sugerida: replicar el dato oficial de Inocar en los canales de la Secretaría (arts. 61 y 72).",
+      "ids": ["12215b663e", "cf635f39dd", "598b11ca8c", "e45b175143"]
     },
     {
-      "titulo": "Video de San Vicente totalmente inundado",
-      "explicacion": "Un video de San Vicente bajo el agua fue creado con inteligencia artificial, según el canal Historias y Porqués. Respuesta: informar la situación real de San Vicente con datos oficiales.",
-      "ids": ["5faaa6fbd3"]
+      "titulo": "El Niño es una manipulación climática",
+      "explicacion": "AFP Factual desmiente que El Niño sea una manipulación climática, como se dice en redes. Respuesta sugerida: explicación técnica breve con Inamhi en canales oficiales (arts. 61 y 72).",
+      "ids": ["abb47a9d42"]
     }
   ],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-17", "titulo": "Noboa declara prioridad nacional la emergencia", "ids": ["287579559d", "e4a67ddbe2", "209b15268d", "40f3d2f36e"]},
+    {"dia": "2026-12-17", "titulo": "Machala declara emergencia por 60 días", "ids": ["a0d787be0a", "d98d846313"]}
+  ]
 }
