@@ -1,58 +1,64 @@
 {
   "vinetas": [
-    "Medios bajan a 130 notas en 24 h (200 antes); YouTube estable en 105; no hay datos de X, TikTok ni Facebook.",
-    "Riesgos aparece con cifra propia: Radio Pichincha cita informe SNGR de 256.974 afectados; ninguna crítica la nombra en 24 h.",
-    "Guayaquil hoy, cifras distintas: Teleamazonas, 17 sectores inundados; Ecuavisa y El Telégrafo, 29; El Universo, una treintena.",
-    "Socavón en la E15, Muisne, obliga a cruzar a pie (Radio Pichincha, Ecuavisa); Manta amanece inundada por el río Burro."
+    "Medios caen a 81 notas en 24 h (147 antes); YouTube sube a 96; una sola crítica; sin datos de X, TikTok ni Facebook.",
+    "Manta: un canal de YouTube reporta un niño de cinco años muerto por deslizamiento; ningún medio lo confirma aún.",
+    "Circulan cifras distintas de afectados: 234.000, 237.000, 245.000 y 256.974 (informe SNGR); viviendas destruidas, 298 o 303.",
+    "Guayaquil con 17 a 29 sectores anegados según el medio; RTP cuenta 17 emergencias en siete provincias en 14 horas."
   ],
   "fuentes_vinetas": [
     [],
     [
-      "184ea5459d"
+      "300cb0edde",
+      "e676243b74",
+      "b073484dfc"
+    ],
+    [
+      "d843256152",
+      "1af8a61a34",
+      "5b36adce2c",
+      "184ea5459d",
+      "779d0594d3",
+      "dd4e378d18"
     ],
     [
       "b68a60c723",
       "1e32b5cada",
       "0f704662eb",
-      "24717c5459"
-    ],
-    [
-      "89deb45ecc",
-      "1b172e5567",
-      "e676243b74"
+      "f1e0cd7273"
     ]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy en web el informe de 256.974 afectados, por provincia, con fallecidos y viviendas.",
-      "porque": "Radio Pichincha cita 256.974 afectados; Extra y Canal 26 repiten 63 fallecidos; Ecuavisa, 298 viviendas destruidas, sin cuadro oficial único.",
+      "accion": "Verificar con el COE cantonal de Manta el niño fallecido y publicarlo en el parte.",
+      "porque": "Código Rojo Mundial reporta el deceso por deslizamiento en Manta; El Diario: Manta inundada por el río Burro; ningún medio lo confirma.",
+      "base_legal": "Art. 29, 61 y 72",
+      "fuentes": [
+        "300cb0edde",
+        "e676243b74",
+        "8859640776"
+      ]
+    },
+    {
+      "accion": "Publicar en web y redes un cuadro único de afectados y viviendas, con hora de corte.",
+      "porque": "Circulan 234.000, 237.000, 245.000 y 256.974 afectados, y 298 o 303 viviendas destruidas, según el canal o medio.",
       "base_legal": "Art. 61, 72 y 73",
       "fuentes": [
         "184ea5459d",
-        "5c4d552636",
-        "7ad0c70df1",
-        "01987dc95e",
-        "779d0594d3"
+        "dd4e378d18",
+        "779d0594d3",
+        "d843256152",
+        "1af8a61a34"
       ]
     },
     {
-      "accion": "Emitir con Inamhi un parte vespertino para Guayas y Manabí por radio y redes.",
-      "porque": "El Universo: Inamhi prevé lluvia en Guayaquil mañana, tarde y noche; Teleamazonas: aumentan en seis provincias; Manta inundada.",
+      "accion": "Emitir con Inamhi un parte nocturno para Manabí, Guayas y Santa Elena por radio.",
+      "porque": "Teleamazonas: lluvias aumentan en seis provincias; El Universo: Inamhi prevé lluvia en Guayaquil hasta la noche; Ecuavisa: vías colapsadas en Santa Elena y Manabí.",
       "base_legal": "Art. 61 y 62",
       "fuentes": [
-        "24717c5459",
         "c6ca0870ef",
-        "6982864d28",
-        "e676243b74"
-      ]
-    },
-    {
-      "accion": "Coordinar con MIT y COE de Esmeraldas un aviso público de paso seguro en la E15.",
-      "porque": "Radio Pichincha: pasajeros cruzan a pie el socavón en Muisne; más de 3.000 vehículos diarios usaban la vía Esmeraldas-Manabí.",
-      "base_legal": "Art. 23.5, 29 y 61",
-      "fuentes": [
-        "89deb45ecc",
-        "1b172e5567"
+        "24717c5459",
+        "fec2716721",
+        "6982864d28"
       ]
     }
   ],
@@ -109,7 +115,7 @@
         "d974ae8798",
         "2dee746d8b",
         "8301a620f6",
-        "cb8ad2cd44"
+        "f3c5b7e0c1"
       ]
     },
     {
@@ -150,14 +156,15 @@
     },
     {
       "titulo": "Lo peor de El Niño viene en enero",
-      "explicacion": "El Universo y Primicias anticipan más lluvias, mareas altas y posibles descargas de Daule-Peripa en Guayas; Radio Fuego dice que se pondrá peor en enero y El Comercio lo llama el más intenso desde 1950. Oportunidad para que la Secretaría lidere la preparación con información oficial y evite el miedo sin fuente.",
+      "explicacion": "El Universo y Primicias anticipan más lluvias y mareas altas en Guayas; El Comercio lo llama el más intenso desde 1950 y Radio Centro dice que el capítulo más dramático podría estar por escribirse. Oportunidad para que la Secretaría lidere la preparación con información oficial.",
       "ids": [
         "869f6614b3",
         "afb63878d0",
         "80b31d4dbf",
         "6db5de0e63",
         "fa0119f886",
-        "326a15551f"
+        "326a15551f",
+        "61e2181cca"
       ]
     }
   ],
