@@ -3,7 +3,7 @@
     "Medios caen a 81 notas en 24 h (147 antes); YouTube sube a 96; una sola crítica; sin datos de X, TikTok ni Facebook.",
     "Manta: un canal de YouTube reporta un niño de cinco años muerto por deslizamiento; ningún medio lo confirma aún.",
     "Circulan cifras distintas de afectados: 234.000, 237.000, 245.000 y 256.974 (informe SNGR); viviendas destruidas, 298 o 303.",
-    "Guayaquil con 17 a 29 sectores anegados según el medio; RTP cuenta 17 emergencias en siete provincias en 14 horas."
+    "Vías: socavón en la E15 en Muisne amenaza la conexión Esmeraldas-Manabí; pasajeros cruzan a pie (Radio Pichincha, Ecuavisa)."
   ],
   "fuentes_vinetas": [
     [],
@@ -21,10 +21,8 @@
       "dd4e378d18"
     ],
     [
-      "b68a60c723",
-      "1e32b5cada",
-      "0f704662eb",
-      "f1e0cd7273"
+      "89deb45ecc",
+      "1b172e5567"
     ]
   ],
   "acciones": [
@@ -51,14 +49,12 @@
       ]
     },
     {
-      "accion": "Emitir con Inamhi un parte nocturno para Manabí, Guayas y Santa Elena por radio.",
-      "porque": "Teleamazonas: lluvias aumentan en seis provincias; El Universo: Inamhi prevé lluvia en Guayaquil hasta la noche; Ecuavisa: vías colapsadas en Santa Elena y Manabí.",
-      "base_legal": "Art. 61 y 62",
+      "accion": "Pedir al MTOP y COE de Muisne parte diario de la E15 y desvíos, por radio.",
+      "porque": "Radio Pichincha: socavón en la E15 en Muisne; más de 3.000 vehículos diarios; pasajeros cruzan a pie entre Esmeraldas y Manabí.",
+      "base_legal": "Art. 29, 61 y 64.6",
       "fuentes": [
-        "c6ca0870ef",
-        "24717c5459",
-        "fec2716721",
-        "6982864d28"
+        "89deb45ecc",
+        "1b172e5567"
       ]
     }
   ],
@@ -103,6 +99,16 @@
         "908971fc09",
         "3af4e8ce5a",
         "9b2817083f"
+      ]
+    },
+    {
+      "titulo": "San Vicente pide que no lo olviden",
+      "explicacion": "FM Mundo recoge que el Gobierno ayuda pero la magnitud exige más manos; El Comercio sigue la búsqueda de dos desaparecidos y El Diario el temor por el puente El Alcatraz. Riesgo de que el reclamo de abandono alcance a la Secretaría si baja la presencia.",
+      "ids": [
+        "ee7f71ea8f",
+        "a1ddc51c71",
+        "4f473a55f4",
+        "3dad8dab38"
       ]
     },
     {
