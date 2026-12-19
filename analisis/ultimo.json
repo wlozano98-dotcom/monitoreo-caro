@@ -1,196 +1,70 @@
 {
   "vinetas": [
-    "Medios caen a 81 notas en 24 h (147 antes); YouTube sube a 96; una sola crítica; sin datos de X, TikTok ni Facebook.",
-    "Manta: un canal de YouTube reporta un niño de cinco años muerto por deslizamiento; ningún medio lo confirma aún.",
-    "Circulan cifras distintas de afectados: 234.000, 237.000, 245.000 y 256.974 (informe SNGR); viviendas destruidas, 298 o 303.",
-    "Vías: socavón en la E15 en Muisne amenaza la conexión Esmeraldas-Manabí; pasajeros cruzan a pie (Radio Pichincha, Ecuavisa)."
+    "Manabí domina: medios reportan 12 muertos en Manta y San Vicente; desaparecidos difieren: 12, 14 o 17 según medio.",
+    "Medios: 311 notas en 24 h (131 antes); críticas en YouTube suben de 2 a 23; sin datos de X, TikTok ni Facebook.",
+    "Las críticas apuntan a Noboa y al Gobierno, no a la SNGR: Ecuadorinmediato (4.689 vistas) y La Defensa, por pauta publicitaria.",
+    "El balance nacional difiere entre medios: 63 o 64 fallecidos; 256.000 o 263.000 personas afectadas."
   ],
   "fuentes_vinetas": [
+    ["ed639eda9b", "2374f25443", "cde8002ed2", "14ab924770", "83b14695d5", "3759f31208"],
     [],
-    [
-      "300cb0edde",
-      "e676243b74",
-      "b073484dfc"
-    ],
-    [
-      "d843256152",
-      "1af8a61a34",
-      "5b36adce2c",
-      "184ea5459d",
-      "779d0594d3",
-      "dd4e378d18"
-    ],
-    [
-      "89deb45ecc",
-      "1b172e5567"
-    ]
+    ["96e5ee8155", "9ad854e985", "84d1c19fd5", "62970081e5"],
+    ["4527a6f22f", "b7a09e6df2", "57dfa73523", "4edaaad5cd", "ad44cc9cad"]
   ],
   "acciones": [
     {
-      "accion": "Verificar con el COE cantonal de Manta el niño fallecido y publicarlo en el parte.",
-      "porque": "Código Rojo Mundial reporta el deceso por deslizamiento en Manta; El Diario: Manta inundada por el río Burro; ningún medio lo confirma.",
-      "base_legal": "Art. 29, 61 y 72",
-      "fuentes": [
-        "300cb0edde",
-        "e676243b74",
-        "8859640776"
-      ]
+      "accion": "Desde el COE de Manabí, dar un balance único SNGR con hora de corte.",
+      "porque": "Medios dan 9, 11 o 12 muertos y 12, 14 o 17 desaparecidos en Manabí; a nivel nacional, 63 o 64.",
+      "base_legal": "Art. 23.5, 61 y 72",
+      "fuentes": ["14ab924770", "c749e777a1", "3759f31208", "83b14695d5", "4527a6f22f", "57dfa73523", "87ade03ab5"]
     },
     {
-      "accion": "Publicar en web y redes un cuadro único de afectados y viviendas, con hora de corte.",
-      "porque": "Circulan 234.000, 237.000, 245.000 y 256.974 afectados, y 298 o 303 viviendas destruidas, según el canal o medio.",
-      "base_legal": "Art. 61, 72 y 73",
-      "fuentes": [
-        "184ea5459d",
-        "dd4e378d18",
-        "779d0594d3",
-        "d843256152",
-        "1af8a61a34"
-      ]
+      "accion": "Difundir con Inocar e Inamhi alerta de aguaje navideño en radios costeras.",
+      "porque": "Inocar advierte oleaje y aguaje con riesgo de inundaciones en la Costa hasta el 26; Inamhi prevé lluvias el sábado.",
+      "base_legal": "Art. 61 y 62",
+      "fuentes": ["e91e176114", "777c75adc3", "f4d0d41814"]
     },
     {
-      "accion": "Pedir al MTOP y COE de Muisne parte diario de la E15 y desvíos, por radio.",
-      "porque": "Radio Pichincha: socavón en la E15 en Muisne; más de 3.000 vehículos diarios; pasajeros cruzan a pie entre Esmeraldas y Manabí.",
-      "base_legal": "Art. 29, 61 y 64.6",
-      "fuentes": [
-        "89deb45ecc",
-        "1b172e5567"
-      ]
+      "accion": "Publicar en la web el destino del millón de euros de la UE y fondos de emergencia.",
+      "porque": "La Defensa (1.636 vistas) y comentarios acusan gasto en pauta en vez de emergencia; Teleamazonas y EEAS informan la ayuda UE.",
+      "base_legal": "Art. 72 y 73",
+      "fuentes": ["9ad854e985", "84d1c19fd5", "70bd1e5239", "d8e1d0003d", "c82020685b"]
     }
   ],
   "narrativas": [
     {
-      "titulo": "El mundo ayuda a Ecuador",
-      "explicacion": "Teleamazonas, FM Mundo, Infobae, Extra y Machala Móvil repiten la ayuda de la Unión Europea (un millón de euros, 1,06 millones de dólares o 1,2 millones de euros, según el medio) y los fondos de China y Alemania. Oportunidad: mostrar en qué se usa y aclarar el monto.",
-      "ids": [
-        "f5f043a0fe",
-        "99fb2dc1aa",
-        "ddce20db60",
-        "d4f4180019",
-        "ba7fe3fcca",
-        "648793c0d1",
-        "64febbbf83",
-        "fcdd922a7d",
-        "032db08756",
-        "b2a275cca7",
-        "a0ba51d28b",
-        "3985c391a9",
-        "7ced227793"
-      ]
+      "titulo": "Manabí se ahoga y la prevención no llega",
+      "explicacion": "Minuto y Margen, Amaru Salas y comentarios en YouTube culpan al Gobierno de no prevenir ni estar presente. Riesgo de que alcance a la Secretaría si no se explica qué alertas se emitieron.",
+      "ids": ["2248b7fd8b", "b64b94d46f", "b5e9bd4ad2", "62970081e5", "96e5ee8155", "ad399feceb"]
+    },
+    {
+      "titulo": "El Gobierno gasta en pauta, no en la emergencia",
+      "explicacion": "La Defensa lo empuja con 1.636 vistas y lo repiten sus comentarios. Apunta al Gobierno central; la oportunidad para la Secretaría es transparentar el uso de recursos.",
+      "ids": ["9ad854e985", "84d1c19fd5", "cc7eb73b79", "458f9395fa", "70bd1e5239"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Guías del bono de contingencia de USD 305 (Vistazo, Primicias, Extra), 23.003 hogares con bono en Los Ríos (MDH), agua potable en Esmeraldas y terrenos más USD 500.000 para viviendas en San Vicente (El Universo). El riesgo está en quien no aparece en la consulta.",
-      "ids": [
-        "a2e7942335",
-        "1dbdb3428e",
-        "f3e2ae3888",
-        "4e408e0b84",
-        "082a7e1bde",
-        "d6d5d01efe",
-        "834cdc5a4d",
-        "a775f03966",
-        "783cd1955d",
-        "278a023e6f",
-        "6dc11ea3f6",
-        "24d7aea17d",
-        "cebf56962e",
-        "35ca6dfdda",
-        "908971fc09",
-        "3af4e8ce5a",
-        "9b2817083f"
-      ]
+      "explicacion": "El Universo y La República muestran a la vicepresidenta Pinto en Manabí, FF. AA. evacuando en Manta, médicos de cuatro provincias y 2,2 millones para el agro. Oportunidad para que la Secretaría aparezca en la coordinación.",
+      "ids": ["492e720831", "87ade03ab5", "4b7de077a6", "5fd45ad928", "78c9dfdc69", "b3249e0ddb", "eeeb1bcdf7"]
     },
     {
-      "titulo": "San Vicente pide que no lo olviden",
-      "explicacion": "FM Mundo recoge que el Gobierno ayuda pero la magnitud exige más manos; El Comercio sigue la búsqueda de dos desaparecidos y El Diario el temor por el puente El Alcatraz. Riesgo de que el reclamo de abandono alcance a la Secretaría si baja la presencia.",
-      "ids": [
-        "ee7f71ea8f",
-        "a1ddc51c71",
-        "4f473a55f4",
-        "3dad8dab38"
-      ]
+      "titulo": "El mundo ayuda a Ecuador",
+      "explicacion": "Teleamazonas, EEAS, Extra y El Diario difunden el millón de euros de la Unión Europea para alimentos, agua y saneamiento. Oportunidad: mostrar en qué se usa.",
+      "ids": ["d8e1d0003d", "c82020685b", "ad305a48c2", "c44ae44c90"]
     },
     {
-      "titulo": "Sin clases presenciales pierden alumnos y comercio",
-      "explicacion": "Más de 1,2 millones de estudiantes en clases virtuales en 15 provincias; Al Día reporta golpe al comercio y transporte, Primicias recoge brechas educativas y El Comercio pregunta por quienes no pueden conectarse. Apunta al Ministerio de Educación, no a la Secretaría.",
-      "ids": [
-        "1c361a697e",
-        "c9e759fa9b",
-        "13cab379af",
-        "d974ae8798",
-        "2dee746d8b",
-        "8301a620f6",
-        "f3c5b7e0c1"
-      ]
-    },
-    {
-      "titulo": "La ley de alivio nos cobra el décimo",
-      "explicacion": "RC propone archivar la ley o votarla en bloque por el aporte al IESS sobre los décimos; El Universo recoge que los municipios la respaldan y la ley volvió a comisión tras el primer debate. Apunta al Gobierno central y a la Asamblea, no a la Secretaría.",
-      "ids": [
-        "91e417c6c4",
-        "76a2cecf9a",
-        "9f0452c24d",
-        "fcd840ba5a",
-        "5f6ca002fc",
-        "de7cea7d9b",
-        "89cfed63d8",
-        "fb47c0b540",
-        "f5c65d0991",
-        "289ae09bfe"
-      ]
+      "titulo": "La solidaridad ciudadana se moviliza por Manabí",
+      "explicacion": "Puntos de acopio en Guayaquil (Metro), llamados de figuras públicas y donaciones privadas en San Vicente (El Universo); un comentario dice confiar más en particulares que en instituciones. Oportunidad de orientar las donaciones.",
+      "ids": ["f44d14c8f9", "5487c2c944", "06ab300ec5", "38db092927", "ac5d22df70"]
     },
     {
       "titulo": "Culpan a los GAD de no prevenir",
-      "explicacion": "Teleamazonas cuestiona la inversión municipal por socavones en Santo Domingo, TC Televisión muestra lodo en Jujan y El Universo titula San Vicente como tragedia anunciada; Noboa insta a los GAD a actuar. Riesgo de choque si la Secretaría aparece trasladando culpas.",
-      "ids": [
-        "b3929b3276",
-        "e0d80657eb",
-        "1948331519",
-        "3bdfdceb7d",
-        "287579559d"
-      ]
-    },
-    {
-      "titulo": "El Gobierno abandonó a los inundados",
-      "explicacion": "La Granja dice que el Gobierno no hace nada (84 interacciones) y La Voz del Tomebamba reporta fallas de articulación entre municipios y la Secretaría en Azuay, la única crítica que la nombra. Sin piezas nuevas en las últimas 24 h.",
-      "ids": [
-        "3b785a657d",
-        "97d85a19a5",
-        "7ef218aefb"
-      ]
-    },
-    {
-      "titulo": "Lo peor de El Niño viene en enero",
-      "explicacion": "El Universo y Primicias anticipan más lluvias y mareas altas en Guayas; El Comercio lo llama el más intenso desde 1950 y Radio Centro dice que el capítulo más dramático podría estar por escribirse. Oportunidad para que la Secretaría lidere la preparación con información oficial.",
-      "ids": [
-        "869f6614b3",
-        "afb63878d0",
-        "80b31d4dbf",
-        "6db5de0e63",
-        "fa0119f886",
-        "326a15551f",
-        "61e2181cca"
-      ]
+      "explicacion": "Vecinos del sur de Guayaquil reclaman al Municipio por el desfogue (El Universo) y comentarios señalan ausencia del prefecto; el COE pide a municipios declarar zonas de riesgo. Riesgo de choque si la Secretaría aparece trasladando culpas.",
+      "ids": ["dce46fab90", "ca93590bb2", "83c83274fa"]
     }
   ],
-  "rumores": [
-    {
-      "titulo": "Mareas de seis metros y el peor aguaje en enero",
-      "explicacion": "Circuló que Guayaquil tendría el peor aguaje del año en enero; Inocar lo aclaró (Primicias, Ecuavisa, Extra). Respuesta: parte oficial conjunto con Inocar e Inamhi sobre mareas y lluvias de enero (arts. 61 y 72).",
-      "ids": [
-        "cf635f39dd",
-        "598b11ca8c",
-        "e45b175143"
-      ]
-    },
-    {
-      "titulo": "El Niño sería una manipulación climática",
-      "explicacion": "AFP Factual desmiente publicaciones en redes que dicen que El Niño es una manipulación climática. Respuesta: explicar con el Inamhi qué es el fenómeno y su fase actual (arts. 61 y 72).",
-      "ids": [
-        "abb47a9d42"
-      ]
-    }
-  ],
-  "hitos": []
+  "rumores": [],
+  "hitos": [
+    {"dia": "2026-12-18", "titulo": "Manabí: 12 muertos y San Vicente en desastre", "ids": ["ed639eda9b", "2374f25443", "cde8002ed2", "4084886ab4", "14ab924770"]}
+  ]
 }
