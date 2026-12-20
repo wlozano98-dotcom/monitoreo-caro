@@ -1,79 +1,194 @@
 {
   "vinetas": [
-    "Cifras difieren: SNGR 74 fallecidos (corte 18-dic), Infobae 75; San Vicente 14 (Ecuavisa) o 19 (El Universo).",
-    "Medios positivos suben de 17 a 38: bono, 53 centros de acopio y ayuda internacional; la Secretaría casi no figura.",
-    "En YouTube crecen videos que acusan a Noboa de celebrar mientras Manabí se inunda: REGIONETWORK 2.254 vistas, Lucha de clases 1.078.",
-    "El Telégrafo y Radio Pichincha sostienen que faltó prevención; no hay datos de X, TikTok ni Facebook en 24 h."
+    "Cifras dispersas: SNGR 74 fallecidos y 17 desaparecidos; Infobae y Prensa Latina 75; impactados entre 265.039 y 306 mil.",
+    "Medios positivos suben de 29 a 37: Noboa en Milagro, 100 máquinas en Manabí, USD 700.000 de China.",
+    "Sin datos de X ni TikTok; en YouTube críticas bajan de 32 a 19, Ingobernables (933 vistas) acusa abandono.",
+    "Tregua corta: lluvias vuelven el lunes (Lazaro Batule), Inocar alerta aguaje 22-26 dic; El Diario Ecuador: 28 ríos desbordados."
   ],
   "fuentes_vinetas": [
-    ["5be977eb98", "0920e94120", "3c546942bf", "812353499c"],
-    ["c5f3cb4bf2", "c5827cce4e", "704a44c2ee", "7cb815aa0f"],
-    ["1343bfd572", "60066a0a9f", "37a7c10165"],
-    ["388cfff6e1", "a7b016bb6f"]
+    [
+      "4dcac86838",
+      "c7f17f0385",
+      "0920e94120",
+      "d79b3ffccc",
+      "1154f57198"
+    ],
+    [
+      "cb1374c03d",
+      "3a0598c490",
+      "207ecbd4cf",
+      "bb90f0e95c"
+    ],
+    [
+      "20e6d71be2",
+      "60066a0a9f"
+    ],
+    [
+      "0d141a109b",
+      "b2984a9007",
+      "018f06844f"
+    ]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy nuevo corte SNGR con hora: fallecidos y desaparecidos por cantón.",
-      "porque": "El último corte citado es del 18-dic (74); Infobae ya da 75 y San Vicente aparece con 14 o 19 muertos.",
+      "accion": "Publicar hoy corte SNGR fechado: fallecidos, desaparecidos e impactados por provincia y cantón.",
+      "porque": "Medios dan 74 o 75 muertos, 10, 17 o 18 desaparecidos e impactados entre 265.039 y 306 mil.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["5be977eb98", "0920e94120", "3c546942bf", "812353499c"]
+      "fuentes": [
+        "c7f17f0385",
+        "0920e94120",
+        "d79b3ffccc",
+        "e51a939ac4",
+        "bfa21255f5",
+        "1154f57198"
+      ]
     },
     {
-      "accion": "Carolina en rueda de prensa explica alertas y mapa de riesgo de San Vicente.",
-      "porque": "El Telégrafo ('vidas que pudieron salvarse'), Radio Pichincha y Radar 593 (1.122 vistas) instalan prevención fallida tras dos aluviones.",
-      "base_legal": "Art. 23.4, 61 y 72",
-      "fuentes": ["388cfff6e1", "a7b016bb6f", "406f5332ce", "82a75d1a03"]
+      "accion": "Boletín SNGR con Inamhi e Inocar: la tregua termina, lluvias el lunes y aguaje 22-26.",
+      "porque": "La Costa amaneció sin tormentas pero vuelven el lunes; Inocar alerta aguaje; CIIFEN prevé lluvias sobre lo normal hasta febrero.",
+      "base_legal": "Art. 23.4, 61 y 62",
+      "fuentes": [
+        "0d141a109b",
+        "b2984a9007",
+        "67223cc538",
+        "018f06844f"
+      ]
     },
     {
-      "accion": "Publicar en la web SNGR la ayuda internacional recibida y su destino, con Cancillería.",
-      "porque": "Cancillería confirma aportes de China, Israel y Alemania; comentarios en DW Español sostienen que la ayuda será robada.",
+      "accion": "Publicar en web SNGR, con Cancillería y Vicepresidencia, la ayuda internacional y privada y su destino.",
+      "porque": "China entrega USD 700.000, Vicepresidencia organiza aportes privados; comentarios en YouTube dicen que el dinero se desvía o será robado.",
       "base_legal": "Art. 41, 72 y 73",
-      "fuentes": ["7cb815aa0f", "ed1b29d287", "707cbef158", "ef66b353af"]
+      "fuentes": [
+        "bb90f0e95c",
+        "ae5629fa1e",
+        "498bc7def3",
+        "d223d17438",
+        "ef66b353af"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Teleamazonas, Vistazo, FM Mundo, Exitosa y Panorama difunden el bono para 57.000 familias, los 53 centros de acopio, médicos y rescates en Manabí. La Secretaría casi no aparece: oportunidad de mostrar su papel técnico y de coordinación.",
-      "ids": ["c5827cce4e", "f947a5164f", "7d402bd0c4", "02a6b4ef52", "e2c5d772b6", "c5f3cb4bf2", "7e724f4ed8", "54dad1c58c", "dd33e87f92", "d8a2b51c23", "1f5566d8b6", "7f929be6c5", "b5b215e86a"]
+      "explicacion": "El Universo, Metro, TC Televisión y Vistazo difunden a Noboa entregando kits en Milagro, 100 máquinas y 58.201 medicamentos para San Vicente, y las nueve resoluciones del COE. La SNGR aparece poco (Metro: médicos, rescatistas y nuevo alojamiento en Manabí): oportunidad de mostrar su coordinación.",
+      "ids": [
+        "c5827cce4e",
+        "f947a5164f",
+        "7d402bd0c4",
+        "02a6b4ef52",
+        "dd33e87f92",
+        "d8a2b51c23",
+        "1f5566d8b6",
+        "b5b215e86a",
+        "cb1374c03d",
+        "3a0598c490",
+        "207ecbd4cf",
+        "19efdb32b2",
+        "ba34178c36",
+        "a2ffa7c489",
+        "c928fd2a6d",
+        "5cb7ffea35",
+        "f2f207102d",
+        "201f2df662",
+        "ff8a5392af",
+        "d3db6ee3e8"
+      ]
     },
     {
       "titulo": "El Gobierno no aparece y el país está abandonado",
-      "explicacion": "Videos de REGIONETWORK, Lucha de clases y Minuto y Margen acusan a Noboa de celebrar o estar ausente; reclamos desde Esmeraldas por falta de ayuda. Apunta al Gobierno central; la Secretaría puede responder con presencia visible y datos de atención.",
-      "ids": ["1343bfd572", "60066a0a9f", "37a7c10165", "a2d0462d6a", "181171237d", "34d24d5ec6", "19f6e70226", "d61c3dae82", "727852f5d3", "ce87ec31fa"]
+      "explicacion": "Videos de Ingobernables, Lucha de clases, REGIONETWORK y Minuto y Margen acusan a Noboa de ausencia o de celebrar; reclamos desde Esmeraldas. Bajó frente a ayer en YouTube. Apunta al Gobierno central; la Secretaría puede responder con datos de atención por cantón.",
+      "ids": [
+        "1343bfd572",
+        "60066a0a9f",
+        "37a7c10165",
+        "a2d0462d6a",
+        "181171237d",
+        "34d24d5ec6",
+        "d61c3dae82",
+        "727852f5d3",
+        "ce87ec31fa",
+        "20e6d71be2",
+        "3e11a82cd5"
+      ]
     },
     {
       "titulo": "Manabí se ahoga y la prevención no llega",
-      "explicacion": "El Telégrafo, Radio Pichincha y Radar 593 dicen que faltó prevención y que San Vicente ya tenía mapa de riesgo; comentarios en YouTube preguntan por el plan del COE. Riesgo directo para la Secretaría, rectora de la gestión de riesgos.",
-      "ids": ["388cfff6e1", "a7b016bb6f", "406f5332ce", "82a75d1a03", "35919891ce", "2ca24dec99", "125ad8d189", "7035d2de83"]
+      "explicacion": "El Telégrafo ('las vidas que pudieron salvarse'), Radar 593 (un mapa lo avisó hace 10 años) y Diario Correo recuerdan que San Vicente ya sufrió un aluvión el 5 de diciembre; comentarios culpan al Gobierno y a los alcaldes. Riesgo directo para la Secretaría, rectora de la gestión de riesgos.",
+      "ids": [
+        "388cfff6e1",
+        "406f5332ce",
+        "35919891ce",
+        "2ca24dec99",
+        "731ef7e6a3",
+        "812353499c"
+      ]
     },
     {
       "titulo": "Llega ayuda internacional a Ecuador",
-      "explicacion": "Ecuavisa, Primicias, El Universo, Metro y TC Televisión reportan aportes de China, Israel y Alemania y el pedido de asistencia en el COE Nacional. Oportunidad de rendir cuentas públicas sobre cómo se usa esa ayuda.",
-      "ids": ["704a44c2ee", "35150ab54c", "ed1b29d287", "7cb815aa0f", "170375ac85", "85be9c10de", "84b78b67e9", "707cbef158", "fe01c29dba", "ac613bb123", "d3c6fba7be"]
+      "explicacion": "Confirmado, Ecuador 221, Forbes, Infobae y Primicias reportan USD 700.000 de China, la cooperación no reembolsable y la confirmación de Cancillería; Perú y Venezuela envían condolencias. Oportunidad de rendir cuentas sobre el uso de esa ayuda.",
+      "ids": [
+        "704a44c2ee",
+        "35150ab54c",
+        "ed1b29d287",
+        "7cb815aa0f",
+        "170375ac85",
+        "85be9c10de",
+        "84b78b67e9",
+        "707cbef158",
+        "fe01c29dba",
+        "d3c6fba7be",
+        "bb90f0e95c",
+        "ae5629fa1e",
+        "392f0749a2",
+        "e802276d2d",
+        "e662c43085"
+      ]
     },
     {
       "titulo": "La solidaridad ciudadana se moviliza por Manabí",
-      "explicacion": "Vistazo, Ecuavisa, La Prensa y El Mercurio difunden dónde donar; Shyare Andrade, Quito y Pichincha piden ayuda para la Costa. Oportunidad de ordenar qué se necesita y dónde.",
-      "ids": ["88c97c980d", "d71c1033dd", "7b42a74ea4", "017291d466", "1949fbfe4b", "ca9ef94d95", "0ba1ed8d9b", "e36a3bb40a", "0c847e3e5d", "7c7bb33805", "7e131cfd05"]
+      "explicacion": "Diario Extra, La Hora, El Diario y El Mercurio difunden centros de acopio de Bomberos de Guayaquil, Quito, Tungurahua, Cuenca y la ULEAM, y cocinas comunitarias en San Vicente. Oportunidad de ordenar desde la SNGR qué se necesita y dónde.",
+      "ids": [
+        "88c97c980d",
+        "d71c1033dd",
+        "017291d466",
+        "1949fbfe4b",
+        "ca9ef94d95",
+        "e36a3bb40a",
+        "c26953c851",
+        "f10b03eb1f",
+        "27ecd68ef8",
+        "1e4df18761",
+        "b6e0e91a07",
+        "172e8781eb",
+        "00e4f8dc99",
+        "fd08c2f47d",
+        "2cf32a6d57",
+        "18999fa67f",
+        "ab44f390f7"
+      ]
     },
     {
       "titulo": "Temen que se roben la ayuda y la deuda",
-      "explicacion": "Comentarios en DW Español dicen que la deuda y las ayudas serán robadas y que no hay recursos para la emergencia; alcance bajo. Riesgo de desconfianza que se contrarresta publicando el destino de la ayuda.",
-      "ids": ["ef66b353af", "6e31631d43", "af2909bb66", "34d24d5ec6"]
-    },
-    {
-      "titulo": "Hay que preparar la mochila de emergencia",
-      "explicacion": "Videos de Jóvenes en Acción de la SNGR y de otros usuarios muestran la mochila recomendada; alcance bajo (el mayor, 866 vistas). Oportunidad de amplificarlos desde las cuentas oficiales.",
-      "ids": ["f476831926", "8bb3006726", "4ef53deb1a", "b672b75598", "f9a8db123c", "b8a00cc3af", "82cf50d404"]
+      "explicacion": "Comentarios en DW Español e Ingobernables dicen que las ayudas serán robadas, que el dinero se desvía y que se gasta en pauta; alcance bajo pero se repite. Se contrarresta publicando el destino de cada aporte.",
+      "ids": [
+        "ef66b353af",
+        "6e31631d43",
+        "af2909bb66",
+        "34d24d5ec6",
+        "d223d17438",
+        "1cfea6c98b"
+      ]
     }
   ],
-  "rumores": [
+  "rumores": [],
+  "hitos": [
     {
-      "titulo": "Circula un video de inundación que no es de Ecuador",
-      "explicacion": "Un canal de YouTube (917 vistas) aclara que un video viralizado como de Ecuador no corresponde al país. Respuesta sugerida: difundir solo imágenes y datos oficiales verificados por la SNGR.",
-      "ids": ["46309df524"]
+      "dia": "2026-12-20",
+      "titulo": "Hallan sin vida a policía tras deslave en Bolívar",
+      "ids": [
+        "b440b56577",
+        "b694398003"
+      ]
     }
-  ],
-  "hitos": []
+  ]
 }
