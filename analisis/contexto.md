@@ -1,28 +1,29 @@
-# Contexto para el análisis de fondo (2026-12-20 00:20, hora de Ecuador)
+# Contexto para el análisis de fondo (2026-12-20 07:34, hora de Ecuador)
 
 Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Cita las piezas por su [id].
 
 ## Cifras: últimas 24 h frente a las 24 h anteriores
 
 - hoy · medios · critico: 2
-- hoy · medios · neutro: 289
-- hoy · medios · positivo: 39
-- hoy · youtube · critico: 23
-- hoy · youtube · neutro: 211
+- hoy · medios · neutro: 279
+- hoy · medios · positivo: 38
+- hoy · youtube · critico: 22
+- hoy · youtube · neutro: 207
 - hoy · youtube · positivo: 1
 - ayer · medios · neutro: 318
 - ayer · medios · positivo: 17
-- ayer · youtube · critico: 25
-- ayer · youtube · neutro: 165
+- ayer · youtube · critico: 29
+- ayer · youtube · neutro: 190
 - ayer · youtube · positivo: 7
 
 ## Narrativas de la corrida anterior
 
-- El Gobierno llega con bonos y brigadas — 15 piezas; 12 en 24 h vs 3 antes. Ecuavisa, Bloomberg Línea, Metro, El Telégrafo y La República muestran a Noboa con el bono para 57.000 familias, a la Vicepresidenta en Manta y a FF. AA. evacuando. La Secretaría casi no figura: oportunidad de mostrar su coordinación técnica.
-- Hay que preparar la mochila de emergencia — 10 piezas; 8 en 24 h vs 2 antes. Una decena de videos de Jóvenes en Acción y otros usuarios muestran la mochila recomendada por la Secretaría; alcance bajo, tono positivo. Oportunidad de amplificarlos antes del aguaje.
-- El Gobierno no aparece y el país está abandonado — 8 piezas; 8 en 24 h vs 0 antes. Comentarios en Outsiders, RADAR 24-7, PrimeraPlanaEcu y Diario El Regional de Piura acusan ausencia e indolencia del Presidente y del Gobierno central. Apunta al Gobierno central; la Secretaría puede contrarrestarlo con presencia visible en territorio.
-- La solidaridad ciudadana se moviliza por Manabí — 9 piezas; 7 en 24 h vs 2 antes. Ecuavisa, Teleamazonas, El Telégrafo y Metro difunden centros de acopio; Shyare Andrade pide ayuda y Quito envía bomberos y brigadas. Oportunidad de ordenar y canalizar las donaciones.
-- Manabí se ahoga y la prevención no llega — 8 piezas; 5 en 24 h vs 3 antes. Minuto y Margen (2.866 vistas), Amaru Salas y varios comentarios dicen que el desastre estaba previsto y no se limpiaron ríos ni se evacuó. Riesgo directo para la Secretaría: un comentario ya dice que la gestión de riesgos no existe.
+- El Gobierno llega con bonos y brigadas — 15 piezas; 15 en 24 h vs 0 antes. Ecuavisa, Bloomberg Línea, Vistazo, Teleamazonas y TC Televisión muestran a Noboa con el bono, los 53 centros de acopio y rescates en Manabí. La Secretaría casi no aparece: oportunidad de mostrar su papel técnico y de coordinación.
+- La solidaridad ciudadana se moviliza por Manabí — 11 piezas; 11 en 24 h vs 0 antes. Ecuavisa, Vistazo, Metro, El Comercio y Ecuador Chequea difunden centros de acopio; Shyare Andrade, la Prefectura de Pichincha y el Municipio de Quito piden donar. Oportunidad de ordenar qué se necesita y dónde.
+- El Gobierno no aparece y el país está abandonado — 9 piezas; 9 en 24 h vs 0 antes. Comentarios en YouTube (La República, DW, RADAR 24-7) y shorts de Minuto y Margen acusan ausencia del Presidente y falta de ayuda en Esmeraldas. Apunta al Gobierno central; la Secretaría puede responder con presencia visible y datos de atención.
+- Manabí se ahoga y la prevención no llega — 8 piezas; 8 en 24 h vs 0 antes. El Telégrafo, Radio Pichincha y Radar 593 dicen que faltó prevención y que San Vicente ya tenía mapa de riesgo y un aluvión el 5 de diciembre. Riesgo directo para la Secretaría, rectora de la gestión de riesgos.
+- Llega ayuda internacional a Ecuador — 8 piezas; 8 en 24 h vs 0 antes. Ecuavisa, Primicias, El Universo y Metro reportan aportes de China, Israel y Alemania y el pedido de asistencia en el COE Nacional. Oportunidad de rendir cuentas públicas sobre cómo se usa esa ayuda.
+- Hay que preparar la mochila de emergencia — 6 piezas; 6 en 24 h vs 0 antes. Videos de Jóvenes en Acción de la SNGR y de otros usuarios muestran la mochila recomendada; alcance bajo (el mayor, 866 vistas). Oportunidad de amplificarlos desde las cuentas oficiales.
 
 ## Hitos ya marcados (no los repitas)
 
@@ -85,24 +86,208 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 - 2026-12-17: Machala declara emergencia por 60 días
 - 2026-12-17: Noboa declara prioridad nacional la emergencia
 - 2026-12-18: Manabí: 12 muertos y San Vicente en desastre
+- 2026-12-19: Santa Elena es declarada en emergencia
 
 ## Piezas de los últimos 3 días (450, de la más reciente a la más antigua)
+
+[d8b9f73bf4] 2026-12-20 12:21 UTC · youtube · @ (Zona gris ) · neutro · Lluvias e inundaciones · Manabí
+    Una tormenta, doce muertos: el balance en Ecuador
+    Tormenta en Manabí deja doce muertos en San Vicente y Manta.
+    Según las autoridades, la tormenta del viernes dejó al menos doce muertos en San Vicente y Manta. Desde agosto, las lluvias de ...
+
+[09a7a69ede] 2026-12-20 12:18 UTC · medios · El Universo · neutro · Prevención y alertas · Guayas
+    Pronóstico del clima en Guayaquil hoy, 20 de diciembre: siga en vivo cómo avanza para la tarde y noche
+    Pronóstico del clima en Guayaquil descarta lluvias intensas hoy.
+    Según los pronósticos, la jornada de hoy no tendrá lluvias intensas ni tormentas.
+
+[07488493f0] 2026-12-20 12:17 UTC · medios · El Diario · neutro · Prevención y alertas · Guayas · dirigido a: Municipio o Prefectura (positivo) · pide: Maquinaria y limpieza
+    Canal de aguas lluvias del norte de Guayaquil recibe mantenimiento para prevenir inundaciones
+    Mantenimiento de canal de aguas lluvias en Guayaquil para prevenir inundaciones.
+    idea: El municipio realiza mantenimiento preventivo
+
+[b2479d118e] 2026-12-20 12:13 UTC · youtube · @ (While You Were Out en español) · neutro · Afectados y damnificados · pide: Evacuación y rescate · 1 interacciones
+    Ecuador: El Niño deja 74 muertos y 17 desaparecidos desde agosto
+    Reporte de 74 muertos y 17 desaparecidos por lluvias desde agosto en Ecuador.
+    Noticias verificadas en WhatsApp, gratis: https://whatsapp.com/channel/0029VbDDFpKJf05gaZCP8i2g Los equipos de ...
+
+[1f5566d8b6] 2026-12-20 12:12 UTC · medios · El Universo · neutro · Salud · Manabí · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Salud
+    Ministerio de Salud realizó más de 200 atenciones médicas y psicológicas entre afectados por lluvias de Manta y Montecristi
+    Ministerio de Salud realiza atenciones médicas a afectados en Manabí y Santa Elena.
+    idea: El Gobierno central brinda atención médica a los damnificados
+    Médicos y psicólogos atienden a familias golpeadas por las inundaciones en Manabí y Santa Elena.
+
+[1b63593a78] 2026-12-20 12:09 UTC · youtube · @ (Abogados Ecuador) · neutro · Respuesta del Gobierno · Santa Elena · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (neutro)
+    Declaratoria de emergencia en Santa Elena frente a estragos de El Niño en Ecuador #Shorts
+    Declaratoria de estado de emergencia en Santa Elena ante impactos de El Niño.
+    idea: El gobierno declara emergencia en zonas afectadas
+    El Gobierno ecuatoriano ha declarado el estado de emergencia en la provincia de Santa Elena, en respuesta a los graves daños ...
+
+[0920e94120] 2026-12-20 12:00 UTC · medios · Infobae · neutro · Afectados y damnificados
+    Asciende a 75 la cifra de fallecidos por el fenómeno El Niño en Ecuador
+    Aumenta a 75 la cifra de muertos por el fenómeno El Niño en Ecuador.
+
+[442949ed12] 2026-12-20 11:59 UTC · youtube · @ (Segundo a Segundo Noticias) · neutro · Lluvias e inundaciones · 5 vistas
+    ¡74 muertos en Ecuador! 17 desaparecidos por El Niño | Segundo a Segundo Noticias
+    Lluvias por El Niño dejan 74 muertos y 17 desaparecidos en Ecuador.
+    74 muertos en Ecuador! Las lluvias asociadas a El Niño ya dejan 74 fallecidos y 17 desaparecidos en el país. El golpe más ...
+
+[58c25ca8e5] 2026-12-20 11:44 UTC · youtube · @ (Zark News) · neutro · Lluvias e inundaciones
+    Ecuador El Niño Deaths Reach 74; Peru Landslide Search | Zark News
+    Resumen internacional menciona 74 muertes por El Niño en Ecuador.
+    ZARK NEWS — Daily Briefing | December 20, 2026: Tel Aviv clashes, Serbia GRU assessment, Cuba warning, Mangione ...
+
+[926900fdf1] 2026-12-20 11:41 UTC · medios · El Universo · neutro · Afectados y damnificados · Manabí · pide: Albergue
+    Implementan alojamiento temporal para 80 personas evacuadas tras el aluvión en San Vicente
+    Habilitan alojamiento temporal para 80 evacuados por aluvión en San Vicente.
+
+[d1d5a2d81b] 2026-12-20 11:34 UTC · youtube · @ (Primicia Global) · neutro · Lluvias e inundaciones · pide: Evacuación y rescate · 6 interacciones · 218 vistas
+    🔴 ECUADOR: 74 MUERTOS POR LLUVIAS DE EL NIÑO
+    Reporte sobre 74 víctimas mortales y continua búsqueda de desaparecidos en Ecuador.
+    Ecuador ya cuenta 74 muertos por las lluvias del fenómeno El Niño y todavía buscan desaparecidos. Solo el viernes murieron 12 ...
+
+[ca9ef94d95] 2026-12-20 11:30 UTC · medios · El Mercurio · neutro · Ayuda humanitaria · Azuay · pide: Alimentos
+    Qué y dónde se puede donar para las familias afectadas por el fenómeno de El Niño en Cuenca
+    Información sobre puntos y productos para donar a familias afectadas en Cuenca.
+
+[c55568490f] 2026-12-20 11:28 UTC · medios · El Universo · neutro · Deslaves y vías · Santa Elena · pide: Vías y puentes
+    Reabren la vía a Montañita, pero se mantendrá el paso vehicular controlado
+    Reabren de forma controlada la vía a Montañita tras lluvias.
+    Ese tramo de la vía se vio afectado tras las intensas lluvias registradas en el norte de la península de Santa Elena.
+
+[c697a88c2e] 2026-12-20 11:10 UTC · youtube · @ (NewsToday in English) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 3 interacciones · 279 vistas
+    Inundaciones en Ecuador: 11 muertos y 12 desaparecidos | Última hora
+    Inundaciones en San Vicente dejan 11 muertos y 12 desaparecidos.
+    ÚLTIMA HORA — Al menos 11 personas murieron y 12 siguen desaparecidas tras las intensas inundaciones que golpearon San ...
+
+[b1622cc58a] 2026-12-20 10:24 UTC · medios · Prensa Mercosur · neutro · Lluvias e inundaciones · Manabí
+    Ecuador: lluvias ligadas a El Niño dejan al menos 11 muertos y 12 desaparecidos en Manabí
+    Lluvias del fenómeno El Niño causan 11 fallecidos y 12 desaparecidos en Manabí.
+
+[3e4edb88ac] 2026-12-20 10:03 UTC · medios · IQAir · neutro · Salud · pide: Información y alertas
+    Alerta de calidad del aire interior: inundaciones en Ecuador
+    Emiten alerta por calidad de aire interior tras inundaciones.
+
+[b933e80b10] 2026-12-20 10:00 UTC · medios · El Mercurio · neutro · Salud · dirigido a: Gobierno central (neutro) · pide: Salud
+    Alerta sanitariaa ctiva por El Niño
+    Activación de alerta sanitaria por el fenómeno de El Niño.
+
+[5be977eb98] 2026-12-20 10:00 UTC · youtube · @ (BioFrenesí) · neutro · Afectados y damnificados · 7 interacciones · 409 vistas
+    🇪🇨 Lo que El Niño le ha hecho a Ecuador, en 4 números 📊 #shorts
+    Datos de la Secretaría de Riesgos sobre fallecidos y afectados por El Niño.
+    El Niño en Ecuador desde el 29 de agosto (SNGR, corte del 18-12-2026): 1️⃣ 74 personas fallecidas. 2️⃣ 141.887 ...
+
+[7bb0fd5bf1] 2026-12-20 09:54 UTC · youtube · @ (FRANCE 24 English) · neutro · Lluvias e inundaciones · pide: Evacuación y rescate · 15 interacciones · 100 vistas
+    Ecuador searches for the missing after heavy rains turbocharged by El Niño • FRANCE 24 English
+    Búsqueda de desaparecidos tras intensas lluvias en la costa de Ecuador.
+    Rescuers searched Saturday for survivors in a coastal town battered by heavy rains fueled by a particularly powerful El Niño, ...
+
+[58538438ff] 2026-12-20 09:18 UTC · youtube · @ (bryan de la cruz) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
+    Inundaciones en Ecuador: 11 muertos y 12 desaparecidos por El Niño
+    Inundaciones en San Vicente y Manta dejan fallecidos y desaparecidos.
+    Las lluvias golpearon San Vicente y Manta, en la costa ecuatoriana. El país está en emergencia nacional y suma 74 muertes ...
+
+[9ffb63603b] 2026-12-20 08:37 UTC · youtube · @ (Breaking News Shorts) · neutro · Lluvias e inundaciones · pide: Evacuación y rescate
+    UN Set for Caretaker Leader | Ecuador El Niño Flood Search | 3 Survive US Vessel Strike
+    Noticias internacionales destacan búsqueda de desaparecidos tras inundaciones en Ecuador.
+    The UN is set for a caretaker leader, while Ecuador searches for the missing after heavy rains fueled by El Niño unleashed deadly ...
+
+[ce87ec31fa] 2026-12-20 08:29 UTC · youtube · @@PatriciaPortilla-n1y (Lucha de clases) · critico · Política y críticas · Manabí · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 1 interacciones · es respuesta/comentario
+    Usuario respalda el malestar de la población de Manabí contra el Gobierno.
+    idea: La ciudadanía respalda los reclamos al Gobierno
+    Excelente señora, buen dicho es lo que sentimos todos los ecuatorianos 👎😡
+
+[88c97c980d] 2026-12-20 08:23 UTC · medios · La Prensa · neutro · Ayuda humanitaria · Manabí · pide: Alimentos
+    Shyare Andrade impulsa donaciones para ayudar a Manabí ¿Cómo donar?
+    Impulso de donaciones para ayudar a afectados en Manabí.
+
+[32766b0b8d] 2026-12-20 08:23 UTC · youtube · @ (Global Tendencies) · neutro · Lluvias e inundaciones · Manabí
+    Ecuador: 74 muertes ligadas a El Niño | Radar Geopolítico 20/12 #Shorts
+    Reportan 74 muertes vinculadas a El Niño e inundaciones en Manabí.
+    Radar Geopolítico · 20/12/2026 · Edición 053 · Riesgo ALTO 1. Ecuador: las inundaciones en San Vicente y Manta dejan 11 ...
+
+[82bf1106d5] 2026-12-20 08:01 UTC · youtube · @ (GALAXYSPACE) · neutro · Lluvias e inundaciones · Manabí · pide: Vías y puentes
+    Heaving rain triggered by El Niño caused severe flooding across Manta, Ecuador on Friday. Main disru
+    Fuertes lluvias causan severas inundaciones y colapso vial en Manta.
+    Heaving rain triggered by El Niño caused severe flooding across Manta, Ecuador on Friday. Main disruptions from the severe ...
+
+[5cb052e566] 2026-12-20 08:00 UTC · youtube · @ (Aktuelle Naturkatastrophen) · neutro · Respuesta del Gobierno · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (neutro) · 76 vistas
+    Ecuador erklärt Notstand wegen Folgen von El Nino
+    Ecuador declara estado de emergencia ante al menos 63 muertos por El Niño.
+    Mindestens 63 Menschen kamen bei den heftigen Unwettern in Ecuador in den letzten Wochen ums Leben. Immer wieder ...
+
+[80e6676733] 2026-12-20 07:46 UTC · youtube · @ (franceinfo) · neutro · Lluvias e inundaciones · pide: Evacuación y rescate · 7 interacciones · 484 vistas
+    Équateur : Des pluies diluviennes font au moins 11 morts
+    Continúan búsquedas en Ecuador tras torrenciales lluvias que dejaron 11 muertos.
+    En Équateur, les recherches se poursuivent pour tenter de retrouver des survivants après les inondations meurtrières. Au moins ...
+
+[4ef53deb1a] 2026-12-20 07:37 UTC · youtube · @ (Mateo Gómez) · neutro · Prevención y alertas · aspecto: Prevención y alertas · pide: Información y alertas · 4 vistas
+    Mochila de emergencia Mateo Gómez Gestión de Riesgos
+    Video sobre cómo armar una mochila de emergencia en gestión de riesgos.
+    Sabes qué llevarías contigo si tuvieras que salir de casa por una emergencia? En este video te muestro cómo preparar una ...
+
+[23d5ed0e1a] 2026-12-20 07:14 UTC · youtube · @ (Full Time Facts) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 3 vistas
+    Ecuador floods: 74 dead across the season
+    Gestión de Riesgos reporta 74 muertos y 17 desaparecidos por El Niño.
+    Ecuador's El Nino rains have killed 74 people and left 17 missing, the national risk agency says, in a count that runs from the red ...
+
+[757c3898fa] 2026-12-20 06:44 UTC · youtube · @ (Enlace Ecuador Digital) · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas · 3 interacciones · 232 vistas
+    🚨 ¡EL RÍO CRISTAL SE DESBORDÓ EN VALLE HERMOSO!
+    Desbordamiento del río Cristal afecta viviendas y locales en Valle Hermoso.
+    EL RÍO CRISTAL SE DESBORDÓ EN VALLE HERMOSO! Las inundaciones afectaron viviendas, calles y locales comerciales en ...
+
+[08ae8ce035] 2026-12-20 06:36 UTC · youtube · @ (Somos Tu Rumba Latina) · neutro · Afectados y damnificados · Manabí · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 5 interacciones · 396 vistas
+    🚨 ÚLTIMA HORA | Ecuador en emergencia: 74 muertos por El Niño, 9 de ellos en San Vicente, Manabí
+    Balance oficial de Gestión de Riesgos eleva a 74 los fallecidos por El Niño.
+    ÚLTIMA HORA | ¡Ecuador en emergencia: 74 muertos por las lluvias de El Niño! El balance oficial de Gestión de Riesgos subió a ...
+
+[81c691049a] 2026-12-20 06:30 UTC · youtube · @ (Metro Ecuador) · neutro · Lluvias e inundaciones · Santo Domingo de los Tsáchilas · 22 interacciones · 773 vistas
+    RÍO CRISTAL SE DESBORDÓ EN VALLE HERMOSO, SANTO DOMINGO
+    Río Cristal desbordado genera emergencia en Valle Hermoso, Santo Domingo.
+    El río Cristal se desbordó en Valle Hermoso y provocó inundaciones en viviendas y locales comerciales. La emergencia se ...
+
+[1b1cabfd82] 2026-12-20 06:07 UTC · youtube · @ (AI Animal Attack) · neutro · Salud · pide: Salud · 266 vistas
+    Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods
+    Aumento de casos de dengue en Ecuador y Perú por inundaciones de El Niño.
+
+[59da382715] 2026-12-20 06:06 UTC · youtube · @ (Times Now) · neutro · Lluvias e inundaciones · Manabí · 7 interacciones · 38 vistas
+    Ecuador Flood Fury! El Niño-Linked Rains Trigger Flooding & Landslides In Manta | DRAMATIC VISUALS
+    Fuertes inundaciones y deslaves impactan Manta por el fenómeno de El Niño.
+    Ecuador Flood Fury! El Niño-Linked Rains Trigger Flooding & Landslides In Manta | DRAMATIC VISUALS Ecuador Flood Fury: ...
+
+[60066a0a9f] 2026-12-20 05:36 UTC · youtube · @ (Lucha de clases) · critico · Política y críticas · Manabí · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 131 interacciones · 1078 vistas
+    MANABÍ EXPLOTA DE INDIGNACIÓN CONTRA NOBOA! #fenómenodelniño
+    Habitantes de Manabí reclaman ante la falta de atención del Gobierno central.
+    idea: El Gobierno central no atiende la emergencia
+    La indignación estalló en Manabí! Mientras San Vicente, Manta y otros sectores de la provincia enfrentaban inundaciones, ...
+
+[fc34c456bc] 2026-12-20 05:34 UTC · youtube · @ (Noticias Telemundo) · neutro · Afectados y damnificados · 66 interacciones · 2438 vistas
+    Las fuertes lluvias y los aluviones en Ecuador dejan a más de 70 muertos
+    Inundaciones y aluviones en Ecuador dejan más de 70 fallecidos y miles de afectados.
+    Además, cerca de 20 personas siguen desaparecidas. También hay 290000 habitantes afectados y más de 140000 ...
+
+[35cea29e0d] 2026-12-20 05:23 UTC · medios · Yahoo · neutro · Afectados y damnificados · pide: Evacuación y rescate · ALERTA
+    Las fuertes lluvias y los aluviones en Ecuador dejan a más de 70 muertos
+    Lluvias y aluviones en Ecuador dejan más de 70 muertos.
+
+[180e2e1f19] 2026-12-20 05:16 UTC · medios · Univision · neutro · Afectados y damnificados · pide: Evacuación y rescate · ALERTA
+    Ecuador busca a personas desaparecidas tras las fuertes lluvias que azotaron al país
+    Continúa la búsqueda de desaparecidos tras intensas lluvias en Ecuador.
 
 [ed95e85e8f] 2026-12-20 04:47 UTC · youtube · @@leviatan4k25 (Banana News) · neutro · Lluvias e inundaciones · es respuesta/comentario
     Comentario jocoso sobre la transición de El Niño a La Niña.
     Entonces la niña le viene a bajar la calentura al niño 😮
 
-[46bcc5bf4e] 2026-12-20 04:45 UTC · youtube · @ (Crónica 24) · neutro · Deslaves y vías · Los Ríos · pide: Vías y puentes · 2 interacciones · 2 vistas
+[46bcc5bf4e] 2026-12-20 04:45 UTC · youtube · @ (Crónica 24) · neutro · Deslaves y vías · Los Ríos · pide: Vías y puentes · 6 interacciones · 493 vistas
     ¡Inundaciones en Ecuador y Paraguay dejan 74 muertos y colapsan vía y puente clave
     Noticiero reporta inundaciones en Ecuador y vía colapsada en Babahoyo.
     Ecuador y Paraguay bajo el agua! Una carretera se partió en Babahoyo, un puente se hundió en el norte paraguayo y miles de ...
 
-[ba984dcae3] 2026-12-20 04:35 UTC · youtube · @ (Crónica 24) · neutro · Deslaves y vías · Manabí · pide: Evacuación y rescate
+[ba984dcae3] 2026-12-20 04:35 UTC · youtube · @ (Crónica 24) · neutro · Deslaves y vías · Manabí · pide: Evacuación y rescate · 1 vistas
     San Vicente en desastre: 19 muertos reportados y Paraguay bajo el agua por lluvias
     Reporte noticioso de búsqueda de desaparecidos y fallecidos en San Vicente.
     San Vicente sigue buscando a sus desaparecidos! Los reportes de la noche de este sábado 19 de diciembre de 2026 elevan a ...
 
-[d20db5e2c4] 2026-12-20 04:30 UTC · youtube · @ (Los Ríos tv Noticias) · neutro · Educación · Los Ríos · pide: Maquinaria y limpieza · 7 interacciones · 315 vistas
+[d20db5e2c4] 2026-12-20 04:30 UTC · youtube · @ (Los Ríos tv Noticias) · neutro · Educación · Los Ríos · pide: Maquinaria y limpieza · 15 interacciones · 1090 vistas
     Corriente de agua inunda unidad educativa en Pisagua, Montalvo
     Corriente de agua inunda unidad educativa en recinto Pisagua Alto, cantón Montalvo.
     Imágenes impactantes desde el recinto Pisagua Alto, en el cantón Montalvo (provincia de Los Ríos). Las intensas lluvias ...
@@ -116,6 +301,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Dejan inundaciones por lluvias desaparecidos en Ecuador
     Medio internacional reporta personas desaparecidas a causa de las fuertes inundaciones en Ecuador.
 
+[979d1bab94] 2026-12-20 04:23 UTC · youtube · @ (Bird inspire) · neutro · Lluvias e inundaciones · Manabí · 77 interacciones · 2118 vistas
+    น้ำท่วมรุนแรง❗️ถล่มเมืองมันตา ประเทศเอกวาดอร์🌊🇪🇨
+    Video muestra severas inundaciones golpeando la ciudad de Manta.
+
 [6f08ae31ad] 2026-12-20 04:22 UTC · medios · Tabasco HOY · neutro · Afectados y damnificados
     Golpea ‘El Niño’ a Ecuador; suman 19 muertos por lluvias
     El Niño deja al menos 19 fallecidos por lluvias en Ecuador.
@@ -124,28 +313,37 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Comentario menciona que se atraviesa la peor etapa de El Niño.
     Suele suceder pero todavía estamos en lo peor del niño
 
-[2ca24dec99] 2026-12-20 03:52 UTC · youtube · @@Cotorra72 (La República - LR+) · critico · Política y críticas · dirigido a: Gobierno central (critico) · es respuesta/comentario
+[db7e7c7d16] 2026-12-20 04:11 UTC · youtube · @ (Grupo REFORMA) · neutro · Afectados y damnificados · Manabí · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (neutro) · pide: Evacuación y rescate · 1 interacciones · 68 vistas
+    Dejan inundaciones por lluvias desaparecidos en Ecuador
+    Presidente señala que rescatistas buscan a desaparecidos tras inundaciones.
+    El presidente de Ecuador, Daniel Noboa, dijo que equipos de rescate buscan desaparecidos en San Vicente tras lluvias ...
+
+[2ca24dec99] 2026-12-20 03:52 UTC · youtube · @@Cotorra72 (La República - LR+) · critico · Política y críticas · dirigido a: Gobierno central (critico) · 1 interacciones · es respuesta/comentario
     Comentario cuestiona la falta de acción del gobierno ante tragedias invernales recurrentes.
     idea: Las autoridades no hacen nada por la prevención
     Siempre tragedias que pena pasa siempre y no hay solución de arriba solo nosotros debemos cuidarnos y hacer algo por prevenir esto cada vez será peor y al gobierno no le importa el pueblo nunca harán nada
+
+[92f5db26d6] 2026-12-20 03:50 UTC · youtube · @ (Nature X) · neutro · Lluvias e inundaciones · 13 interacciones · 1110 vistas
+    🇪🇨🌊😱 Río se desborda en Ecuador tras las fuertes lluvias!#Ecuador #RioDesbordado #Inundaciones
+    Desbordamiento de río en Ecuador causado por intensas lluvias.
 
 [3e11a82cd5] 2026-12-20 03:50 UTC · youtube · @@schneidercastillo6725 (Banana News) · critico · Política y críticas · dirigido a: Gobierno central (critico) · 1 interacciones · es respuesta/comentario
     Crítica a gobiernos anteriores y actual por falta de atención en emergencias climáticas.
     idea: El Gobierno central no atiende las emergencias ni la economía
     Con estos gobiernos de derecha de Moreno Lasso Noboa le tienen al país ahogándose en invierno y mueriendonis de sed en verano. Que pena estos gobiernos anticorreistas que estarían solo dedicadandose a encarcelar a sus enemigos políticos en lugar de trabajar por la economía, salud
 
-[37a7c10165] 2026-12-20 03:48 UTC · youtube · @ (Minuto y Margen) · critico · Política y críticas · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 4 interacciones · 180 vistas
+[37a7c10165] 2026-12-20 03:48 UTC · youtube · @ (Minuto y Margen) · critico · Política y críticas · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 7 interacciones · 705 vistas
     ¿De rumba mientras la gente muere? Noboa y Lavinia en evento privado #Shorts #Shorts
     Critican a Noboa y su esposa por asistir a evento privado en helicóptero durante la emergencia por lluvias.
     idea: El gobierno desconoce la realidad de la tragedia
     DE RUMBA MIENTRAS LA GENTE MUERE? Noboa y Lavinia llegan en helicóptero a un evento privado en plena tragedia por El ...
 
-[fb7a8a87c1] 2026-12-20 03:46 UTC · youtube · @ (Esmeralda Rodriguez) · neutro · Lluvias e inundaciones · 2 interacciones · 27 vistas
+[fb7a8a87c1] 2026-12-20 03:46 UTC · youtube · @ (Esmeralda Rodriguez) · neutro · Lluvias e inundaciones · 2 interacciones · 28 vistas
     diciembre 19, 2026
     Miles de familias sufren por intensas lluvias, inundaciones y deslaves en Ecuador.
     Miles de familias sufren las consecuencias de las intensas lluvias en Ecuador! Inundaciones, deslizamientos y carreteras ...
 
-[a2d0462d6a] 2026-12-20 03:44 UTC · youtube · @ (Minuto y Margen) · critico · Afectados y damnificados · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico)
+[a2d0462d6a] 2026-12-20 03:44 UTC · youtube · @ (Minuto y Margen) · critico · Afectados y damnificados · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 7 vistas
     Damnificada estalla contra Noboa: "¿Dónde está el presidente?" #Shorts #Shorts
     Damnificada reclaman la presencia del presidente Noboa ante inundaciones en su vivienda.
     idea: El gobierno no atiende a los damnificados
@@ -164,13 +362,13 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Las lluvias asociadas a El Niño dejan 74 muertos y 18 desaparecidos en Ecuador: así avanza la atención de la emergencia
     Reportan avance en la atención de la emergencia por El Niño tras 74 fallecidos registrados.
 
-[727852f5d3] 2026-12-20 03:38 UTC · youtube · @ (Hugo Godoy) · critico · Ayuda humanitaria · Esmeraldas · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (critico) · 6 interacciones · 15 vistas
+[727852f5d3] 2026-12-20 03:38 UTC · youtube · @ (Hugo Godoy) · critico · Ayuda humanitaria · Esmeraldas · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (critico) · 16 interacciones · 41 vistas
     #ecuador afectada por inundaciones en Esmeraldas reclama falta de ayuda de gobierno de Daniel Noboa
     Población de Esmeraldas reclama la falta de ayuda del Gobierno ante inundaciones.
     idea: El gobierno no entrega ayuda humanitaria
     haste miembro de este canal para tener acceso a contenidos exclusivos #Elniño #Ecuador #danielnoboa.
 
-[35919891ce] 2026-12-20 03:37 UTC · youtube · @@DanteAlcantara-vt5us (La República - LR+) · critico · Política y críticas · aspecto: Prevención y alertas · dirigido a: Gobierno central (critico) · 1 interacciones · es respuesta/comentario
+[35919891ce] 2026-12-20 03:37 UTC · youtube · @@DanteAlcantara-vt5us (La República - LR+) · critico · Política y críticas · aspecto: Prevención y alertas · dirigido a: Gobierno central (critico) · 2 interacciones · es respuesta/comentario
     Critican la falta de prevención del gobierno ecuatoriano y alcaldes ante el desastre.
     idea: La falta de prevención aumentó los daños
     La corrupción y dejadez del gobierno ecuatoriano y de los alcaldes, pudieron mitigar el daño. Pero hicieron muy poco.
@@ -183,6 +381,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [60e22f8e45] 2026-12-20 03:29 UTC · youtube · @@anetteespinoza1139 (Banana News) · neutro · Lluvias e inundaciones · 2 interacciones · es respuesta/comentario
     Usuario menciona que La Niña causará sequías.
     La Niña trae sequía ☹
+
+[d61c3dae82] 2026-12-20 03:28 UTC · youtube · @ (SorprendenteFilms) · critico · Ayuda humanitaria · Esmeraldas · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (critico) · pide: Alimentos · 40 interacciones · 235 vistas
+    #Ecuador, afectada por inundaciones en Esmeraldas reclama falta de ayuda de gobierno de #danielnoboa
+    Pobladores de Esmeraldas reclaman la falta de ayuda del Gobierno central.
+    idea: El Gobierno central no entrega ayuda
+    Conviértete en miembro de este canal para disfrutar de ventajas: ...
 
 [114e3828ad] 2026-12-20 03:27 UTC · medios · Teleamazonas · neutro · Lluvias e inundaciones
     Lluvias de 2026 superan registros de El Niño de 1982 y 1997 en Ecuador
@@ -204,7 +408,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Ecuador eleva a 19 los muertos por lluvias en la provincia de Manabí
     Se registran 19 personas fallecidas debido a las lluvias en la provincia de Manabí.
 
-[8bb3006726] 2026-12-20 02:48 UTC · youtube · @ (JAIRO ) · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 263 vistas
+[8bb3006726] 2026-12-20 02:48 UTC · youtube · @ (JAIRO ) · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 291 vistas
     Mochila de emergencias, GESTIÓN DE RIESGOS ECUADOR, JÓVENES EN ACCIÓN
     Video sobre mochila de emergencias y gestión de riesgos en Ecuador con jóvenes.
 
@@ -217,6 +421,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Ecuador gestiona ayuda internacional para atender emergencia por El Niño
     Ecuador gestiona apoyo internacional para atender la emergencia climática por El Niño.
     idea: El gobierno gestiona ayuda para la emergencia
+
+[1343bfd572] 2026-12-20 02:45 UTC · youtube · @ (REGIONETWORK EXTRA) · critico · Política y críticas · Manabí · aspecto: Presencia en territorio · dirigido a: Gobierno central (critico) · 53 interacciones · 2254 vistas
+    🔴¡¡¡TRAGEDIA EN MANTA POR EL FENÓMENO DEL NIÑO!! MIENTRAS NOBOA CELEBRA NAVIDAD!!!
+    Critican al Presidente Noboa por celebrar festividades mientras Manta sufre inundaciones.
+    idea: El gobierno festeja mientras el pueblo sufre emergencias
+    NOTICIAS EN VIVO/ REGIONETWORK #noticiasecuador #noticiasdeecuadorhoy @Regionetworknextra #notícias Si te gusto el ...
 
 [659bb71229] 2026-12-20 02:45 UTC · medios · Infobae · neutro · Afectados y damnificados · Manabí
     Aumentan a 19 los muertos por las fuertes lluvias en el centro de la costa de Ecuador
@@ -240,13 +450,25 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Emergencia en Santa Elena: vías afectadas, clases suspendidas y albergues activos ante lluvias
     Santa Elena enfrenta vías cortadas, clases suspendidas y albergues activos por lluvias.
 
+[9e5bb3bffd] 2026-12-20 02:32 UTC · youtube · @ (FATOS E CRIMES 2.0) · neutro · Afectados y damnificados · 5 vistas
+    AS CENTENAS DE MORTOS NO EQUADOR DO EL NINO
+    Reporte sobre las víctimas fatales en Ecuador debido a El Niño.
+
 [bfcbd63f68] 2026-12-20 02:30 UTC · medios · ABC · neutro · Afectados y damnificados
     Ecuador contabiliza 74 muertos y busca a 17 desaparecidos por el fenómeno de El Niño
     Ecuador registra 74 fallecidos y continúa labores de búsqueda de 17 personas desaparecidas.
 
+[e7c5af4c60] 2026-12-20 02:25 UTC · youtube · @ (FATOS E CRIMES 2.0) · neutro · Afectados y damnificados
+    OS MORTOS NO EQUADOR POR CONTA DO EL NINO JA SÃO DE 74 CORREÇÃO IMPORTANTE NO VÍDEO
+    Corrección de cifra oficial de muertos por El Niño en Ecuador a 74.
+
 [fdc19ddf76] 2026-12-20 02:24 UTC · medios · Demócrata · neutro · Afectados y damnificados · Manabí
     Ecuador eleva a 19 los fallecidos por las lluvias en la provincia costera de Manabí
     Cifra de víctimas mortales por lluvias en la provincia de Manabí sube a 19.
+
+[782263332f] 2026-12-20 02:24 UTC · medios · notiecuador · neutro · Afectados y damnificados · ALERTA
+    Aumentan a 19 los muertos por las intensas lluvias en la costa central de Ecuador
+    Aumentan a 19 los fallecidos por lluvias en la costa central.
 
 [34b16631ba] 2026-12-20 02:24 UTC · medios · Extra · neutro · Deslaves y vías · Bolívar · dirigido a: Fuerzas Armadas y Policía (neutro) · pide: Evacuación y rescate
     Bolívar: buscan a policía del GOE arrastrado por un aluvión en Balsapamba
@@ -256,7 +478,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Muertos, atrapados y desaparecidos por inundaciones en Ecuador; imágenes
     Difunden imágenes de personas atrapadas, desaparecidas y víctimas mortales por inundaciones en Ecuador.
 
-[aaad390063] 2026-12-20 02:19 UTC · youtube · @ (AGENCIA EFE) · neutro · Afectados y damnificados · Pichincha · aspecto: Rapidez de la respuesta · pide: Evacuación y rescate · 13 interacciones · 80 vistas
+[aaad390063] 2026-12-20 02:19 UTC · youtube · @ (AGENCIA EFE) · neutro · Afectados y damnificados · Pichincha · aspecto: Rapidez de la respuesta · pide: Evacuación y rescate · 17 interacciones · 443 vistas
     Ecuador contabiliza 74 muertos y busca a 17 desaparecidos por el fenómeno de El Niño
     Agencia EFE reporta 74 muertos y 17 desaparecidos en Ecuador por El Niño.
     Quito, 19 dic (EFE).- Los equipos de emergencia buscan este sábado a 17 personas desaparecidas en Ecuador como ...
@@ -284,15 +506,25 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Rescates aéreos en San Vicente, Manabí, tras declaratoria de desastre por lluvias.
     Declarado en estado de desastre tras las lluvias y deslaves del 18 de diciembre, el cantón San Vicente (Manabí) depende de un ...
 
+[b3c323081d] 2026-12-20 02:01 UTC · youtube · @ (TheGangNewsOfficial) · neutro · Lluvias e inundaciones · 5 vistas
+    Ecuador's rain disasters kill 74 since August as El Nino floods go on #Shorts
+    Reportan 74 muertos en Ecuador por lluvias de El Niño según la Secretaría.
+    Ecuador's rain disasters kill 74 since August as El Nino floods go on #Shorts Ecuador's National Secretariat for Risk Management ...
+
 [565f72a727] 2026-12-20 02:01 UTC · medios · El Universo · neutro · Ayuda humanitaria · dirigido a: Gobierno central (positivo) · pide: Alimentos
     Asamblea Nacional habilita casas legislativas como centros de acopio para recibir donaciones para afectados por el fenómeno de El Niño
     La Asamblea Nacional habilita casas legislativas para recolectar donaciones para damnificados.
     idea: Se recolectan donaciones para los damnificados
 
-[ddff556141] 2026-12-20 02:00 UTC · youtube · @ (Itatiaia) · neutro · Lluvias e inundaciones · Manabí · 183 interacciones · 2405 vistas
+[ddff556141] 2026-12-20 02:00 UTC · youtube · @ (Itatiaia) · neutro · Lluvias e inundaciones · Manabí · 281 interacciones · 6110 vistas
     ÁGUA DE ENCHENTE BARRENTA PARALISA CIDADE NO EQUADOR EM MEIO A CHUVAS INTENSAS
     Medio brasileño reporta inundación con lodo en Manta por lluvias intensas.
     Chuvas intensas, atribuídas ao fenômeno El Niño, atingiram Manta, no Equador, na sexta-feira, 18 de dezembro, provocando ...
+
+[924d7cf66d] 2026-12-20 02:00 UTC · youtube · @ (Radar Mundi) · neutro · Prevención y alertas · 1 interacciones · 343 vistas
+    ¿Por qué Ecuador está en emergencia por El Niño? | Radar Mundi
+    Explicación sobre la emergencia por el fenómeno de El Niño en Ecuador.
+    SUSCRÍBETE AQUÍ! ▻ https://www.youtube.com/@RadarMundiNoticias?sub_confirmation=1 Ecuador está en emergencia ...
 
 [731ef7e6a3] 2026-12-20 01:59 UTC · medios · Diario Correo · neutro · Deslaves y vías · Manabí
     El 5 de diciembre, San Vicente ya había sufrido otro aluvión
@@ -302,7 +534,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     El Niño deja 74 muertos en Ecuador y Perú busca a 13 desaparecidos tras un alud
     Impacto de El Niño deja saldo de 74 fallecidos en Ecuador.
 
-[623f4e5de5] 2026-12-20 01:53 UTC · youtube · @ (Coronillas Milagrosas ) · neutro · Afectados y damnificados · 3 interacciones · 435 vistas
+[623f4e5de5] 2026-12-20 01:53 UTC · youtube · @ (Coronillas Milagrosas ) · neutro · Afectados y damnificados · 3 interacciones · 530 vistas
     ORACIÓN POR LOS DAMNIFICADOS DEL FENÓMENO DE EL NIÑO EN ECUADOR
     Oración religiosa por los damnificados del fenómeno de El Niño en Ecuador.
     ORACIÓN POR LOS DAMNIFICADOS DEL FENÓMENO DE EL NIÑO EN ECUADOR.
@@ -327,7 +559,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     El Niño deja 74 muertos y miles de afectados por intensas lluvias en Ecuador.
     Las lluvias torrenciales, inundaciones y deslizamientos golpean a Ecuador. Manabí enfrenta una de las jornadas más dramáticas ...
 
-[df1fa84900] 2026-12-20 01:39 UTC · youtube · @ (Veinticuatro Siete) · neutro · Respuesta del Gobierno · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · 1 interacciones · 292 vistas
+[df1fa84900] 2026-12-20 01:39 UTC · youtube · @ (Veinticuatro Siete) · neutro · Respuesta del Gobierno · aspecto: Comunicación e información · dirigido a: Gobierno central (neutro) · 1 interacciones · 525 vistas
     🌧️ NOBOA SE PRONUNCIA SOBRE LAS AFECTACIONES POR EL FENÓMENO DE EL NIÑO EN ECUADOR
     Presidente Daniel Noboa se pronuncia sobre la respuesta gubernamental ante lluvias de El Niño.
     idea: El gobierno informa sobre la emergencia
@@ -345,6 +577,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [4199563ba3] 2026-12-20 01:29 UTC · medios · Extra News Mundo · neutro · Afectados y damnificados · pide: Evacuación y rescate
     Ecuador eleva a 74 los muertos por El Niño y busca a 17 desaparecidos en plena emergencia
     Ecuador contabiliza 74 muertos y continúa la búsqueda de 17 desaparecidos en emergencia.
+
+[e8326b0f44] 2026-12-20 01:15 UTC · youtube · @ (Criterio Hidalgo Digital) · neutro · Afectados y damnificados · Manabí · aspecto: Rapidez de la respuesta · dirigido a: Gobierno central (neutro) · pide: Evacuación y rescate · 161 vistas
+    Ecuador busca a desaparecidos tras inundaciones por El Niño
+    Equipos de rescate buscan desaparecidos en San Vicente tras inundaciones.
+    El presidente de Ecuador, Daniel Noboa, dijo el sábado que equipos de rescate buscan desaparecidos en el poblado de San ...
 
 [18999fa67f] 2026-12-20 01:14 UTC · medios · Ecuador Chequea · neutro · Ayuda humanitaria · Esmeraldas · pide: Alimentos
     Dónde donar para Esmeraldas y Manabí: centros de acopio
@@ -422,11 +659,16 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Perú expresa solidaridad con Ecuador por emergencia climática en Manabí
     Perú envía mensaje de solidaridad a Ecuador por la emergencia provocada en Manabí.
 
+[ff2a9b9715] 2026-12-20 00:45 UTC · youtube · @ (JOEL PICO ESPINAL) · neutro · Prevención y alertas · pide: Información y alertas · 3 vistas
+    Como armar nuestra mochila de Emergencia
+    Guía práctica sobre cómo armar una mochila de emergencia.
+    Guía práctica para el armado y organización de la Mochila de Emergencia, clasificando los insumos esenciales por categorías en ...
+
 [62d8e59395] 2026-12-20 00:44 UTC · medios · Globovisión · neutro · Afectados y damnificados
     El Niño deja casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay
     El Niño provoca casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay.
 
-[35371f6174] 2026-12-20 00:44 UTC · youtube · @ (Willys Fernando) · neutro · Afectados y damnificados · 9 interacciones · 567 vistas
+[35371f6174] 2026-12-20 00:44 UTC · youtube · @ (Willys Fernando) · neutro · Afectados y damnificados · 10 interacciones · 925 vistas
     Fenómeno el niño causa estragos en Ecuador es realmente triste la imágene y la situación. Suscribete
     Muestra tristeza por familias que lo perdieron todo por El Niño en Ecuador.
     que han tenido que vivir miles de familias que lo han perdido todo. Oremos por Ecuador. #shorts #youtubeshorts #reels #video ...
@@ -448,12 +690,12 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inamhi prevé lluvias de diversa intensidad en Sierra y Costa.
     El Instituto Nacional de Meteorología e Hidrología pronostica precipitaciones leves, moderadas y fuertes entre las 19:00 del sábado 19 y las 07:00 del domingo 20 de diciembre de 2026 en el país. En la Sierra, Loja concentra los mayores acumulados previstos, con lluvias fuertes en
 
-[4448253b16] 2026-12-20 00:33 UTC · youtube · @ (PENSADOR ATIPICO TV) · neutro · Lluvias e inundaciones · Manabí · 4 interacciones · 43 vistas
+[4448253b16] 2026-12-20 00:33 UTC · youtube · @ (PENSADOR ATIPICO TV) · neutro · Lluvias e inundaciones · Manabí · 4 interacciones · 108 vistas
     🚨 Inundaciones en Ecuador: ¿Por qué la lluvia es tan peligrosa?
     Explican peligrosidad de lluvias e inundaciones que dejaron doce fallecidos en Manabí.
     Las fuertes lluvias en Ecuador han dejado doce fallecidos en Manabí y una situación crítica. Descubre cómo se forman las ...
 
-[f83b582c0c] 2026-12-20 00:30 UTC · youtube · @ ( MELYN SILVERIO PODCAST) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 5 interacciones · 509 vistas
+[f83b582c0c] 2026-12-20 00:30 UTC · youtube · @ ( MELYN SILVERIO PODCAST) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 5 interacciones · 896 vistas
     Emergencia en Ecuador: lluvias de El Niño y búsqueda en Manabí
     Podcast aborda emergencia por lluvias de El Niño y búsqueda de víctimas en Manabí.
     Emergencia en Ecuador: lluvias de El Niño y búsqueda en Manabí Las lluvias asociadas a El Niño dejaron un saldo acumulado ...
@@ -470,7 +712,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Comentario advierte sobre la llegada de sequías tras el fenómeno.
     Y llegará con sequías
 
-[406f5332ce] 2026-12-20 00:23 UTC · youtube · @ (Radar 593 🌍) · neutro · Deslaves y vías · Manabí · aspecto: Prevención y alertas · pide: Maquinaria y limpieza · 35 interacciones · 590 vistas
+[406f5332ce] 2026-12-20 00:23 UTC · youtube · @ (Radar 593 🌍) · neutro · Deslaves y vías · Manabí · aspecto: Prevención y alertas · pide: Maquinaria y limpieza · 36 interacciones · 1122 vistas
     🚨🇪🇨 San Vicente, otra vez bajo el lodo… ¡y un mapa lo avisó hace 10 años! #ecuador #ElNiño
     Deslave en Los Tres Ceibos, San Vicente, pese a mapas de riesgo previos.
     idea: No hubo prevención pese a mapas de riesgo
@@ -529,7 +771,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Reporte internacional sobre inundaciones de El Niño que dejaron 12 muertos en Ecuador.
     El Niño floods kill 12 in Ecuador—rescuers search for more. ño The World Brief, Dec 19, 2026 — the day's biggest stories, country ...
 
-[8257704342] 2026-12-19 23:44 UTC · youtube · @ (Alerta Noticias del día) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 10 interacciones · 725 vistas
+[8257704342] 2026-12-19 23:44 UTC · youtube · @ (Alerta Noticias del día) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 10 interacciones · 1011 vistas
     ECUADOR CONFIRMA 11 MUERTOS POR INUNDACIONES DE EL NIÑO
     Confirman 11 muertos y 12 desaparecidos por lluvias e inundaciones en San Vicente.
     Ecuador confirma 11 muertos y 12 desaparecidos tras las inundaciones asociadas a El Niño. Nueve fallecieron en San Vicente, ...
@@ -557,6 +799,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Consejo inmobiliario advierte sobre riesgos de inundación por El Niño en La Aurora.
     Antes de comprar en La Aurora, revisa esto 🌧️ El terreno subió un 82 % en 6 años, pero con el fenómeno de El Niño algunos ...
 
+[689c011cf5] 2026-12-19 23:29 UTC · medios · El Financiero · neutro · Afectados y damnificados · pide: Evacuación y rescate · ALERTA
+    (VIDEOS) Lluvias por El Niño dejan 74 muertos en Ecuador y 21 en Perú; buscan a desaparecidos
+    El Niño deja 74 muertos en Ecuador y 21 en Perú.
+
 [843fbe2c4c] 2026-12-19 23:27 UTC · youtube · @ (KE BUENA TV) · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza · 8 vistas
     🟡🇪🇨 ¡ECUADOR BAJO EL AGUA Y EL LODO!🔵
     Calles de San Vicente quedan cubiertas de agua y lodo por fuertes lluvias.
@@ -570,7 +816,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     San Vicente fue declarado zona de desastre: ¿qué significa esta medida?
     Declaratoria de zona de desastre en San Vicente y sus implicaciones legales y operativas.
 
-[2b7e917537] 2026-12-19 23:14 UTC · youtube · @ (INTERCITY TV) · neutro · Afectados y damnificados · 2 interacciones · 107 vistas
+[2b7e917537] 2026-12-19 23:14 UTC · youtube · @ (INTERCITY TV) · neutro · Afectados y damnificados · 3 interacciones · 208 vistas
     🚨🇪🇨 EMERGENCIA EN ECUADOR: LLUVIAS E INUNDACIONES DEJAN 74 FALLECIDOS Y CASI 142 MIL DAMNIFICADOS
     Reportan emergencia nacional con 74 fallecidos y casi 142 mil damnificados por lluvias.
     EMERGENCIA EN ECUADOR: LLUVIAS E INUNDACIONES DEJAN 74 FALLECIDOS Y CASI 142 MIL DAMNIFICADOS Las ...
@@ -634,7 +880,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lluvias en Baños complican el ingreso y cierran un balneario
     Lluvias en Baños complican el ingreso y obligan a cerrar un balneario.
 
-[084cdfeffa] 2026-12-19 22:47 UTC · youtube · @ (ÑEWS) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 12 interacciones · 1129 vistas
+[084cdfeffa] 2026-12-19 22:47 UTC · youtube · @ (ÑEWS) · neutro · Afectados y damnificados · aspecto: Comunicación e información · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 12 interacciones · 1184 vistas
     Ya son 74 los muertos por El Niño en Ecuador y buscan a 17 desaparecidos
     Reporte de la Secretaría con 74 fallecidos y 17 desaparecidos.
     Ya son 74 los muertos por las lluvias de El Niño en Ecuador, y todavía buscan a 17 desaparecidos 🌧️ La Secretaría ...
@@ -678,7 +924,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Inamhi pronostica lluvias en Ecuador para la noche del 19 y madrugada del 20 de diciembre
     Inamhi prevé precipitaciones en el país durante la noche y madrugada.
 
-[652c4288c8] 2026-12-19 22:25 UTC · youtube · @ (Giro Global) · neutro · Deslaves y vías · Manabí · 10 interacciones · 448 vistas
+[652c4288c8] 2026-12-19 22:25 UTC · youtube · @ (Giro Global) · neutro · Deslaves y vías · Manabí · 13 interacciones · 805 vistas
     Lo que dejó la lluvia en esta costa de Ecuador #Ecuador #Noticias #Shorts
     Lluvias de El Niño provocan deslaves y daños en Manabí.
     Las lluvias asociadas al fenómeno de El Niño golpearon con fuerza la provincia de Manabí, en Ecuador, dejando un deslave ...
@@ -706,7 +952,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     san Vicente manabi Ecuador sufre con el fenómeno de el niño
     Muestra los estragos de El Niño en San Vicente, Manabí.
 
-[1429714623] 2026-12-19 22:18 UTC · youtube · @ (Planeta Conectado) · neutro · Afectados y damnificados · Manabí · 1 interacciones · 5 vistas
+[1429714623] 2026-12-19 22:18 UTC · youtube · @ (Planeta Conectado) · neutro · Afectados y damnificados · Manabí · 1 interacciones · 10 vistas
     Ecuador: al menos 12 muertos y 14 desaparecidos por las lluvias de El Niño en Manabí
     Lluvias en Manabí dejan al menos 12 fallecidos y 14 desaparecidos.
     En Ecuador, las intensas lluvias asociadas al fenómeno de El Niño dejan al menos 12 muertos en la provincia de Manabí: nueve ...
@@ -720,7 +966,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Ecuador recibe asistencia internacional para paliar impactos de El Niño.
     idea: Se recibe apoyo internacional ante la emergencia
 
-[9c549bc05e] 2026-12-19 22:15 UTC · youtube · @ (Mundo Informa) · neutro · Afectados y damnificados · Manabí · 1 vistas
+[9c549bc05e] 2026-12-19 22:15 UTC · youtube · @ (Mundo Informa) · neutro · Afectados y damnificados · Manabí · 3 vistas
     ¡12 MUERTOS EN MANABÍ! El Niño golpea Ecuador otra vez y sigue la búsqueda
     Informa de 12 fallecidos en San Vicente y Manabí por El Niño.
     12 MUERTOS EN MANABÍ! EL NIÑO GOLPEA ECUADOR OTRA VEZ 🌧️ Nueve personas murieron en San Vicente y tres ...
@@ -750,6 +996,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [e0c6677b47] 2026-12-19 22:01 UTC · youtube · @ (Noti Mundo) · neutro · Lluvias e inundaciones
     12 personas fallecieron a causa d las fuertes lluvias que azotaron este viernes la costa de Ecuador
     12 fallecidos registrados debido a fuertes lluvias en la costa de Ecuador.
+
+[a83005add5] 2026-12-19 22:00 UTC · medios · El Nacional — La voz de todos · neutro · Lluvias e inundaciones
+    Lluvias de El Niño dejan 74 muertos en Ecuador y alud golpea a Perú
+    Lluvias de El Niño causan 74 fallecidos en Ecuador y alud en Perú.
 
 [cbf595b798] 2026-12-19 22:00 UTC · youtube · @ (MUNDO AL INSTANTE) · neutro · Lluvias e inundaciones · Manabí · 21 interacciones · 1248 vistas
     Ecuador: 74 muertos por El Niño y 17 desaparecidos | Mundo al instante #Shorts
@@ -864,7 +1114,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Presidente Daniel Noboa anuncia asistencia a 57 mil familias afectadas.
     idea: El gobierno entrega ayuda a los damnificados
 
-[b520f359af] 2026-12-19 21:28 UTC · youtube · @ (La República - LR+) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 57 interacciones · 3678 vistas
+[b520f359af] 2026-12-19 21:28 UTC · youtube · @ (La República - LR+) · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate · 62 interacciones · 9318 vistas
     Ecuador enfrenta graves inundaciones: Lluvias provocan desbordes, rescates y muertes en Manta #lr
     Inundaciones y desbordes en Manta dejan tres niños fallecidos tras intensas lluvias.
     Fuertes lluvias provocaron inundaciones en la región de Manabí, en Ecuador, y dejaron al menos tres niños fallecidos.
@@ -949,6 +1199,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     El Niño deja 98 muertos en Ecuador y Paraguay por inundaciones devastadoras
     Fenómeno El Niño causa graves estragos e inundaciones en Ecuador y Paraguay.
 
+[328846349a] 2026-12-19 21:00 UTC · medios · Diario Presente · neutro · Afectados y damnificados · pide: Albergue · ALERTA
+    El Niño causa 98 muertes y miles de evacuados en Ecuador y Paraguay por inundaciones
+    El Niño causa 98 muertes e inundaciones en Ecuador y Paraguay.
+
 [a80314ec87] 2026-12-19 20:58 UTC · medios · Prensa Mercosur · neutro · Energía y servicios · Manabí · dirigido a: Municipio o Prefectura (neutro) · pide: Maquinaria y limpieza
     Ecuador — Ecuador: lluvias en Manta dejan sin rutas la recolección de basura y complican el ingreso al vertedero
     Lluvias en Manta interrumpen la recolección de basura y el acceso al vertedero.
@@ -1005,7 +1259,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Lluvias por El Niño dejan 74 muertos en Ecuador; en Perú rescatistas buscan a desaparecidos por alud
     Lluvias por El Niño provocan 74 fallecidos en Ecuador.
 
-[b672b75598] 2026-12-19 20:38 UTC · youtube · @ (Angel.p) · neutro · Prevención y alertas · Loja · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 1 interacciones · 63 vistas
+[b672b75598] 2026-12-19 20:38 UTC · youtube · @ (Angel.p) · neutro · Prevención y alertas · Loja · aspecto: Prevención y alertas · dirigido a: Secretaría de Gestión de Riesgos (neutro) · 1 interacciones · 66 vistas
     Mochila 🎒 de emergencia 🦺 Gestión de riesgos Loja-Ecuador 🇪🇨
     Contenido educativo sobre la mochila de emergencia en Loja.
 
@@ -1098,7 +1352,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     ultima noticia #ecuador #avalancha #inundaciones #diluvio #avalanche #flood
     Video sobre avalanchas e inundaciones registradas en Ecuador.
 
-[b209023e42] 2026-12-19 20:00 UTC · youtube · @ (Contexto Global ⭐) · neutro · Lluvias e inundaciones · Manabí · 21 interacciones · 473 vistas
+[b209023e42] 2026-12-19 20:00 UTC · youtube · @ (Contexto Global ⭐) · neutro · Lluvias e inundaciones · Manabí · 21 interacciones · 1281 vistas
     Por qué el mar caliente inunda Ecuador
     Explican causas del calentamiento del mar e inundaciones que dejaron muertos en San Vicente.
     Las lluvias ligadas a El Niño dejaron el viernes 18 de diciembre de 2026 al menos nueve muertos y doce desaparecidos en San ...
@@ -1114,6 +1368,10 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
 [5db11c0639] 2026-12-19 19:53 UTC · medios · Primicias · neutro · Prevención y alertas · pide: Información y alertas
     ¿Dónde lloverá en Ecuador? Este es el pronóstico del Inamhi para la noche y madrugada del 19 y 20 de diciembre
     Inamhi difunde pronóstico de lluvias nocturnas y de madrugada en Ecuador.
+
+[b70582188d] 2026-12-19 19:53 UTC · medios · Primicias · neutro · Prevención y alertas · Manabí
+    Persisten las lluvias en Manabí y Los Ríos: Este es el pronóstico actualizado del Inamhi para Ecuador
+    Inamhi emite pronóstico actualizado sobre persistencia de lluvias en Manabí y Los Ríos.
 
 [b0eba8c1ae] 2026-12-19 19:53 UTC · youtube · @@Ardo-r7c (DW Español) · neutro · Lluvias e inundaciones · es respuesta/comentario
     Señala que el uso de petróleo y el calentamiento global aumentan lluvias e inundaciones.
@@ -1207,7 +1465,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Usuario desde Colombia pide que paren las lluvias y estragos en Ecuador.
     Qué 🥀. Dios y su Infinito Poder tengan Misericordia de todos los qué allí Abitan. Qué pare la ⛈️⛈️ Lluvia y los estragos. 🙏🤗 Calí 🇨🇴
 
-[19a2a943c4] 2026-12-19 19:02 UTC · youtube · @ (Cacme Tv ) · neutro · Deslaves y vías · Manabí · pide: Maquinaria y limpieza · 33 interacciones · 1435 vistas
+[19a2a943c4] 2026-12-19 19:02 UTC · youtube · @ (Cacme Tv ) · neutro · Deslaves y vías · Manabí · pide: Maquinaria y limpieza · 33 interacciones · 1699 vistas
     SAN VICENTE, ZONA DE DESASTRE | RESCATES EN HELICÓPTERO Y 53 CENTROS DE ACOPIO 🙏🚨🇪🇨
     San Vicente en desastre con rescates en helicóptero y pedido de maquinaria.
     En Los Tres Ceibos, la tierra y el lodo cubrieron casas y los vecinos piden maquinaria pesada para seguir la búsqueda.
@@ -1250,7 +1508,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     La muertes en Ecuador por fenómeno de El Niño suman 74
     Cifra de muertos por fenómeno El Niño en Ecuador asciende a 74.
 
-[7af3569cd3] 2026-12-19 18:50 UTC · youtube · @ (Ecuador en Claro) · neutro · Prevención y alertas · 6 interacciones · 325 vistas
+[7af3569cd3] 2026-12-19 18:50 UTC · youtube · @ (Ecuador en Claro) · neutro · Prevención y alertas · 6 interacciones · 424 vistas
     El mar está 6,4° más caliente: ¿qué significa para Ecuador?
     Explica el impacto del calentamiento marino de 6,4 grados por El Niño.
     El Niño 2026-2027 está activo y en fase madura. En la región Niño 1+2, frente a Ecuador y Perú, la temperatura superficial del ...
@@ -1345,7 +1603,11 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Fuertes lluvias provocan desbordamientos, lodo y destrucción en San Vicente y Manta.
     Fuertes lluvias desbordan la costa de #Ecuador en San Vicente y Manta. El lodo y los escombros obligaron a varias personas a ...
 
-[82cf50d404] 2026-12-19 18:26 UTC · youtube · @ (Robinson Unkuch) · neutro · Prevención y alertas · aspecto: Prevención y alertas · 3 interacciones · 168 vistas
+[82a75d1a03] 2026-12-19 18:31 UTC · medios · Primicias · neutro · Lluvias e inundaciones · Manabí
+    Dos aluviones en 13 días: San Vicente y el Niño más fuerte desde 1950
+    Reporte de dos aluviones en 13 días en San Vicente por El Niño.
+
+[82cf50d404] 2026-12-19 18:26 UTC · youtube · @ (Robinson Unkuch) · neutro · Prevención y alertas · aspecto: Prevención y alertas · 3 interacciones · 206 vistas
     preparando mi mochila de emergencia, gestión de riesgos ecuador
     Usuario muestra cómo prepara su mochila de emergencia.
 
@@ -1653,7 +1915,7 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     Nuevo Tarqui, el corazón comercial de Manta, queda devastado: comerciantes perdieron su mercadería en las inundaciones
     Comerciantes del sector Nuevo Tarqui en Manta pierden su mercadería tras inundación.
 
-[3038b56266] 2026-12-19 16:45 UTC · youtube · @ (IDH Weather News) · neutro · Lluvias e inundaciones · Manabí · 82 interacciones · 2240 vistas
+[3038b56266] 2026-12-19 16:45 UTC · youtube · @ (IDH Weather News) · neutro · Lluvias e inundaciones · Manabí · 123 interacciones · 6369 vistas
     Tragedy in Ecuador! Major Flooding and Landslides Sweep Away Everything in Manabí
     Reportaje en inglés sobre inundaciones masivas y deslaves en Manabí.
     Tragedy in Ecuador! Major Flooding and Landslides Sweep Away Everything in Manabí Torrential rainfall triggered severe ...
@@ -1843,242 +2105,3 @@ Piezas ya clasificadas por Gemini (puede equivocarse: verifica con el texto). Ci
     ¡TRAGEDIA EN ECUADOR! 12 muertos por las lluvias de El Niño en Manabí #Noticias
     Reporte de 12 muertos por lluvias de El Niño en Manabí.
     Doce personas murieron este viernes por las lluvias asociadas a El Niño en la costa de Ecuador, entre ellas un niño: nueve en ...
-
-[0442441ae4] 2026-12-19 15:44 UTC · medios · El Telégrafo (por eliminar) · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Fuerzas Armadas y Policía (positivo) · pide: Evacuación y rescate
-    El Niño en Ecuador: militares salvaron a un hombre arrastrado por la corriente
-    Fuerzas Armadas rescataron a un hombre arrastrado por la corriente durante lluvias.
-    idea: Las Fuerzas Armadas auxilian a la población en emergencias
-
-[6cc7d23f79] 2026-12-19 15:42 UTC · medios · Facebook · neutro · Lluvias e inundaciones · Manabí
-    🔴🔵 #HablemosClaro💬💬 | En diálogo con Exitosa, Paul Panta, periodista en Manabí, Ecuador, alertó sobre los estragos que provocan las lluvias e inundaciones en su país y advirtió que esta situación podría servir como una señal de lo que podría enfrentar Perú debido a sus condiciones climáticas similares. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe - F
-    Periodista alerta desde Manabí sobre estragos de las lluvias como advertencia para Perú.
-    🔴🔵 #HablemosClaro💬💬 | En diálogo con Exitosa, Paul Panta, periodista en Manabí, Ecuador, alertó sobre los estragos que provocan las lluvias e inundaciones en su país y advirtió que esta situación podría servir como una señal de lo que podría enfrentar Perú debido a sus condicione
-
-[377494c271] 2026-12-19 15:39 UTC · medios · Diario Extra · neutro · Respuesta del Gobierno · Manabí · dirigido a: Bomberos y Cruz Roja (positivo) · pide: Evacuación y rescate
-    Bomberos de Quito envían equipo de rescate a San Vicente para atender emergencias por lluvias
-    Bomberos de Quito envían equipo de rescate a San Vicente, Manabí.
-
-[8b32d0094e] 2026-12-19 15:39 UTC · youtube · @ (Noticia2D) · neutro · Lluvias e inundaciones · Manabí · 7 interacciones · 781 vistas
-    Manta bajo el agua: dos ríos se desbordan y muere un niño de 5 años
-    Desbordamiento de ríos en Manta provoca inundaciones y la muerte de un niño.
-    Síguenos para más noticias en 2D: YouTube youtube.com/@Noticia2D · Facebook facebook.com/noticia2d Manta, Ecuador.
-
-[8c86c22eeb] 2026-12-19 15:39 UTC · medios · Panorama Ecuador · neutro · Afectados y damnificados · Manabí · ALERTA
-    Aumentan a 12 los fallecidos por fuertes lluvias de El Niño en Manabí
-    Aumentan a 12 los fallecidos por intensas lluvias de El Niño en Manabí.
-
-[73541ef8d5] 2026-12-19 15:38 UTC · medios · Diario Extra · neutro · Deslaves y vías · pide: Vías y puentes
-    Estado de las vías en Ecuador este sábado: hay cierres y pasos restringidos por lluvias
-    Reportan cierres y pasos restringidos en varias vías del país por el temporal.
-
-[7702500ba0] 2026-12-19 15:37 UTC · medios · Diario Extra · neutro · Lluvias e inundaciones · Manabí
-    Montecristi registró 114 milímetros de lluvia y 24 sectores afectados por inundaciones
-    Montecristi registra 114 mm de lluvia y 24 sectores anegados.
-
-[682aa8dfa1] 2026-12-19 15:37 UTC · medios · La Nación Costa Rica · neutro · Afectados y damnificados · ALERTA
-    Lluvias por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador, tras desbordamiento de cuatro quebradas
-    Lluvias por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador.
-
-[34f7699b19] 2026-12-19 15:34 UTC · medios · Seattle Post-Intelligencer · neutro · Afectados y damnificados · pide: Evacuación y rescate · ALERTA
-    Lluvias por El Niño dejan 74 muertos en Ecuador; continúa búsqueda de desaparecidos
-    Siguen las labores de búsqueda de desaparecidos tras 74 muertes por El Niño.
-
-[6487ed6a92] 2026-12-19 15:33 UTC · medios · TC Televisión · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo)
-    El Presidente Noboa expresa solidaridad con familias damnificadas y detalla respuesta nacional ante El Niño
-    El Presidente Noboa expresa solidaridad y detalla la respuesta nacional ante El Niño.
-    idea: El gobierno brinda apoyo y respuesta ante emergencias
-
-[a617fff3b7] 2026-12-19 15:32 UTC · youtube · @ (Exitosa Noticias) · neutro · Lluvias e inundaciones · Manabí · 18 interacciones · 829 vistas
-    🔴🔵 Ecuador enfrenta grave emergencia por fuertes lluvias del fenómeno El Niño
-    Informa sobre grave emergencia por lluvias de El Niño en Manabí.
-    En diálogo con Exitosa, Paul Panta, periodista en Manabí, Ecuador, informó sobre la grave emergencia que atraviesa el país por ...
-
-[c096513fee] 2026-12-19 15:32 UTC · medios · Puente Libre · neutro · Afectados y damnificados · ALERTA
-    Al menos 12 fallecidos por inundaciones en Ecuador 🎦
-    Al menos 12 personas han fallecido por las fuertes inundaciones en Ecuador.
-
-[151bd0193a] 2026-12-19 15:31 UTC · medios · Vistazo · neutro · Afectados y damnificados
-    Ecuador registra 74 fallecidos por las lluvias asociadas al fenómeno de El Niño
-    Ecuador reporta 74 muertos debido al fenómeno de El Niño.
-
-[a30eca7ffc] 2026-12-19 15:31 UTC · youtube · @ (Minuto y Margen) · neutro · Lluvias e inundaciones · Manabí · pide: Maquinaria y limpieza · 16 vistas
-    Así amaneció la playa de Tarqui en Manta tras las lluvias #Shorts #Shorts
-    Playa de Tarqui amanece llena de escombros y basura tras intensas lluvias.
-    IMÁGENES DIFÍCILES DE CREER: así amaneció la playa de Tarqui en Manta Troncos, ramas, basura y hasta un tanque ...
-
-[d84bb5be9b] 2026-12-19 15:30 UTC · youtube · @ (Canal 26) · neutro · Lluvias e inundaciones · pide: Evacuación y rescate · 14 interacciones · 1461 vistas
-    SUDAMÉRICA | Fenómenos extremo desata evacuaciones masivas y muertes
-    El Niño provoca evacuaciones masivas y muertes en el país.
-    Canal26 El fenómeno climático El Niño provoca estragos simultáneos en Sudamérica con miles de familias desplazadas en el ...
-
-[1e4f6c6b89] 2026-12-19 15:30 UTC · medios · Radio Popular San Luis · neutro · Afectados y damnificados · pide: Evacuación y rescate
-    Tragedia en Ecuador: las inundaciones dejaron 11 muertos y 12 desaparecidos
-    Inundaciones causan 11 muertos y 12 desaparecidos en Ecuador.
-
-[dea22096ce] 2026-12-19 15:28 UTC · medios · Metro Ecuador · neutro · Prevención y alertas · aspecto: Prevención y alertas · dirigido a: Gobierno central (neutro) · pide: Información y alertas
-    Ecuador bajo alerta por lluvias y tormentas este 19 de diciembre: estas son las provincias más afectadas
-    Ecuador en alerta por lluvias y tormentas, identificando las provincias más vulnerables.
-
-[d896f77428] 2026-12-19 15:28 UTC · medios · AP News · neutro · Lluvias e inundaciones · pide: Evacuación y rescate · ALERTA
-    Lluvias por El Niño dejan 74 muertos en Ecuador; continúa búsqueda de desaparecidos
-    Lluvias por El Niño dejan 74 fallecidos y continúan las labores de búsqueda.
-
-[332f78b8f8] 2026-12-19 15:27 UTC · youtube · @ (Banana News) · neutro · Afectados y damnificados · 50 interacciones · 1078 vistas
-    Miles de familias en Ecuador necesitan ayuda tras las fuertes lluvias.
-    Miles de familias en Ecuador requieren asistencia tras ser afectadas por lluvias.
-
-[c0fe6d0ef8] 2026-12-19 15:25 UTC · medios · Ecuavisa · neutro · Lluvias e inundaciones · Manabí
-    Manabí bajo el agua, en imágenes: así quedaron las calles y casas tras las intensas lluvias
-    Reportaje fotográfico muestra calles y casas inundadas en Manabí tras fuertes lluvias.
-
-[94cebbd0bf] 2026-12-19 15:25 UTC · medios · Facebook · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
-    Exitosa Noticias. . 🔴🔵 #HablemosClaro💬💬 | En diálogo con Exitosa, Paul Panta, periodista en Manabí, Ecuador, informó sobre la grave emergencia que atraviesa el país por el impacto del fenómeno El Niño. Manta es una de las ciudades más golpeadas por las inundaciones. El periodista reportó la muerte de dos niños. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanotici
-    Grave emergencia en Manta por inundaciones de El Niño reporta dos niños fallecidos.
-
-[4850bd7a63] 2026-12-19 15:22 UTC · medios · Bloomberg Línea · positivo · Respuesta del Gobierno · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
-    Ecuador habilita bono para más de 57.000 familias afectadas por el fenómeno de El Niño
-    Ecuador habilita un bono para más de 57.000 familias afectadas por El Niño.
-    idea: El Gobierno entrega ayuda económica a familias afectadas
-
-[1fb9edf153] 2026-12-19 15:20 UTC · youtube · @ (EXCELSIOR) · neutro · Lluvias e inundaciones · 9 interacciones · 219 vistas
-    Lluvias por El Niño dejan varios muertos y desaparecidos en Ecuador
-    Tormentas por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador.
-    Fuertes tormentas vinculadas al fenómeno climático de El Niño han provocado la muerte de 11 personas y dejado a 12 ...
-
-[e5fa0887ea] 2026-12-19 15:18 UTC · medios · Prensa Latina · neutro · Lluvias e inundaciones
-    Semana en Ecuador entre El Niño y rechazo a reforma al seguro social
-    Resumen semanal noticioso en Ecuador enfocado en El Niño y temas políticos.
-
-[fa6e8c4228] 2026-12-19 15:15 UTC · medios · El Universo · neutro · Lluvias e inundaciones · Esmeraldas
-    Lluvias y crecidas de ríos afectan a localidades de tres cantones de Esmeraldas
-    Lluvias y crecidas de ríos afectan a tres cantones en Esmeraldas.
-
-[250fda3e29] 2026-12-19 15:14 UTC · youtube · @@mariabowen931 (Destacamente) · neutro · Afectados y damnificados · es respuesta/comentario
-    Comentario con emoticonos de apoyo a Ecuador.
-    🇪🇨🇪🇨🇪🇨🙏🙏🙏
-
-[37c2807019] 2026-12-19 15:11 UTC · medios · El Universo · neutro · Prevención y alertas · Pichincha · aspecto: Prevención y alertas · dirigido a: Gobierno central (positivo) · pide: Información y alertas
-    Lluvias leves y moderadas se prevén en Quito este sábado, 19 de diciembre, según el Inamhi
-    Inamhi prevé lluvias leves a moderadas en Quito y Sierra de Pichincha.
-    Las precipitaciones se concentrarán durante la tarde en la Sierra. En Pichincha se podrían presentar con mayor intensidad en el sur.
-
-[25b8e2b62c] 2026-12-19 15:11 UTC · medios · Radio Pichincha · neutro · Educación · Manabí · dirigido a: Gobierno central (neutro)
-    Suspenden las clases presenciales en Manabí y Santa Elena indefinidamente
-    Ministerio de Educación suspende indefinidamente clases presenciales en Manabí y Santa Elena.
-    El Ministerio de Educación suspendió indefinidamente las clases presenciales en Manabí y Santa Elena, afectando a planteles públicos y privados tras las intensas lluvias provocadas por el fenómeno El Niño. La ministra de Educación, Deporte y Cultura, Gilda Alcívar, anunció que el
-
-[d40ea6d883] 2026-12-19 15:08 UTC · medios · Ecuador 221 · neutro · Ayuda humanitaria · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
-    Daniel Noboa anuncia que 57.000 familias recibirán un bono por El Niño
-    Presidente anuncia bono por El Niño para 57.000 familias.
-
-[cce444f587] 2026-12-19 15:07 UTC · medios · La Región · neutro · Afectados y damnificados · ALERTA
-    Sucesos: Intensas lluvias en la costa de Ecuador causan al menos doce muertos
-    Intensas lluvias en la región costa dejan al menos doce víctimas mortales.
-
-[c3fff98e02] 2026-12-19 15:06 UTC · medios · Diario La Hora · neutro · Respuesta del Gobierno · Manabí · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo) · pide: Albergue
-    Lluvias en Manabí: gobierno despliega equipos de rescate y habilita albergues para atender a afectados
-    Gobierno moviliza rescatistas y abre albergues en Manabí.
-
-[29b982fd5d] 2026-12-19 15:05 UTC · medios · Machala Móvil · neutro · Afectados y damnificados · Manabí · ALERTA
-    Manabí registra más de 24.000 afectados por las lluvias y se mantiene en alerta
-    Manabí registra más de 24.000 afectados por lluvias y continúa en alerta.
-
-[eff39b4dd6] 2026-12-19 15:05 UTC · medios · Identidad Correntina · neutro · Lluvias e inundaciones · Manabí · pide: Evacuación y rescate
-    El Niño golpea Ecuador: 12 muertos, evacuados y desastre en Manabí
-    Fuertes lluvias por El Niño provocan 12 muertos y graves afectaciones en Manabí.
-
-[53446b6038] 2026-12-19 15:03 UTC · medios · Metro Ecuador · neutro · Lluvias e inundaciones
-    Ecuador en alerta por el fenómeno de El Niño: ascienden a 12 las víctimas mortales por las fuertes lluvias en la Costa
-    Ascienden a 12 las víctimas mortales por lluvias de El Niño en la Costa ecuatoriana.
-
-[5e843610ce] 2026-12-19 15:01 UTC · medios · Panorama Ecuador · neutro · Afectados y damnificados · ALERTA
-    El Niño en Ecuador: 74 fallecidos y 3.286 emergencias golpean a 24 provincias
-    El Niño afecta 24 provincias con 74 muertos y miles de emergencias.
-
-[8a3f0f5793] 2026-12-19 15:00 UTC · medios · Noticias Telemicro · neutro · Afectados y damnificados
-    Ascienden a 12 los muertos por fuertes lluvias asociadas a El Niño en Ecuador
-    Aumentan a 12 las víctimas mortales por lluvias de El Niño en Ecuador.
-
-[335b5b7da3] 2026-12-19 15:00 UTC · youtube · @ (REGIONETWORK EXTRA) · critico · Política y críticas · dirigido a: Gobierno central (critico) · 3 interacciones · 60 vistas
-    ¡EN ESTAS MANOS ESTAMOS CON EL FENÓMENO DEL NIÑO! POBRE ECUADOR!
-    Critican la gestión ante el fenómeno de El Niño en Ecuador.
-    idea: Las autoridades no están preparadas
-    noticiasecuador #ecuadorenvivo #noticiasdeecuadorhoy @Regionetworknextra #noticias ¡Suscríbete!
-
-[a0bd89cfe3] 2026-12-19 14:58 UTC · medios · Panorama Ecuador · neutro · Afectados y damnificados · Manabí · dirigido a: Municipio o Prefectura (positivo) · pide: Albergue
-    Manta habilita segundo albergue para damnificados por las inundaciones
-    Municipio de Manta habilita segundo albergue para damnificados.
-    idea: El municipio habilita albergues para los afectados
-
-[6b540201ec] 2026-12-19 14:58 UTC · medios · El Diario · neutro · Lluvias e inundaciones · Manabí
-    Lluvia, río y marea alta: la mezcla que dejó 54 barrios bajo el agua en Manta
-    Crecida del río Manta y marea alta dejaron 54 barrios bajo el agua tras fuertes lluvias.
-    El Manta es un río de temporada, pero el viernes 18 de diciembre despertó con una fuerza que la ciudad no esperaba. Hubo inundaciones nunca antes vistas.
-
-[d2ed65dd40] 2026-12-19 14:57 UTC · medios · Uruguay Al Día · neutro · Afectados y damnificados · ALERTA
-    Fuertes lluvias en la costa central de Ecuador dejan al menos 12 fallecidos y 14 personas desaparecidas
-    Lluvias en la costa de Ecuador dejan al menos 12 fallecidos y 14 desaparecidos.
-
-[99f2bc5510] 2026-12-19 14:57 UTC · medios · Panorama Ecuador · neutro · Prevención y alertas · pide: Información y alertas
-    Ecuador suma 48 ríos y esteros desbordados y otros 20 en alerta por crecidas
-    Ecuador registra 48 ríos desbordados y 20 en estado de alerta.
-
-[32f4a66307] 2026-12-19 14:44 UTC · medios · El Comercio · neutro · Afectados y damnificados · Manabí · pide: Albergue
-    Recientes lluvias en San Vicente y Manta dejan 12 fallecidos y viviendas destruidas
-    Lluvias en San Vicente y Manta dejan 12 fallecidos y viviendas destruidas.
-
-[36feda774b] 2026-12-19 14:44 UTC · youtube · @ (REGIONETWORK EXTRA) · neutro · Lluvias e inundaciones · 6 interacciones · 149 vistas
-    ¡ECUADOR BAJO EL AGUA! FUERTES LLUVIAS PROVOCAN INUNDACIONES Y ALERTA POR EL FENÓMENO DE EL NIÑO
-    Fuertes lluvias provocan inundaciones y alerta por El Niño en Ecuador.
-    noticiasecuador #ecuadorenvivo #noticiasdeecuadorhoy @Regionetworknextra #noticias ¡Suscríbete!
-
-[788572f3a9] 2026-12-19 14:44 UTC · medios · Metro Ecuador · neutro · Deslaves y vías · aspecto: Comunicación e información · pide: Vías y puentes
-    Estado de las vías en Ecuador este 19 de diciembre: cierres y restricciones por las lluvias asociadas a El Niño
-    Reporte de cierres y restricciones viales en Ecuador por lluvias de El Niño.
-
-[e7a21dc789] 2026-12-19 14:43 UTC · medios · Clarin.com · neutro · Afectados y damnificados · dirigido a: Gobierno central (neutro) · ALERTA
-    Las inundaciones en Ecuador dejaron dos niños muertos y obligaron a declarar la emergencia nacional
-    Inundaciones causan la muerte de dos niños y obligan a declarar emergencia nacional.
-
-[6ab6ff2a4b] 2026-12-19 14:42 UTC · medios · Prensa Oriente · neutro · Lluvias e inundaciones
-    Lluvias asociadas al fenómeno de El Niño dejan 12 muertos en Ecuador
-    Fenómeno de El Niño deja saldo de 12 víctimas mortales tras intensas precipitaciones.
-
-[75982a58db] 2026-12-19 14:42 UTC · medios · hoy diario del magdalena · neutro · Afectados y damnificados · ALERTA
-    Doce muertos y 14 desaparecidos por intensas lluvias en la costa de Ecuador
-    Lluvias costeras provocan 12 muertes y 14 desaparecidos en Ecuador.
-
-[b18157ae94] 2026-12-19 14:42 UTC · medios · Howl.link · neutro · Afectados y damnificados · pide: Evacuación y rescate · ALERTA
-    Doce muertos y 14 desaparecidos por intensas lluvias en la costa de Ecuador
-    Lluvias en la costa de Ecuador dejan doce muertos y 14 desaparecidos.
-
-[acdb118c98] 2026-12-19 14:38 UTC · medios · QZ | Noticias · neutro · Lluvias e inundaciones · pide: Evacuación y rescate
-    Al menos 11 muertos y 12 desaparecidos en Ecuador por las intensas lluvias asociadas a El Niño
-    Intensas lluvias asociadas a El Niño dejan al menos 11 muertos y 12 desaparecidos.
-
-[debee2e509] 2026-12-19 14:35 UTC · medios · Machala Móvil · neutro · Lluvias e inundaciones · El Oro · pide: Evacuación y rescate
-    Desbordamiento del río Buenavista afecta a familias de El Oro tras fuertes lluvias
-    Desbordamiento del río Buenavista afecta a familias en la provincia de El Oro.
-
-[f739b84376] 2026-12-19 14:33 UTC · medios · El Diario · neutro · Afectados y damnificados · Manabí
-    San Vicente contabiliza 19 cuerpos recuperados tras el segundo aluvión; familias lloran a sus muertos
-    Recuperan 19 cuerpos tras segundo aluvión en San Vicente mientras familias lamentan pérdidas humanas.
-    El impacto de la tragedia en San Vicente se refleja en la historia de Gloria Zambrano, quien perdió a cinco integrantes de su familia.
-
-[9ae9e3f1b0] 2026-12-19 14:32 UTC · medios · El Diario Ecuador · positivo · Respuesta del Gobierno · aspecto: Presencia en territorio · dirigido a: Gobierno central (positivo)
-    Presidente Daniel Noboa se solidariza con afectados por El Niño y detalla acciones de respuesta en siete provincias
-    Presidente Noboa expresa solidaridad y detalla acciones de atención a la emergencia en siete provincias.
-    idea: El Gobierno central responde activamente a los afectados
-
-[5213034adc] 2026-12-19 14:27 UTC · medios · Ecuavisa · positivo · Respuesta del Gobierno · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo) · pide: Dinero y créditos
-    El Niño en Ecuador: Noboa ofrece 57 mil Bonos de Contingencia y habilita 53 centros de acopio
-    Gobierno anuncia bonos de contingencia y la apertura de 53 centros de acopio por El Niño.
-    idea: El Gobierno central entrega ayuda económica a las familias
-
-[a39e119d47] 2026-12-19 14:26 UTC · medios · La iguana TV · neutro · Afectados y damnificados · Manabí
-    Asociadas al fenómeno de El Niño: Lluvias en la costa de Ecuador dejaron 12 fallecidos en una jornada
-    Lluvias en la costa de Ecuador dejan 12 muertos en un solo día.
-
-[4ca27a81aa] 2026-12-19 14:26 UTC · medios · El Comercio · neutro · Respuesta del Gobierno · Galápagos · aspecto: Llegada de la ayuda · dirigido a: Gobierno central (positivo)
-    Daniel Noboa detalla la ayuda del Gobierno a los afectados por El Niño en la Costa y Galápagos
-    Presidente detalla entrega de ayuda gubernamental en Costa y Galápagos.
