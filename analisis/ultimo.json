@@ -1,68 +1,164 @@
 {
   "vinetas": [
-    "Medios: 352 piezas frente a 198 ayer. YouTube crítico: 32 frente a 4; lo empujan Ecuadorinmediato y Minuto y Margen.",
-    "Cifras dispares: 74 fallecidos nacionales en El Universo y AP, 75 en NeoTeo; desaparecidos en Manabí, de 12 a más de 20.",
+    "Datos hasta las 13:50. Medios: 352 piezas frente a 198 ayer; YouTube crítico, 32 frente a 4.",
+    "Fallecidos difieren: 74 en El Universo, 75 en NeoTeo, 64 en Minuto y Margen; desaparecidos, de 12 a más de 20.",
     "Noboa domina la cobertura: bono para 57.000 familias y 53 centros de acopio; ningún titular de medios nombra a la SNGR.",
     "Comentarios en YouTube repiten que el desastre estaba previsto y no hubo prevención; la crítica ya alcanza a gestión de riesgos."
   ],
   "fuentes_vinetas": [
-    ["96e5ee8155", "2248b7fd8b"],
-    ["0469a15fb8", "d896f77428", "068abef4eb", "ee7ecc3193", "c804babdc5", "c556c8829f"],
-    ["5213034adc", "4850bd7a63", "666c14ef3f", "df1550418c", "23ec225a19"],
-    ["8433d5fdcc", "a3342f79ef", "b5e9bd4ad2", "125ad8d189", "7035d2de83", "9355b2e767"]
+    [
+      "96e5ee8155",
+      "2248b7fd8b"
+    ],
+    [
+      "0469a15fb8",
+      "068abef4eb",
+      "2248b7fd8b",
+      "ee7ecc3193",
+      "c804babdc5",
+      "c556c8829f"
+    ],
+    [
+      "5213034adc",
+      "4850bd7a63",
+      "666c14ef3f",
+      "df1550418c",
+      "23ec225a19"
+    ],
+    [
+      "8433d5fdcc",
+      "a3342f79ef",
+      "b5e9bd4ad2",
+      "125ad8d189",
+      "7035d2de83",
+      "9355b2e767"
+    ]
   ],
   "acciones": [
     {
       "accion": "Publicar hoy, en web y redes, una cifra oficial única de fallecidos y desaparecidos.",
-      "porque": "Medios dan 74 o 75 fallecidos nacionales y, en Manabí, entre 12 y más de 20 desaparecidos.",
+      "porque": "Medios dan 64, 74 o 75 fallecidos nacionales; desaparecidos varían entre 12, 17 y más de 20.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["0469a15fb8", "068abef4eb", "ee7ecc3193", "c804babdc5", "c556c8829f"]
+      "fuentes": [
+        "0469a15fb8",
+        "068abef4eb",
+        "2248b7fd8b",
+        "ee7ecc3193",
+        "c804babdc5",
+        "c556c8829f"
+      ]
     },
     {
       "accion": "Vocería diaria de Carolina desde San Vicente: alertas emitidas, evacuaciones y riesgos que vienen.",
       "porque": "Comentarios culpan a la falta de prevención; la cobertura muestra a Noboa y la Vicepresidenta, no a la Secretaría.",
       "base_legal": "Art. 61 y 64.6",
-      "fuentes": ["2248b7fd8b", "9355b2e767", "87ade03ab5", "5213034adc"]
+      "fuentes": [
+        "2248b7fd8b",
+        "9355b2e767",
+        "87ade03ab5",
+        "5213034adc"
+      ]
     },
     {
       "accion": "Emitir con Inocar lineamientos a GAD de Manabí y Santa Elena por aguaje hasta el 26.",
       "porque": "Inocar prevé oleaje y aguaje hasta el 26 mientras Manabí y Santa Elena siguen sin clases presenciales.",
       "base_legal": "Art. 13, 23.4 y 62",
-      "fuentes": ["e91e176114", "8751246118", "74382f5179"]
+      "fuentes": [
+        "e91e176114",
+        "8751246118",
+        "74382f5179"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
       "explicacion": "Ecuavisa, Bloomberg Línea, Metro, El Telégrafo y La República muestran a Noboa con el bono para 57.000 familias, a la Vicepresidenta en Manta y a FF. AA. evacuando. La Secretaría casi no figura: oportunidad de mostrar su coordinación técnica.",
-      "ids": ["5213034adc", "4850bd7a63", "7e724f4ed8", "666c14ef3f", "a7fbb2ae99", "ac5c462333", "d40ea6d883", "87ade03ab5", "683a609674", "bc1b660fe1", "c3fff98e02", "54dad1c58c", "0fc23fdc1f", "78c9dfdc69", "5fd45ad928"]
+      "ids": [
+        "5213034adc",
+        "4850bd7a63",
+        "7e724f4ed8",
+        "666c14ef3f",
+        "a7fbb2ae99",
+        "ac5c462333",
+        "d40ea6d883",
+        "87ade03ab5",
+        "683a609674",
+        "bc1b660fe1",
+        "c3fff98e02",
+        "54dad1c58c",
+        "0fc23fdc1f",
+        "78c9dfdc69",
+        "5fd45ad928"
+      ]
     },
     {
       "titulo": "Manabí se ahoga y la prevención no llega",
       "explicacion": "Minuto y Margen (2.866 vistas), Amaru Salas y varios comentarios dicen que el desastre estaba previsto y no se limpiaron ríos ni se evacuó. Riesgo directo para la Secretaría: un comentario ya dice que la gestión de riesgos no existe.",
-      "ids": ["2248b7fd8b", "b64b94d46f", "8433d5fdcc", "a3342f79ef", "b5e9bd4ad2", "125ad8d189", "7035d2de83", "9355b2e767"]
+      "ids": [
+        "2248b7fd8b",
+        "b64b94d46f",
+        "8433d5fdcc",
+        "a3342f79ef",
+        "b5e9bd4ad2",
+        "125ad8d189",
+        "7035d2de83",
+        "9355b2e767"
+      ]
     },
     {
       "titulo": "El Gobierno no aparece y el país está abandonado",
       "explicacion": "Comentarios en Outsiders, RADAR 24-7, PrimeraPlanaEcu y Diario El Regional de Piura acusan ausencia e indolencia del Presidente y del Gobierno central. Apunta al Gobierno central; la Secretaría puede contrarrestarlo con presencia visible en territorio.",
-      "ids": ["46c58ac8ac", "62970081e5", "d848896eaf", "be255ea5d3", "82cdfa3f14", "19f6e70226", "0e32bc0b0b", "e659c4c0c6"]
+      "ids": [
+        "46c58ac8ac",
+        "62970081e5",
+        "d848896eaf",
+        "be255ea5d3",
+        "82cdfa3f14",
+        "19f6e70226",
+        "0e32bc0b0b",
+        "e659c4c0c6"
+      ]
     },
     {
       "titulo": "La solidaridad ciudadana se moviliza por Manabí",
       "explicacion": "Ecuavisa, Teleamazonas, El Telégrafo y Metro difunden centros de acopio; Shyare Andrade pide ayuda y Quito envía bomberos y brigadas. Oportunidad de ordenar y canalizar las donaciones.",
-      "ids": ["7b42a74ea4", "5b6a0e9949", "d3b155a8cc", "f44d14c8f9", "5487c2c944", "0ba1ed8d9b", "304d0afa81", "7e131cfd05", "377494c271"]
+      "ids": [
+        "7b42a74ea4",
+        "5b6a0e9949",
+        "d3b155a8cc",
+        "f44d14c8f9",
+        "5487c2c944",
+        "0ba1ed8d9b",
+        "304d0afa81",
+        "7e131cfd05",
+        "377494c271"
+      ]
     },
     {
       "titulo": "Hay que preparar la mochila de emergencia",
       "explicacion": "Una decena de videos de Jóvenes en Acción y otros usuarios muestran la mochila recomendada por la Secretaría; alcance bajo, tono positivo. Oportunidad de amplificarlos antes del aguaje.",
-      "ids": ["82cf50d404", "f476831926", "f9a8db123c", "b8a00cc3af", "fdd4cafd96", "49ff370dc9", "ca20c7daaf", "0c515940e8", "461a437938", "827f663022"]
+      "ids": [
+        "82cf50d404",
+        "f476831926",
+        "f9a8db123c",
+        "b8a00cc3af",
+        "fdd4cafd96",
+        "49ff370dc9",
+        "ca20c7daaf",
+        "0c515940e8",
+        "461a437938",
+        "827f663022"
+      ]
     }
   ],
   "rumores": [
     {
       "titulo": "Video viral de inundación que no es de Ecuador",
       "explicacion": "Un canal de YouTube advierte que circula un video atribuido a las inundaciones de Ecuador que no corresponde al país. Respuesta sugerida: difundir solo imágenes y cifras oficiales verificadas (arts. 61 y 72).",
-      "ids": ["46309df524"]
+      "ids": [
+        "46309df524"
+      ]
     }
   ],
   "hitos": []
