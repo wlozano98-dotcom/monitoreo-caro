@@ -2,7 +2,7 @@
   "vinetas": [
     "Cifras dispersas: SNGR 74 fallecidos y 17 desaparecidos; Infobae y Prensa Latina 75; impactados entre 265.039 y 306 mil.",
     "Medios positivos suben de 29 a 37: Noboa en Milagro, 100 máquinas en Manabí, USD 700.000 de China.",
-    "Sin datos de X ni TikTok; en YouTube críticas bajan de 32 a 19, Ingobernables (933 vistas) acusa abandono.",
+    "Sin datos de X ni TikTok; en YouTube críticas bajan de 32 a 19; videos de abandono en Manabí apuntan a Noboa.",
     "Tregua corta: lluvias vuelven el lunes (Lazaro Batule), Inocar alerta aguaje 22-26 dic; El Diario Ecuador: 28 ríos desbordados."
   ],
   "fuentes_vinetas": [
@@ -181,14 +181,5 @@
     }
   ],
   "rumores": [],
-  "hitos": [
-    {
-      "dia": "2026-12-20",
-      "titulo": "Hallan sin vida a policía tras deslave en Bolívar",
-      "ids": [
-        "b440b56577",
-        "b694398003"
-      ]
-    }
-  ]
+  "hitos": []
 }
