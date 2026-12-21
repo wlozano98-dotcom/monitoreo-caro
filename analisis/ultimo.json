@@ -1,230 +1,81 @@
 {
   "vinetas": [
-    "Carolina Lozano en France 24: 85 fallecidos y 300.000 afectados; otros medios aún publican 74, 75 o 95 con Perú.",
-    "Medios críticos suben de 2 a 4: Radio Pichincha editorializa respuesta 'tardía'; France 24 cuestiona medidas de Noboa.",
-    "En YouTube, Ingobernables, Lucha de clases y Mr. Andrés acusan abandono en Manabí; piezas críticas bajan de 25 a 20.",
-    "Noboa, Reimberg y la Vicepresidencia encabezan donaciones (acopio en 23 provincias); en esas notas no figura la SNGR."
+    "Noboa responsabiliza a municipios y prefecturas por falta de planes de contingencia; Ecuavisa, Metro, El Universo y Teleamazonas lo difunden.",
+    "Carolina en France 24 (6.163 vistas): 85 muertos y 300.000 afectados; Ecuavisa y manabinoticias publican 157 mil afectados.",
+    "En YouTube las críticas siguen estables (22 frente a 21) y apuntan a Noboa, no a la SNGR.",
+    "Inamhi e Inocar alertan lluvias hasta el 25 y aguaje del 23 al 26 en Guayaquil; Manabí, fuerte desde martes."
   ],
   "fuentes_vinetas": [
-    [
-      "85d1630d8b",
-      "556293615e",
-      "535516fe78",
-      "089dc60321",
-      "81c7dfa7f3",
-      "a4ea55a497"
-    ],
-    [
-      "c14cd3d278",
-      "10e5f8e87e",
-      "4a8ca23ecb",
-      "bf75f56379"
-    ],
-    [
-      "20e6d71be2",
-      "0b4de93a80",
-      "60066a0a9f",
-      "976fd4777b"
-    ],
-    [
-      "4341c4ce7c",
-      "9146b625a9",
-      "498bc7def3",
-      "f6817d968f"
-    ]
+    ["d321dd0971", "91203834cf", "2f129cc7d4", "068dbf7a29", "2cd6107526"],
+    ["85d1630d8b", "556293615e", "b39dcbb8fc", "caa75ef613"],
+    ["976fd4777b", "0b4de93a80", "4a8ca23ecb"],
+    ["3b6dcce98c", "5761dcd3b9", "154d0710d4", "f95a48aa2f"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy en web y redes un parte único SNGR con hora de corte",
-      "porque": "Medios publican 74, 75, 85 y 95 muertos; damnificados figuran como 143 mil, 150 mil o 200 mil.",
+      "accion": "Lanzar con Inamhi e Inocar un aviso único de Navidad para Costa y Guayaquil.",
+      "porque": "Alerta de lluvias hasta el 25, aguaje del 23 al 26 en Guayaquil y lluvias fuertes en Manabí desde el martes 22.",
+      "base_legal": "Art. 61 y 64.6",
+      "fuentes": ["3b6dcce98c", "5761dcd3b9", "154d0710d4", "f95a48aa2f", "174149dd17"]
+    },
+    {
+      "accion": "Publicar parte diario único: afectados y damnificados separados, por provincia y cantón.",
+      "porque": "Circulan 307.000 afectados (El Comercio), 157 mil afectados (Ecuavisa) y 150.000 damnificados (El Telégrafo) como si fueran lo mismo.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "85d1630d8b",
-        "089dc60321",
-        "81c7dfa7f3",
-        "a4ea55a497",
-        "7c5294e8c4",
-        "3e12ac3b9a",
-        "33f11ebc42"
-      ]
+      "fuentes": ["91f4d0908b", "b39dcbb8fc", "24caf9a8ae", "18db1daa72"]
     },
     {
-      "accion": "Difundir con Inamhi e Inocar mensaje preventivo para Guayas por aguaje y lluvias",
-      "porque": "Inocar prevé aguaje del 22 al 26 de diciembre e Inamhi tormentas hasta Navidad; Guayas concentra 60,71 % de reportes de desborde.",
-      "base_legal": "Art. 61, 62 y 64.6",
-      "fuentes": [
-        "b2984a9007",
-        "5761dcd3b9",
-        "cdf9be8216",
-        "cd43c2ece4"
-      ]
-    },
-    {
-      "accion": "Emitir lineamiento de donaciones: necesidades por cantón y reporte público de lo recibido",
-      "porque": "El Gobierno abrió acopio en 23 provincias; comentarios en Ingobernables afirman que el dinero se desvía o se gasta en pauta.",
-      "base_legal": "Art. 14 y 73",
-      "fuentes": [
-        "4341c4ce7c",
-        "86fb45e2c1",
-        "6a0824fedf",
-        "d223d17438",
-        "1cfea6c98b"
-      ]
+      "accion": "Publicar lineamientos emitidos y estado de planes de contingencia de cada GAD costero.",
+      "porque": "Noboa culpó a municipios y prefecturas por falta de planes; la discusión puede girar hacia la Secretaría, rectora del sistema.",
+      "base_legal": "Art. 23.4, 13, 72 y 73",
+      "fuentes": ["d321dd0971", "91203834cf", "2f129cc7d4", "2cd6107526"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, Metro, Ecuavisa, Vistazo e Infobae difunden a Noboa en Milagro, Santa Elena, Manta y Bahía con kits, 100 máquinas, medicamentos y un plan de vivienda. La SNGR aparece poco (Metro: médicos, rescatistas y nuevo alojamiento en Manabí): oportunidad de mostrar su coordinación.",
-      "ids": [
-        "a1bc1c7f68",
-        "81c7dfa7f3",
-        "92a1c82cfa",
-        "e6cbc1d7b2",
-        "92c605e4f7",
-        "dd005cf1e0",
-        "9d811633eb",
-        "eb1b98eb46",
-        "754180d199",
-        "22dbab326c",
-        "72014bbe38",
-        "a55e23580a",
-        "a6b2c71246",
-        "79405b0bad",
-        "e3e32b52ed",
-        "cb1374c03d",
-        "3a0598c490",
-        "8a2b5db7d9",
-        "32d2e2e4bd",
-        "71fd1bd9ea",
-        "207ecbd4cf",
-        "19efdb32b2",
-        "ba34178c36",
-        "506e8966b8",
-        "bdf519f9c4",
-        "f2f207102d",
-        "1f5566d8b6",
-        "d3db6ee3e8"
-      ]
-    },
-    {
-      "titulo": "La solidaridad ciudadana se moviliza por Manabí",
-      "explicacion": "Diario Extra, El Diario, La Hora y El Mercurio difunden acopios de Bomberos, Quito, Tungurahua, Cuenca y la ULEAM y cocinas comunitarias; desde el domingo el Gobierno y la Vicepresidencia encabezan la campaña. Oportunidad de que la SNGR ordene qué se necesita y dónde.",
-      "ids": [
-        "36f4c38969",
-        "35ebd2a0ef",
-        "4bc03e6319",
-        "b6e0e91a07",
-        "172e8781eb",
-        "2cf32a6d57",
-        "fd08c2f47d",
-        "1e4df18761",
-        "c26953c851",
-        "f10b03eb1f",
-        "27ecd68ef8",
-        "ca9ef94d95",
-        "88c97c980d",
-        "d4403eedbb",
-        "68106cfb74",
-        "e31eb12baf",
-        "86fb45e2c1",
-        "4341c4ce7c",
-        "23831569ac",
-        "6a0824fedf",
-        "f6817d968f",
-        "9146b625a9",
-        "ad9eace885",
-        "498bc7def3",
-        "27b2112ae3",
-        "c1b5252fd2",
-        "b88901784e",
-        "ebcbdbf0da"
-      ]
-    },
-    {
-      "titulo": "El Gobierno no aparece y el país está abandonado",
-      "explicacion": "Videos de Ingobernables, Lucha de clases y Mr. Andrés (cerca de mil vistas cada uno) y comentarios acusan a Noboa de ausencia o de fiestas; El Diario contó que estuvo unos 30 minutos en un albergue de Manta sin recorrer zonas inundadas. Apunta al Gobierno central; la Secretaría puede responder con datos de atención por cantón.",
-      "ids": [
-        "976fd4777b",
-        "0b4de93a80",
-        "20e6d71be2",
-        "60066a0a9f",
-        "bf75f56379",
-        "1f8ecaeafe",
-        "20109ea56f",
-        "24b883a26c",
-        "0e9b7ceefc",
-        "3b3372c86c",
-        "993b64b089",
-        "663cc1e208",
-        "8755468315",
-        "d19e2f956a",
-        "a5065f3acb",
-        "ce87ec31fa",
-        "4015a5a8e7"
-      ]
-    },
-    {
-      "titulo": "Manabí se ahoga y la prevención no llega",
-      "explicacion": "El editorial de Radio Pichincha habla de una respuesta tardía y poco articulada pese a la alerta roja desde agosto; France 24 y Yahoo explican por qué se critican las medidas de Noboa y Metro pregunta por qué San Vicente sufrió dos aluviones en 13 días. Riesgo directo para la Secretaría, rectora de la gestión de riesgos.",
-      "ids": [
-        "c14cd3d278",
-        "10e5f8e87e",
-        "4a8ca23ecb",
-        "4d6dea2c3c",
-        "e230a692bc",
-        "53b6fcd327"
-      ]
+      "explicacion": "El Universo, Metro, Ecuavisa, Ecuador 221 y Diario Extra difunden a Noboa en Milagro, Santa Elena y Manabí con kits, bonos, vivienda y la frase 'no puede haber un límite presupuestario'. La Hora atribuye a la Secretaría 2.614 kits entregados en Manabí: oportunidad de mostrar su papel con datos.",
+      "ids": ["232d5f60ce", "afc41ea77c", "32c0b55adc", "799f7919d5", "2f139fbaf9", "4556ca4373", "7f85cad97e", "5288e7daf3", "f9cf58b7f3", "3624930b09", "a10a639286", "dd005cf1e0", "eb1b98eb46", "22dbab326c", "72014bbe38", "a55e23580a", "9d811633eb", "a6b2c71246", "e3e32b52ed", "71fd1bd9ea", "79405b0bad", "a1bc1c7f68", "949e126e03"]
     },
     {
       "titulo": "Culpan a alcaldes y prefectos de no prepararse",
-      "explicacion": "Comentarios en YouTube preguntan qué hacen alcaldes y prefectos, recuerdan que les advirtieron hace meses y piden demandar al prefecto; alcance bajo pero se repite. Apunta a los GAD; la Secretaría puede recordar con datos qué lineamientos emitió y qué toca a cada nivel.",
-      "ids": [
-        "e65ffd6baa",
-        "72fb7408f3",
-        "5b624d876f",
-        "8d0b13fb17"
-      ]
+      "explicacion": "Ahora lo empuja el propio Presidente: Ecuavisa, Metro, El Universo y Teleamazonas recogen que muchos planes de contingencia debían venir de municipios y prefecturas; comentarios en YouTube ya lo decían. Apunta a los GAD, pero la Secretaría, que emite los lineamientos, puede quedar en medio si no muestra qué pidió y a quién.",
+      "ids": ["d321dd0971", "91203834cf", "2f129cc7d4", "068dbf7a29", "2cd6107526", "5b624d876f", "72fb7408f3", "e65ffd6baa", "8d0b13fb17"]
+    },
+    {
+      "titulo": "El Gobierno no aparece y el país está abandonado",
+      "explicacion": "Videos de Mr. Andrés (981 vistas) y Lucha de clases (814 vistas) y comentarios en YouTube acusan a Noboa de ausencia, fotos o fiestas; uno pregunta por militares y defensa civil. Apunta al Gobierno central; la Secretaría puede responder con atención verificable por cantón.",
+      "ids": ["976fd4777b", "0b4de93a80", "1f8ecaeafe", "20109ea56f", "24b883a26c", "0e9b7ceefc", "3b3372c86c", "a87f1ae765", "1cccee3f48", "8755468315", "993b64b089", "d19e2f956a", "a5065f3acb"]
+    },
+    {
+      "titulo": "Manabí se ahoga y la prevención no llega",
+      "explicacion": "El editorial de Radio Pichincha habla de respuesta tardía y poco articulada pese a la alerta roja desde agosto; France 24 y Yahoo explican por qué se critican las medidas de Noboa y Metro pregunta por qué San Vicente sufrió dos aluviones en 13 días. Riesgo directo para la Secretaría, rectora de la prevención.",
+      "ids": ["c14cd3d278", "4a8ca23ecb", "10e5f8e87e", "4d6dea2c3c", "e230a692bc", "9a35919cc1", "2abbf44570"]
+    },
+    {
+      "titulo": "La solidaridad ciudadana se moviliza por Manabí",
+      "explicacion": "Metro, El Diario, Extra y El Mercurio cuentan voluntarios, acopios y campañas como la de Mara Topic; el Presidente, el ministro Reimberg y la Vicepresidencia con el Comité Empresarial convocan a donar. Oportunidad de que la Secretaría diga qué se necesita y dónde, para que la ayuda no se acumule mal.",
+      "ids": ["f94ae7a728", "35ebd2a0ef", "36f4c38969", "4bc03e6319", "46d3033be5", "659b105fb7", "063f337b6a", "4341c4ce7c", "23831569ac", "6a0824fedf", "f6817d968f", "e31eb12baf", "68106cfb74", "86fb45e2c1", "498bc7def3", "c1b5252fd2", "b88901784e", "ebcbdbf0da", "d4403eedbb", "ad9eace885"]
     },
     {
       "titulo": "Llega ayuda internacional a Ecuador",
-      "explicacion": "Confirmado, Forbes y Ecuador 221 reportan USD 700.000 de China, cooperación no reembolsable y la confirmación de Cancillería; Perú y Venezuela expresan solidaridad. Oportunidad de rendir cuentas sobre el uso de esa ayuda.",
-      "ids": [
-        "bb90f0e95c",
-        "392f0749a2",
-        "ae5629fa1e",
-        "273cfdf093",
-        "24cac0c09d",
-        "2399132369",
-        "4f72e03d13",
-        "31f06da09a",
-        "1ce6b71eaf",
-        "76bff0ebe3",
-        "d8bc5ce0ef",
-        "5308c01963"
-      ]
+      "explicacion": "Teleamazonas y Metro informan que Ecuador prepara la solicitud formal de ayuda humanitaria internacional; Venezuela y Emiratos expresan solidaridad. Si el Presidente la pide, la Secretaría la coordina con Cancillería y debe rendir cuentas de su uso.",
+      "ids": ["22cc68baa9", "5a368abf92", "24cac0c09d", "273cfdf093", "442eae970d", "d396e3886f", "5c28ef72ef", "1ce6b71eaf"]
     }
   ],
-  "rumores": [],
-  "hitos": [
+  "rumores": [
     {
-      "dia": "2026-12-20",
-      "titulo": "Balance oficial sube a 85 fallecidos",
-      "ids": [
-        "85d1630d8b",
-        "556293615e",
-        "997b70c185",
-        "9cd54cddc3"
-      ]
+      "titulo": "Recortaron el presupuesto de Gestión de Riesgos",
+      "explicacion": "Un video de Gregori Ecuador en YouTube habla de 'recortes' a Gestión de Riesgos frente a gastos de campaña, sin fuente ni cifras; no hay datos de su alcance. Respuesta sugerida: publicar el presupuesto y la ejecución de la Secretaría en la emergencia (arts. 72 y 73).",
+      "ids": ["af58a7ae07"]
     },
     {
-      "dia": "2026-12-19",
-      "titulo": "COE Nacional aprueba nueve resoluciones por lluvias",
-      "ids": [
-        "26c754795b",
-        "5cb7ffea35",
-        "8f85359cbd"
-      ]
+      "titulo": "Las lluvias las provoca HAARP, no El Niño",
+      "explicacion": "Comentarios sueltos en YouTube, de alcance bajo, atribuyen las inundaciones a un 'arma HAARP'. Puede restar crédito a las alertas; respuesta: información técnica clara del Inamhi y la Secretaría (art. 61), sin amplificarlo.",
+      "ids": ["b538f476d0", "21c4ed007f"]
     }
+  ],
+  "hitos": [
+    {"dia": "2026-12-21", "titulo": "Noboa culpa a municipios por planes de contingencia", "ids": ["d321dd0971", "91203834cf", "2f129cc7d4"]}
   ]
 }
