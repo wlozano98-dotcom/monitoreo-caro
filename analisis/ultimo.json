@@ -1,85 +1,195 @@
 {
   "vinetas": [
-    "Balance SNGR: 86 fallecidos y más de 310.000 afectados; EFE, Primicias e Infobae lo replican, pero circulan cifras viejas (74, 75).",
+    "Datos solo hasta las 11:12; sin la tarde. Balance oficial: 86 fallecidos y 310.000 afectados (EFE, Primicias, Infobae).",
     "Críticas en YouTube suben de 21 a 27 piezas; Sin Corbata (13.678 vistas) y Hechos Ecuador (3.985) culpan a Noboa.",
-    "Video de Nelson Salazar (1.012 vistas, 220 interacciones) dice que Noboa quitó fondos a Riesgos; ninguna pieza lo confirma.",
-    "Aguaje y oleaje hasta el 26 y lluvias fuertes en Nochebuena; San Vicente, Manta y Puerto López vuelven a inundarse."
+    "Video de Nelson Salazar (220 interacciones) dice que Noboa quitó fondos a Riesgos; ninguna pieza trae el dato oficial.",
+    "SNGR: 18 ríos desbordados y 29 subiendo; Inocar prevé aguaje del 22 al 24 y La Hora, lluvias en Nochebuena."
   ],
   "fuentes_vinetas": [
-    ["aa25224973", "d4f03fd35b", "979010a5ac", "9fea37d886", "57956b2e86", "952c4a268f", "df35d1dc1f", "ac2efe8a98"],
-    ["aa9ca43459", "95fefb6e2e"],
-    ["af659c2d34"],
-    ["51073dc7ed", "f9471e4646", "327006d30d", "53794e097f", "bc47baaeb6", "f00bcf2ea0", "5ab4cf933f"]
+    [
+      "aa25224973",
+      "979010a5ac",
+      "9fea37d886",
+      "57956b2e86",
+      "1671964245"
+    ],
+    [
+      "aa9ca43459",
+      "95fefb6e2e"
+    ],
+    [
+      "af659c2d34"
+    ],
+    [
+      "85111a1d4a",
+      "c1db389950",
+      "ae11100844",
+      "327006d30d",
+      "2a3aa548a8",
+      "53794e097f"
+    ]
   ],
   "acciones": [
     {
       "accion": "Publicar hoy en web y redes los recursos asignados y ejecutados por Riesgos.",
       "porque": "Video con 1.012 vistas y 220 interacciones afirma que Noboa quitó fondos a Gestión de Riesgos; ninguna pieza trae el dato oficial.",
       "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["af659c2d34"]
+      "fuentes": [
+        "af659c2d34"
+      ]
     },
     {
-      "accion": "Emitir con Inamhi e Inocar boletín costero diario en medios hasta el 26.",
-      "porque": "Inocar alerta aguaje y oleaje máximo; La Hora prevé lluvias fuertes en Nochebuena; 44 cantones en alerta roja; San Vicente se reinunda.",
+      "accion": "Emitir con Inamhi e Inocar boletín costero diario en medios hasta Navidad.",
+      "porque": "Inocar alerta aguaje y oleaje del 22 al 24; La Hora prevé lluvias fuertes en Nochebuena; San Vicente vuelve a inundarse.",
       "base_legal": "Art. 61, 62 y 64.6",
-      "fuentes": ["327006d30d", "51073dc7ed", "53794e097f", "498edd1731", "bc47baaeb6"]
+      "fuentes": [
+        "327006d30d",
+        "2a3aa548a8",
+        "53794e097f",
+        "bc47baaeb6"
+      ]
     },
     {
-      "accion": "Emitir lineamientos de registro y albergue para desplazados costeños en Quito, con MIES.",
-      "porque": "Primicias reporta 33.000 desplazados en Quito; El Comercio: Quito activa albergues; La Hora: se prepara para recibir familias.",
-      "base_legal": "Art. 13, 14 y 68",
-      "fuentes": ["9585e50956", "9b82393026", "04030c07ae"]
+      "accion": "Publicar lista oficial de necesidades y centros de acopio para Manabí en web y medios.",
+      "porque": "Cáritas, Municipio de Quito, Lasso, Machala y empresarios recogen ayuda por su cuenta; Primicias publica dónde donar sin guía oficial.",
+      "base_legal": "Art. 14 y 61",
+      "fuentes": [
+        "00fafd916f",
+        "59ec3c3072",
+        "f84f1146bf",
+        "5b1a692d64",
+        "2b08e20b46",
+        "03d190157f"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno no aparece y el país está abandonado",
       "explicacion": "Lo empujan Sin Corbata (13.678 vistas), Hechos Ecuador (3.985) y comentarios bajo BBC Mundo y DNews; un video de Nelson Salazar suma un supuesto recorte a Gestión de Riesgos, lo que ya toca directo a la Secretaría.",
-      "ids": ["aa9ca43459", "95fefb6e2e", "af659c2d34", "d61863e4d8", "e5e68f31ad", "3161d468c1", "12434ee806", "30872f0158", "d1efc1abe3", "8d95cf6a7c", "2bea5c9917", "18670952af", "e0a8e7f77c", "75db4507b2", "00b2c7efcb"]
+      "ids": [
+        "aa9ca43459",
+        "95fefb6e2e",
+        "af659c2d34",
+        "d61863e4d8",
+        "e5e68f31ad",
+        "3161d468c1",
+        "12434ee806",
+        "30872f0158",
+        "d1efc1abe3",
+        "8d95cf6a7c",
+        "2bea5c9917",
+        "18670952af",
+        "e0a8e7f77c",
+        "75db4507b2",
+        "00b2c7efcb"
+      ]
     },
     {
       "titulo": "Manabí se ahoga y la prevención no llega",
       "explicacion": "Un experto en Radio Pichincha dice que los pronósticos no se tradujeron en prevención y comentarios en YouTube repiten que se sabía; San Vicente y Puerto López se inundan dos veces en 13 días. Riesgo directo para la Secretaría como rectora de la prevención.",
-      "ids": ["50f22a3365", "c944586e82", "834e97ce28", "b797913a3d", "8443095a1d", "33ede130a5", "90ccfb58b9", "bc47baaeb6", "f00bcf2ea0", "5ab4cf933f", "410ec4719f", "42a1a43000", "f31c08401b"]
+      "ids": [
+        "50f22a3365",
+        "c944586e82",
+        "834e97ce28",
+        "b797913a3d",
+        "8443095a1d",
+        "33ede130a5",
+        "90ccfb58b9",
+        "bc47baaeb6",
+        "f00bcf2ea0",
+        "5ab4cf933f",
+        "410ec4719f",
+        "42a1a43000",
+        "f31c08401b"
+      ]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
       "explicacion": "El Telégrafo, FM Mundo, Teleamazonas y El Universo difunden los 616,8 millones a los GAD, pero Radio Pichincha recalca que son cuotas atrasadas de octubre y noviembre; también circulan medicinas, reubicación y bonos. La Secretaría casi no aparece en ese relato.",
-      "ids": ["e6f1436602", "3e4cca711d", "61497cbe4a", "d1c8336aee", "0d2dbf2baa", "97227a2bb0", "526c6ead7e", "1f46e208ed", "7c50f65557", "d95089986c", "acfac84265", "7cfccf2dee", "ce7cf75eda", "d26d11c1f9", "6ea51501de"]
+      "ids": [
+        "e6f1436602",
+        "3e4cca711d",
+        "61497cbe4a",
+        "d1c8336aee",
+        "0d2dbf2baa",
+        "97227a2bb0",
+        "526c6ead7e",
+        "1f46e208ed",
+        "7c50f65557",
+        "d95089986c",
+        "acfac84265",
+        "7cfccf2dee",
+        "ce7cf75eda",
+        "d26d11c1f9",
+        "6ea51501de"
+      ]
     },
     {
       "titulo": "La solidaridad ciudadana se moviliza por Manabí",
       "explicacion": "El Municipio de Quito envía 3.700 kits y rescatistas, Lasso entrega ayuda, Cáritas, el Colegio de Médicos de Tungurahua, Machala y empresarios recogen donaciones. Oportunidad de que la Secretaría diga qué se necesita y dónde.",
-      "ids": ["a132af6174", "edc345a1a9", "59ec3c3072", "f84f1146bf", "d6d25cd8f4", "00fafd916f", "bad7e9a1f1", "5b1a692d64", "03d190157f", "2b08e20b46", "bf64764b27", "2fcc6fcfde"]
+      "ids": [
+        "a132af6174",
+        "edc345a1a9",
+        "59ec3c3072",
+        "f84f1146bf",
+        "d6d25cd8f4",
+        "00fafd916f",
+        "bad7e9a1f1",
+        "5b1a692d64",
+        "03d190157f",
+        "2b08e20b46",
+        "bf64764b27",
+        "2fcc6fcfde"
+      ]
     },
     {
       "titulo": "Falta maquinaria y el lodo sigue",
       "explicacion": "El ministro Luque dice que la limpieza de Manta tardará más de una semana y pide más maquinaria; Primicias y El Comercio muestran San Vicente con lodo y problemas de drenaje. Apunta al Gobierno central y al municipio de Manta.",
-      "ids": ["c03aea4f6f", "4e45be761d", "c4219268ab", "192b906839", "d18b4a8943", "0cac965a02", "5292eb388c"]
+      "ids": [
+        "c03aea4f6f",
+        "4e45be761d",
+        "c4219268ab",
+        "192b906839",
+        "d18b4a8943",
+        "0cac965a02",
+        "5292eb388c"
+      ]
     },
     {
       "titulo": "Culpan a alcaldes y prefectos de no prepararse",
       "explicacion": "Lo empuja Noboa al cuestionar a municipios y prefecturas; Luque critica al municipio de Manta por el río y comentarios culpan a la prefectura de Manabí. Quito y la Prefectura de Pichincha responden con cifras de inversión. La Secretaría, que emite lineamientos, puede quedar en medio.",
-      "ids": ["ee87ac5186", "e931733504", "63299cf12f", "c5d7ad88a8", "3205a9e913", "328193b027", "d281e84114", "76687f0b5e", "dc99c7f7b7"]
+      "ids": [
+        "ee87ac5186",
+        "e931733504",
+        "63299cf12f",
+        "c5d7ad88a8",
+        "3205a9e913",
+        "328193b027",
+        "d281e84114",
+        "76687f0b5e",
+        "dc99c7f7b7"
+      ]
     }
   ],
   "rumores": [
     {
       "titulo": "Noboa en una boda durante la emergencia",
       "explicacion": "Ecuador Chequea verificó que el video de Noboa en una boda es de 2021, pero comentarios en YouTube siguen hablando de un helicóptero militar a una boda. Respuesta: información oficial clara sobre la presencia del Estado en territorio (arts. 61 y 72).",
-      "ids": ["c562d0d2f8", "d1efc1abe3", "18670952af", "e0a8e7f77c"]
+      "ids": [
+        "c562d0d2f8",
+        "d1efc1abe3",
+        "18670952af",
+        "e0a8e7f77c"
+      ]
     },
     {
       "titulo": "Dicen que Noboa quitó fondos a Gestión de Riesgos",
       "explicacion": "Un video con 1.012 vistas lo afirma y ninguna pieza trae una fuente que lo confirme o desmienta. Respuesta: publicar las cifras oficiales de recursos de la Secretaría (arts. 61, 72 y 73).",
-      "ids": ["af659c2d34"]
+      "ids": [
+        "af659c2d34"
+      ]
     }
   ],
-  "hitos": [
-    {
-      "dia": "2026-12-21",
-      "titulo": "Gobierno transfiere 616,8 millones a los GAD",
-      "ids": ["d1c8336aee", "0d2dbf2baa", "61497cbe4a"]
-    }
-  ]
+  "hitos": []
 }
