@@ -1,81 +1,79 @@
 {
   "vinetas": [
-    "Viene más: advertencia 94 del Inamhi hasta el 25 y aguaje en Navidad; hoy se inundó Puerto López.",
-    "Medios repiten los 85 fallecidos de la SNGR, pero algunos aún dicen 74 o 75 y llaman damnificados a los afectados.",
-    "Noboa culpa a municipios y prefecturas por los planes de contingencia (Ecuavisa, Metro, El Universo, Teleamazonas); la SNGR, que emite lineamientos, queda expuesta.",
-    "En YouTube, comentarios al video de BBC Mundo (14.881 vistas) critican a Noboa por una boda en helicóptero y falta de prevención."
+    "Cifras dispersas: EFE e Infobae dicen 86 muertos y 310.000 impactados; otros medios repiten 85 y 308.000.",
+    "Inocar y COE advierten aguaje y lluvias del 22 al 24; 44 cantones en alerta roja; Puerto López volvió a inundarse.",
+    "En Radio Pichincha un experto dice que los pronósticos no se tradujeron en prevención; comentarios en YouTube repiten el reclamo.",
+    "En YouTube, Sin Corbata (13.678 vistas) culpa a Noboa; Gregori Ecuador (1.767 vistas) afirma que recortan a Gestión de Riesgos."
   ],
   "fuentes_vinetas": [
-    ["c5602043b2", "1fc1a2760a", "f95a48aa2f", "76f3eb4bef", "4c1fe810ad", "f497c29147"],
-    ["cfee0fe3ce", "384e61ae60", "8f073f6169", "6214124f49", "ac2efe8a98", "df35d1dc1f", "0102c0518d"],
-    ["ee87ac5186", "d321dd0971", "91203834cf", "2f129cc7d4", "068d1aeeba"],
-    ["1b8212da01", "e0a8e7f77c", "18670952af", "834e97ce28", "30872f0158"]
+    ["979010a5ac", "57956b2e86", "36960a902b", "999a1f8858"],
+    ["327006d30d", "0eb4cb769e", "498edd1731", "410ec4719f", "5ab4cf933f"],
+    ["50f22a3365", "834e97ce28", "c944586e82", "33ede130a5"],
+    ["aa9ca43459", "af58a7ae07"]
   ],
   "acciones": [
     {
-      "accion": "Difundir con Inamhi e Inocar un boletín por cantón sobre lluvia, aguaje y feriado.",
-      "porque": "La advertencia 94 rige hasta el viernes 25, Inocar advierte inundaciones costeras por aguaje y Puerto López volvió a inundarse este lunes.",
-      "base_legal": "Art. 61, 62 y 64.6",
-      "fuentes": ["c5602043b2", "4bd6c6a105", "f95a48aa2f", "76f3eb4bef", "4c1fe810ad", "a8e2f95b86"]
-    },
-    {
-      "accion": "Publicar hoy tabla oficial por provincia: fallecidos, impactados, afectados y damnificados, con definiciones.",
-      "porque": "El Universo y FM Mundo llaman damnificados a más de 150.000 afectados; Promar TV y televen aún citan 74 y 75 fallecidos.",
+      "accion": "Publicar hoy un balance oficial único de fallecidos e impactados, con hora, en redes",
+      "porque": "EFE e Infobae dan 86 muertos y 310.000 impactados; ADNPais, 85 y 308.000; RTP Ecuador habla de 157 mil afectados.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["8f073f6169", "6214124f49", "384e61ae60", "0ebbcf84ee", "ac2efe8a98", "df35d1dc1f"]
+      "fuentes": ["979010a5ac", "57956b2e86", "36960a902b", "0653c209b7"]
     },
     {
-      "accion": "Publicar estado de planes de contingencia por GAD y ofrecer apoyo técnico subsidiario.",
-      "porque": "Noboa dijo que muchos planes debían venir de municipios; Ecuavisa, Metro y El Universo lo difunden y la SNGR emite esos lineamientos.",
-      "base_legal": "Art. 21.4, 23.4 y 72",
-      "fuentes": ["2f129cc7d4", "ee87ac5186", "91203834cf", "d321dd0971"]
+      "accion": "Difundir con Inocar e Inamhi un aviso único de aguaje y lluvias para la Costa",
+      "porque": "Inocar alerta aguaje máximo del 22 al 24; el COE advierte marea alta con lluvias; 44 cantones en alerta roja.",
+      "base_legal": "Art. 61, 62 y 64.6",
+      "fuentes": ["327006d30d", "0eb4cb769e", "e2f66dc4b9", "498edd1731"]
+    },
+    {
+      "accion": "Publicar en la web presupuesto, kits y lineamientos entregados desde la alerta roja",
+      "porque": "Radio Pichincha cuestiona la prevención; Gregori Ecuador afirma recortes a Gestión de Riesgos; La Hora reporta 2.614 kits en Manabí.",
+      "base_legal": "Art. 73 y 76.1",
+      "fuentes": ["50f22a3365", "af58a7ae07", "949e126e03"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Teleamazonas, TC, El Comercio, Extra y Ecuador 221 difunden a Noboa con bonos, kits, reubicación y 'no puede haber un límite presupuestario'; La Hora atribuye a la Secretaría 2.614 kits en Manabí. Oportunidad de mostrar el papel de la Secretaría con datos.",
-      "ids": ["7cfccf2dee", "232d5f60ce", "afc41ea77c", "32c0b55adc", "799f7919d5", "2f139fbaf9", "769f0f2ea0", "4556ca4373", "7f85cad97e", "5288e7daf3", "6ea51501de", "949e126e03", "f9cf58b7f3", "2ebe85f96f", "ce7cf75eda", "9dce159de1", "1e8fb716b5", "069e2b8893", "acfac84265", "9bd1551cab", "4641c26de7", "a10a639286", "38be6b8260"]
+      "explicacion": "Teleamazonas, El Universo y El Comercio difunden 616,8 millones a los GAD (El Universo aclara que son cuotas de octubre y noviembre) y 19,7 millones de medicinas; La Hora atribuye a la Secretaría 2.614 kits en Manabí. Oportunidad de mostrar con datos el papel de la Secretaría.",
+      "ids": ["7cfccf2dee", "61497cbe4a", "d1c8336aee", "97227a2bb0", "1f46e208ed", "7c50f65557", "acfac84265", "769f0f2ea0", "949e126e03", "c3a91b2714", "6ea51501de", "d26d11c1f9", "ce7cf75eda", "2ebe85f96f"]
     },
     {
       "titulo": "La solidaridad ciudadana se moviliza por Manabí",
-      "explicacion": "Noboa llama a donar (La República, Nexo Digital, 916 vistas); Mara Topic, el Colegio de Médicos de Tungurahua, Riobamba y Lasso recogen ayuda y Extra publica dónde donar. Oportunidad de que la Secretaría diga qué se necesita y dónde.",
-      "ids": ["659b105fb7", "063f337b6a", "937c3a04d7", "a493f95538", "f94ae7a728", "bad7e9a1f1", "36ae8c3b70", "62aeb9804f", "d6d25cd8f4", "46d3033be5", "36f4c38969", "82b60d0190", "b16f3febc0", "e779400163"]
+      "explicacion": "Cáritas, Guillermo Lasso (Vistazo, La República), el Colegio de Médicos de Tungurahua y Machala recogen ayuda; Primicias y Extra publican dónde donar. Oportunidad de que la Secretaría diga qué se necesita y dónde.",
+      "ids": ["00fafd916f", "5b1a692d64", "03d190157f", "62aeb9804f", "f84f1146bf", "d6d25cd8f4", "bad7e9a1f1", "ee4116ee42"]
     },
     {
       "titulo": "El Gobierno no aparece y el país está abandonado",
-      "explicacion": "Comentarios bajo videos de BBC Mundo, DNews y France 24 acusan a Noboa de pasear en helicóptero y no ejecutar; Santiago Cabrera Hanna (968 vistas) habla de improvisación y La Jornada de incapacidad. Apunta al Gobierno central; la Secretaría puede responder con atención verificable por cantón.",
-      "ids": ["e0a8e7f77c", "18670952af", "30872f0158", "12434ee806", "77b899aa2a", "d2003d12ca", "b71e139971", "a87f1ae765", "1cccee3f48", "3161d468c1", "0bf43e0781", "993b64b089", "4f9e89a152", "2bea5c9917", "c2038ca376"]
-    },
-    {
-      "titulo": "Culpan a alcaldes y prefectos de no prepararse",
-      "explicacion": "Lo empuja el Presidente: Ecuavisa, Metro, El Universo y Teleamazonas recogen que muchos planes de contingencia debían venir de municipios y prefecturas; El Diario suma retrasos de MegaHidro en Portoviejo. Apunta a los GAD, pero la Secretaría, que emite los lineamientos, puede quedar en medio.",
-      "ids": ["ee87ac5186", "d321dd0971", "91203834cf", "2f129cc7d4", "2cd6107526", "068d1aeeba", "ee7f0c1f12"]
-    },
-    {
-      "titulo": "Manabí se ahoga y la prevención no llega",
-      "explicacion": "El editorial de Radio Pichincha habla de respuesta tardía pese a la alerta roja desde agosto; comentarios bajo BBC Mundo preguntan por qué no hubo prevención si se sabía; Punto de Ruptura y El Diario recuerdan inundaciones repetidas en San Vicente y Puerto López en 13 días. Riesgo directo para la Secretaría, rectora de la prevención.",
-      "ids": ["c14cd3d278", "834e97ce28", "c944586e82", "8443095a1d", "c50a52a81f", "a8e2f95b86", "2e816ef87a"]
+      "explicacion": "Sin Corbata (13.678 vistas) culpa a Noboa del desastre; comentarios bajo BBC Mundo y DNews hablan de helicóptero, boda y autoridades ausentes; Ruta del Patriota pregunta si el Estado puede con todo. Apunta al Gobierno central; la Secretaría puede responder con atención verificable por cantón.",
+      "ids": ["aa9ca43459", "18670952af", "e0a8e7f77c", "12434ee806", "30872f0158", "3161d468c1", "e5e68f31ad", "77b899aa2a", "b71e139971", "2bea5c9917", "0bf43e0781", "8d95cf6a7c"]
     },
     {
       "titulo": "Falta maquinaria y el lodo sigue",
-      "explicacion": "El ministro Luque reconoce falta de maquinaria en Manta y dice que la limpieza tardará más de una semana (El Diario, Teleamazonas); Primicias muestra San Vicente aún cubierto de lodo. Apunta al Gobierno central y a los municipios; la Secretaría puede publicar qué frentes hay por cantón.",
-      "ids": ["0887932bf1", "c03aea4f6f", "e931733504", "4e45be761d", "d18b4a8943", "0cac965a02", "f057a9b68d", "1e7ff22f30"]
+      "explicacion": "El ministro Luque dice que la limpieza de Manta tardará más de una semana y pide más maquinaria (Teleamazonas); Primicias muestra San Vicente aún cubierto de lodo; un comentario bajo France 24 dice que la maquinaria no llega. Apunta al Gobierno central y al municipio de Manta, que movilizó 10 volquetas (Metro).",
+      "ids": ["c03aea4f6f", "4e45be761d", "d18b4a8943", "e931733504", "4fca5d03f9", "0cac965a02", "24b3fc3517"]
+    },
+    {
+      "titulo": "Culpan a alcaldes y prefectos de no prepararse",
+      "explicacion": "Lo empuja el Presidente: Ecuavisa, Metro y El Universo recogen que muchos planes de contingencia debían venir de municipios y prefecturas; TransCiudadano pide a los municipios transparentar lo hecho. Apunta a los GAD, pero la Secretaría, que emite los lineamientos, puede quedar en medio.",
+      "ids": ["ee87ac5186", "d321dd0971", "91203834cf", "2f129cc7d4", "d281e84114"]
+    },
+    {
+      "titulo": "Manabí se ahoga y la prevención no llega",
+      "explicacion": "Un experto en Radio Pichincha dice que los pronósticos no se tradujeron en prevención; comentarios bajo BBC Mundo y DNews preguntan por qué no hubo medidas si se sabía; Puerto López vuelve a inundarse (El Comercio, 5.519 vistas; Primicias) y llega el aguaje. Riesgo directo para la Secretaría, rectora de la prevención.",
+      "ids": ["50f22a3365", "834e97ce28", "c944586e82", "33ede130a5", "8443095a1d", "c50a52a81f", "410ec4719f", "5ab4cf933f", "327006d30d", "e2f66dc4b9"]
     }
   ],
   "rumores": [
     {
-      "titulo": "Recortaron el presupuesto de Gestión de Riesgos",
-      "explicacion": "El canal Gregori Ecuador (1.767 vistas, 131 interacciones) afirma recortes a Gestión de Riesgos frente a 500 millones de campaña; el contexto no trae datos que lo confirmen o desmientan. Respuesta: publicar el presupuesto asignado y ejecutado de la Secretaría (arts. 72 y 73).",
+      "titulo": "Recortan el presupuesto de Gestión de Riesgos",
+      "explicacion": "Gregori Ecuador (1.767 vistas) afirma que se recorta a Gestión de Riesgos mientras se gastan 500 millones en campaña; no hay pieza que lo respalde. Respuesta: publicar el presupuesto y su ejecución (arts. 61, 72 y 73).",
       "ids": ["af58a7ae07"]
     },
     {
-      "titulo": "Circulan imágenes falsas de las inundaciones",
-      "explicacion": "Newtral desmiente imágenes virales atribuidas a las inundaciones de Ecuador; un comentario bajo BBC Mundo dice que su video es inteligencia artificial. Respuesta: canal oficial con imágenes verificadas y fecha (arts. 61 y 72).",
-      "ids": ["8ff1e085e5", "18e2dbf709"]
+      "titulo": "Circulan fotos de inundaciones que no son de Ecuador",
+      "explicacion": "Newtral desmiente imágenes virales atribuidas a El Niño en Ecuador. Respuesta: difundir solo imágenes y cifras de fuentes oficiales (arts. 61 y 72).",
+      "ids": ["8ff1e085e5"]
     }
   ],
-  "hitos": [
-    {"dia": "2026-12-21", "titulo": "COE recomienda emergencia de 90 días en Guayaquil", "ids": ["49658dfef2", "bed051758e", "daf76d678a", "be7cdab129"]}
-  ]
+  "hitos": []
 }
