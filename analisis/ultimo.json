@@ -1,187 +1,78 @@
 {
   "vinetas": [
-    "SNGR registra 88 fallecidos y 350.483 impactados; Gestión y otros aún publican 86 y 310.000: dos cortes circulan.",
-    "Inamhi marcó 34 cantones en alerta roja, 13 en Manabí; Inocar prevé oleaje y aguaje en Navidad.",
-    "YouTube repite que recortaron Gestión de Riesgos: de 82,3 a 22,6 millones; Nelson Salazar suma 2.995 vistas.",
-    "Manabí: Charapotó y San Vicente otra vez bajo agua; Portoviejo declara emergencia; Extra dice que los informes alertaban."
+    "SNGR reporta 88 fallecidos y 350.483 impactados; medios y videos aún repiten 85, 86 y 310.000 afectados.",
+    "Crítica en YouTube baja de 28 a 19 piezas, pero sigue el recorte a Riesgos: Nelson Salazar, 2.995 vistas.",
+    "Radio Pichincha editorializa que los 616,8 millones son pagos atrasados y respuesta maquillada; la Secretaría no aparece.",
+    "Jóvenes en Acción de la SNGR difunden decenas de videos de mochila de emergencia, cuatro con más de 600 vistas."
   ],
   "fuentes_vinetas": [
-    [
-      "12e2f83b91",
-      "84cd368fd9",
-      "f3ab4aac8b",
-      "779c9cd620"
-    ],
-    [
-      "8be93788d7",
-      "9d3849e16d"
-    ],
-    [
-      "1d6afa6e1e",
-      "af659c2d34",
-      "aa7b66d2f4"
-    ],
-    [
-      "a996363497",
-      "718b7d6bcb",
-      "0cda088396",
-      "5727ecebfb"
-    ]
+    ["12e2f83b91", "84cd368fd9", "0320b6369e", "dc8ee18a8f", "aabd741551"],
+    ["af659c2d34", "1d6afa6e1e"],
+    ["4cc91cc0be", "526c6ead7e"],
+    ["dd266e7611", "cd2c568eba", "240eff6a8f", "850bdc568d"]
   ],
   "acciones": [
     {
-      "accion": "Emitir lineamientos a GAD costeros por aguaje y lluvias de Nochebuena y Navidad.",
-      "porque": "Inamhi marcó 34 cantones en rojo, 13 en Manabí; Inocar prevé oleaje y aguaje en Navidad; muerte por deslizamiento en Quevedo.",
-      "base_legal": "Art. 13, 23.4 y 62",
-      "fuentes": [
-        "8be93788d7",
-        "9d3849e16d",
-        "549434922c",
-        "987b776072",
-        "51073dc7ed",
-        "a996363497"
-      ]
+      "accion": "Publicar parte único diario con cifras vigentes por cantón en web y redes",
+      "porque": "SNGR registra 88 fallecidos y 350.483 impactados, pero circulan 85, 86 y 310.000; un video atribuye 85 muertos a Manta.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["12e2f83b91", "84cd368fd9", "0320b6369e", "dc8ee18a8f"]
     },
     {
-      "accion": "Publicar hoy en web y redes el presupuesto y gasto 2023-2026 de la Secretaría.",
-      "porque": "Videos de Nelson Salazar (2.995 vistas) y sobre Correa (1.216 vistas) afirman un recorte de 82,3 a 22,6 millones.",
-      "base_legal": "Art. 72, 73 y 76.1",
-      "fuentes": [
-        "af659c2d34",
-        "1d6afa6e1e",
-        "aa7b66d2f4"
-      ]
+      "accion": "Difundir con Inocar e Inamhi recomendaciones por aguaje, oleaje y lluvias en Navidad",
+      "porque": "Inocar prevé mar muy agitado y aguaje máximo en Navidad; Radio Pichincha advierte riesgo hasta el 26; Inamhi anuncia lluvias fuertes.",
+      "base_legal": "Art. 61 y 62",
+      "fuentes": ["9d3849e16d", "a9b0fa0820", "51073dc7ed", "ed7e99c22e", "827e63330e"]
     },
     {
-      "accion": "Publicar lista de necesidades por cantón para orientar donaciones y centros de acopio.",
-      "porque": "Gobierno habilitó 53 centros de acopio; Quito, Lasso, Cáritas y bomberos recogen ayuda; en euronews vecinos dicen que no alcanza.",
-      "base_legal": "Art. 14 y 68",
-      "fuentes": [
-        "cec47cbfe1",
-        "59ec3c3072",
-        "4ea9a81084",
-        "d437e1b865",
-        "24699988f8",
-        "00b2c7efcb"
-      ]
+      "accion": "Publicar presupuesto y ejecución de la SNGR 2023-2026 con fuente oficial",
+      "porque": "Videos de Nelson Salazar (2.995 vistas) y ElargumentoMagistral (1.333) afirman que Riesgos bajó de 82,3 a 22,6 millones.",
+      "base_legal": "Art. 72 y 73",
+      "fuentes": ["af659c2d34", "1d6afa6e1e"]
     }
   ],
   "narrativas": [
     {
-      "titulo": "El Gobierno no aparece y el país está abandonado",
-      "explicacion": "Lo empujan Pandemia Digital (3.572 vistas) y Hechos Ecuador (3.985) en YouTube, con comentarios que repiten la boda de Noboa que Ecuador Chequea desmintió. Riesgo de que el reclamo se extienda a la Secretaría como cara operativa del Estado.",
-      "ids": [
-        "72032ad6d2",
-        "95fefb6e2e",
-        "51558e3e17",
-        "702957a3b9",
-        "0d19428c55",
-        "d1efc1abe3",
-        "d61863e4d8",
-        "75db4507b2",
-        "3e7cc2b8e4",
-        "d8bd0f67aa",
-        "d7798ecef1"
-      ]
-    },
-    {
-      "titulo": "Recortaron la plata de Gestión de Riesgos",
-      "explicacion": "Nelson Salazar (2.995 vistas) y un video sobre Correa (1.216) afirman que el presupuesto de Gestión de Riesgos bajó de 82,3 a 22,6 millones. Apunta directo a la Secretaría; se responde con cifras públicas de presupuesto y ejecución.",
-      "ids": [
-        "af659c2d34",
-        "1d6afa6e1e",
-        "aa7b66d2f4"
-      ]
-    },
-    {
-      "titulo": "Manabí se ahoga y la prevención no llega",
-      "explicacion": "Extra recuerda que los informes alertaban los riesgos, un experto en DNews (2.263 vistas) dice que no estábamos preparados, y San Vicente y Puerto López vuelven a inundarse. Riesgo directo para la Secretaría como rectora de la prevención.",
-      "ids": [
-        "5727ecebfb",
-        "5d1168f710",
-        "342eb14801",
-        "b797913a3d",
-        "90ccfb58b9",
-        "8bae9cec49",
-        "42a1a43000",
-        "f31c08401b",
-        "56391b1d4e",
-        "2285aafcf9",
-        "bc47baaeb6"
-      ]
-    },
-    {
       "titulo": "La solidaridad ciudadana se moviliza por Manabí",
-      "explicacion": "Quito envía 3.700 kits, médicos y rescatistas; Lasso entrega 4.000 kits; Cáritas, bomberos, empresas y Avianca recogen y llevan ayuda, y el Gobierno habilita 53 centros de acopio. Oportunidad para que la Secretaría diga qué se necesita y dónde.",
-      "ids": [
-        "59ec3c3072",
-        "a132af6174",
-        "edc345a1a9",
-        "772f57a68f",
-        "4ea9a81084",
-        "f84f1146bf",
-        "1db481c491",
-        "d437e1b865",
-        "9418cde77e",
-        "6248dea888",
-        "e47cd398b0",
-        "24699988f8",
-        "62cddb3d98",
-        "01a42e4196",
-        "cec47cbfe1",
-        "3c7159fdaa",
-        "2b08e20b46"
-      ]
+      "explicacion": "Quito, Lasso, Cáritas, bomberos, Avianca, la Asamblea y Mara Topic recogen y llevan ayuda, y el Gobierno habilita 53 centros de acopio. Oportunidad para que la Secretaría diga qué se necesita y dónde.",
+      "ids": ["59ec3c3072", "a132af6174", "edc345a1a9", "772f57a68f", "4ea9a81084", "1db481c491", "79d87a9bd0", "d437e1b865", "9418cde77e", "01a42e4196", "24699988f8", "e47cd398b0", "bf64764b27", "2fcc6fcfde", "4e07961b60", "0dbe359087", "6248dea888", "d20c789a16", "3c7159fdaa", "cec47cbfe1"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Telégrafo, FM Mundo, Teleamazonas y Ecuavisa difunden los 616,8 millones a los GAD, aunque Radio Pichincha recalca que son asignaciones atrasadas de octubre y noviembre; también medicinas, transformadores, agua y reubicación. La Secretaría casi no aparece en ese relato.",
-      "ids": [
-        "e6f1436602",
-        "3e4cca711d",
-        "61497cbe4a",
-        "102079cb1f",
-        "eaa271d1b7",
-        "526c6ead7e",
-        "606ab2d37e",
-        "0da5641422",
-        "d95089986c",
-        "7a2aba4281",
-        "100a5bfaea",
-        "137e9e2b0d"
-      ]
+      "explicacion": "El Telégrafo, FM Mundo y La Prensa difunden los 616,8 millones a los GAD, kits y bonos en Esmeraldas, transformadores y medicinas; Radio Pichincha lo llama pago atrasado y maquillado. La Secretaría casi no figura en ese relato.",
+      "ids": ["e6f1436602", "3e4cca711d", "102079cb1f", "eaa271d1b7", "5b8f995988", "0da5641422", "606ab2d37e", "100a5bfaea", "137e9e2b0d", "7a2aba4281", "d95089986c", "526c6ead7e", "4cc91cc0be"]
+    },
+    {
+      "titulo": "Manabí se ahoga y la prevención no llega",
+      "explicacion": "Extra recuerda que los informes alertaban los riesgos, DNews (2.263 vistas) dice que no estábamos preparados, y San Vicente, Puerto López y Charapotó vuelven a inundarse. Riesgo directo para la Secretaría como rectora de la prevención.",
+      "ids": ["5727ecebfb", "5d1168f710", "342eb14801", "b797913a3d", "994e0096ff", "56391b1d4e", "2285aafcf9", "c82773253a", "89dd1289c6", "046b482d43"]
+    },
+    {
+      "titulo": "El Gobierno no aparece y el país está abandonado",
+      "explicacion": "Lo empujan Pandemia Digital (3.572 vistas), Hechos Ecuador (3.985) y un video sobre Petro (1.209), con comentarios que repiten la boda de Noboa ya desmentida y piden presencia militar. Puede extenderse a la Secretaría como cara operativa del Estado.",
+      "ids": ["72032ad6d2", "95fefb6e2e", "84566eefa4", "0d19428c55", "d1efc1abe3", "3e7cc2b8e4", "d8bd0f67aa", "d7798ecef1", "51558e3e17"]
     },
     {
       "titulo": "Culpan a alcaldes y prefectos de no prepararse",
-      "explicacion": "Comentarios culpan a la Prefectura de Manabí y a municipios por obras y permisos en zonas de riesgo; El Diario denuncia aguas servidas en San Vicente y el derrame de la PTAR en Portoviejo. Quito y la Prefectura de Pichincha responden con cifras de inversión; la Secretaría, que emite lineamientos, puede quedar en medio.",
-      "ids": [
-        "63299cf12f",
-        "c5d7ad88a8",
-        "3205a9e913",
-        "328193b027",
-        "d1c32c6221",
-        "af707d6e6a",
-        "76687f0b5e",
-        "dc99c7f7b7"
-      ]
+      "explicacion": "Comentarios culpan a la Prefectura de Manabí y a municipios por obras y permisos en zonas de riesgo; El Diario denuncia aguas servidas en San Vicente y el derrame de la PTAR en Portoviejo, mientras Quito y Pichincha responden con cifras de inversión.",
+      "ids": ["4a9dbbb8a0", "63299cf12f", "3205a9e913", "328193b027", "c5d7ad88a8", "d1c32c6221", "af707d6e6a", "76687f0b5e", "dc99c7f7b7"]
+    },
+    {
+      "titulo": "Recortaron la plata de Gestión de Riesgos",
+      "explicacion": "Nelson Salazar (2.995 vistas) y ElargumentoMagistral (1.333) afirman que el presupuesto de Gestión de Riesgos bajó de 82,3 a 22,6 millones. Apunta directo a la Secretaría; se responde con cifras públicas de presupuesto y ejecución.",
+      "ids": ["af659c2d34", "1d6afa6e1e", "aa7b66d2f4"]
     }
   ],
   "rumores": [
     {
       "titulo": "Noboa estaba en una boda durante la emergencia",
-      "explicacion": "Ecuador Chequea verificó que el video de Noboa en una boda es de 2021; aun así comentarios en YouTube lo repiten. Respuesta: remitir a la verificación y difundir la agenda oficial en territorio (arts. 61 y 72).",
-      "ids": [
-        "c562d0d2f8",
-        "0d19428c55",
-        "d1efc1abe3"
-      ]
+      "explicacion": "Ecuador Chequea verificó que el video es de 2021, pero comentarios en YouTube lo siguen repitiendo. Respuesta: remitir a la verificación y a la agenda oficial en territorio.",
+      "ids": ["c562d0d2f8", "d1efc1abe3", "0d19428c55"]
     },
     {
-      "titulo": "Video de tubería rota se atribuye a lluvias en Ecuador",
-      "explicacion": "AFP Factual verificó que es un video de México de 2025. Respuesta: difundir solo imágenes y reportes de fuentes oficiales (arts. 61 y 72).",
-      "ids": [
-        "5ac2a78736"
-      ]
+      "titulo": "Video de tubería rota muestra lluvias en Ecuador",
+      "explicacion": "AFP Factual verificó que el video es de una tubería rota en México en 2025. Respuesta: difundir solo imágenes y reportes de fuentes oficiales.",
+      "ids": ["5ac2a78736"]
     }
   ],
   "hitos": []
