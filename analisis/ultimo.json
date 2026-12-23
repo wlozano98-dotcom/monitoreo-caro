@@ -1,79 +1,76 @@
 {
   "vinetas": [
-    "SNGR reporta 88 fallecidos y 350.483 impactados; medios y videos aún repiten 85, 86 y 310.000 afectados.",
-    "Crítica en YouTube baja de 28 a 19 piezas, pero sigue el recorte a Riesgos: Nelson Salazar, 2.995 vistas.",
-    "Radio Pichincha editorializa que los 616,8 millones son pagos atrasados y respuesta maquillada; la Secretaría no aparece.",
-    "Jóvenes en Acción de la SNGR difunden decenas de videos de mochila de emergencia, cuatro con más de 600 vistas."
+    "Erfen prevé lluvias fuertes y crecidas en el feriado; Inamhi mantiene alerta de tormentas hasta el 25 de diciembre.",
+    "Cifras dispares: SNGR reporta 88 fallecidos y 350.483 impactados; Noticias Ambientales dice 60 y un video de 1.250 vistas, 64.",
+    "Medios críticos suben de 3 a 6: LatinAmerican Post y Extra preguntan por qué hay muertes si hubo alertas.",
+    "Carolina en Radio I99 y TC no pasa de 56 vistas; videos de mochila de Jóvenes en Acción superan 700."
   ],
   "fuentes_vinetas": [
-    ["12e2f83b91", "84cd368fd9", "0320b6369e", "dc8ee18a8f", "aabd741551"],
-    ["af659c2d34", "1d6afa6e1e"],
-    ["4cc91cc0be", "526c6ead7e"],
-    ["dd266e7611", "cd2c568eba", "240eff6a8f", "850bdc568d"]
+    ["d793baf8da", "7483e1ca92"],
+    ["12e2f83b91", "b4af43cbb9", "ed2feeafb8"],
+    ["889e5191fb", "5727ecebfb"],
+    ["19e3e77a25", "23f3ba6754", "dd266e7611", "cd2c568eba", "240eff6a8f"]
   ],
   "acciones": [
     {
-      "accion": "Publicar parte único diario con cifras vigentes por cantón en web y redes",
-      "porque": "SNGR registra 88 fallecidos y 350.483 impactados, pero circulan 85, 86 y 310.000; un video atribuye 85 muertos a Manta.",
+      "accion": "Difundir hoy alerta navideña con Inamhi e Inocar: oleaje, aguaje, vías cerradas, evacuación.",
+      "porque": "Erfen prevé crecidas en el feriado, Teleamazonas reporta mareas de hasta 4 m en Guayaquil y el oleaje dañó viviendas en San Jacinto.",
+      "base_legal": "Art. 61 y 64.6",
+      "fuentes": ["d793baf8da", "2963b37357", "d53b6af8a1", "fce95b8925", "1be22ca3c2", "5f7ef3c1dc"]
+    },
+    {
+      "accion": "Publicar ficha diaria de cifras oficiales con hora de corte para medios y redes.",
+      "porque": "Circulan 60, 64, 86 y 88 fallecidos; Extra dice más de 354.000 impactados y la SNGR, 350.483.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["12e2f83b91", "84cd368fd9", "0320b6369e", "dc8ee18a8f"]
+      "fuentes": ["12e2f83b91", "fc3b90ddea", "b716d97e2c", "b4af43cbb9", "ed2feeafb8"]
     },
     {
-      "accion": "Difundir con Inocar e Inamhi recomendaciones por aguaje, oleaje y lluvias en Navidad",
-      "porque": "Inocar prevé mar muy agitado y aguaje máximo en Navidad; Radio Pichincha advierte riesgo hasta el 26; Inamhi anuncia lluvias fuertes.",
-      "base_legal": "Art. 61 y 62",
-      "fuentes": ["9d3849e16d", "a9b0fa0820", "51073dc7ed", "ed7e99c22e", "827e63330e"]
-    },
-    {
-      "accion": "Publicar presupuesto y ejecución de la SNGR 2023-2026 con fuente oficial",
-      "porque": "Videos de Nelson Salazar (2.995 vistas) y ElargumentoMagistral (1.333) afirman que Riesgos bajó de 82,3 a 22,6 millones.",
-      "base_legal": "Art. 72 y 73",
-      "fuentes": ["af659c2d34", "1d6afa6e1e"]
+      "accion": "Publicar cronología de alertas y plazos dados a los GAD desde mayo, por cantón.",
+      "porque": "LatinAmerican Post y Extra cuestionan las muertes pese a las alertas; DNews (2.263 vistas) difunde que no estábamos preparados.",
+      "base_legal": "Art. 72, 73 y 76.1",
+      "fuentes": ["889e5191fb", "5727ecebfb", "5d1168f710", "fdfbef2087", "f900fe7e7d"]
     }
   ],
   "narrativas": [
     {
-      "titulo": "La solidaridad ciudadana se moviliza por Manabí",
-      "explicacion": "Quito, Lasso, Cáritas, bomberos, Avianca, la Asamblea y Mara Topic recogen y llevan ayuda, y el Gobierno habilita 53 centros de acopio. Oportunidad para que la Secretaría diga qué se necesita y dónde.",
-      "ids": ["59ec3c3072", "a132af6174", "edc345a1a9", "772f57a68f", "4ea9a81084", "1db481c491", "79d87a9bd0", "d437e1b865", "9418cde77e", "01a42e4196", "24699988f8", "e47cd398b0", "bf64764b27", "2fcc6fcfde", "4e07961b60", "0dbe359087", "6248dea888", "d20c789a16", "3c7159fdaa", "cec47cbfe1"]
+      "titulo": "Manabí se ahoga y la prevención no llega",
+      "explicacion": "Extra, LatinAmerican Post y DNews (2.263 vistas) dicen que hubo avisos y aun así hay muertes, mientras Charapotó, San Vicente, Puerto López y Cañitas vuelven a inundarse. Riesgo directo para la Secretaría como rectora de la prevención y alerta temprana.",
+      "ids": ["5727ecebfb", "889e5191fb", "5d1168f710", "342eb14801", "fdfbef2087", "33a9fc546b", "c82773253a", "9399809587", "05df774195", "121648932f", "f900fe7e7d", "ce71c99bea"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Telégrafo, FM Mundo y La Prensa difunden los 616,8 millones a los GAD, kits y bonos en Esmeraldas, transformadores y medicinas; Radio Pichincha lo llama pago atrasado y maquillado. La Secretaría casi no figura en ese relato.",
-      "ids": ["e6f1436602", "3e4cca711d", "102079cb1f", "eaa271d1b7", "5b8f995988", "0da5641422", "606ab2d37e", "100a5bfaea", "137e9e2b0d", "7a2aba4281", "d95089986c", "526c6ead7e", "4cc91cc0be"]
+      "explicacion": "La aprobación de la Ley de Alivio Financiero (78 votos) domina medios junto con el Bono de Contingencia, kits en Esmeraldas y la ayuda de China; Radio Pichincha lo llama pago atrasado y maquillado. La Secretaría casi no figura en ese relato.",
+      "ids": ["5c7c9c08a1", "3c115482ff", "5448f6a015", "b3f90a71b0", "eccb87e1bb", "5247cdcb1c", "5b8f995988", "606ab2d37e", "a05a364fc1", "7336f914b7", "4cc91cc0be", "235b11b918"]
     },
     {
-      "titulo": "Manabí se ahoga y la prevención no llega",
-      "explicacion": "Extra recuerda que los informes alertaban los riesgos, DNews (2.263 vistas) dice que no estábamos preparados, y San Vicente, Puerto López y Charapotó vuelven a inundarse. Riesgo directo para la Secretaría como rectora de la prevención.",
-      "ids": ["5727ecebfb", "5d1168f710", "342eb14801", "b797913a3d", "994e0096ff", "56391b1d4e", "2285aafcf9", "c82773253a", "89dd1289c6", "046b482d43"]
+      "titulo": "La solidaridad ciudadana se moviliza por Manabí",
+      "explicacion": "Quito, la Prefectura de Pichincha, Lasso, Cáritas, los Salesianos, el IESS de Ambato y Mara Topic llevan ayuda, y el Gobierno habilita 53 centros de acopio. Oportunidad para que la Secretaría diga qué se necesita y dónde.",
+      "ids": ["4336263425", "fcd3310ed7", "1db481c491", "cec47cbfe1", "3c7159fdaa", "6248dea888", "4e07961b60", "0dbe359087", "f79fd27be8", "79d87a9bd0", "e47cd398b0", "e4add6b22b", "49aa232ba6"]
     },
     {
       "titulo": "El Gobierno no aparece y el país está abandonado",
-      "explicacion": "Lo empujan Pandemia Digital (3.572 vistas), Hechos Ecuador (3.985) y un video sobre Petro (1.209), con comentarios que repiten la boda de Noboa ya desmentida y piden presencia militar. Puede extenderse a la Secretaría como cara operativa del Estado.",
-      "ids": ["72032ad6d2", "95fefb6e2e", "84566eefa4", "0d19428c55", "d1efc1abe3", "3e7cc2b8e4", "d8bd0f67aa", "d7798ecef1", "51558e3e17"]
-    },
-    {
-      "titulo": "Culpan a alcaldes y prefectos de no prepararse",
-      "explicacion": "Comentarios culpan a la Prefectura de Manabí y a municipios por obras y permisos en zonas de riesgo; El Diario denuncia aguas servidas en San Vicente y el derrame de la PTAR en Portoviejo, mientras Quito y Pichincha responden con cifras de inversión.",
-      "ids": ["4a9dbbb8a0", "63299cf12f", "3205a9e913", "328193b027", "c5d7ad88a8", "d1c32c6221", "af707d6e6a", "76687f0b5e", "dc99c7f7b7"]
+      "explicacion": "Lo empuja un video sobre Petro (1.209 vistas) y comentarios que acusan ayuda solo para la foto y no ven a los militares. Pierde fuerza frente a ayer, pero puede extenderse a la Secretaría como cara operativa del Estado.",
+      "ids": ["84566eefa4", "0d19428c55", "3e7cc2b8e4", "d8bd0f67aa", "d7798ecef1", "a6fc8bce28", "51558e3e17"]
     },
     {
       "titulo": "Recortaron la plata de Gestión de Riesgos",
-      "explicacion": "Nelson Salazar (2.995 vistas) y ElargumentoMagistral (1.333) afirman que el presupuesto de Gestión de Riesgos bajó de 82,3 a 22,6 millones. Apunta directo a la Secretaría; se responde con cifras públicas de presupuesto y ejecución.",
-      "ids": ["af659c2d34", "1d6afa6e1e", "aa7b66d2f4"]
+      "explicacion": "ElargumentoMagistral (1.421 vistas) afirma que el presupuesto de Gestión de Riesgos bajó de 82,3 a 22,6 millones entre 2023 y 2026. Apunta directo a la Secretaría; se responde con cifras públicas de presupuesto y ejecución.",
+      "ids": ["1d6afa6e1e", "aa7b66d2f4"]
+    },
+    {
+      "titulo": "Culpan a alcaldes y prefectos de no prepararse",
+      "explicacion": "Comentarios culpan a la Prefectura de Manabí y a obras mal planificadas; Carolina en TC calificó de irresponsabilidad otorgar permisos indebidos. Apunta a los GAD; la Secretaría debe sostenerlo con datos y no como confrontación.",
+      "ids": ["4a9dbbb8a0", "4b71ea2296", "23f3ba6754", "e02792f854", "55d68c1f9c"]
     }
   ],
   "rumores": [
     {
-      "titulo": "Noboa estaba en una boda durante la emergencia",
-      "explicacion": "Ecuador Chequea verificó que el video es de 2021, pero comentarios en YouTube lo siguen repitiendo. Respuesta: remitir a la verificación y a la agenda oficial en territorio.",
-      "ids": ["c562d0d2f8", "d1efc1abe3", "0d19428c55"]
-    },
-    {
-      "titulo": "Video de tubería rota muestra lluvias en Ecuador",
-      "explicacion": "AFP Factual verificó que el video es de una tubería rota en México en 2025. Respuesta: difundir solo imágenes y reportes de fuentes oficiales.",
-      "ids": ["5ac2a78736"]
+      "titulo": "Videos de otros países se hacen pasar por Ecuador",
+      "explicacion": "AFP Factual desmintió un video de inundación en Pakistán y otro de una tubería rota en México atribuidos a las lluvias en Ecuador. Responder con imágenes y reportes oficiales verificados por canal SNGR (arts. 61 y 72).",
+      "ids": ["aeee27810a", "5ac2a78736"]
     }
   ],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-23", "titulo": "Asamblea aprueba Ley de Alivio Financiero", "ids": ["5c7c9c08a1", "3c115482ff", "b3f90a71b0"]}
+  ]
 }
