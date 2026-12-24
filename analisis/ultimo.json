@@ -1,34 +1,81 @@
 {
   "vinetas": [
-    "Medios: Noboa cancela su viaje a Mar-a-Lago por El Niño; más de 15 notas favorables, la Secretaría no figura.",
-    "Cifras difieren entre medios: 89 muertos y 357.798 impactados (Infobae); damnificados 180.146 (El Diario) frente a 308.000 (teleSUR).",
-    "Sigue la crítica a la prevención: Extra y LatinAmerican Post dicen que hubo avisos y aun así hay muertes.",
-    "Inocar prevé aguaje hasta el 26 en Guayaquil (4,68 m); el oleaje ya golpea Manabí, Tonchigüe y balnearios de El Oro."
+    "Medios bajan a 179 piezas en 24 h (291 antes) y la crítica en YouTube cae de 22 a 10.",
+    "Noboa cancela su viaje a Mar-a-Lago: 15 notas de medios lo cubren; la Secretaría no figura en ese relato.",
+    "Cifras dispares: El Universo da más de 180.000 damnificados, teleSUR más de 308.000, Infobae 357.798 impactados y 89 fallecidos.",
+    "Inocar prevé aguaje hasta el 26; el oleaje ya golpea San Jacinto, San Clemente, Crucita y Tonchigüe en pleno feriado."
   ],
   "fuentes_vinetas": [
-    ["5697759bbe", "d8827f7066", "92f8b96e46", "8fc779bf7b", "52dd138380", "cd5ea503dd", "f128d827ed", "657b541e70", "7d86c5e195", "8780ca76bb", "11972bea77", "6bb1ef6994", "3ab01c0db0", "bd6435e39c", "c5faee35e7"],
-    ["121073339f", "0880e17a24", "b2a634bf02", "11930945d9"],
-    ["5727ecebfb", "889e5191fb", "4521c738cb"],
-    ["46ad4dff2e", "8c05ba8124", "3dd536aea1", "db12770f3f", "26b1b692ce", "c9497846e7"]
+    [],
+    ["657b541e70", "7d86c5e195", "8780ca76bb", "f128d827ed", "cd5ea503dd", "52dd138380", "11972bea77", "d8827f7066", "92f8b96e46", "5697759bbe", "8fc779bf7b", "bd6435e39c", "3ab01c0db0", "6bb1ef6994", "c5faee35e7"],
+    ["a6a63c5803", "b2a634bf02", "121073339f"],
+    ["2963b37357", "fce95b8925", "3dd536aea1", "8c05ba8124", "db12770f3f"]
   ],
   "acciones": [
-    {"accion": "Difundir hoy alerta de aguaje y oleaje para balnearios en el feriado, con Inocar.", "porque": "Inocar prevé marea de 4,68 m el sábado 26 en Guayaquil; el oleaje ya entró en San Clemente, Tonchigüe y balnearios de El Oro.", "base_legal": "Art. 23.4, 61 y 62", "fuentes": ["46ad4dff2e", "3dd536aea1", "8c05ba8124", "db12770f3f", "26b1b692ce"]},
-    {"accion": "Publicar ficha diaria que separe fallecidos, impactados, afectados y damnificados, con su definición.", "porque": "Medios publican 357.798 impactados, 175.000 afectados y damnificados de 180.146 o 308.000; la mezcla siembra duda sobre el dato oficial.", "base_legal": "Art. 61 y 72", "fuentes": ["121073339f", "11930945d9", "0880e17a24", "b2a634bf02"]},
-    {"accion": "Publicar cronología de alertas y lineamientos enviados a Manabí desde octubre, en web y redes.", "porque": "Extra, LatinAmerican Post y comentarios en DNews preguntan por qué hubo avisos y aun así muertes; apunta a la rectora de prevención.", "base_legal": "Art. 62, 72 y 73", "fuentes": ["5727ecebfb", "889e5191fb", "8930df7b17"]}
+    {
+      "accion": "Publicar hoy tabla oficial que separe impactados, afectados y damnificados, con hora de corte.",
+      "porque": "Medios dan 180.000, 308.000 y 357.798 para categorías distintas; un video de 68.117 vistas habla de 33 víctimas en Manabí.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["a6a63c5803", "b2a634bf02", "121073339f", "f2f63ac955"]
+    },
+    {
+      "accion": "Difundir con Inocar alerta de aguaje en balnearios costeros antes del sábado 26.",
+      "porque": "Inocar prevé 4,68 m de marea el 26 en Guayaquil; oleaje ya afecta San Jacinto, Tonchigüe y la comuna San Pedro.",
+      "base_legal": "Art. 61 y 62",
+      "fuentes": ["46ad4dff2e", "2963b37357", "fce95b8925", "db12770f3f", "1be22ca3c2"]
+    },
+    {
+      "accion": "Publicar en web las entregas SNGR de agua y colchones en Manta, por barrio.",
+      "porque": "El Diario muestra familias del barrio 8 de Enero esperando agua y colchones; el Comité de Manabí pide acelerar la limpieza.",
+      "base_legal": "Art. 14 y 73",
+      "fuentes": ["ce71c99bea", "046b482d43"]
+    }
   ],
   "narrativas": [
-    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "Medios amplifican que Noboa cancela su viaje a Mar-a-Lago por la emergencia, junto con 65.506 bonos, kits, drones de la FAE y 53 centros de acopio. La Secretaría casi no aparece en ese relato: oportunidad de mostrar su rol técnico.", "ids": ["5697759bbe", "d8827f7066", "92f8b96e46", "8fc779bf7b", "52dd138380", "cd5ea503dd", "f128d827ed", "657b541e70", "7d86c5e195", "8780ca76bb", "11972bea77", "6bb1ef6994", "3ab01c0db0", "bd6435e39c", "c5faee35e7", "9849364f3a", "615bbb3d9c", "718cd12cea", "93f3cf17ce", "3cb0ab4400", "feef84f37b", "089de31148", "cec47cbfe1", "fbd996bf22", "55a5127cc6", "6573b5d2ab", "9c7d7fa3cb"]},
-    {"titulo": "Manabí se ahoga y la prevención no llega", "explicacion": "Extra, LatinAmerican Post y videos con miles de vistas (RADAR 24-7, Hechos Ecuador, Teleamazonas) muestran Manta, Charapotó y San Vicente bajo el agua pese a avisos previos. Riesgo directo para la Secretaría como rectora de la alerta temprana.", "ids": ["5727ecebfb", "889e5191fb", "8930df7b17", "4521c738cb", "33a9fc546b", "ce71c99bea", "0cc5239082", "f2f63ac955", "c82773253a", "a996363497", "8afeaa0032", "8c05ba8124"]},
-    {"titulo": "La solidaridad ciudadana se moviliza por Manabí", "explicacion": "El Municipio de Quito, los Salesianos, campañas ciudadanas y vecinos de Manta organizan ayuda y limpieza. Oportunidad para que la Secretaría diga qué se necesita y dónde entregarlo.", "ids": ["97b981b6a1", "46061e1f2c", "f79fd27be8", "bde4768d62", "b86b1f77a1", "a34a37caf5", "d9080dfd8d"]},
-    {"titulo": "Culpan a alcaldes y prefectos de no prepararse", "explicacion": "Comentarios culpan a la Prefectura de Manabí y a obras mal planificadas; El Diario reporta vías y basura sin atender en Manta. Apunta a los GAD; Carolina ya habló en TC de permisos indebidos y conviene sostenerlo con datos, sin confrontar.", "ids": ["dd37357f11", "4a9dbbb8a0", "4b71ea2296", "23f3ba6754", "b6dba63e79", "55d68c1f9c", "e02792f854"]},
-    {"titulo": "El Gobierno no aparece y el país está abandonado", "explicacion": "Lo empujan el video sobre Petro (1.209 vistas), Alejandro Gallo (234 vistas) y comentarios que no ven a los militares o acusan ayuda para la foto. Pierde peso frente a la cancelación del viaje de Noboa, pero puede extenderse a la Secretaría.", "ids": ["84566eefa4", "2d8bb68c05", "0347a5c3aa", "15d1194856", "48b6a40506", "d8bd0f67aa", "d7798ecef1"]},
-    {"titulo": "La ley de alivio cobra a los trabajadores", "explicacion": "Ecuavisa (4.071 vistas) informa que la Asamblea dio paso a cobrar aportes sobre los décimos; Radio Pichincha y el asambleísta Serrano (3.002 vistas) lo critican. Apunta al Gobierno central y a la Asamblea, no a la Secretaría.", "ids": ["c8fb59b46d", "03e92df927", "259cf72813", "071f47c2b2", "f21357608a"]}
+    {
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "Medios destacan 65.506 bonos, más de 55.000 kits, drones de la FAE y que Noboa se queda en el país por la emergencia. La Secretaría casi no figura: el crédito va a la Presidencia.",
+      "ids": ["9849364f3a", "615bbb3d9c", "5247cdcb1c", "3cb0ab4400", "93f3cf17ce", "feef84f37b", "718cd12cea", "a05a364fc1", "fbd996bf22", "6573b5d2ab", "089de31148", "657b541e70", "f128d827ed", "52dd138380", "d8827f7066", "92f8b96e46", "5697759bbe"]
+    },
+    {
+      "titulo": "Manabí se ahoga y la prevención no llega",
+      "explicacion": "Extra y LatinAmerican Post dicen que hubo avisos y aun así muere gente, mientras Charapotó, Cañitas, Puerto López y San Vicente vuelven a inundarse. Riesgo directo para la Secretaría como rectora de la alerta temprana.",
+      "ids": ["889e5191fb", "5727ecebfb", "8930df7b17", "4521c738cb", "fdfbef2087", "f900fe7e7d", "9399809587", "05df774195", "aecfb42867", "121648932f", "f2f63ac955", "8afeaa0032"]
+    },
+    {
+      "titulo": "Nos cobran la emergencia en los décimos",
+      "explicacion": "La reforma al IESS dentro de la Ley de Alivio la empujan Radio Pichincha, el asambleísta Serrano (3.002 vistas) y Ecuavisa (4.071 vistas). Apunta al Gobierno y la Asamblea; puede contaminar la percepción de la ayuda.",
+      "ids": ["03e92df927", "259cf72813", "c8fb59b46d", "071f47c2b2", "f21357608a", "5c7c9c08a1", "c8c7cf1a3d", "eccb87e1bb", "abc389e742", "beb9b1e6e1"]
+    },
+    {
+      "titulo": "La solidaridad ciudadana se moviliza por Manabí",
+      "explicacion": "Quito envía 1.000 kits a San Vicente, la Prefectura de Pichincha, Lasso, Cáritas, Salesianos y el IESS de Ambato llevan ayuda. Oportunidad para que la Secretaría diga qué se necesita y dónde.",
+      "ids": ["97b981b6a1", "4336263425", "1db481c491", "f79fd27be8", "e4add6b22b", "46061e1f2c", "bde4768d62", "b86b1f77a1", "4e07961b60", "6248dea888", "79d87a9bd0", "a34a37caf5"]
+    },
+    {
+      "titulo": "Culpan a alcaldes y prefectos de no prepararse",
+      "explicacion": "Comentarios culpan a la Prefectura de Manabí, a malecones mal hechos y a la basura sin recoger en Manta; Carolina en TC calificó de irresponsabilidad otorgar permisos indebidos. Apunta a los GAD; sostenerlo con datos, no con confrontación.",
+      "ids": ["dd37357f11", "4a9dbbb8a0", "4b71ea2296", "b6dba63e79", "23f3ba6754", "55d68c1f9c"]
+    },
+    {
+      "titulo": "Los jóvenes enseñan a armar la mochila",
+      "explicacion": "Decenas de videos de Jóvenes en Acción de la SNGR muestran la mochila de emergencia; algunos superan mil vistas. Es la cara positiva y propia de la Secretaría, hoy poco amplificada.",
+      "ids": ["9e2cb5529f", "2ba8141edb", "7d589d88b0", "dd266e7611", "72e1545fb4", "32c96ebe10", "d21fb274ac", "c5736e51dc"]
+    }
   ],
   "rumores": [
-    {"titulo": "Video de Pakistán circula como si fuera Ecuador", "explicacion": "AFP Factual verificó que un video de una inundación en Pakistán de 2025 circula como si fuera de Ecuador. Responder remitiendo a imágenes y reportes oficiales (arts. 61 y 72).", "ids": ["aeee27810a"]},
-    {"titulo": "Video viral da 33 víctimas en Manabí", "explicacion": "RADAR 24-7 (68.117 vistas) titula que Ecuador se está hundiendo y cifra 33 víctimas en Manabí sin citar fuente. Responder con el balance oficial por provincia (arts. 61 y 72).", "ids": ["f2f63ac955"]}
+    {
+      "titulo": "Video de Pakistán circula como si fuera Ecuador",
+      "explicacion": "AFP Factual verificó que un video de una inundación en Pakistán de 2025 se difunde como si fuera de Ecuador. Responder con imágenes y datos oficiales verificados (arts. 61 y 72).",
+      "ids": ["aeee27810a"]
+    },
+    {
+      "titulo": "33 víctimas en Manabí, sin fuente",
+      "explicacion": "RADAR 24-7 (68.117 vistas) titula 'Ecuador se está hundiendo' y '33 víctimas en Manabí' sin citar fuente. Responder con el balance oficial por provincia y su hora de corte (arts. 61 y 72).",
+      "ids": ["f2f63ac955"]
+    }
   ],
   "hitos": [
-    {"dia": "2026-12-23", "titulo": "Noboa cancela viaje a Mar-a-Lago por El Niño", "ids": ["5697759bbe", "92f8b96e46", "d8827f7066", "8fc779bf7b"]}
+    {"dia": "2026-12-23", "titulo": "Noboa cancela viaje a cumbre con Trump", "ids": ["5697759bbe", "92f8b96e46", "d8827f7066", "8fc779bf7b"]}
   ]
 }
