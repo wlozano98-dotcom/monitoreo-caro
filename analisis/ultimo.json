@@ -1,170 +1,171 @@
 {
   "vinetas": [
-    "Sin datos nuevos desde las 18:12; piezas críticas: medios de 6 a 3, YouTube de 7 a 12.",
-    "Medios difieren: 88 u 89 fallecidos, 180.146 o 308.000 damnificados, 15 o 19 ríos desbordados.",
-    "Noboa se lleva el crédito por cancelar la cumbre de Trump; de Carolina solo hay una entrevista en Radio I99.",
-    "Persiste el '¿se pudo evitar?' en Manabí (Radio Fuego, 1.314 vistas) y Arcsa halló productos caducados en albergues."
+    "Navidad baja el volumen: 254 piezas frente a 366 ayer; críticas bajan de 14 a 10, una a la Secretaría.",
+    "Videos de anoche muestran inundación en Las Acacias (Esmeraldas) y Nuevo Tarqui (Manta); el aguaje sigue hasta el 28.",
+    "Arcsa detectó productos caducados en albergues y centros de acopio de Manabí (El Diario): riesgo para confiar en la ayuda.",
+    "Cifras dispares: SNGR, 89 fallecidos y 357.000 afectados; otros, 308.000 damnificados; ríos desbordados: 15 (El Comercio) o 19 (Extra)."
   ],
   "fuentes_vinetas": [
-    [],
+    [
+      "8930df7b17",
+      "d045a6431e",
+      "a001f98843"
+    ],
+    [
+      "1c59714107",
+      "d0b5359e75",
+      "e0b515c955",
+      "f8f8011fd6",
+      "5fc186418f"
+    ],
+    [
+      "b4bf024a28"
+    ],
     [
       "0eca0b46bf",
-      "18b77f57ec",
-      "0880e17a24",
+      "408a4957cb",
       "ddc1d4a3cc",
       "8788bf4d48",
       "0f2cc1a78f"
-    ],
-    [
-      "7225b400e1",
-      "e74e9535b4",
-      "681dcbb1c5",
-      "d045a6431e",
-      "3ab01c0db0",
-      "f09c8b37b8"
-    ],
-    [
-      "2bba14a91c",
-      "1a6a859138",
-      "0cc5239082",
-      "b4bf024a28"
     ]
   ],
   "acciones": [
     {
-      "accion": "Publicar en Navidad un balance SNGR único que explique afectados, damnificados e impactados.",
-      "porque": "Medios citan 88 u 89 fallecidos, 180.146 o 308.000 damnificados y 15 o 19 ríos desbordados en dos días.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "0eca0b46bf",
-        "18b77f57ec",
-        "0880e17a24",
-        "ddc1d4a3cc",
-        "8788bf4d48",
-        "0f2cc1a78f"
-      ]
-    },
-    {
-      "accion": "Pedir al COE Manabí revisar caducidad en albergues y acopios con lineamiento SNGR.",
-      "porque": "Arcsa detectó productos caducados en albergues y centros de acopio de Manabí; se abren portal PMA y 53 acopios.",
+      "accion": "Emitir hoy lineamiento de control de caducidad en albergues y acopio de Manabí con Arcsa.",
+      "porque": "Arcsa detectó productos caducados en albergues y centros de acopio de Manabí, según El Diario del 24 de diciembre.",
       "base_legal": "Art. 14 y 23.4",
       "fuentes": [
-        "b4bf024a28",
-        "a6ce93becd",
-        "6d93d820d3",
-        "f094bc9521"
+        "b4bf024a28"
       ]
     },
     {
-      "accion": "Carolina en radio costera: lluvias de Navidad, aguaje hasta el 26 y canales oficiales.",
-      "porque": "Inamhi prevé lluvias fuertes en Navidad, Inocar mantiene bandera roja y aguaje, e Inamhi advierte fallas en apps del clima.",
-      "base_legal": "Art. 61",
+      "accion": "Publicar antes del mediodía alerta de lluvia y aguaje para Esmeraldas y Manabí.",
+      "porque": "Videos muestran inundaciones en Las Acacias y Nuevo Tarqui; Inocar mantiene bandera roja y Ecuavisa reporta aguaje del 25 al 28.",
+      "base_legal": "Art. 61 y 64.6",
       "fuentes": [
-        "bd55d1f5f9",
-        "dbc209dc59",
-        "7ccf81bc30",
-        "45d1341b18",
-        "f09c8b37b8"
+        "1c59714107",
+        "d0b5359e75",
+        "f8f8011fd6",
+        "5fc186418f",
+        "dbc209dc59"
+      ]
+    },
+    {
+      "accion": "Publicar un parte diario único SNGR con fallecidos, afectados y ríos, con hora de corte.",
+      "porque": "Medios difunden 357.798 afectados, 308.000 o 180.000 damnificados, y 15 o 19 ríos desbordados el mismo día.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": [
+        "408a4957cb",
+        "ddc1d4a3cc",
+        "7507d9d85c",
+        "8788bf4d48",
+        "0f2cc1a78f"
       ]
     }
   ],
   "narrativas": [
     {
-      "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Medios destacan 65.506 bonos, kits y juguetes en Manabí, dragas, drones de la FAE y el portal de donaciones de Vicepresidencia y PMA. El crédito va a la Presidencia y ministerios; la Secretaría casi no aparece.",
-      "ids": [
-        "9849364f3a",
-        "615bbb3d9c",
-        "28e0fe76a9",
-        "25d3ab0359",
-        "6ee9bf6e1f",
-        "353925f487",
-        "f094bc9521",
-        "7188714737",
-        "3cb0ab4400",
-        "93f3cf17ce",
-        "feef84f37b",
-        "fbd996bf22",
-        "55a5127cc6",
-        "a6ce93becd",
-        "4fc40a5994",
-        "6573b5d2ab",
-        "718cd12cea"
-      ]
-    },
-    {
       "titulo": "Noboa se queda en el país por la emergencia",
-      "explicacion": "Decenas de medios nacionales e internacionales cubren que canceló la cumbre del Escudo de las Américas; Radio Pichincha lo atribuye a las críticas y comentarios en Un Café con JJ lo aplauden, aunque otros lo llaman ausente. La Secretaría no figura en el relato.",
+      "explicacion": "Decenas de medios nacionales y extranjeros cubren que canceló la cumbre del Escudo de las Américas; Radio Pichincha lo liga a las críticas y comentarios en Un Café con JJ lo aplauden, otros lo llaman ausente. La Secretaría no figura.",
       "ids": [
         "7225b400e1",
         "185cb84311",
-        "e74e9535b4",
-        "681dcbb1c5",
         "d045a6431e",
-        "3ab01c0db0",
+        "681dcbb1c5",
+        "364a28cba1",
+        "e74e9535b4",
+        "ed89c1c712",
+        "36facdce6d",
         "bd6435e39c",
-        "6bb1ef6994",
-        "52dd138380",
-        "92f8b96e46",
-        "f128d827ed",
+        "3ab01c0db0",
+        "69388d8e90",
+        "ec52a67048",
+        "f50df0012e",
+        "9104d02c61",
+        "33c84bba79",
         "2085fe027d",
         "16d8c1538c",
         "aa306ef6f9",
         "f397a31602",
         "d0c3f644f9",
-        "15d1194856",
-        "48b6a40506",
-        "44bdc958a2"
+        "b25835de8b",
+        "44bdc958a2",
+        "15d1194856"
       ]
     },
     {
-      "titulo": "Nos cobran la emergencia en los décimos",
-      "explicacion": "Radio Pichincha (editorial y la RC que pedirá suspender la ley), el asambleísta Serrano (3.002 vistas) y Ecuavisa (4.071 vistas) empujan el reclamo por el aporte al IESS. Apunta al Gobierno y la Asamblea, pero puede teñir la percepción de toda la ayuda.",
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "El Universo, Primicias, La Hora y Ecuavisa destacan kits y juguetes en Manabí, dragas, limpieza en San Vicente y el portal de donaciones de Vicepresidencia y PMA. El crédito va a Presidencia y ministerios; la Secretaría casi no aparece.",
       "ids": [
-        "03e92df927",
-        "a001f98843",
-        "b6135e5006",
-        "259cf72813",
-        "c8fb59b46d",
-        "071f47c2b2",
-        "f21357608a",
-        "61b23abbcb",
-        "eccb87e1bb",
-        "abc389e742"
-      ]
-    },
-    {
-      "titulo": "Manabí se ahoga y la prevención no llega",
-      "explicacion": "Hechos Ecuador (3.297 y 977 vistas) muestra familias de Manta que piden auxilio y Radio Fuego (1.314 vistas) pregunta si se pudo evitar; Global Opinion (959 vistas) dice que hubo advertencias. Riesgo directo para la Secretaría como rectora de la alerta temprana.",
-      "ids": [
-        "2bba14a91c",
-        "1a6a859138",
-        "cbc05e335a",
-        "6472e95e81",
-        "0cc5239082",
-        "fb84fc4c04",
-        "8930df7b17",
-        "4521c738cb",
-        "f2f63ac955",
-        "373a6905f1"
+        "28e0fe76a9",
+        "25d3ab0359",
+        "6ee9bf6e1f",
+        "353925f487",
+        "7188714737",
+        "f094bc9521",
+        "a6ce93becd",
+        "096cdb24d6",
+        "f77c8aa44d",
+        "4fc40a5994",
+        "97f16ae485",
+        "6d93d820d3",
+        "a9c9ab1a70"
       ]
     },
     {
       "titulo": "Los jóvenes enseñan a armar la mochila",
-      "explicacion": "Decenas de videos de Jóvenes en Acción de la SNGR muestran la mochila de emergencia; varios superan las mil vistas. Es la cara propia y positiva de la Secretaría, poco amplificada por sus canales.",
+      "explicacion": "Decenas de videos de Jóvenes en Acción y de ciudadanos muestran la mochila de emergencia de la SNGR; varios pasan de mil vistas (ADiDi, alexandra martinez, Melissa Falconí). Es la cara propia y positiva de la Secretaría, poco amplificada.",
       "ids": [
-        "11f54f773a",
-        "2ce18f0212",
-        "2ba8141edb",
-        "9e2cb5529f",
-        "7d589d88b0",
-        "eeaee91e1d",
-        "80384f7704",
+        "6074d6f0b0",
+        "c99150cae3",
+        "a081c3d666",
+        "fcb7e5ef1d",
+        "756d9daddb",
         "74821fb38f",
-        "bad10652b9",
         "49f8eb5673",
-        "c5736e51dc",
-        "4691f75fdd"
+        "bad10652b9",
+        "0b4da46d5a",
+        "b150842480",
+        "9e2cb5529f",
+        "2ba8141edb",
+        "2ce18f0212",
+        "11f54f773a",
+        "4da266b684",
+        "20c1fedbe2",
+        "80384f7704",
+        "eeaee91e1d",
+        "a681a59ed2",
+        "d18e87408c"
+      ]
+    },
+    {
+      "titulo": "Nos cobran la emergencia en los décimos",
+      "explicacion": "Radio Pichincha (editorial y la acción de la RC contra la ley), el asambleísta Serrano (3.002 vistas) y Ecuavisa (4.071 vistas) empujan el reclamo por el aporte al IESS. Apunta al Gobierno y la Asamblea, pero puede teñir la percepción de toda la ayuda.",
+      "ids": [
+        "03e92df927",
+        "259cf72813",
+        "c8fb59b46d",
+        "a001f98843",
+        "b6135e5006",
+        "071f47c2b2",
+        "f21357608a",
+        "61b23abbcb",
+        "664f00a0d1"
+      ]
+    },
+    {
+      "titulo": "Manabí se ahoga y la prevención no llega",
+      "explicacion": "Hechos Ecuador (3.297 y 1.057 vistas) muestra familias de Manta que piden auxilio y ayuda; Radio Fuego (1.314 vistas) pregunta si se pudo evitar y Global Opinion (959 vistas) dice que hubo advertencias. Riesgo directo para la Secretaría como rectora de la alerta temprana.",
+      "ids": [
+        "0cc5239082",
+        "6472e95e81",
+        "2bba14a91c",
+        "1a6a859138",
+        "cbc05e335a",
+        "fb84fc4c04",
+        "8930df7b17",
+        "4521c738cb",
+        "d0b5359e75"
       ]
     },
     {
@@ -175,24 +176,17 @@
         "38838c9998",
         "84ed5b40fd",
         "dd37357f11",
-        "4dcd899fab",
-        "68b760d158"
+        "68b760d158",
+        "4dcd899fab"
       ]
     }
   ],
   "rumores": [
     {
       "titulo": "Video de aluvión en San Vicente hecho con IA",
-      "explicacion": "AFP Factual verificó que el video del aluvión que circula fue generado con inteligencia artificial. Responder con imágenes y reportes oficiales del evento en San Vicente.",
+      "explicacion": "AFP Factual verificó que un video de un aluvión arrasador en San Vicente fue generado con inteligencia artificial. Respuesta sugerida: remitir a la información oficial de la SNGR sobre San Vicente (arts. 61 y 72).",
       "ids": [
         "dfac6eb5f7"
-      ]
-    },
-    {
-      "titulo": "Inundación de Pakistán circula como si fuera Ecuador",
-      "explicacion": "AFP Factual verificó que un video de 2025 en Pakistán se atribuye a El Niño en Ecuador. Reforzar que la información de la emergencia sale de canales oficiales.",
-      "ids": [
-        "aeee27810a"
       ]
     }
   ],
