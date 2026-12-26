@@ -1,207 +1,32 @@
 {
   "vinetas": [
-    "Esmeraldas domina la Navidad: la mayoría de medios reporta ocho muertos; Metro Ecuador habla de 12. Las cifras difieren.",
-    "Hechos Ecuador (18.598 vistas) acusa falta de maquinaria estatal en Esmeraldas: la pieza crítica de mayor alcance.",
-    "Carolina aparece solo en El Universo (despliegue en cuatro cantones); el crédito visible va a Gellibert, FF. AA. y Gobierno.",
-    "Posible crudo en el río Teaone y refinería paralizada: Metro, Primicias, Vistazo y El Comercio, sin confirmación oficial en las piezas."
+    "Esmeraldas: el ministro Luque (COE Nacional) confirma 17 muertos en Esmeraldas y Atacames; aún circulan notas con ocho.",
+    "Balance nacional disperso: 89 fallecidos el 25; hoy Teleamazonas dice 101 y La Hora 106, con 372.017 afectados.",
+    "Crítica en YouTube sube de 6 a 16 piezas: Hechos Ecuador (31.676 vistas) dice que no hay maquinaria estatal en Esmeraldas.",
+    "Carolina aparece solo en El Universo (despliegue en cuatro cantones); el crédito visible va a Luque, Gellibert y FF. AA."
   ],
   "fuentes_vinetas": [
-    [
-      "029afbd7ad",
-      "bc6164da23",
-      "591903e1fe",
-      "a29b89f133"
-    ],
-    [
-      "651b60f52e",
-      "570c2a5483",
-      "7ae056a3e3"
-    ],
-    [
-      "94deab3467",
-      "803797016a",
-      "d7c25ca623",
-      "27f9c7f18c"
-    ],
-    [
-      "23cb43b493",
-      "f9b8145619",
-      "f33b090af2",
-      "83681d98cf",
-      "2c8ddb6175"
-    ]
+    ["8f5af8e234", "5ac099975e", "846f4370c6", "fa8ebbe036", "2d89971f2e"],
+    ["b93ca9a81e", "7e93c1ed80", "9b1e2277f2", "f3e0c27d8b", "1a063088e7"],
+    ["651b60f52e", "c8e2a841cd", "a27f22f320", "28bf78a3bb"],
+    ["94deab3467", "8f5af8e234", "803797016a", "d7c25ca623", "08c9b50e56"]
   ],
   "acciones": [
-    {
-      "accion": "Publicar hoy una cifra oficial única de Esmeraldas: fallecidos, desaparecidos de Súa y cantones.",
-      "porque": "Medios citan ocho muertos según ECU 911; Metro Ecuador dice 12; El Universo reporta cinco desaparecidos en Súa.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "a705dd5161",
-        "a29b89f133",
-        "b5e1c19d02",
-        "029afbd7ad"
-      ]
-    },
-    {
-      "accion": "Publicar con el COE provincial dónde opera la maquinaria en Esmeraldas, con fotos.",
-      "porque": "Hechos Ecuador (18.598 vistas) y comentarios dicen que no hay maquinaria ni autoridades; El Universo muestra maquinaria del MIT en E15.",
-      "base_legal": "Art. 13, 29 y 61",
-      "fuentes": [
-        "651b60f52e",
-        "570c2a5483",
-        "7ae056a3e3",
-        "fac8c55d0a"
-      ]
-    },
-    {
-      "accion": "Pedir a Petroecuador y Ambiente un parte público hoy sobre la mancha del Teaone.",
-      "porque": "Cuatro medios hablan de posible derrame; Ecuavisa recoge denuncias de químicos y Teleamazonas una planta de agua afectada.",
-      "base_legal": "Art. 23.5, 61 y 72",
-      "fuentes": [
-        "23cb43b493",
-        "83681d98cf",
-        "f33b090af2",
-        "f9b8145619",
-        "f20b5398fe",
-        "009a4cddcd"
-      ]
-    }
+    {"accion": "Publicar hoy en canales SNGR un balance nacional y de Esmeraldas con hora de corte.", "porque": "Medios dan 89, 101 y 106 fallecidos nacionales; en Esmeraldas conviven ocho y los 17 que confirmó Luque.", "base_legal": "Art. 61 y 72", "fuentes": ["b93ca9a81e", "9b1e2277f2", "1a063088e7", "8f5af8e234", "fa8ebbe036"]},
+    {"accion": "Difundir con el COE de Esmeraldas dónde opera la maquinaria, con fotos y sectores.", "porque": "Hechos Ecuador (31.676 vistas, 470 interacciones) dice 'ni rastro de la maquinaria estatal'; El Universo muestra maquinaria del MIT en la E15.", "base_legal": "Art. 13, 29 y 61", "fuentes": ["651b60f52e", "c8e2a841cd", "fac8c55d0a"]},
+    {"accion": "Pedir a Petroecuador y Ambiente un parte público sobre la mancha del Teaone.", "porque": "Metro, Primicias, El Comercio y Radio Pichincha reportan posible crudo; ninguna pieza trae confirmación oficial; Petroecuador declaró fuerza mayor.", "base_legal": "Art. 23.5, 61 y 72", "fuentes": ["23cb43b493", "f9b8145619", "83681d98cf", "0ae0c8f068", "0cc92606cc"]}
   ],
   "narrativas": [
-    {
-      "titulo": "Esmeraldas sola, sin maquinaria del Estado",
-      "explicacion": "Hechos Ecuador (18.598 vistas) y sus comentaristas dicen que no hay maquinaria ni autoridades en Esmeraldas y piden presencia. Riesgo para la Secretaría si no se ve su despliegue en territorio.",
-      "ids": [
-        "651b60f52e",
-        "4284624279",
-        "570c2a5483",
-        "7ae056a3e3",
-        "f181a3c124",
-        "55003fe654",
-        "dd1b1dbddd"
-      ]
-    },
-    {
-      "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "Moradores y medios (Metro, Primicias, Vistazo, Radio Pichincha, Ecuavisa, El Comercio) reportan una mancha oscura en el Teaone y el río Esmeraldas tras la inundación de la refinería. Sin parte oficial, el temor puede crecer.",
-      "ids": [
-        "23cb43b493",
-        "f9b8145619",
-        "f33b090af2",
-        "0ae0c8f068",
-        "83681d98cf",
-        "f20b5398fe",
-        "65058a43df",
-        "009a4cddcd"
-      ]
-    },
-    {
-      "titulo": "Culpan a alcaldes y prefectos de no prepararse",
-      "explicacion": "Comentarios en Hechos Ecuador y Un Café con JJ culpan a alcaldías y prefectura de Esmeraldas por falta de maquinaria y alcantarillado; Extra mostró basura y falta de agua en Playas. Apunta a los GAD; conviene responder con datos de planes, no con confrontación.",
-      "ids": [
-        "7ae056a3e3",
-        "570c2a5483",
-        "7a7a3d80b1",
-        "bbcc8daf06",
-        "68b760d158"
-      ]
-    },
-    {
-      "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, El Telégrafo y FM Mundo destacan a Gellibert, FF. AA., luz restablecida y maquinaria en Esmeraldas, y kits y juguetes en Manabí. El crédito va a Presidencia y ministerios; la Secretaría casi no aparece.",
-      "ids": [
-        "803797016a",
-        "27f9c7f18c",
-        "ce3c9b1465",
-        "d7c25ca623",
-        "084419238a",
-        "60b813576b",
-        "28e0fe76a9",
-        "25d3ab0359",
-        "353925f487",
-        "6ee9bf6e1f",
-        "4fc40a5994",
-        "a6ce93becd"
-      ]
-    },
-    {
-      "titulo": "Lo peor de El Niño aún no llega",
-      "explicacion": "Radio Centro (9.949 vistas) dice que enero será difícil y otros canales repiten que lo peor no llega; Radio Pichincha y Teleamazonas recogen al Inamhi: lluvias más intensas en febrero y marzo. Oportunidad para que la Secretaría lidere la preparación.",
-      "ids": [
-        "1b5be6dc08",
-        "48b4d82880",
-        "aa69d55d65",
-        "a43d0f9cb1",
-        "6188dcb4a9",
-        "71043f7da8",
-        "024d56366f",
-        "e92bf588f9"
-      ]
-    },
-    {
-      "titulo": "Los jóvenes enseñan a armar la mochila",
-      "explicacion": "Videos de Jóvenes en Acción y ciudadanos muestran la mochila de emergencia de la SNGR (ADiDi 1.233 vistas, Gustavo Salinas 865). Es la cara propia y positiva de la Secretaría, poco amplificada.",
-      "ids": [
-        "11f54f773a",
-        "2ce18f0212",
-        "67443d4283",
-        "fcb7e5ef1d",
-        "a081c3d666",
-        "4da266b684",
-        "20c1fedbe2",
-        "eeaee91e1d"
-      ]
-    }
+    {"titulo": "Esmeraldas sola, sin maquinaria del Estado", "explicacion": "La empuja Hechos Ecuador en YouTube con su video de mayor alcance y comentarios que dicen que ninguna autoridad estatal llega. Riesgo directo para la Secretaría si no se muestra presencia en territorio.", "ids": ["651b60f52e", "c8e2a841cd", "f181a3c124", "4284624279", "88dc392ee6", "fb60632c29"]},
+    {"titulo": "Sabían que venía El Niño y no previnieron", "explicacion": "Canales de YouTube (Hechos Ecuador, ElargumentoMagistral) y comentarios preguntan qué se hizo con los recursos de prevención, sobre todo en Manabí. Riesgo de que la prevención, competencia rectora de la Secretaría, se lea como fallida.", "ids": ["a27f22f320", "28bf78a3bb", "133876e005", "e4fed0323b", "704043c344", "55003fe654"]},
+    {"titulo": "Culpan a alcaldes y prefectos de no prepararse", "explicacion": "Comentarios en YouTube exigen maquinaria a alcaldías y prefectura de Esmeraldas y dicen que la prevención era de los gobiernos seccionales. Alivia presión al nivel nacional, pero obliga a mostrar coordinación con los GAD.", "ids": ["7ae056a3e3", "570c2a5483", "25f70e0397", "bbcc8daf06", "7a7a3d80b1"]},
+    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "Medios como El Universo, El Telégrafo y FM Mundo destacan rescates de FF. AA., luz restablecida, albergues y el bono de 305 dólares. Oportunidad para que la Secretaría muestre su parte en la ayuda.", "ids": ["803797016a", "27f9c7f18c", "ce3c9b1465", "94deab3467", "ea9a51c0bf", "55d93d5625", "d7c25ca623", "084419238a"]},
+    {"titulo": "Crudo en el río y agua en riesgo", "explicacion": "Medios recogen denuncias de moradores y de un activista sobre una mancha de petróleo en el Teaone, con la refinería paralizada. Sin parte oficial en las piezas, el vacío alimenta desconfianza sobre el agua.", "ids": ["23cb43b493", "83681d98cf", "f9b8145619", "65058a43df", "0ae0c8f068", "b65ad74502", "0cc92606cc"]},
+    {"titulo": "Los jóvenes enseñan a armar la mochila", "explicacion": "Videos de Jóvenes en Acción sobre la mochila de emergencia de la SNGR, casi todos del 25 y con muy poco alcance. Oportunidad técnica que hoy casi no se mueve.", "ids": ["6074d6f0b0", "c99150cae3", "a081c3d666", "cc346dce1b", "67443d4283", "fcb7e5ef1d", "756d9daddb", "4085c6b33f"]}
   ],
   "rumores": [
-    {
-      "titulo": "Derrame de crudo en el Teaone",
-      "explicacion": "Medios lo reportan como posible, a partir de denuncias de moradores; ninguna pieza trae confirmación oficial. Respuesta: parte técnico público de la autoridad competente y recomendaciones sobre el uso del agua (arts. 61 y 72).",
-      "ids": [
-        "23cb43b493",
-        "83681d98cf",
-        "f20b5398fe",
-        "65058a43df"
-      ]
-    },
-    {
-      "titulo": "300 mil damnificados por El Niño",
-      "explicacion": "El Comercio de Colorado habla de 88 muertos y 300 mil damnificados; las piezas que citan a la SNGR dan 89 fallecidos y 180.193 damnificados. Respuesta: repetir la cifra oficial con fecha de corte (arts. 61 y 72).",
-      "ids": [
-        "82be912577",
-        "9675af0892",
-        "7e93c1ed80",
-        "12151bcf5c"
-      ]
-    },
-    {
-      "titulo": "Video de aluvión en San Vicente",
-      "explicacion": "AFP Factual verificó que el video de un aluvión arrasador en San Vicente fue generado con IA. Respuesta: difundir la verificación y remitir a fuentes oficiales (art. 61).",
-      "ids": [
-        "dfac6eb5f7"
-      ]
-    }
+    {"titulo": "Derrame de crudo en el Teaone", "explicacion": "Medios lo reportan como posible a partir de denuncias; ninguna pieza trae confirmación oficial. Respuesta: parte técnico público de la autoridad competente y recomendaciones sobre el uso del agua (arts. 61 y 72).", "ids": ["23cb43b493", "83681d98cf", "f9b8145619", "65058a43df"]},
+    {"titulo": "300 mil damnificados por El Niño", "explicacion": "El Comercio de Colorado habla de 88 muertos y 300 mil damnificados; las piezas que citan a la SNGR dan 180.193 damnificados. Respuesta: repetir la cifra oficial con fecha de corte (arts. 61 y 72).", "ids": ["82be912577", "9675af0892", "7e93c1ed80"]}
   ],
-  "hitos": [
-    {
-      "dia": "2026-12-25",
-      "titulo": "Lluvias de Navidad matan a ocho en Esmeraldas",
-      "ids": [
-        "029afbd7ad",
-        "bc6164da23",
-        "c2e522b38c",
-        "6e7db01617"
-      ]
-    },
-    {
-      "dia": "2026-12-25",
-      "titulo": "Refinería Esmeraldas suspende operación por inundación",
-      "ids": [
-        "2c8ddb6175",
-        "4d4d446382",
-        "f33b090af2"
-      ]
-    }
-  ]
+  "hitos": []
 }
