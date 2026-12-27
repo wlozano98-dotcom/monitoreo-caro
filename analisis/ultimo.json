@@ -1,32 +1,76 @@
 {
   "vinetas": [
-    "Esmeraldas: el ministro Luque (COE Nacional) confirma 17 muertos en Esmeraldas y Atacames; aún circulan notas con ocho.",
-    "Balance nacional disperso: 89 fallecidos el 25; hoy Teleamazonas dice 101 y La Hora 106, con 372.017 afectados.",
-    "Crítica en YouTube sube de 6 a 16 piezas: Hechos Ecuador (31.676 vistas) dice que no hay maquinaria estatal en Esmeraldas.",
-    "Carolina aparece solo en El Universo (despliegue en cuatro cantones); el crédito visible va a Luque, Gellibert y FF. AA."
+    "Esmeraldas domina la agenda: 17 muertos por deslaves en Navidad, replicados por DW, BFMTV y CNN en Español.",
+    "Las cifras difieren: 101 fallecidos (balance SNGR en Radio Pichincha) y 106 con tres extraviados (El Universo, Primicias).",
+    "Medios positivos suben a 19 (ayer 6) por 2.381 efectivos y 2.500 kits; la SNGR solo aparece dando cifras.",
+    "YouTube: críticas suben a 23 (ayer 10), encabezadas por 'Gobierno ausente' (Lucha de clases, 4.221 vistas); sin datos de X ni TikTok."
   ],
   "fuentes_vinetas": [
-    ["8f5af8e234", "5ac099975e", "846f4370c6", "fa8ebbe036", "2d89971f2e"],
-    ["b93ca9a81e", "7e93c1ed80", "9b1e2277f2", "f3e0c27d8b", "1a063088e7"],
-    ["651b60f52e", "c8e2a841cd", "a27f22f320", "28bf78a3bb"],
-    ["94deab3467", "8f5af8e234", "803797016a", "d7c25ca623", "08c9b50e56"]
+    ["f3dd0e8729", "14c3a6ed1a", "4826d9c9c1"],
+    ["2320c54274", "e3400c98bf", "e03716a27a", "104f0940e4"],
+    ["0f5c9a0a9c", "2592e555f0", "de038c5862", "c0e8abad0d", "104f0940e4"],
+    ["6ee8e97903"]
   ],
   "acciones": [
-    {"accion": "Publicar hoy en canales SNGR un balance nacional y de Esmeraldas con hora de corte.", "porque": "Medios dan 89, 101 y 106 fallecidos nacionales; en Esmeraldas conviven ocho y los 17 que confirmó Luque.", "base_legal": "Art. 61 y 72", "fuentes": ["b93ca9a81e", "9b1e2277f2", "1a063088e7", "8f5af8e234", "fa8ebbe036"]},
-    {"accion": "Difundir con el COE de Esmeraldas dónde opera la maquinaria, con fotos y sectores.", "porque": "Hechos Ecuador (31.676 vistas, 470 interacciones) dice 'ni rastro de la maquinaria estatal'; El Universo muestra maquinaria del MIT en la E15.", "base_legal": "Art. 13, 29 y 61", "fuentes": ["651b60f52e", "c8e2a841cd", "fac8c55d0a"]},
-    {"accion": "Pedir a Petroecuador y Ambiente un parte público sobre la mancha del Teaone.", "porque": "Metro, Primicias, El Comercio y Radio Pichincha reportan posible crudo; ninguna pieza trae confirmación oficial; Petroecuador declaró fuerza mayor.", "base_legal": "Art. 23.5, 61 y 72", "fuentes": ["23cb43b493", "f9b8145619", "83681d98cf", "0ae0c8f068", "0cc92606cc"]}
+    {
+      "accion": "Difundir desde Esmeraldas el apoyo SNGR a la evacuación ordenada por el COE provincial.",
+      "porque": "El COE de Esmeraldas dispuso evacuar zonas de alto riesgo y ampliar albergues; en YouTube acusan ausencia estatal allí.",
+      "base_legal": "Art. 13, 14 y 61",
+      "fuentes": ["9c3c98e315", "b53caa523d", "c8e2a841cd", "6ee8e97903"]
+    },
+    {
+      "accion": "Pedir a Petroecuador y MSP un parte conjunto sobre crudo y agua en Esmeraldas.",
+      "porque": "Teleamazonas y Radio Pichincha recogen denuncias de crudo en viviendas y riesgo para niños; su video en YouTube suma 7.320 vistas.",
+      "base_legal": "Art. 23.5, 61 y 72",
+      "fuentes": ["effa5d4526", "89d96a0d6c", "0563d41e96", "398c69b508"]
+    },
+    {
+      "accion": "Publicar un solo balance de fallecidos con hora de corte en web y redes SNGR.",
+      "porque": "Medios publican 101 y 106 fallecidos citando a la SNGR; prensa extranjera repite cifras distintas, como 89 muertos.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["2320c54274", "e3400c98bf", "104f0940e4", "716c58e239"]
+    }
   ],
   "narrativas": [
-    {"titulo": "Esmeraldas sola, sin maquinaria del Estado", "explicacion": "La empuja Hechos Ecuador en YouTube con su video de mayor alcance y comentarios que dicen que ninguna autoridad estatal llega. Riesgo directo para la Secretaría si no se muestra presencia en territorio.", "ids": ["651b60f52e", "c8e2a841cd", "f181a3c124", "4284624279", "88dc392ee6", "fb60632c29"]},
-    {"titulo": "Sabían que venía El Niño y no previnieron", "explicacion": "Canales de YouTube (Hechos Ecuador, ElargumentoMagistral) y comentarios preguntan qué se hizo con los recursos de prevención, sobre todo en Manabí. Riesgo de que la prevención, competencia rectora de la Secretaría, se lea como fallida.", "ids": ["a27f22f320", "28bf78a3bb", "133876e005", "e4fed0323b", "704043c344", "55003fe654"]},
-    {"titulo": "Culpan a alcaldes y prefectos de no prepararse", "explicacion": "Comentarios en YouTube exigen maquinaria a alcaldías y prefectura de Esmeraldas y dicen que la prevención era de los gobiernos seccionales. Alivia presión al nivel nacional, pero obliga a mostrar coordinación con los GAD.", "ids": ["7ae056a3e3", "570c2a5483", "25f70e0397", "bbcc8daf06", "7a7a3d80b1"]},
-    {"titulo": "El Gobierno llega con bonos y brigadas", "explicacion": "Medios como El Universo, El Telégrafo y FM Mundo destacan rescates de FF. AA., luz restablecida, albergues y el bono de 305 dólares. Oportunidad para que la Secretaría muestre su parte en la ayuda.", "ids": ["803797016a", "27f9c7f18c", "ce3c9b1465", "94deab3467", "ea9a51c0bf", "55d93d5625", "d7c25ca623", "084419238a"]},
-    {"titulo": "Crudo en el río y agua en riesgo", "explicacion": "Medios recogen denuncias de moradores y de un activista sobre una mancha de petróleo en el Teaone, con la refinería paralizada. Sin parte oficial en las piezas, el vacío alimenta desconfianza sobre el agua.", "ids": ["23cb43b493", "83681d98cf", "f9b8145619", "65058a43df", "0ae0c8f068", "b65ad74502", "0cc92606cc"]},
-    {"titulo": "Los jóvenes enseñan a armar la mochila", "explicacion": "Videos de Jóvenes en Acción sobre la mochila de emergencia de la SNGR, casi todos del 25 y con muy poco alcance. Oportunidad técnica que hoy casi no se mueve.", "ids": ["6074d6f0b0", "c99150cae3", "a081c3d666", "cc346dce1b", "67443d4283", "fcb7e5ef1d", "756d9daddb", "4085c6b33f"]}
+    {
+      "titulo": "El Gobierno llega con bonos y brigadas",
+      "explicacion": "TC Televisión, El Universo, Metro y El Telégrafo destacan 2.381 efectivos, 2.500 kits, entregas de Noboa en Los Ríos y el bono de 305 dólares. La Secretaría casi no figura en esa ayuda: oportunidad de mostrar su papel técnico.",
+      "ids": ["0f5c9a0a9c", "0c6e3f3494", "2592e555f0", "7b6177f0e4", "a2289325eb", "de038c5862", "c0e8abad0d", "9807b773fb", "bc8118e54f", "e2319c279d", "47a3b4d534", "f74ba5ed2c", "9ed6729266", "75f0b12b2f", "7eb8a6b8f5", "55d93d5625", "c0414826d2", "b52bf99699"]
+    },
+    {
+      "titulo": "Crudo en el río y agua en riesgo",
+      "explicacion": "Teleamazonas y Radio Pichincha recogen a moradores de Esmeraldas que denuncian crudo en casas y agua, con la refinería paralizada. Sin parte oficial en las piezas, crece la desconfianza.",
+      "ids": ["effa5d4526", "89d96a0d6c", "0563d41e96", "398c69b508", "5bd2cb6343"]
+    },
+    {
+      "titulo": "Sabían que venía El Niño y no previnieron",
+      "explicacion": "La empujan videos y comentarios en YouTube (Lucha de clases, Hechos Ecuador) que acusan al Gobierno de priorizar elecciones; La Defensa añade un supuesto recorte del 72 % al presupuesto de la Secretaría. Riesgo directo sobre la prevención, competencia rectora de la SNGR.",
+      "ids": ["6ee8e97903", "a96fdfe245", "0288e083f1", "70518ebcb5", "e4fed0323b", "751e4c3a7d", "d8d43bc360", "c851f52a6f"]
+    },
+    {
+      "titulo": "Esmeraldas sola, sin maquinaria del Estado",
+      "explicacion": "Comentarios en YouTube dicen que ninguna autoridad estatal llega a Esmeraldas o que solo aparecen tras la tragedia. Contrasta con la cobertura de despliegue en medios: riesgo si la presencia de la Secretaría no se ve.",
+      "ids": ["c8e2a841cd", "ccbc53bdfb", "ef31da79e2", "148feaf78a", "6ee8e97903"]
+    },
+    {
+      "titulo": "Culpan a alcaldes por dejar construir en laderas",
+      "explicacion": "Bajo los videos de deslaves, usuarios culpan a municipios y alcaldías (Manabí incluida) por permitir viviendas en zonas de riesgo. Alivia la presión nacional y abre espacio para lineamientos de la SNGR sobre ordenamiento.",
+      "ids": ["ef570df2e0", "0d6774cbb5", "7b7968c659", "f894f099c1", "370b1e8f23", "b6910aa27b", "64dc12d9d1", "40682850f4"]
+    },
+    {
+      "titulo": "La gente se organiza para ayudar",
+      "explicacion": "Streamatones de Outsiders e Ingobernables superan las 13.000 vistas cada uno y medios difunden puntos de acopio. Oportunidad para orientar la ayuda ciudadana con información oficial.",
+      "ids": ["69ddc18be8", "f2e8e9e05b", "6ba61c8a21", "f55983a3bb", "180a0c7c51"]
+    }
   ],
   "rumores": [
-    {"titulo": "Derrame de crudo en el Teaone", "explicacion": "Medios lo reportan como posible a partir de denuncias; ninguna pieza trae confirmación oficial. Respuesta: parte técnico público de la autoridad competente y recomendaciones sobre el uso del agua (arts. 61 y 72).", "ids": ["23cb43b493", "83681d98cf", "f9b8145619", "65058a43df"]},
-    {"titulo": "300 mil damnificados por El Niño", "explicacion": "El Comercio de Colorado habla de 88 muertos y 300 mil damnificados; las piezas que citan a la SNGR dan 180.193 damnificados. Respuesta: repetir la cifra oficial con fecha de corte (arts. 61 y 72).", "ids": ["82be912577", "9675af0892", "7e93c1ed80"]}
+    {
+      "titulo": "Socavón en la vía Guayaquil-Santa Elena",
+      "explicacion": "El Telégrafo, Diario Extra y El Universo reportaron un socavón; la concesionaria Cvialco lo descartó en el km 31 y dijo que se cambia una alcantarilla. Respuesta: estado vial oficial claro en temporada de viajes (arts. 61 y 72).",
+      "ids": ["b28f6ac60f", "92e62d9c45", "a3e2a6e098", "870aec2fa7", "454c06e14b"]
+    }
   ],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-26", "titulo": "COE de Esmeraldas ordena evacuación obligatoria", "ids": ["9c3c98e315", "b53caa523d"]}
+  ]
 }
