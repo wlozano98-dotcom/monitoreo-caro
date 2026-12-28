@@ -1,213 +1,168 @@
 {
   "vinetas": [
-    "Cifras difieren: SNGR reporta 108 fallecidos; Demócrata y Crónica Viva publican 101, Radio Pichincha 89 y Kronos 88.",
-    "Esmeraldas domina redes: el aluvión que mató a nueve de una familia suma 39.213 vistas en Teleamazonas; Meganoticias, 29.080.",
-    "La Hora y Rebelión señalan falta de prevención y Radio Pichincha cuestiona las prioridades de Noboa; apunta al Gobierno central.",
-    "Inamhi alerta lluvias y tormentas del 28 de diciembre al 1 de enero; Policía pide replantear viajes a la Costa."
+    "Las notas críticas en medios pasan de 1 a 10 en 24 h; seis son de Radio Pichincha.",
+    "El director del Inamhi dijo en Radio Pichincha que El Niño se predijo con meses y no hubo obras.",
+    "Las cifras difieren: 373.000 o 380.408 impactados; Esmeraldas con 17 o 18 fallecidos; 108 a nivel nacional.",
+    "Los medios muestran a Noboa con bonos en Manta y Machala; en Babahoyo, damnificados dicen que solo recibieron un papel."
   ],
   "fuentes_vinetas": [
     [
-      "11bde8bf31",
-      "3824fc3c69",
-      "31de6fa29d",
-      "3bdb1876b5",
+      "7acf4597e7",
+      "27c39b63a8",
+      "716e093e1e",
+      "1c172a38ac",
       "a26b0ac10e",
-      "0c60df5a63"
+      "ad24d71eb6"
     ],
     [
-      "db4c83b9f5",
-      "5aa4c54388",
-      "ae831cc3ae"
+      "11414d8b6b",
+      "27c39b63a8"
     ],
     [
-      "a3602632ce",
-      "e6a8072159",
-      "a26b0ac10e"
+      "e93c703d85",
+      "c22d2de4d5",
+      "5f71571b3a",
+      "6c34b01bf9"
     ],
     [
-      "8e2cbb9387",
-      "04be488679",
-      "c79ccd0ccb"
+      "f3ebd7f98e",
+      "1d4f0ea156",
+      "716e093e1e"
     ]
   ],
   "acciones": [
     {
-      "accion": "Difundir con Inamhi y Policía guía de viaje para Año Nuevo: vías cerradas, lanchas.",
-      "porque": "La alerta del Inamhi cubre el feriado, la Policía pide replantear viajes a la Costa y el naufragio de Rioverde ocurrió porque la carretera estaba cerrada.",
-      "base_legal": "Art. 61",
+      "accion": "Publicar la cronología documentada de alertas y lineamientos que emitió la SNGR desde agosto.",
+      "porque": "El director del Inamhi y Virgilio Hernández, en Radio Pichincha, dicen que no hubo prevención; La Hora y Rebelión lo repiten.",
+      "base_legal": "Art. 61, 72 y 73",
       "fuentes": [
-        "8e2cbb9387",
-        "c79ccd0ccb",
-        "e23fa6c97e",
-        "3bc61acb4b",
-        "61379f606c"
-      ]
-    },
-    {
-      "accion": "Publicar hoy parte único fechado de fallecidos y damnificados en web y redes.",
-      "porque": "Medios publican 108, 101, 89 y 88 fallecidos; una cifra oficial con fecha evita confusión y desconfianza.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "11bde8bf31",
-        "632490516b",
-        "31de6fa29d",
-        "3bdb1876b5",
-        "a26b0ac10e",
-        "0c60df5a63"
-      ]
-    },
-    {
-      "accion": "Publicar presupuesto 2026 de la SNGR y su ejecución en la emergencia.",
-      "porque": "Videos de REGIONETWORK EXTRA (1.616 y 235 vistas) afirman un recorte del 72 % sin dato oficial, y La Hora y Rebelión hablan de falta de prevención.",
-      "base_legal": "Art. 73 y 76.1",
-      "fuentes": [
-        "10a0c3982b",
-        "8443268e05",
+        "11414d8b6b",
+        "27c39b63a8",
         "a3602632ce",
         "e6a8072159"
+      ]
+    },
+    {
+      "accion": "Difundir con medios la Advertencia 95 y las zonas de deslave en Esmeraldas y Guayas.",
+      "porque": "La Advertencia 95 rige hasta el 1 de enero; tormentas en 13 provincias esta noche, marea de 4,74 m y suelos saturados.",
+      "base_legal": "Art. 61 y 62",
+      "fuentes": [
+        "5b8ca4e25f",
+        "cc7951201e",
+        "4f703b7998",
+        "a32d0a7e2c",
+        "c43fa6eb6e"
+      ]
+    },
+    {
+      "accion": "Publicar con el MIES, por cantón, la ayuda entregada y pendiente, empezando por Babahoyo.",
+      "porque": "Damnificados de Babahoyo dicen que no recibieron ayuda; el especial de Hechos Ecuador (9.435 vistas) recoge el clamor en Esmeraldas.",
+      "base_legal": "Art. 14, 68 y 73",
+      "fuentes": [
+        "716e093e1e",
+        "48411fb520",
+        "1407503012"
       ]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Telégrafo, La República y El Universo cubren a Noboa entregando bonos, kits y tractores en El Oro y Manabí, las 3,4 toneladas y 800 kits de las FF. AA. y el crédito de CAF (185 o 200 millones según el medio). La Secretaría casi no figura: oportunidad de mostrar su papel técnico.",
+      "explicacion": "El Universo, La República, Teleamazonas e Infobae cubren a Noboa en Manta y Machala, 79.000 familias habilitadas al bono y 58.767 kits. La Secretaría casi no figura en esa cobertura: oportunidad de mostrar su papel técnico.",
       "ids": [
-        "e7b35f7654",
-        "1e92f8fdef",
-        "e45f198e1b",
-        "37de85ff00",
-        "a2695043f9",
-        "02a48deef6",
-        "b6851e7763",
-        "9c50490449",
-        "ecd243e248",
-        "f4d803683f",
-        "a439db82b9",
-        "c194310780",
-        "2e25b47381",
-        "d2b1b32f1c",
-        "5e671027d6",
-        "7b5886204f",
-        "011f3d7c06",
-        "3293c0dfc6"
-      ]
-    },
-    {
-      "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "Metro Ecuador informa que el Gobierno confirmó el derrame en el río Teaone; Petroecuador reporta 36.000 galones recuperados y Ambiente ordena un plan emergente; videos muestran agua con petróleo en casas y la ONU moviliza ayuda. Sin un parte único sobre el agua, crece la desconfianza.",
-      "ids": [
-        "1ad4bb8097",
-        "53bdcb1315",
-        "545d8d05b5",
-        "4ae62aa52b",
-        "f2c6989ee9",
-        "7fd36b6ac8",
-        "5bff308c9f",
-        "4e76464f80",
-        "e00fab709a",
-        "8007072589",
-        "b0a50004d6",
-        "c640a6e638",
-        "9a6fd70542",
-        "da6fab62a0",
-        "b9f0e34353",
-        "ef2944e17b",
-        "5b81081412"
-      ]
-    },
-    {
-      "titulo": "La gente se organiza para ayudar",
-      "explicacion": "La campaña de las reinas del CNB (Ecuavisa, El Universo), columnas en La Hora y El Universo sobre solidaridad y sector privado, llamados a donar al PMA y entregas en el colegio Margarita Cortés de Esmeraldas. Oportunidad para orientar donaciones con información oficial.",
-      "ids": [
-        "58400e27c0",
-        "9292057ae5",
-        "0869ae57fe",
-        "23c823a393",
-        "377d1a8a6a",
-        "f688eb3574",
-        "61d7cef81c",
-        "c0f05b0913"
-      ]
-    },
-    {
-      "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "Comentarios en Sin Corbata, BN Periodismo, Altavoz y Teleamazonas reclaman la ausencia de Noboa, militares y helicópteros; Radio Pichincha cuestiona sus prioridades y el especial de Hechos Ecuador (7.902 vistas) recoge el clamor por ayuda en Esmeraldas. Apunta al Gobierno central y a las FF. AA.",
-      "ids": [
-        "8b54575924",
-        "a0b3e1d13a",
-        "61e2a83d8b",
-        "4c31673ba2",
-        "cd0a4ab8f0",
-        "c94a825a51",
-        "8e50d9a3a7",
-        "cd6c5d9be2",
-        "a26b0ac10e",
-        "48411fb520",
-        "bd5cb798fe"
+        "8288396639",
+        "ee8b6ef5b4",
+        "f3ebd7f98e",
+        "1407503012",
+        "1f2027002d",
+        "461165e726",
+        "f80e6d12c5",
+        "6f3611cbd7",
+        "1d4f0ea156",
+        "f2b576293e",
+        "00a3c89b6c",
+        "a768716ec7",
+        "306e9e6ab8",
+        "f9cb9ea998",
+        "d417add933",
+        "da30d6f58b",
+        "b0de202e99",
+        "d282946e81"
       ]
     },
     {
       "titulo": "Sabían que venía El Niño y no previnieron",
-      "explicacion": "La Hora y Rebelión hablan de falta de prevención, y comentarios en Sin Corbata y Lucha de clases acusan al Gobierno central de no prepararse ni dar recursos a los municipios; otros culpan a los alcaldes. La prevención es competencia central de la Secretaría: riesgo de que la culpa le llegue.",
+      "explicacion": "Crece en medios: el director del Inamhi, Virgilio Hernández y un concejal de Esmeraldas en Radio Pichincha, más La Hora, Rebelión y Resumen Latinoamericano. Apunta al Gobierno central, pero la prevención es competencia de la Secretaría: riesgo directo.",
       "ids": [
+        "11414d8b6b",
+        "27c39b63a8",
+        "7acf4597e7",
         "a3602632ce",
         "e6a8072159",
-        "94ecf99fe4",
-        "308896f161",
-        "3f986687cb",
-        "6e75eae663",
-        "828e8e5590",
-        "aef402a5e7",
-        "d6f77c767c"
+        "aeaff27442",
+        "94ecf99fe4"
       ]
     },
     {
-      "titulo": "Recortaron la plata de Riesgos en plena emergencia",
-      "explicacion": "Dos videos de REGIONETWORK EXTRA (1.616 y 235 vistas) afirman un recorte del 72 % al presupuesto de Gestión de Riesgos; ninguna pieza trae el dato oficial. Golpea directo a la Secretaría; publicar sus recursos y su uso lo responde con hechos.",
+      "titulo": "El presidente y el Estado no aparecen",
+      "explicacion": "Radio Pichincha cuestiona las prioridades de Noboa y la vacancia de la Asamblea; en Babahoyo damnificados dicen que esperaron al Presidente sin recibir ayuda, y el especial de Hechos Ecuador recoge el clamor en Esmeraldas. Apunta al Gobierno central.",
       "ids": [
-        "10a0c3982b",
-        "8443268e05",
-        "afe9a0921c"
-      ]
-    }
-  ],
-  "rumores": [
-    {
-      "titulo": "Recorte del 72 % al presupuesto de Riesgos",
-      "explicacion": "REGIONETWORK EXTRA lo afirma en dos videos sin citar fuente; ninguna pieza trae el presupuesto oficial y no hay forma de verificarlo con el contexto. Respuesta sugerida: publicar el presupuesto de la SNGR y su ejecución en la emergencia (arts. 61, 72 y 73).",
-      "ids": [
-        "10a0c3982b",
-        "8443268e05"
-      ]
-    }
-  ],
-  "hitos": [
-    {
-      "dia": "2026-12-27",
-      "titulo": "SNGR eleva a 108 los fallecidos",
-      "ids": [
-        "11bde8bf31",
-        "3824fc3c69"
+        "a26b0ac10e",
+        "ad24d71eb6",
+        "716e093e1e",
+        "48411fb520",
+        "bd5cb798fe",
+        "8b54575924",
+        "3baca4908a",
+        "844d2d9b1f"
       ]
     },
     {
-      "dia": "2026-12-27",
-      "titulo": "Gobierno confirma derrame en el río Teaone",
+      "titulo": "Crudo en el río y agua en riesgo",
+      "explicacion": "Medios nacionales e internacionales siguen el derrame de la Refinería Esmeraldas al río Teaone, con 36.000 galones recuperados según Petroecuador, la refinería parada y filas por gasolina en Ibarra según un video. Sin un parte único sobre el agua, crece la desconfianza.",
       "ids": [
-        "1ad4bb8097",
+        "1d11184141",
+        "121db4c252",
+        "3b8ea6c537",
+        "835a1c9dbc",
+        "bd368555b3",
+        "b9f0e34353",
+        "4ae62aa52b",
+        "545d8d05b5",
         "53bdcb1315",
-        "545d8d05b5"
+        "c640a6e638",
+        "f3f1dfc496",
+        "f9d53275ed",
+        "bd56241149"
       ]
     },
     {
-      "dia": "2026-12-27",
-      "titulo": "Inamhi alerta lluvias hasta el 1 de enero",
+      "titulo": "Culpan a los municipios de no dar abasto",
+      "explicacion": "Primicias atribuye los dos aluviones de San Vicente a desorden territorial y fragilidad municipal; un experto en FM Mundo dice que El Niño superó a los municipios. Apunta a los GAD; abre espacio para el apoyo subsidiario de la Secretaría.",
       "ids": [
-        "04be488679",
-        "8e2cbb9387",
-        "637b9c3218"
+        "ca313ac79a",
+        "7fbf705e86",
+        "3baca4908a",
+        "5161bad247"
+      ]
+    },
+    {
+      "titulo": "La gente se organiza para ayudar",
+      "explicacion": "Campañas de Quito (10.000 kits), las reinas del CNB, artistas por Esmeraldas, donaciones al PMA, Lasso con 2.000 kits en Santa Elena y columnas sobre el sector privado. Oportunidad para orientar donaciones con información oficial.",
+      "ids": [
+        "de899cc41a",
+        "df59a86e73",
+        "23c823a393",
+        "377d1a8a6a",
+        "58400e27c0",
+        "f688eb3574",
+        "55d820c318",
+        "58862dc1a7",
+        "55b2015666",
+        "dcf5d888c5"
       ]
     }
-  ]
+  ],
+  "rumores": [],
+  "hitos": []
 }
