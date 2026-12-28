@@ -1,76 +1,70 @@
 {
   "vinetas": [
-    "Balance difuso: Teleamazonas y Primicias dan 108 fallecidos; El Universo, 106; agencias como Xinhua y CGTN, 101.",
-    "Nuevo hoy en Esmeraldas: naufragio frente a Rioverde con seis fallecidos y tres desaparecidos (El Universo); militares rescatan.",
-    "YouTube crítico sube a 37 piezas (ayer 23): '¿Y Noboa?' de BN Periodismo suma 6.768 vistas.",
-    "Crítica directa a la SNGR: La Defensa difunde un 'recorte del 72 %' a su presupuesto; aún 372 vistas."
+    "Circulan cifras dispares de fallecidos: 108 del informe SNGR (El Universo), 101 (América Económica) y 106 (La República).",
+    "Medios positivos suben (29 vs 24) con Noboa en El Oro y Manabí; la SNGR aparece casi solo dando cifras.",
+    "En YouTube crece la crítica (38 piezas críticas vs 26 ayer): '¿Y Noboa?' de BN Periodismo suma 6.768 vistas.",
+    "Crítica directa a la Secretaría: supuesto recorte del 72 % a Riesgos (REGIONETWORK, 1.616 vistas); ninguna pieza trae respuesta oficial."
   ],
   "fuentes_vinetas": [
-    ["b35f2e6e1f", "32d25234d1", "53135ceeb5", "e3400c98bf", "43e0ae27ea", "bd3fb4b5fb"],
-    ["4386a56dac", "0f06dfd6f4", "f71c8a1192"],
-    ["79657655ed", "308896f161", "6e75eae663", "de446ff209"],
-    ["c851f52a6f", "75aea54efc"]
+    ["11bde8bf31", "3824fc3c69", "8a7c354222", "2ad50cb144"],
+    ["e7b35f7654", "37de85ff00", "e144851c01", "3824fc3c69", "1d6cc23702"],
+    ["79657655ed", "cd6c5d9be2", "8b54575924", "61e2a83d8b"],
+    ["10a0c3982b", "8443268e05", "75aea54efc"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy un balance único con hora de corte y desglose por provincia.",
-      "porque": "Medios publican 101, 106 y 108 fallecidos; para Esmeraldas circulan 17 y 18 muertos.",
+      "accion": "Pedir al COE Esmeraldas un parte conjunto Ambiente-MSP-Petroecuador sobre agua y crudo",
+      "porque": "Petroecuador no precisa cuánto se derramó (Radio Pichincha); familias de la isla Luis Vargas Torres denuncian agua con petróleo.",
+      "base_legal": "Art. 23.5, 29 y 61",
+      "fuentes": ["7fd36b6ac8", "da11d53c36", "c99fb3a4ad", "1ad4bb8097", "c6f9dcca2c"]
+    },
+    {
+      "accion": "Lanzar con Inamhi mensajes para el feriado de Año Nuevo: alertas, vías y evacuación",
+      "porque": "Inamhi alerta lluvias hasta el 1 de enero; Policía pide replantear viajes a la Costa; en Portoviejo familias se resisten a evacuar.",
+      "base_legal": "Art. 61",
+      "fuentes": ["8e2cbb9387", "04be488679", "c79ccd0ccb", "ac568ac455", "85112690b3"]
+    },
+    {
+      "accion": "Difundir hoy un parte único de víctimas, con hora de corte, en redes SNGR",
+      "porque": "Circulan 101, 106 y 108 fallecidos en medios, y desaparecidos en Esmeraldas: 15 en La República, cinco en Vistazo.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["b35f2e6e1f", "e3400c98bf", "43e0ae27ea", "b18b11c061", "25c0af3387"]
-    },
-    {
-      "accion": "Publicar en la web el presupuesto y la ejecución 2026 de la SNGR.",
-      "porque": "La Defensa difunde un 'recorte del 72 %' al presupuesto de Riesgos; comentarios en BN Periodismo repiten 'recortes'.",
-      "base_legal": "Art. 72 y 73",
-      "fuentes": ["c851f52a6f", "75aea54efc"]
-    },
-    {
-      "accion": "Difundir con COE de Esmeraldas y Portoviejo sectores a evacuar y albergues disponibles.",
-      "porque": "COE de Esmeraldas ordenó evacuación obligatoria; en Miraflores Alto, Portoviejo, habitantes se niegan a evacuar con 130 viviendas en riesgo.",
-      "base_legal": "Art. 13, 29 y 61",
-      "fuentes": ["9c3c98e315", "560018e84f", "2eaaf61820", "54b805335e", "76c2193a96"]
+      "fuentes": ["11bde8bf31", "8a7c354222", "2ad50cb144", "b5997ceb2d", "1ed498a7e6"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "TC Televisión, El Universo, Teleamazonas y La República destacan 2.381 efectivos, kits, entregas de Noboa en Los Ríos y el crédito de CAF (185 o 200 millones según el medio). La Secretaría casi no figura en esa ayuda: oportunidad de mostrar su papel técnico.",
-      "ids": ["0f5c9a0a9c", "0c6e3f3494", "2592e555f0", "7b6177f0e4", "a2289325eb", "de038c5862", "c0e8abad0d", "9807b773fb", "97c5ffcfb0", "bc8118e54f", "e2319c279d", "b7825f9763", "d7b1210c64", "47a3b4d534", "f74ba5ed2c", "9ed6729266", "8164b4a882", "b52bf99699", "19e166f5c5", "02c8f6be27", "1d7768981d", "9a9bcf8084", "baea01d651", "f32d1b32fd", "d31d1896c0", "7c8aebed26", "13d03a211f", "b93d7a626f", "36968bf180"]
-    },
-    {
-      "titulo": "Sabían que venía El Niño y no previnieron",
-      "explicacion": "Comentarios en Sin Corbata, BN Periodismo y DW, y un editorial de Diario Extra, acusan al Gobierno central de no prepararse ni dar recursos a los municipios. El video sobre el 'recorte del 72 %' a Riesgos lleva la crítica directo a la Secretaría.",
-      "ids": ["c34fc7777d", "308896f161", "6e75eae663", "de446ff209", "3f986687cb", "231b3ed110", "d03fb185e2", "70518ebcb5", "0288e083f1", "6b7b422c68", "9c738df0b2", "c851f52a6f", "75aea54efc"]
-    },
-    {
-      "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "Teleamazonas y Radio Pichincha recogen denuncias de crudo en casas y agua en Esmeraldas; Ambiente dice que el derrame fue contenido y Petroecuador reporta 36.000 galones recuperados. Testimonio y versión oficial chocan: riesgo de desconfianza si no hay un parte único.",
-      "ids": ["effa5d4526", "89d96a0d6c", "0563d41e96", "398c69b508", "c99fb3a4ad", "c6f9dcca2c", "643cbd9866", "53a3548716", "5bff308c9f", "4e76464f80", "9fefd11955", "7489524009", "da11d53c36", "5bd2cb6343"]
+      "explicacion": "El Universo, La República, El Telégrafo y Ecuavisa cubren a Noboa entregando bonos, kits y tractores en El Oro, Manabí y Los Ríos, las 3,4 toneladas llevadas por las FF. AA. a Esmeraldas y el crédito de CAF (185 o 200 millones según el medio). La Secretaría casi no figura en esa ayuda: oportunidad de mostrar su papel técnico.",
+      "ids": ["e7b35f7654", "37de85ff00", "1e92f8fdef", "a2695043f9", "f451181b1f", "e144851c01", "2ae31a6741", "8164b4a882", "b8608a1e81", "f4d803683f", "a439db82b9", "c194310780", "cf04adcc4c", "8e802db1fe", "c0751103e5", "050cc5820c", "b06ad2cf7e", "06bc929868", "d2b1b32f1c", "5c8ad5d81f", "d079ff50a1", "f4a22a2c45", "8b4081dcf7", "b93d7a626f", "12d5138ee6", "d658931e7f", "35c7a4b8d8", "a24b1f02fb", "1276d8fb91", "d31d1896c0", "0c3a3070f3", "391a099787", "7c8aebed26", "4e9583a7c6"]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "Lo empuja el video '¿Y Noboa?' de BN Periodismo (6.768 vistas) y comentarios que reclaman militares, policías y helicópteros en Esmeraldas y Manabí. Apunta al Gobierno central y a las FF. AA.; la Secretaría puede mostrar su presencia técnica en territorio.",
-      "ids": ["79657655ed", "bef5762f87", "61e2a83d8b", "4c31673ba2", "cd0a4ab8f0", "c94a825a51", "ec2a283c2d", "a0b3e1d13a"]
+      "explicacion": "Lo empujan el video '¿Y Noboa?' de BN Periodismo (6.768 vistas), 'Noboa en Babahoyo, Esmeraldas bajo el lodo' de Lucha de clases (1.081 vistas) y comentarios que piden militares, policías y helicópteros. Apunta al Gobierno central y a las FF. AA.; la Secretaría puede mostrar su presencia técnica en Esmeraldas.",
+      "ids": ["79657655ed", "cd6c5d9be2", "8b54575924", "bef5762f87", "61e2a83d8b", "4c31673ba2", "cd0a4ab8f0", "ec2a283c2d", "c94a825a51", "a0b3e1d13a", "8e50d9a3a7", "d5a8204366"]
     },
     {
-      "titulo": "Culpan a alcaldes por dejar construir en laderas",
-      "explicacion": "Comentarios en videos de Actimios y Sin Corbata culpan a municipios, prefecturas y gobiernos anteriores por permitir casas en laderas. Desplaza la culpa a lo local; oportunidad de recordar los lineamientos de la SNGR sin atacar a los GAD.",
-      "ids": ["d6f77c767c", "ef570df2e0", "7b7968c659", "f894f099c1", "40682850f4", "fce5fcc109"]
+      "titulo": "Sabían que venía El Niño y no previnieron",
+      "explicacion": "Un editorial de Diario Extra ('la prevención sigue siendo la gran deuda'), el experto Patricio Tamariz en El Diario y comentarios en Sin Corbata y BN Periodismo acusan al Gobierno central de no prepararse ni dar recursos a los municipios. La prevención es la competencia central de la Secretaría: riesgo de que la culpa le llegue.",
+      "ids": ["c34fc7777d", "cf7b8b161f", "01a6104b5f", "d03fb185e2", "3f986687cb", "308896f161", "6e75eae663", "de446ff209", "828e8e5590", "8050fa4d45", "8594a4147d"]
+    },
+    {
+      "titulo": "Recortaron la plata de Riesgos en plena emergencia",
+      "explicacion": "Dos videos de REGIONETWORK EXTRA (1.616 y 189 vistas) y un comentario en BN Periodismo afirman que se recortó el presupuesto de Gestión de Riesgos; ninguna pieza trae el dato oficial. Golpea directo a la Secretaría; publicar sus recursos y su uso lo responde con hechos.",
+      "ids": ["10a0c3982b", "8443268e05", "75aea54efc"]
+    },
+    {
+      "titulo": "Crudo en el río y agua en riesgo",
+      "explicacion": "Teleamazonas, Metro Ecuador y videos en YouTube muestran agua con petróleo en casas de Esmeraldas; el Gobierno confirma el derrame en el Teaone, Petroecuador reporta 36.000 galones recuperados sin precisar el total y la Armada restringe el ingreso al mar. Sin un parte único, crece la desconfianza.",
+      "ids": ["1ad4bb8097", "7fd36b6ac8", "f2c6989ee9", "53bdcb1315", "545d8d05b5", "a4777691bb", "c6f9dcca2c", "4ae62aa52b", "c99fb3a4ad", "da11d53c36", "e00fab709a", "ef2944e17b", "c640a6e638", "b0a50004d6", "8007072589", "5b81081412", "5bff308c9f", "4e76464f80", "53a3548716"]
     },
     {
       "titulo": "La gente se organiza para ayudar",
-      "explicacion": "El Streamatón de Outsiders (14.822 vistas), portales de donación y puntos de acopio en Quito muestran solidaridad ciudadana. Oportunidad para canalizar donaciones con información oficial.",
-      "ids": ["69ddc18be8", "d5a8204366", "be5db2a858", "6ba61c8a21", "1ba3d5014e", "d3b00c4825"]
+      "explicacion": "La campaña de las reinas del CNB (Ecuavisa, El Universo), paseos en chiva en Quito, un portal de donaciones desde 15 dólares, fundaciones y artistas en Manabí, y comentarios como 'el pueblo salva al pueblo'. Oportunidad para canalizar donaciones con información oficial.",
+      "ids": ["9292057ae5", "0869ae57fe", "58400e27c0", "4b939036ca", "be5db2a858", "bfbb17f68e", "924ae93aa9", "61d7cef81c", "d5a8204366", "996c247784", "a921b7ed90", "c0f05b0913", "d4752b1c14"]
     }
   ],
-  "rumores": [
-    {
-      "titulo": "Socavón en la vía Santa Elena-Guayaquil",
-      "explicacion": "Extra y El Telégrafo informaron de un socavón cerca de Chanduy; Cvialco lo descarta y dice que es un cambio de alcantarilla. Respuesta sugerida: estado oficial de vías con su fuente (arts. 61 y 72).",
-      "ids": ["b28f6ac60f", "92e62d9c45", "454c06e14b", "870aec2fa7", "3016c8e596"]
-    }
-  ],
+  "rumores": [],
   "hitos": [
-    {"dia": "2026-12-26", "titulo": "CAF anuncia 185 millones para El Niño", "ids": ["f32d1b32fd", "13d03a211f", "b0ba24100b"]}
+    {"dia": "2026-12-26", "titulo": "Naufragio en Rioverde deja seis muertos", "ids": ["e23fa6c97e", "cf2fc33082", "8a3e9af0f8", "972920edf6"]}
   ]
 }
