@@ -1,73 +1,214 @@
 {
   "vinetas": [
-    "Críticas en medios pasan de 0 a 12 en 24 h; siete son de Radio Pichincha: prevención, ayuda y albergues.",
-    "Albergues en Esmeraldas: Radio Pichincha, citando el informe 168, habla de cuatro insuficientes; El Universo, ocho; Ecuavisa, cinco.",
-    "Inamhi: Advertencia 95 hasta el 1 de enero; anoche, lluvias fuertes en 13 provincias y marea de 4,74 m en Guayaquil.",
-    "En YouTube la SNGR figura sobre todo en más de diez videos pequeños de pirotecnia; la ayuda la protagonizan Noboa y donantes."
+    "Críticas en medios suben de 4 a 11 en 24 h; Radio Pichincha suma Atacames sin ayuda y Esmeraldas sin ambulancias.",
+    "UNICEF estima 56.700 niños damnificados; al menos seis medios replican su alerta por salud, violencia y dengue infantil.",
+    "Cuenca: SNGR reportó desborde del Culebrillas; el Tomebamba subió casi cinco veces en 25 minutos y dañó agua cruda.",
+    "En YouTube las críticas bajan de 18 a 5; el crítico más visto, familias que dicen que la ayuda no llega, suma 1.156 vistas."
   ],
   "fuentes_vinetas": [
-    ["eac6e31312", "7acf4597e7", "27c39b63a8", "716e093e1e", "1c172a38ac", "a26b0ac10e", "ad24d71eb6", "11414d8b6b", "a3602632ce", "e6a8072159", "aeaff27442"],
-    ["eac6e31312", "a517e803e7", "86ba481f8c"],
-    ["a479df4f46", "cf40ffe06b", "e297e0c2a8", "a7171ac7cd", "4f703b7998", "d1619f275a"],
-    ["700dbda424", "55aebaccd2", "6850469862", "87a148ceae", "af042e9f9a", "0ee00f5618", "129f05da17", "9452b7b8aa", "263cf91dde", "5179650425", "f3ebd7f98e", "97b790a2dd", "c5ec7fd53d", "9ec1751df7"]
+    [
+      "abd1862ffa",
+      "8fd560301e",
+      "eac6e31312"
+    ],
+    [
+      "b7d8b0e565",
+      "e3bd0b894d",
+      "d90ea6c4c4",
+      "99e74fea67",
+      "ce785a23d8",
+      "f5df242cfa",
+      "4cd21f143c",
+      "3ac8bab97a"
+    ],
+    [
+      "039f1346a9",
+      "3c5e5e55d0",
+      "98a617ccfb",
+      "d6125d99fc",
+      "adbc8bef66"
+    ],
+    [
+      "6835573659"
+    ]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy en redes la lista de albergues de Esmeraldas con capacidad y ocupación.",
-      "porque": "Radio Pichincha dice cuatro albergues insuficientes; El Universo cuenta ocho con 707 personas y Ecuavisa cinco con 500 familias.",
-      "base_legal": "Art. 14, 61 y 72",
-      "fuentes": ["eac6e31312", "a517e803e7", "86ba481f8c", "0636e0583c"]
+      "accion": "Publicar hoy la ayuda entregada en Atacames por barrio, incluida agua y kits.",
+      "porque": "Un dirigente dice en Radio Pichincha que más de 5.000 familias siguen sin agua ni luz pese a las promesas.",
+      "base_legal": "Art. 14, 72 y 73",
+      "fuentes": [
+        "abd1862ffa",
+        "391b9e1e2a"
+      ]
     },
     {
-      "accion": "Difundir con radios costeras la Advertencia 95 y señales de deslave como grietas.",
-      "porque": "Rige hasta el 1 de enero; Portoviejo vigila colinas con desplazamientos de hasta 25 cm y Atacames aún busca desaparecidos.",
+      "accion": "Coordinar con MSP y UNICEF un mensaje sobre agua segura y dengue para albergues.",
+      "porque": "UNICEF estima 56.700 niños damnificados y alerta enfermedades; Extra advierte riesgos por el crudo en el Teaone; Ecuavisa: 500 familias en cinco albergues.",
+      "base_legal": "Art. 14, 61 y 67",
+      "fuentes": [
+        "b7d8b0e565",
+        "e3bd0b894d",
+        "1eeea1d019",
+        "86ba481f8c"
+      ]
+    },
+    {
+      "accion": "Difundir por radios locales la alerta de hoy y señales de deslave en Portoviejo.",
+      "porque": "Inamhi prevé lluvias fuertes en nueve provincias hoy; colinas de Portoviejo se mueven hasta 25 cm y el Tomebamba creció de golpe.",
       "base_legal": "Art. 61 y 62",
-      "fuentes": ["a479df4f46", "5b8ca4e25f", "9dfd825f84", "391b9e1e2a", "c43fa6eb6e"]
-    },
-    {
-      "accion": "Publicar con el PMA y centros de acopio qué donar y dónde, por provincia.",
-      "porque": "Teleamazonas reporta 53 centros de acopio en 23 provincias y 220 empresas donando; Lasso y Quito reparten kits propios.",
-      "base_legal": "Art. 14 y 61",
-      "fuentes": ["00a3c89b6c", "6526c454af", "58862dc1a7", "de899cc41a", "55d820c318"]
+      "fuentes": [
+        "4509524857",
+        "268426b1b2",
+        "9dfd825f84",
+        "97d2bd38da",
+        "3c5e5e55d0"
+      ]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, El Comercio, La Hora, Infobae y Teleamazonas cubren a Noboa en Manta con bonos, kits y un plan de reubicación. La Secretaría casi no figura: oportunidad de mostrar su papel técnico.",
-      "ids": ["f3ebd7f98e", "1407503012", "37b3a11488", "4283eb7d63", "461165e726", "1f2027002d", "77ecebe4b0", "8288396639", "97b790a2dd", "ee8b6ef5b4", "e0dc5eb484", "3d3c2243a1", "f80e6d12c5", "86e8eaa715", "6f3611cbd7", "1d4f0ea156", "e45f198e1b", "1e92f8fdef", "a2695043f9", "f2b576293e", "818a98013c", "da30d6f58b", "d417add933", "29250b490d"]
+      "explicacion": "El Universo, El Comercio, La Hora y Teleamazonas cubren a Noboa en Manta con bonos, kits y reubicación; hoy suman bonos en El Oro y escuelas reparadas. La Secretaría casi no figura: oportunidad de mostrar su papel técnico.",
+      "ids": [
+        "f3ebd7f98e",
+        "1407503012",
+        "37b3a11488",
+        "4283eb7d63",
+        "461165e726",
+        "1f2027002d",
+        "77ecebe4b0",
+        "8288396639",
+        "97b790a2dd",
+        "ee8b6ef5b4",
+        "e0dc5eb484",
+        "3d3c2243a1",
+        "f80e6d12c5",
+        "86e8eaa715",
+        "6f3611cbd7",
+        "1d4f0ea156",
+        "f2b576293e",
+        "818a98013c",
+        "da30d6f58b",
+        "d417add933",
+        "29250b490d",
+        "9eecdf7cd0",
+        "cb30fa03c0"
+      ]
     },
     {
       "titulo": "Crudo en el río y agua en riesgo",
       "explicacion": "Medios nacionales e internacionales siguen el derrame al río Teaone y la refinería parada; Radio Pichincha recoge familias que duermen junto a la carretera esperando ayuda. Sin un parte único sobre el agua crece la desconfianza.",
-      "ids": ["8d223235e5", "1d11184141", "f3f1dfc496", "2b0b40df6c", "121db4c252", "3b8ea6c537", "835a1c9dbc", "1eeea1d019", "f9d53275ed", "bd56241149", "68ead2c59b", "8007072589", "c7f7e816b6", "e00fab709a", "9a6fd70542", "beaac4884d", "bd368555b3"]
+      "ids": [
+        "8d223235e5",
+        "1d11184141",
+        "f3f1dfc496",
+        "2b0b40df6c",
+        "121db4c252",
+        "3b8ea6c537",
+        "835a1c9dbc",
+        "1eeea1d019",
+        "f9d53275ed",
+        "bd56241149",
+        "68ead2c59b",
+        "9a6fd70542",
+        "beaac4884d",
+        "bd368555b3",
+        "c3d7b2c651",
+        "7112ec0211",
+        "b94e997abd"
+      ]
     },
     {
       "titulo": "La gente se organiza para ayudar",
-      "explicacion": "Teleamazonas cuenta 220 empresas y 53 centros de acopio; Lasso, el Municipio de Quito, artistas y rotarios hacen campañas propias. Oportunidad para orientar donaciones con información oficial.",
-      "ids": ["c5ec7fd53d", "6526c454af", "28893b4752", "9ec1751df7", "58862dc1a7", "de899cc41a", "4a9eb79617", "cd91d33123", "20972b4a86", "df59a86e73", "0fd9ec7f5b", "75ede805b3", "58400e27c0", "377d1a8a6a", "23c823a393", "55d820c318", "f688eb3574", "7703ada671", "55b2015666", "dcf5d888c5", "00a3c89b6c", "16e9cca057"]
+      "explicacion": "Teleamazonas cuenta 220 empresas y 53 centros de acopio; Lasso, artistas y el Municipio de Quito, que hoy envía 3.200 kits a Esmeraldas, hacen campañas propias. Oportunidad para orientar donaciones con información oficial.",
+      "ids": [
+        "c5ec7fd53d",
+        "6526c454af",
+        "28893b4752",
+        "9ec1751df7",
+        "58862dc1a7",
+        "de899cc41a",
+        "4a9eb79617",
+        "cd91d33123",
+        "20972b4a86",
+        "df59a86e73",
+        "0fd9ec7f5b",
+        "75ede805b3",
+        "377d1a8a6a",
+        "23c823a393",
+        "55d820c318",
+        "7703ada671",
+        "55b2015666",
+        "dcf5d888c5",
+        "00a3c89b6c",
+        "16e9cca057",
+        "ea1365f63c",
+        "cffbe49e4b",
+        "1ef874c901"
+      ]
     },
     {
       "titulo": "Sabían que venía El Niño y no previnieron",
       "explicacion": "La empujan el director del Inamhi, Virgilio Hernández y un concejal de Esmeraldas en Radio Pichincha, la asambleísta Ana Herrera, La Hora, Rebelión y Resumen Latinoamericano. Apunta al Gobierno central, pero la prevención es competencia de la Secretaría: riesgo directo.",
-      "ids": ["11414d8b6b", "27c39b63a8", "7acf4597e7", "a3602632ce", "e6a8072159", "aeaff27442", "626b31ccbf", "eaa4c5e58f", "94ecf99fe4", "790f88bbaf"]
+      "ids": [
+        "11414d8b6b",
+        "27c39b63a8",
+        "7acf4597e7",
+        "a3602632ce",
+        "e6a8072159",
+        "aeaff27442",
+        "626b31ccbf",
+        "eaa4c5e58f",
+        "790f88bbaf"
+      ]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "Radio Pichincha cuestiona las prioridades de Noboa y la vacancia de la Asamblea; damnificados de Babahoyo y comerciantes de Manta reclaman ayuda lenta, y Radio Pichincha dice que los albergues de Esmeraldas no alcanzan. Apunta al Gobierno central y roza a la Secretaría.",
-      "ids": ["a26b0ac10e", "ad24d71eb6", "716e093e1e", "48411fb520", "bd5cb798fe", "1a2d146256", "0b5c5f970f", "1c172a38ac", "844d2d9b1f", "eac6e31312"]
+      "explicacion": "Radio Pichincha lo empuja: hoy suma un dirigente de Atacames que dice que las promesas de la vicepresidenta no se cumplieron, Esmeraldas sin ambulancias y la vacancia de la Asamblea. En YouTube, un video de familias que dicen que la ayuda no llega supera las mil vistas. Apunta al Gobierno central y roza a la Secretaría.",
+      "ids": [
+        "a26b0ac10e",
+        "ad24d71eb6",
+        "716e093e1e",
+        "bd5cb798fe",
+        "1a2d146256",
+        "0b5c5f970f",
+        "1c172a38ac",
+        "844d2d9b1f",
+        "eac6e31312",
+        "abd1862ffa",
+        "6835573659",
+        "8fd560301e",
+        "4af3780950"
+      ]
     },
     {
       "titulo": "Culpan a los municipios de no dar abasto",
       "explicacion": "Primicias atribuye los aluviones de San Vicente a fragilidad municipal y un experto en FM Mundo dice que El Niño superó a los municipios; comentarios en redes repiten la idea. Apunta a los GAD; abre espacio al apoyo subsidiario de la Secretaría.",
-      "ids": ["ca313ac79a", "7fbf705e86", "387ef52320", "cbce146436", "3baca4908a", "0e5f687348", "30398bd3f6", "02731065a6", "5ba966c955"]
+      "ids": [
+        "ca313ac79a",
+        "7fbf705e86",
+        "387ef52320",
+        "cbce146436",
+        "3baca4908a",
+        "02731065a6"
+      ]
     }
   ],
   "rumores": [
     {
       "titulo": "Video falso del derrumbe en Esmeraldas",
       "explicacion": "Ecuador Chequea desmiente que un video viral muestre el derrumbe que dejó nueve muertos en Esmeraldas. Respuesta: difundir solo imágenes y cifras oficiales del SitRep (arts. 61 y 72).",
-      "ids": ["84ef684c83"]
+      "ids": [
+        "84ef684c83"
+      ]
+    },
+    {
+      "titulo": "Video de doña Marlene es de 2023",
+      "explicacion": "Ecuador Chequea aclara que el video de una mujer ofreciendo guineos a una reportera de Ecuador TV es de 2023, no de esta emergencia. Respuesta: difundir solo imágenes y cifras oficiales con fecha (arts. 61 y 72).",
+      "ids": [
+        "8bd106c1f7"
+      ]
     }
   ],
   "hitos": []
