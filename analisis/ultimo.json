@@ -1,9 +1,9 @@
 {
   "vinetas": [
-    "Las notas críticas en medios pasan de 1 a 10 en 24 h; seis son de Radio Pichincha.",
+    "Contexto de las 14:24 (8 h). Críticas en medios suben de 1 a 10; seis son de Radio Pichincha.",
     "El director del Inamhi dijo en Radio Pichincha que El Niño se predijo con meses y no hubo obras.",
-    "Las cifras difieren: 373.000 o 380.408 impactados; Esmeraldas con 17 o 18 fallecidos; 108 a nivel nacional.",
-    "Los medios muestran a Noboa con bonos en Manta y Machala; en Babahoyo, damnificados dicen que solo recibieron un papel."
+    "Atacames: el alcalde habla de 12 a 15 sepultados; hallan un cuerpo y buscan a tres personas.",
+    "La cobertura de ayuda gira en torno a Noboa y FF. AA.; la SNGR aparece casi solo en pronósticos y cifras."
   ],
   "fuentes_vinetas": [
     [
@@ -15,36 +15,38 @@
       "ad24d71eb6"
     ],
     [
-      "11414d8b6b",
-      "27c39b63a8"
+      "11414d8b6b"
     ],
     [
-      "e93c703d85",
-      "c22d2de4d5",
-      "5f71571b3a",
-      "6c34b01bf9"
+      "c43fa6eb6e",
+      "1e93c4fd07",
+      "ffe3cb8f8c"
     ],
     [
       "f3ebd7f98e",
-      "1d4f0ea156",
-      "716e093e1e"
+      "1407503012",
+      "f9cb9ea998",
+      "b6851e7763",
+      "cc7951201e",
+      "54aba966c9"
     ]
   ],
   "acciones": [
     {
-      "accion": "Publicar la cronología documentada de alertas y lineamientos que emitió la SNGR desde agosto.",
-      "porque": "El director del Inamhi y Virgilio Hernández, en Radio Pichincha, dicen que no hubo prevención; La Hora y Rebelión lo repiten.",
+      "accion": "Ofrecer a Radio Pichincha vocería técnica con la cronología de alertas emitidas por la SNGR.",
+      "porque": "Inamhi, Virgilio Hernández y un concejal de Esmeraldas dicen allí que no hubo prevención; La Hora y Rebelión lo repiten.",
       "base_legal": "Art. 61, 72 y 73",
       "fuentes": [
         "11414d8b6b",
         "27c39b63a8",
+        "7acf4597e7",
         "a3602632ce",
         "e6a8072159"
       ]
     },
     {
-      "accion": "Difundir con medios la Advertencia 95 y las zonas de deslave en Esmeraldas y Guayas.",
-      "porque": "La Advertencia 95 rige hasta el 1 de enero; tormentas en 13 provincias esta noche, marea de 4,74 m y suelos saturados.",
+      "accion": "Difundir hoy con medios costeros la Advertencia 95 y riesgo de deslave en Esmeraldas.",
+      "porque": "Advertencia 95 rige hasta el 1 de enero; tormentas en 13 provincias, marea de 4,74 m en Guayaquil y suelos saturados.",
       "base_legal": "Art. 61 y 62",
       "fuentes": [
         "5b8ca4e25f",
@@ -55,13 +57,15 @@
       ]
     },
     {
-      "accion": "Publicar con el MIES, por cantón, la ayuda entregada y pendiente, empezando por Babahoyo.",
-      "porque": "Damnificados de Babahoyo dicen que no recibieron ayuda; el especial de Hechos Ecuador (9.435 vistas) recoge el clamor en Esmeraldas.",
-      "base_legal": "Art. 14, 68 y 73",
+      "accion": "Publicar parte único por cantón: fallecidos, impactados y ayuda entregada, con el MIES.",
+      "porque": "Medios difieren: 17 o 18 muertos en Esmeraldas, 373.000 o 380.408 impactados; en Babahoyo dicen no recibir ayuda.",
+      "base_legal": "Art. 61, 68 y 73",
       "fuentes": [
-        "716e093e1e",
-        "48411fb520",
-        "1407503012"
+        "c22d2de4d5",
+        "6c34b01bf9",
+        "e93c703d85",
+        "5f71571b3a",
+        "716e093e1e"
       ]
     }
   ],
