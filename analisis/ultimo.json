@@ -1,73 +1,70 @@
 {
   "vinetas": [
-    "Balance sube a 111 fallecidos y casi 385.000 impactados; otros medios aún publican 108 o 191.225 afectados.",
-    "Críticas: en medios bajan de 11 a 5, en YouTube suben de 4 a 13; Radio Pichincha en vivo, 3.907 vistas.",
-    "Esmeraldas: La República cuenta 21 muertos; FM Mundo y Radio Pichincha, albergues saturados; Ecuavisa, gente que no evacúa por robos.",
-    "En Guayaquil piden evacuar 20 familias del cerro Santa Ana; Inamhi alerta lluvias hasta el 1 de enero, en pleno feriado."
+    "COE Nacional, presidido por Noboa, dispone evacuar 65 zonas de riesgo y activa llamamiento internacional; lo replican El Universo, Vistazo y Primicias.",
+    "Críticas en medios bajan de 12 a 6; en YouTube suben de 4 a 12, con Radio Pichincha en vivo (4.519 vistas).",
+    "Radio Pichincha apunta a la Secretaría: cédulas perdidas y fallas del Registro Civil traban el bono de arriendo; denuncian irregularidades en Esmeraldas.",
+    "Teleamazonas cuenta siete muertos en Súa y FM Mundo 20.000 afectados en Atacames; en Esmeraldas y Guayaquil hay familias que no evacúan."
   ],
   "fuentes_vinetas": [
-    ["509ee81914", "fea9c1c3d8", "4ae9e40042", "ffb05b6bad", "8c7c881ecc", "875c4ec70f", "f11e53c1ad", "19edb1376f"],
-    ["da4fecb2ee", "2740797a23", "bb04579fe2", "abd1862ffa", "8fd560301e"],
-    ["d5756cbf2c", "5921ff0d7f", "1e27fa756e", "eac6e31312", "bb4d9fd688"],
-    ["03e9fc5133", "819981fe7e", "72ea0a6f2e", "f3a48d9c52", "f5ffd94ec6", "e4e055ceaf", "a1ab9d099b"]
+    ["254fe7cea1", "ed47f8d1fc", "039645ba1e", "7c02954817", "4e08e88128", "cfe0a9eb5b"],
+    ["da4fecb2ee", "6835573659", "2740797a23", "80ff2ff6ef"],
+    ["ce0edb336f", "d486610de0"],
+    ["33085be5b7", "0691a42145", "bb4d9fd688", "7e3667cb94", "780bd72faa"]
   ],
   "acciones": [
     {
-      "accion": "Difundir hoy un balance único con hora de corte y definición de impactados y afectados.",
-      "porque": "Medios publican a la vez 108 y 111 fallecidos, 191.225 afectados y 384.000 o casi 385.000 impactados.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": ["509ee81914", "fea9c1c3d8", "4ae9e40042", "8c7c881ecc", "875c4ec70f", "f11e53c1ad"]
+      "accion": "Publicar hoy en web y redes oficiales las 65 zonas a evacuar y sus albergues.",
+      "porque": "El COE dispuso evacuar 65 zonas; Ecuavisa y Teleamazonas muestran familias en Esmeraldas y cerro Santa Ana que se niegan.",
+      "base_legal": "Art. 61, 64.6 y 72",
+      "fuentes": ["254fe7cea1", "7c02954817", "cfe0a9eb5b", "bb4d9fd688", "7e3667cb94", "8f39056602"]
     },
     {
-      "accion": "Pedir al COE de Esmeraldas resguardo policial de casas evacuadas y anunciarlo en albergues.",
-      "porque": "Ecuavisa: damnificados no evacúan por miedo a robos; FM Mundo reporta albergues saturados y La República 21 muertos.",
-      "base_legal": "Art. 29, 35 y 61",
-      "fuentes": ["bb4d9fd688", "1e27fa756e", "d5756cbf2c", "eac6e31312"]
+      "accion": "Coordinar con MIES y Registro Civil jornadas de cédula y registro en albergues de Esmeraldas.",
+      "porque": "Radio Pichincha: pérdida de cédulas y fallas del Registro Civil frenan el bono de arriendo; damnificados denuncian irregularidades en el registro.",
+      "base_legal": "Art. 14 y 68",
+      "fuentes": ["ce0edb336f", "d486610de0"]
     },
     {
-      "accion": "Emitir lineamientos a GAD costeros para el feriado: cerros con grietas, ríos y playas.",
-      "porque": "Inamhi alerta lluvias hasta el 1 de enero; Guayaquil pide evacuar el cerro Santa Ana y Santa Ana (Manabí) amanece inundada.",
-      "base_legal": "Art. 13, 23.4 y 61",
-      "fuentes": ["f5ffd94ec6", "e4e055ceaf", "28f62143d0", "03e9fc5133", "ca1c4ed237", "9dd7edf87a", "7f189f8137"]
+      "accion": "Difundir parte diario de albergues de Esmeraldas: cuántos, ocupación y cupos libres.",
+      "porque": "El Universo reporta ocho alojamientos con 707 personas; Radio Pichincha, citando el informe 168, cuatro activos e insuficientes.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["a517e803e7", "eac6e31312"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, Diario Extra y Ecuavisa cubren a Noboa en Jujan y Salitre, la reubicación en Manta y el bono de arriendo hasta seis meses. La Secretaría aparece poco: El Universo le reconoce 87.856 bienes entregados y la reparación de la tubería de Atacames con Epmapse.",
-      "ids": ["958e576d5d", "c57dce2898", "0e89955465", "3c0a77d1d8", "9e8ed58497", "9eecdf7cd0", "0f2f2f472a", "bce3f59b96", "cb30fa03c0", "29bd28a499", "1f2027002d", "1407503012", "37b3a11488", "97b790a2dd", "77ecebe4b0", "e0dc5eb484", "462bc84855", "552d9c6d4d"]
+      "explicacion": "TC Televisión, La República y El Universo cubren a Noboa en Jujan (1.479 transferencias, según El Universo), Salitre y Manta, y el bono de arriendo hasta seis meses. La Secretaría aparece poco: El Universo le reconoce 87.856 bienes entregados y la reparación de la tubería de Atacames con Epmapse.",
+      "ids": ["958e576d5d", "412e242434", "d21f3b2c21", "ac2b699c03", "53c9f09e44", "c57dce2898", "0e89955465", "3c0a77d1d8", "9e8ed58497", "7a30512c4d", "0f2f2f472a", "29bd28a499", "bce3f59b96", "4fede32c90", "d659c841aa", "b5f7934659", "462bc84855", "552d9c6d4d"]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "Radio Pichincha la empuja en web y en su directo de YouTube (3.907 vistas): Atacames sin ayuda pese a la visita de la vicepresidenta y Esmeraldas sin ambulancias nuevas; canales de YouTube critican a Noboa. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
-      "ids": ["da4fecb2ee", "6835573659", "abd1862ffa", "8fd560301e", "bb04579fe2", "2740797a23", "7acf4597e7", "e88289c015", "eaa4c5e58f", "4af3780950"]
+      "explicacion": "Radio Pichincha la empuja en web y en su directo de YouTube (4.519 vistas): reclamos por ayuda, promesas incumplidas de la vicepresidenta en Atacames y Esmeraldas sin ambulancias nuevas; canales como Gregori Ecuador y VDV Noticias atacan a Noboa. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
+      "ids": ["da4fecb2ee", "6835573659", "abd1862ffa", "8fd560301e", "bb04579fe2", "2740797a23", "80ff2ff6ef", "e88289c015", "eaa4c5e58f"]
     },
     {
       "titulo": "Albergues llenos y miedo a dejar la casa",
-      "explicacion": "Radio Pichincha, citando el informe 168 de la SNGR, dice que los albergues de Esmeraldas no alcanzan; FM Mundo habla de albergues saturados y Ecuavisa de familias que no evacúan por temor a robos. Las cifras difieren (El Universo: ocho alojamientos con 707 personas; Radio Pichincha: cuatro activos): riesgo directo para la Secretaría.",
-      "ids": ["eac6e31312", "1e27fa756e", "bb4d9fd688", "a517e803e7", "c3c03f9c4e"]
+      "explicacion": "Con la orden de evacuar 65 zonas, Teleamazonas muestra familias del cerro Santa Ana que se niegan, Diario Extra pregunta por qué evacuar casas sin daños y Ecuavisa recoge el miedo a los robos en Esmeraldas. Radio Pichincha liga la falta de albergues a las trabas del bono de arriendo y las cifras de alojamientos difieren: riesgo directo para la Secretaría.",
+      "ids": ["7e3667cb94", "780bd72faa", "8f39056602", "bb4d9fd688", "eac6e31312", "a517e803e7", "ce0edb336f", "d486610de0"]
     },
     {
       "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "Ecuavisa (8.109 vistas en YouTube) y Radio Pichincha siguen el derrame en Esmeraldas, que según Radio Pichincha llegó a viviendas; Radio Pichincha muestra a Atacames sin agua ni luz y crecidas dañan la captación en Machala y Cuenca. Sin un parte claro sobre el agua crece la desconfianza.",
-      "ids": ["8d223235e5", "beaac4884d", "c3d7b2c651", "1d11184141", "50bd0986a6", "db578c5097", "96f9e0cc77", "e32bddf892", "98a617ccfb"]
+      "explicacion": "Ecuavisa (8.109 vistas en YouTube) y Radio Pichincha siguen el derrame en Esmeraldas, que según Radio Pichincha llegó a viviendas; Atacames sigue sin agua ni luz y crecidas afectan la captación en Machala y Cuenca. Sin un parte claro sobre el agua crece la desconfianza.",
+      "ids": ["8d223235e5", "beaac4884d", "c3d7b2c651", "55522c0e54", "db578c5097", "96f9e0cc77", "e32bddf892", "39e880c3ea", "7fcab53572"]
     },
     {
       "titulo": "La gente se organiza para ayudar",
-      "explicacion": "Municipios de Quito y Ambato, Santo Domingo, y el sector privado envían kits y rescatistas a la Costa; en Cuenca, organizaciones piden apoyo para sus afectados. Oportunidad para orientar donaciones con información oficial de necesidades.",
-      "ids": ["dd334f41e5", "ea1365f63c", "0d5fdc7c87", "57cb87987b", "e3036e4ce4", "7d07d1346a", "bf6e5c7eeb", "cffbe49e4b", "c5ec7fd53d", "00a3c89b6c", "de899cc41a", "9ec1751df7", "7703ada671", "55b2015666"]
+      "explicacion": "Ambato, museos de Quito, el sector privado y bomberos de Santo Domingo envían ayuda y rescatistas a la Costa; Teleamazonas reporta ocho toneladas saliendo de Quito y en Cuenca organizaciones piden apoyo. Oportunidad para orientar donaciones con información oficial de necesidades.",
+      "ids": ["57cb87987b", "e3036e4ce4", "7d07d1346a", "9707234a9c", "a95847bace", "bf6e5c7eeb"]
     },
     {
       "titulo": "Sabían que venía El Niño y no previnieron",
-      "explicacion": "La empujan Virgilio Hernández y un concejal de Esmeraldas en Radio Pichincha, la asambleísta Ana Herrera, Resumen Latinoamericano y un video sobre Luque. Apunta al Gobierno central, pero la prevención es competencia de la Secretaría.",
-      "ids": ["27c39b63a8", "7acf4597e7", "626b31ccbf", "aeaff27442", "67fc7fb9c0", "07e7f32dc8"]
-    },
-    {
-      "titulo": "Culpan a los municipios de no dar abasto",
-      "explicacion": "Primicias atribuye los aluviones de San Vicente a fragilidad municipal y un experto en FM Mundo dice que El Niño superó a los municipios; El Diario recoge reclamos a obras municipales en Manabí. Apunta a los GAD; abre espacio al apoyo subsidiario.",
-      "ids": ["7fbf705e86", "ca313ac79a", "cbce146436", "14d276d8f8", "d45b85a684", "02731065a6"]
+      "explicacion": "La empujan la asambleísta Ana Herrera en Radio Soberana, un video sobre Luque y comentarios que piden obras preventivas. Apunta al Gobierno central, pero la prevención es competencia de la Secretaría.",
+      "ids": ["626b31ccbf", "67fc7fb9c0", "eaa4c5e58f", "07e7f32dc8"]
     }
   ],
   "rumores": [],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-29", "titulo": "COE Nacional dispone evacuar 65 zonas de riesgo", "ids": ["254fe7cea1", "ed47f8d1fc", "7c02954817", "cfe0a9eb5b"]}
+  ]
 }
