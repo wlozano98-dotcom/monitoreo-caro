@@ -1,70 +1,70 @@
 {
   "vinetas": [
-    "COE Nacional dispuso evacuar 65 zonas de riesgo; Vistazo y El Mercurio dicen obligatoria, Primicias y El Comercio, preventiva.",
-    "Hay resistencia a evacuar: en Esmeraldas por miedo a robos (Ecuavisa) y en el cerro Santa Ana (Teleamazonas, 1.460 vistas).",
-    "Radio Pichincha concentra la crítica a la Secretaría: albergues insuficientes, trabas del bono de arriendo e irregularidades de registro en Esmeraldas.",
-    "Críticas en YouTube pasan de 4 a 12 en 24 h; el directo de Radio Pichincha sobre reclamos de ayuda suma 4.519 vistas."
+    "Súa: deslaves dejan siete fallecidos y 50 familias afectadas (Teleamazonas); Atacames supera 20.000 afectados (FM Mundo).",
+    "Radio Pichincha: gasolina se normaliza recién la segunda semana de enero; en YouTube ya lo ligan a falta de plan.",
+    "933 casos de leptospirosis, más en Manabí, Guayas y Orellana (Radio Pichincha, Ecuavisa); FM Mundo reporta albergues saturados.",
+    "Críticas en YouTube suben de 5 a 18 en 24 h, sobre todo contra Noboa; en medios bajan de 10 a 6."
   ],
   "fuentes_vinetas": [
-    ["7c02954817", "063ad1a4d3", "4e08e88128", "1d279c2d6b", "cfe0a9eb5b"],
-    ["bb4d9fd688", "780bd72faa", "7e3667cb94", "8f39056602"],
-    ["ce0edb336f", "d486610de0", "eac6e31312"],
-    ["da4fecb2ee"]
+    ["33085be5b7", "0691a42145", "ed5606cba8", "5d15a2cfab"],
+    ["34e4c6c7a1", "5c05f4e4bf", "882a4c08f3"],
+    ["d4f32aee4b", "c589f5cc5e", "1e27fa756e"],
+    ["80ff2ff6ef", "882a4c08f3"]
   ],
   "acciones": [
     {
-      "accion": "Pedir al COE publicar hoy las 65 zonas y aclarar si evacuar es obligatorio",
-      "porque": "Vistazo y El Mercurio dicen evacuación obligatoria; Primicias y El Comercio, preventiva; El Universo, que se insta a municipios.",
-      "base_legal": "Art. 29, 61 y 72",
-      "fuentes": ["7c02954817", "063ad1a4d3", "4e08e88128", "1d279c2d6b", "254fe7cea1"]
+      "accion": "Publicar cada día un parte de Súa y Atacames: afectados, albergues y accesos",
+      "porque": "Teleamazonas: siete fallecidos en Súa; FM Mundo: más de 20.000 afectados en Atacames; Diario Extra: escuela destruida, 1.000 estudiantes afectados.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["33085be5b7", "0691a42145", "5d15a2cfab", "ed5606cba8"]
     },
     {
-      "accion": "Emitir lineamientos a GAD y Policía para custodiar viviendas evacuadas en Esmeraldas y Guayaquil",
-      "porque": "Ecuavisa: damnificados de Esmeraldas no evacúan por miedo a robos; Teleamazonas: familias del cerro Santa Ana se niegan a salir.",
-      "base_legal": "Art. 13 y 23.4",
-      "fuentes": ["bb4d9fd688", "780bd72faa", "7e3667cb94"]
+      "accion": "Coordinar con el MSP mensajes contra la leptospirosis en albergues de Manabí y Guayas",
+      "porque": "Radio Pichincha y Ecuavisa: 933 casos, Manabí y Guayas entre los más altos; FM Mundo: albergues saturados y riesgos sanitarios en Esmeraldas.",
+      "base_legal": "Art. 23.5, 61 y 67",
+      "fuentes": ["d4f32aee4b", "c589f5cc5e", "1e27fa756e"]
     },
     {
-      "accion": "Con el MIES, publicar en Esmeraldas requisitos del bono de arriendo y canal de reclamos",
-      "porque": "Radio Pichincha: pérdida de cédulas y fallas del Registro Civil traban el bono; damnificados denuncian irregularidades en el registro.",
-      "base_legal": "Art. 68 y 73",
-      "fuentes": ["ce0edb336f", "d486610de0"]
+      "accion": "Compartir desde cuentas oficiales los videos juveniles de mochila de emergencia y pirotecnia",
+      "porque": "Varios videos de jóvenes etiquetan a Carolina antes de fin de año; el de mochila de emergencia suma 812 vistas.",
+      "base_legal": "Art. 36-39 y 61",
+      "fuentes": ["554dcf08e9", "b33bf3c682", "777339d16e", "e239964bbe", "5fe1fce51b"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, La República, TC Televisión y Diario Extra cubren a Noboa en Jujan, Salitre y Manta y la sesión del COE que dispuso evacuar 65 zonas. La Secretaría aparece poco: El Universo le reconoce 87.856 bienes entregados y la reparación de la tubería de Atacames; Teleamazonas, ocho toneladas salidas de Quito.",
-      "ids": ["412e242434", "d21f3b2c21", "ac2b699c03", "958e576d5d", "c57dce2898", "7a30512c4d", "9e8ed58497", "3c0a77d1d8", "9eecdf7cd0", "cce9a8e268", "254fe7cea1", "462bc84855", "552d9c6d4d", "9707234a9c"]
-    },
-    {
-      "titulo": "La gente se organiza para ayudar",
-      "explicacion": "Quito envía 3.200 kits y rescatistas a Esmeraldas, Ambato manda ayuda, y Teleamazonas e Infobae cuentan donaciones de ciudadanos y empresas privadas. Oportunidad para orientar las donaciones con información oficial de necesidades.",
-      "ids": ["dd334f41e5", "ea1365f63c", "0d5fdc7c87", "57cb87987b", "7d07d1346a", "6526c454af", "c5ec7fd53d", "e3036e4ce4", "20972b4a86"]
+      "explicacion": "Medios cubren a Noboa en Jujan y Manta, el COE de las 65 zonas y ahora el plan vial de USD 1.000 millones (Teleamazonas, Vistazo, El Universo). La Secretaría aparece poco: El Universo le reconoce 87.856 bienes entregados y la reparación de la tubería de Atacames con Epmapse.",
+      "ids": ["412e242434", "d21f3b2c21", "ac2b699c03", "958e576d5d", "c57dce2898", "7a30512c4d", "9e8ed58497", "3c0a77d1d8", "9eecdf7cd0", "cce9a8e268", "254fe7cea1", "462bc84855", "552d9c6d4d", "9707234a9c", "0e513cb606", "8f95fcd25f", "60eb90d173", "4a3b4d3153", "08ad78a27e", "436ad1cab8", "dac4c88cab"]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "Radio Pichincha la empuja en web y en su directo de YouTube (4.519 vistas): promesas incumplidas en Atacames y Esmeraldas sin ambulancias nuevas; canales de YouTube critican a Noboa. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
-      "ids": ["abd1862ffa", "8fd560301e", "da4fecb2ee", "bb04579fe2", "80ff2ff6ef", "2740797a23", "e88289c015", "6835573659"]
+      "explicacion": "Radio Pichincha la empuja (directo de 4.519 vistas sobre reclamos de ayuda) y canales de YouTube la amplían: Esmeraldas sigue esperando agua y techo, y críticas a Noboa por falta de plan. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
+      "ids": ["abd1862ffa", "8fd560301e", "da4fecb2ee", "bb04579fe2", "80ff2ff6ef", "2740797a23", "e88289c015", "6835573659", "27fa56d50f", "882a4c08f3", "9fc2b06149"]
     },
     {
       "titulo": "Albergues llenos y miedo a dejar la casa",
-      "explicacion": "Radio Pichincha y FM Mundo hablan de albergues insuficientes o saturados en Esmeraldas y Ecuavisa y Teleamazonas de familias que no evacúan; las cifras difieren (Ecuavisa: 500 familias en cinco albergues; El Universo: ocho alojamientos con 707 personas). Con la evacuación de 65 zonas, es riesgo directo para la Secretaría.",
-      "ids": ["eac6e31312", "ce0edb336f", "1e27fa756e", "86ba481f8c", "c3c03f9c4e", "a517e803e7", "bb4d9fd688", "780bd72faa", "7e3667cb94", "8f39056602"]
+      "explicacion": "FM Mundo habla de albergues saturados en Esmeraldas y Radio Pichincha de déficit de albergues que traba el bono de arriendo; Ecuavisa y Teleamazonas, de familias que no evacúan en Esmeraldas y el cerro Santa Ana. Con el COE pidiendo evacuar 65 zonas, es riesgo directo para la Secretaría.",
+      "ids": ["1e27fa756e", "c3c03f9c4e", "ce0edb336f", "bb4d9fd688", "780bd72faa", "7e3667cb94", "8f39056602", "5fe1b7afc0"]
     },
     {
       "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "Radio Pichincha sigue el derrame en Esmeraldas y muestra a Atacames sin agua ni luz; crecidas afectan la captación de agua en Machala y Cuenca. Sin un parte claro sobre el agua crece la desconfianza.",
-      "ids": ["8d223235e5", "c3d7b2c651", "db578c5097", "55522c0e54", "96f9e0cc77", "e32bddf892", "39e880c3ea", "552d9c6d4d"]
+      "explicacion": "Radio Pichincha muestra a Atacames sin agua ni luz; crecidas afectan la captación en Machala y Cuenca y Diario Correo reporta barrios de Machala otra vez sin agua. El Universo informa que Infraestructura gestiona la tubería de Atacames. Sin un parte claro sobre el agua crece la desconfianza.",
+      "ids": ["c3d7b2c651", "db578c5097", "55522c0e54", "96f9e0cc77", "e32bddf892", "39e880c3ea", "552d9c6d4d", "aad4f347e5", "173149c865"]
     },
     {
-      "titulo": "Culpan a los municipios de no dar abasto",
-      "explicacion": "El Diario recoge reclamos a obras municipales en Manabí (barrio Jocay, puente de Ciudad Azteca) y Metro Ecuador a una comunidad de Santa Elena que perdió su puente; comentarios culpan a gobiernos locales. Apunta a los GAD; abre espacio al apoyo subsidiario.",
-      "ids": ["14d276d8f8", "d45b85a684", "aa365d514a", "387ef52320", "cbce146436"]
+      "titulo": "Tras el agua llegan las enfermedades",
+      "explicacion": "Radio Pichincha y Ecuavisa reportan 933 casos de leptospirosis; UNICEF alerta por enfermedades en la niñez y Santo Domingo limpia contra el dengue. Riesgo en albergues; oportunidad de mensajes preventivos coordinados con el MSP.",
+      "ids": ["d4f32aee4b", "c589f5cc5e", "b12a678ce1", "f5df242cfa", "3b7e7938db"]
+    },
+    {
+      "titulo": "Sin gasolina por la emergencia",
+      "explicacion": "Radio Pichincha: Petroecuador atribuye la escasez a las fiestas y al desastre en Esmeraldas, y el servicio tardará hasta la segunda semana de enero; un video en YouTube lo liga a falta de plan. Apunta al Gobierno central, no a la Secretaría.",
+      "ids": ["34e4c6c7a1", "5c05f4e4bf", "882a4c08f3"]
     }
   ],
   "rumores": [],
   "hitos": [
-    {"dia": "2026-12-29", "titulo": "COE Nacional dispone evacuar 65 zonas de riesgo", "ids": ["254fe7cea1", "ed47f8d1fc", "cfe0a9eb5b", "7c02954817"]}
+    {"dia": "2026-12-29", "titulo": "Gobierno anuncia plan vial de USD 1.000 millones", "ids": ["08ad78a27e", "8f95fcd25f", "60eb90d173", "0e513cb606"]}
   ]
 }
