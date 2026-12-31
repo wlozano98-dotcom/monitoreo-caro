@@ -1,40 +1,40 @@
 {
   "vinetas": [
-    "Las piezas de medios bajan de 254 a 153 en 24 h; domina la cifra de Carolina: 157.172 personas por evacuar.",
-    "Las cifras chocan: Noboa habla de 10 millones de afectados; El Argentino Diario la contrasta con 385.096 del registro oficial.",
-    "En YouTube, Hechos Ecuador pregunta «¿dónde están los albergues?» (1.214 vistas); la crítica más vista, 12.833, apunta a Noboa.",
-    "Inamhi prevé lluvias fuertes en 12 provincias este 31; los videos sobre pirotecnia que citan a la Secretaría no superan 120 vistas."
+    "Medios bajan de 254 a 153 en 24 h; la cifra de Carolina, 157.172 personas por evacuar, lidera la cobertura.",
+    "Las cifras chocan: Noboa habla de 10 millones de afectados; El Argentino Diario lo contrasta con 385.096 del registro oficial.",
+    "En YouTube la crítica más vista (Gregori Ecuador, 12.833) apunta a Noboa; Hechos Ecuador pregunta «¿dónde están los albergues?» (1.214).",
+    "Esmeraldas: Radio Pichincha suma 21 fallecidos y más de 54.000 afectados; Ecuavisa, vecinos con petróleo en casa reportan picazón y diarrea."
   ],
   "fuentes_vinetas": [
     ["bb294cc340", "fa65828b16", "1c17838ea5", "c61477f068", "22394b3324", "2c5e70bb5c"],
     ["67188250d6", "46f55e9c47", "28a6c59704", "2c1e26a321"],
-    ["ade25a5326", "4c0ced1610"],
-    ["3456a07e37", "31f540e871", "886a815074", "8d96355f58", "6796e97267"]
+    ["4c0ced1610", "ade25a5326"],
+    ["e33514c11e", "6bdfc1cfe2", "f95a813ed3"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy en la web un consolidado único de afectados y damnificados por provincia",
-      "porque": "Circulan 10 millones (Noboa), 385.096 (registro oficial), 191.225 afectados (El Heraldo) y 382.624 impactadas (Kuntur): cifras distintas restan credibilidad.",
-      "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["67188250d6", "46f55e9c47", "011a9d7694", "18f2c3e5d8"]
+      "accion": "Alerta de Fin de Año por radio y redes: lluvias en 12 provincias y pirotecnia",
+      "porque": "Inamhi prevé lluvias fuertes este 31 en 12 provincias y 49 cantones en rojo; los videos sobre pirotecnia no superan 120 vistas.",
+      "base_legal": "Art. 61 y 64.6",
+      "fuentes": ["3456a07e37", "886acea68f", "92aaea8a62", "0310522fbe", "8d96355f58"]
     },
     {
-      "accion": "Difundir con los GAD la lista de albergues para las 65 zonas a evacuar",
+      "accion": "Publicar con los GAD la lista de albergues para las 65 zonas a evacuar",
       "porque": "Hechos Ecuador pregunta «¿dónde están los albergues?» (1.214 vistas); Radio Pichincha reporta déficit de albergues y trabas al bono de arriendo.",
       "base_legal": "Art. 13, 14 y 61",
       "fuentes": ["ade25a5326", "ce0edb336f", "8125c9b143", "b38c4443c3"]
     },
     {
-      "accion": "Mensaje de Fin de Año por radio y redes: lluvias en 12 provincias y pirotecnia",
-      "porque": "Inamhi prevé lluvias fuertes el 31 en 12 provincias y más de 40 cantones; los videos sobre pirotecnia no superan 120 vistas.",
-      "base_legal": "Art. 61",
-      "fuentes": ["3456a07e37", "0310522fbe", "886a815074", "8d96355f58"]
+      "accion": "Publicar en la web un consolidado único de afectados y damnificados por provincia",
+      "porque": "Circulan 10 millones (Noboa), 385.096 (registro oficial), 191.225 afectados (El Heraldo) y 382.624 impactadas (Kuntur): cifras distintas restan credibilidad.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["67188250d6", "46f55e9c47", "011a9d7694", "18f2c3e5d8"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Vistazo, FM Mundo y El Telégrafo cubren los 300.000 cupos de Jóvenes en Acción; El Universo, la Ley de Alivio Financiero y 12 toneladas de ayuda en Esmeraldas. Oportunidad para que la Secretaría muestre su parte en la entrega de ayuda.",
+      "explicacion": "Vistazo, FM Mundo y El Telégrafo cubren los 300.000 cupos de Jóvenes en Acción; El Universo, la Ley de Alivio Financiero y 12 toneladas de ayuda en Esmeraldas; Teleamazonas, ocho toneladas que salen de Quito. Oportunidad para que la Secretaría muestre su parte en la entrega de ayuda.",
       "ids": ["427535df4c", "4486ef086e", "ab48cad0c7", "552d6529fd", "d373a9b0db", "af44ed4e5b", "0caeb75b97", "4ad1615c12", "9707234a9c", "30064f8668"]
     },
     {
@@ -45,12 +45,12 @@
     {
       "titulo": "Las cifras oficiales no cuadran",
       "explicacion": "Medios nacionales e internacionales replican los 10 millones de afectados que mencionó Noboa; El Argentino Diario los contrasta con los 385.096 del registro oficial. Riesgo para la credibilidad de las cifras de la Secretaría si no se aclara qué mide cada una.",
-      "ids": ["67188250d6", "46f55e9c47", "28a6c59704", "2c1e26a321", "414bb605d8", "641b8e73c4", "ef0a59c6cc", "3de70af07e", "b86fbe5883"]
+      "ids": ["67188250d6", "46f55e9c47", "28a6c59704", "2c1e26a321", "414bb605d8", "641b8e73c4", "ef0a59c6cc", "3de70af07e", "b86fbe5883", "6ab75842ee"]
     },
     {
       "titulo": "Albergues llenos y miedo a dejar la casa",
       "explicacion": "El Comercio, Extra y Teleamazonas muestran familias del cerro Santa Ana que no quieren evacuar; Radio Pichincha reporta déficit de albergues y trabas al bono de arriendo, y Hechos Ecuador pregunta dónde están los albergues. Con 157.172 personas por evacuar es riesgo directo para la Secretaría; Carolina pidió a los GAD colaborar con albergues.",
-      "ids": ["fefdc73dbc", "fa3f9f3358", "780bd72faa", "8f39056602", "ade25a5326", "ce0edb336f", "b38c4443c3", "8c12ff4b22", "cbf3629309"]
+      "ids": ["fefdc73dbc", "fa3f9f3358", "780bd72faa", "8f39056602", "7e3667cb94", "ade25a5326", "ce0edb336f", "b38c4443c3", "8c12ff4b22", "cbf3629309"]
     },
     {
       "titulo": "Tras el agua llegan las enfermedades",
@@ -64,5 +64,7 @@
     }
   ],
   "rumores": [],
-  "hitos": []
+  "hitos": [
+    {"dia": "2026-12-30", "titulo": "Entra en vigor Ley de Alivio Financiero", "ids": ["552d6529fd", "d373a9b0db", "6b3fcd2936"]}
+  ]
 }
