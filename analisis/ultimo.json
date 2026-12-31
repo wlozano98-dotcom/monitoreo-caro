@@ -1,70 +1,160 @@
 {
   "vinetas": [
-    "Medios bajan de 254 a 153 en 24 h; la cifra de Carolina, 157.172 personas por evacuar, lidera la cobertura.",
-    "Las cifras chocan: Noboa habla de 10 millones de afectados; El Argentino Diario lo contrasta con 385.096 del registro oficial.",
-    "En YouTube la crítica más vista (Gregori Ecuador, 12.833) apunta a Noboa; Hechos Ecuador pregunta «¿dónde están los albergues?» (1.214).",
-    "Esmeraldas: Radio Pichincha suma 21 fallecidos y más de 54.000 afectados; Ecuavisa, vecinos con petróleo en casa reportan picazón y diarrea."
+    "236 piezas en 24 h contra 376 ayer; críticas en YouTube bajan de 23 a 7; sin datos de redes.",
+    "Las cifras difieren entre medios: Radio Pichincha da 112 fallecidos y 395.000 afectados; Perú Informa, 111 y 380.000.",
+    "Manabí declarada en emergencia provincial (El Comercio); aluviones obligan a evacuar en Ventanas (Los Ríos) y Súa (Esmeraldas).",
+    "Medios anticipan lluvias fuertes en 12 provincias por Año Nuevo; La Hora reporta damnificados de Los Ríos aún sin ayuda."
   ],
   "fuentes_vinetas": [
-    ["bb294cc340", "fa65828b16", "1c17838ea5", "c61477f068", "22394b3324", "2c5e70bb5c"],
-    ["67188250d6", "46f55e9c47", "28a6c59704", "2c1e26a321"],
-    ["4c0ced1610", "ade25a5326"],
-    ["e33514c11e", "6bdfc1cfe2", "f95a813ed3"]
+    [],
+    [
+      "f76f5af8ec",
+      "6a8be41333",
+      "e68a5e8f1a"
+    ],
+    [
+      "5061dfdf90",
+      "e8ec5acb5e",
+      "0eca8c86e1"
+    ],
+    [
+      "6e77ac6aa1",
+      "628d5d2be4",
+      "f281c68531",
+      "5e44c7ee58"
+    ]
   ],
   "acciones": [
     {
-      "accion": "Alerta de Fin de Año por radio y redes: lluvias en 12 provincias y pirotecnia",
-      "porque": "Inamhi prevé lluvias fuertes este 31 en 12 provincias y 49 cantones en rojo; los videos sobre pirotecnia no superan 120 vistas.",
+      "accion": "Difundir esta noche alerta de Año Nuevo: 12 provincias, alejarse de ríos y quebradas.",
+      "porque": "Advertencia 95 del Inamhi rige hasta el 1 de enero; El Comercio y Vistazo prevén lluvias fuertes esta noche; aluviones en Ventanas y Súa.",
       "base_legal": "Art. 61 y 64.6",
-      "fuentes": ["3456a07e37", "886acea68f", "92aaea8a62", "0310522fbe", "8d96355f58"]
+      "fuentes": [
+        "f281c68531",
+        "628d5d2be4",
+        "6e77ac6aa1",
+        "e8ec5acb5e",
+        "0eca8c86e1"
+      ]
     },
     {
-      "accion": "Publicar con los GAD la lista de albergues para las 65 zonas a evacuar",
-      "porque": "Hechos Ecuador pregunta «¿dónde están los albergues?» (1.214 vistas); Radio Pichincha reporta déficit de albergues y trabas al bono de arriendo.",
-      "base_legal": "Art. 13, 14 y 61",
-      "fuentes": ["ade25a5326", "ce0edb336f", "8125c9b143", "b38c4443c3"]
+      "accion": "Publicar nota que explique qué mide cada cifra: fallecidos, afectados, impactados.",
+      "porque": "Medios dan 380.000, 385.000 y 395.000 afectados; prensa extranjera repite los 10 millones de Noboa frente a 385.096 del registro.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": [
+        "f76f5af8ec",
+        "6a8be41333",
+        "e68a5e8f1a",
+        "67188250d6",
+        "28a6c59704"
+      ]
     },
     {
-      "accion": "Publicar en la web un consolidado único de afectados y damnificados por provincia",
-      "porque": "Circulan 10 millones (Noboa), 385.096 (registro oficial), 191.225 afectados (El Heraldo) y 382.624 impactadas (Kuntur): cifras distintas restan credibilidad.",
-      "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["67188250d6", "46f55e9c47", "011a9d7694", "18f2c3e5d8"]
+      "accion": "Ofrecer al COE de Manabí y Los Ríos apoyo subsidiario en ayuda y registro de damnificados.",
+      "porque": "Manabí acaba de declararse en emergencia provincial; La Hora reporta que damnificados de Los Ríos aún necesitan ayuda.",
+      "base_legal": "Art. 14, 21.4 y 68",
+      "fuentes": [
+        "5061dfdf90",
+        "5e44c7ee58",
+        "e8ec5acb5e"
+      ]
     }
   ],
   "narrativas": [
     {
+      "titulo": "Las cifras oficiales no cuadran",
+      "explicacion": "Medios argentinos y nacionales replican los 10 millones de afectados de Noboa, y hoy circulan 380.000, 385.000 y 395.000 afectados según el medio. Riesgo para la credibilidad de los reportes de la Secretaría si no se aclara qué mide cada cifra.",
+      "ids": [
+        "67188250d6",
+        "28a6c59704",
+        "3de70af07e",
+        "641b8e73c4",
+        "b86fbe5883",
+        "2c1e26a321",
+        "6ab75842ee",
+        "f76f5af8ec",
+        "6a8be41333",
+        "e68a5e8f1a"
+      ]
+    },
+    {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Vistazo, FM Mundo y El Telégrafo cubren los 300.000 cupos de Jóvenes en Acción; El Universo, la Ley de Alivio Financiero y 12 toneladas de ayuda en Esmeraldas; Teleamazonas, ocho toneladas que salen de Quito. Oportunidad para que la Secretaría muestre su parte en la entrega de ayuda.",
-      "ids": ["427535df4c", "4486ef086e", "ab48cad0c7", "552d6529fd", "d373a9b0db", "af44ed4e5b", "0caeb75b97", "4ad1615c12", "9707234a9c", "30064f8668"]
+      "explicacion": "Vistazo, FM Mundo y El Diario cubren Jóvenes en Acción (300.000 cupos, USD 400 al mes); El Universo y El Diario, entregas de ayuda en Esmeraldas, Santa Ana y Portoviejo, y la vía E-15 recuperada. Oportunidad para mostrar el papel de la Secretaría en la ayuda.",
+      "ids": [
+        "4486ef086e",
+        "427535df4c",
+        "bd745d9c1f",
+        "1822b4058b",
+        "52912a0124",
+        "56986a12eb",
+        "13976c970f",
+        "af44ed4e5b",
+        "40d9a240ed",
+        "af186ae377",
+        "552d6529fd"
+      ]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "La empujan canales de YouTube (Gregori Ecuador con 12.833 vistas, Punto de Partida, Ecuador en Desarrollo) y comentarios en Hechos Ecuador y Ecuavisa; Amandla Medio muestra a Esmeraldas esperando agua y techo. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
-      "ids": ["4c0ced1610", "8a3fd801c8", "27fa56d50f", "70b6a22f20", "11404d4da6", "b5626c0f73", "8993127889", "80ff2ff6ef", "882a4c08f3", "b912066a9e", "4701889fca"]
-    },
-    {
-      "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "Medios nacionales e internacionales replican los 10 millones de afectados que mencionó Noboa; El Argentino Diario los contrasta con los 385.096 del registro oficial. Riesgo para la credibilidad de las cifras de la Secretaría si no se aclara qué mide cada una.",
-      "ids": ["67188250d6", "46f55e9c47", "28a6c59704", "2c1e26a321", "414bb605d8", "641b8e73c4", "ef0a59c6cc", "3de70af07e", "b86fbe5883", "6ab75842ee"]
-    },
-    {
-      "titulo": "Albergues llenos y miedo a dejar la casa",
-      "explicacion": "El Comercio, Extra y Teleamazonas muestran familias del cerro Santa Ana que no quieren evacuar; Radio Pichincha reporta déficit de albergues y trabas al bono de arriendo, y Hechos Ecuador pregunta dónde están los albergues. Con 157.172 personas por evacuar es riesgo directo para la Secretaría; Carolina pidió a los GAD colaborar con albergues.",
-      "ids": ["fefdc73dbc", "fa3f9f3358", "780bd72faa", "8f39056602", "7e3667cb94", "ade25a5326", "ce0edb336f", "b38c4443c3", "8c12ff4b22", "cbf3629309"]
-    },
-    {
-      "titulo": "Tras el agua llegan las enfermedades",
-      "explicacion": "Radio Pichincha y Ecuavisa reportan 933 casos de leptospirosis; Teleamazonas, récord de enfermedades por lluvias en Guayaquil; Ecuavisa, vecinos de Esmeraldas con picazón y diarrea por petróleo en sus casas. Riesgo en albergues; oportunidad de mensajes preventivos con el MSP.",
-      "ids": ["d4f32aee4b", "c589f5cc5e", "b12a678ce1", "611a9b8378", "5e336f1b17", "6bdfc1cfe2", "23657fc270"]
+      "explicacion": "La empujan Gregori Ecuador (12.833 vistas) y Punto de Partida en YouTube; hoy se suman La Hora (damnificados de Los Ríos sin ayuda) y Pia Global (El Niño no era sorpresa). Apunta al Gobierno central y alcanza a la Secretaría por la prevención y la llegada de la ayuda.",
+      "ids": [
+        "4c0ced1610",
+        "882a4c08f3",
+        "27fa56d50f",
+        "8a3fd801c8",
+        "5e44c7ee58",
+        "e5c6cb6c34",
+        "5a043273f6"
+      ]
     },
     {
       "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "Teleamazonas: persiste el crudo en ríos de Esmeraldas; El Mercurio y Metro Ecuador: sectores de Cuenca sin agua por la planta de San Pedro; Diario Correo: barrios de Machala otra vez sin agua. Apunta sobre todo a municipios y Petroecuador; TC Televisión y El Universo reportan agua restablecida en Esmeraldas.",
-      "ids": ["f95a813ed3", "12faaeb676", "6978f26278", "173149c865", "aad4f347e5", "73d0c2385e", "f2ffbc2267"]
+      "explicacion": "Ecuavisa y Teleamazonas: petróleo en casas y limpieza del derrame en Esmeraldas; El Mercurio y Metro: Cuenca sin agua; Diario Correo y Extra: Machala sin agua y con apagones de hasta 40 horas; La Hora: Quevedo con problemas de agua. Apunta a municipios, Petroecuador y empresas de servicios.",
+      "ids": [
+        "6bdfc1cfe2",
+        "f95a813ed3",
+        "12faaeb676",
+        "6978f26278",
+        "173149c865",
+        "2ca17e3ea4",
+        "5195980f66",
+        "73d0c2385e"
+      ]
+    },
+    {
+      "titulo": "Tras el agua llegan las enfermedades",
+      "explicacion": "Radio Pichincha reporta 933 casos de leptospirosis y Teleamazonas un récord de enfermedades por lluvias en Guayaquil; Ecuavisa, vecinos de Esmeraldas con picazón y diarrea por petróleo. Riesgo en albergues; oportunidad de mensajes preventivos con el MSP.",
+      "ids": [
+        "d4f32aee4b",
+        "5e336f1b17",
+        "6bdfc1cfe2",
+        "f8370d72c8"
+      ]
+    },
+    {
+      "titulo": "Albergues llenos y miedo a dejar la casa",
+      "explicacion": "El Comercio y Extra muestran familias del cerro Santa Ana que no quieren evacuar; Hechos Ecuador pregunta dónde están los albergues; El Diario, incertidumbre con el bono de arriendo en Manta. Con 157.172 personas por evacuar y nuevos desalojos en Súa y Ventanas, es riesgo directo para la Secretaría.",
+      "ids": [
+        "fefdc73dbc",
+        "fa3f9f3358",
+        "ade25a5326",
+        "8c12ff4b22",
+        "b38c4443c3",
+        "0eca8c86e1",
+        "e8ec5acb5e",
+        "58c16c6c62",
+        "596815d3f0"
+      ]
     }
   ],
   "rumores": [],
   "hitos": [
-    {"dia": "2026-12-30", "titulo": "Entra en vigor Ley de Alivio Financiero", "ids": ["552d6529fd", "d373a9b0db", "6b3fcd2936"]}
+    {
+      "dia": "2026-12-31",
+      "titulo": "Manabí declarada en emergencia provincial",
+      "ids": [
+        "5061dfdf90"
+      ]
+    }
   ]
 }
