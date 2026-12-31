@@ -1,81 +1,68 @@
 {
   "vinetas": [
-    "Las cifras chocan: la SNGR reporta 111 fallecidos y 385.096 impactados; Noboa habla de 10 millones de afectados.",
-    "Carolina es la voz de la evacuación: Teleamazonas difunde sus 157.172 personas a evacuar; Primicias, La Hora e Infobae replican.",
-    "Riesgo operativo: familias del cerro Santa Ana (El Comercio, Extra) y de Esmeraldas (Ecuavisa, por miedo a robos) no evacúan.",
-    "Críticas en YouTube suben de 11 a 20, casi todas contra Noboa; en medios bajan de 7 a 3."
+    "Las piezas de medios bajan de 254 a 153 en 24 h; domina la cifra de Carolina: 157.172 personas por evacuar.",
+    "Las cifras chocan: Noboa habla de 10 millones de afectados; El Argentino Diario la contrasta con 385.096 del registro oficial.",
+    "En YouTube, Hechos Ecuador pregunta «¿dónde están los albergues?» (1.214 vistas); la crítica más vista, 12.833, apunta a Noboa.",
+    "Inamhi prevé lluvias fuertes en 12 provincias este 31; los videos sobre pirotecnia que citan a la Secretaría no superan 120 vistas."
   ],
   "fuentes_vinetas": [
-    ["a04290a787", "98caccddf3", "3de70af07e", "641b8e73c4", "ef0a59c6cc"],
-    ["bb294cc340", "fa65828b16", "b664fa1fdf", "346d9a975d", "2c5e70bb5c"],
-    ["fefdc73dbc", "fa3f9f3358", "bb4d9fd688"],
-    ["70b6a22f20", "b5626c0f73", "8993127889", "4701889fca"]
+    ["bb294cc340", "fa65828b16", "1c17838ea5", "c61477f068", "22394b3324", "2c5e70bb5c"],
+    ["67188250d6", "46f55e9c47", "28a6c59704", "2c1e26a321"],
+    ["ade25a5326", "4c0ced1610"],
+    ["3456a07e37", "31f540e871", "886a815074", "8d96355f58", "6796e97267"]
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy un parte que explique impactados, afectados y damnificados, por provincia.",
-      "porque": "Noboa dice 10 millones de afectados; la SNGR, 385.096 impactados; El Heraldo, 191.225 afectados. Las cifras difieren y confunden.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": ["3de70af07e", "a04290a787", "011a9d7694"]
+      "accion": "Publicar hoy en la web un consolidado único de afectados y damnificados por provincia",
+      "porque": "Circulan 10 millones (Noboa), 385.096 (registro oficial), 191.225 afectados (El Heraldo) y 382.624 impactadas (Kuntur): cifras distintas restan credibilidad.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["67188250d6", "46f55e9c47", "011a9d7694", "18f2c3e5d8"]
     },
     {
-      "accion": "Pedir al COE resguardo de casas evacuadas y difundir albergues en Santa Ana y Esmeraldas.",
-      "porque": "El Comercio y Extra: familias del cerro Santa Ana no evacúan; Ecuavisa: en Esmeraldas temen robos. 157.172 personas deben evacuar.",
-      "base_legal": "Art. 29 y 61",
-      "fuentes": ["fefdc73dbc", "fa3f9f3358", "bb4d9fd688", "bb294cc340"]
+      "accion": "Difundir con los GAD la lista de albergues para las 65 zonas a evacuar",
+      "porque": "Hechos Ecuador pregunta «¿dónde están los albergues?» (1.214 vistas); Radio Pichincha reporta déficit de albergues y trabas al bono de arriendo.",
+      "base_legal": "Art. 13, 14 y 61",
+      "fuentes": ["ade25a5326", "ce0edb336f", "8125c9b143", "b38c4443c3"]
     },
     {
-      "accion": "Con MIES y Registro Civil, destrabar el bono de arriendo para damnificados sin cédula.",
-      "porque": "Radio Pichincha: pérdida de cédulas y fallas del Registro Civil traban el bono de arriendo ante el déficit de albergues.",
-      "base_legal": "Art. 14 y 68",
-      "fuentes": ["ce0edb336f"]
+      "accion": "Mensaje de Fin de Año por radio y redes: lluvias en 12 provincias y pirotecnia",
+      "porque": "Inamhi prevé lluvias fuertes el 31 en 12 provincias y más de 40 cantones; los videos sobre pirotecnia no superan 120 vistas.",
+      "base_legal": "Art. 61",
+      "fuentes": ["3456a07e37", "0310522fbe", "886a815074", "8d96355f58"]
     }
   ],
   "narrativas": [
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo, FM Mundo y Vistazo cubren el anuncio de Noboa de 300.000 cupos de Jóvenes en Acción para la reconstrucción. La Secretaría aparece por los 87.856 bienes entregados y la tubería de Atacames reparada con Epmapse.",
-      "ids": ["a355a7fc99", "4486ef086e", "427535df4c", "f7b57a91a5", "dcda433afd", "462bc84855", "552d9c6d4d", "71550f9479", "45594d2b0d"]
+      "explicacion": "Vistazo, FM Mundo y El Telégrafo cubren los 300.000 cupos de Jóvenes en Acción; El Universo, la Ley de Alivio Financiero y 12 toneladas de ayuda en Esmeraldas. Oportunidad para que la Secretaría muestre su parte en la entrega de ayuda.",
+      "ids": ["427535df4c", "4486ef086e", "ab48cad0c7", "552d6529fd", "d373a9b0db", "af44ed4e5b", "0caeb75b97", "4ad1615c12", "9707234a9c", "30064f8668"]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "La empujan comentarios en canales de YouTube (Ecuavisa, Hechos Ecuador) y videos como el de VDV Noticias sobre Noboa de vacaciones; Amandla Medio muestra a Esmeraldas esperando agua y techo. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
-      "ids": ["70b6a22f20", "b5626c0f73", "8993127889", "4701889fca", "bb04579fe2", "27fa56d50f", "cbf3629309"]
+      "explicacion": "La empujan canales de YouTube (Gregori Ecuador con 12.833 vistas, Punto de Partida, Ecuador en Desarrollo) y comentarios en Hechos Ecuador y Ecuavisa; Amandla Medio muestra a Esmeraldas esperando agua y techo. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
+      "ids": ["4c0ced1610", "8a3fd801c8", "27fa56d50f", "70b6a22f20", "11404d4da6", "b5626c0f73", "8993127889", "80ff2ff6ef", "882a4c08f3", "b912066a9e", "4701889fca"]
     },
     {
-      "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "El Mercurio y Metro Ecuador: sectores de Cuenca siguen sin agua por la planta de San Pedro; Diario Correo: barrios de Machala otra vez sin agua; Radio Pichincha: Atacames sin agua ni luz. Apunta sobre todo a municipios; la reparación de la tubería de Atacames es una oportunidad para la Secretaría.",
-      "ids": ["12faaeb676", "6978f26278", "173149c865", "db578c5097", "96f9e0cc77", "aad4f347e5", "552d9c6d4d"]
+      "titulo": "Las cifras oficiales no cuadran",
+      "explicacion": "Medios nacionales e internacionales replican los 10 millones de afectados que mencionó Noboa; El Argentino Diario los contrasta con los 385.096 del registro oficial. Riesgo para la credibilidad de las cifras de la Secretaría si no se aclara qué mide cada una.",
+      "ids": ["67188250d6", "46f55e9c47", "28a6c59704", "2c1e26a321", "414bb605d8", "641b8e73c4", "ef0a59c6cc", "3de70af07e", "b86fbe5883"]
     },
     {
       "titulo": "Albergues llenos y miedo a dejar la casa",
-      "explicacion": "El Comercio y Extra muestran familias del cerro Santa Ana que no evacúan; Ecuavisa, damnificados de Esmeraldas que temen robos; Radio Pichincha, déficit de albergues. Con 157.172 personas por evacuar, es riesgo directo; Carolina pidió a los GAD colaborar con albergues.",
-      "ids": ["fefdc73dbc", "fa3f9f3358", "bb4d9fd688", "ce0edb336f", "0691a42145", "b38c4443c3", "346d9a975d"]
+      "explicacion": "El Comercio, Extra y Teleamazonas muestran familias del cerro Santa Ana que no quieren evacuar; Radio Pichincha reporta déficit de albergues y trabas al bono de arriendo, y Hechos Ecuador pregunta dónde están los albergues. Con 157.172 personas por evacuar es riesgo directo para la Secretaría; Carolina pidió a los GAD colaborar con albergues.",
+      "ids": ["fefdc73dbc", "fa3f9f3358", "780bd72faa", "8f39056602", "ade25a5326", "ce0edb336f", "b38c4443c3", "8c12ff4b22", "cbf3629309"]
     },
     {
       "titulo": "Tras el agua llegan las enfermedades",
-      "explicacion": "Radio Pichincha y Ecuavisa reportan 933 casos de leptospirosis; UNICEF alerta por enfermedades en la niñez; Teleamazonas y El Diario dan consejos contra mosquitos y agua contaminada. Riesgo en albergues; oportunidad de mensajes preventivos con el MSP.",
-      "ids": ["d4f32aee4b", "c589f5cc5e", "b12a678ce1", "3b7e7938db", "611a9b8378", "23657fc270"]
+      "explicacion": "Radio Pichincha y Ecuavisa reportan 933 casos de leptospirosis; Teleamazonas, récord de enfermedades por lluvias en Guayaquil; Ecuavisa, vecinos de Esmeraldas con picazón y diarrea por petróleo en sus casas. Riesgo en albergues; oportunidad de mensajes preventivos con el MSP.",
+      "ids": ["d4f32aee4b", "c589f5cc5e", "b12a678ce1", "611a9b8378", "5e336f1b17", "6bdfc1cfe2", "23657fc270"]
     },
     {
-      "titulo": "Sin gasolina por la emergencia",
-      "explicacion": "Radio Pichincha: Petroecuador atribuye la escasez a las fiestas y a los desastres en Esmeraldas; Ecuador 60 Segundos suma las filas por gasolina a la noticia de las evacuaciones. Apunta al Gobierno central, no a la Secretaría.",
-      "ids": ["5c05f4e4bf", "6664bb1026"]
+      "titulo": "Crudo en el río y agua en riesgo",
+      "explicacion": "Teleamazonas: persiste el crudo en ríos de Esmeraldas; El Mercurio y Metro Ecuador: sectores de Cuenca sin agua por la planta de San Pedro; Diario Correo: barrios de Machala otra vez sin agua. Apunta sobre todo a municipios y Petroecuador; TC Televisión y El Universo reportan agua restablecida en Esmeraldas.",
+      "ids": ["f95a813ed3", "12faaeb676", "6978f26278", "173149c865", "aad4f347e5", "73d0c2385e", "f2ffbc2267"]
     }
   ],
-  "rumores": [
-    {
-      "titulo": "Videos de Paraguay se pasan como de Ecuador",
-      "explicacion": "Un comentario en Ecuavisa denuncia que circulan videos de otro país como si fueran de Ecuador; alcance bajo. Respuesta: difundir solo imágenes y partes oficiales verificados por la SNGR (arts. 61 y 72).",
-      "ids": ["1293565b4e"]
-    },
-    {
-      "titulo": "El proyecto HAARP causa los desastres",
-      "explicacion": "Comentario suelto en DNews atribuye las lluvias a HAARP; alcance mínimo. Si crece, responder con la explicación técnica del Inamhi sobre El Niño (arts. 61 y 72).",
-      "ids": ["74d185bbc7"]
-    }
-  ],
-  "hitos": [
-    {"dia": "2026-12-30", "titulo": "Noboa anuncia Jóvenes en Acción para reconstrucción", "ids": ["a355a7fc99", "4486ef086e", "427535df4c"]}
-  ]
+  "rumores": [],
+  "hitos": []
 }
