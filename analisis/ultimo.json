@@ -1,77 +1,77 @@
 {
   "vinetas": [
-    "Medios nacionales y extranjeros (Infobae, Prensa Libre, Primicias, Diario Extra) fijan 114 fallecidos; persisten versiones de 112 y 113.",
-    "Toque de queda en seis provincias: Radio Pichincha reporta ajustes tras cuestionamientos; autoridades deberán coordinar con la SNGR.",
-    "La República: 2.922 personas en albergues frente a 157.172 por evacuar; en YouTube, Hechos Ecuador pregunta dónde están los albergues.",
-    "Críticas bajan: medios 1 (ayer 4), YouTube 5 (ayer 6); no hay datos de X, TikTok ni Facebook."
+    "Los medios fijan 114 fallecidos (Primicias, Infobae, Extra), pero en notas y videos aún circulan 112 y 113.",
+    "Damnificados difieren: El Universo dice 189.000; Paradis News, 203.000 sin casa (4.586 vistas); La República, 2.922 en albergues.",
+    "Tras cuestionamientos, el Gobierno ajusta el toque de queda en seis provincias y pide coordinar con la Secretaría (Radio Pichincha).",
+    "Crítica baja: 1 nota crítica en medios y 5 en YouTube en 24 h, frente a 4 y 6 el día anterior."
   ],
   "fuentes_vinetas": [
-    ["8bdf42e5c5", "d72b060c4f", "9a073fb33a", "e4e67b25a0", "c3f8910ad6", "c716740508"],
-    ["c50fb333bb", "ffc628de28", "189cb6e66a"],
-    ["ce5ea83093", "69b31c840f", "ade25a5326", "780e6c1354"],
+    ["9a073fb33a", "8bdf42e5c5", "e4e67b25a0", "c716740508", "c3f8910ad6", "0329b8ed14"],
+    ["c4f905f8d4", "ac57afa576", "ce5ea83093"],
+    ["c50fb333bb", "ffc628de28"],
     []
   ],
   "acciones": [
     {
-      "accion": "Publicar hoy ficha única con corte horario: fallecidos, afectados, damnificados y albergados, en @Riesgos_Ec.",
-      "porque": "Medios publican 112, 113 y 114 fallecidos; El Universo 189.000 damnificados y Paradis News 203.000 (4.586 vistas).",
-      "base_legal": "Art. 61, 72 y 73",
-      "fuentes": ["d72b060c4f", "c3f8910ad6", "c716740508", "c4f905f8d4", "ac57afa576", "e4e67b25a0"]
+      "accion": "Publicar por cantón, con GAD y COE locales, los albergues abiertos para evacuados.",
+      "porque": "Hechos Ecuador pregunta dónde están los albergues; la evacuación de 157.172 personas sigue en YouTube; La República reporta 2.922 albergados.",
+      "base_legal": "Art. 14, 61 y 72",
+      "fuentes": ["ade25a5326", "ce5ea83093", "0442a5f769", "780e6c1354", "93bdcf3d25"]
     },
     {
-      "accion": "Difundir con Interior y COE provinciales cómo evacuar o pedir auxilio durante el toque de queda.",
-      "porque": "Radio Pichincha: ajuste tras cuestionamientos y coordinación con la SNGR; Diario Extra pregunta si se puede salir ante una inundación.",
-      "base_legal": "Art. 29, 61 y 64.6",
+      "accion": "Difundir con COE y ECU 911 cómo evacuar durante el toque de queda.",
+      "porque": "Radio Pichincha: tras cuestionamientos, el Gobierno ajustó el toque de queda en seis provincias y pide coordinar con la Secretaría.",
+      "base_legal": "Art. 13, 23.4 y 61",
       "fuentes": ["c50fb333bb", "ffc628de28", "189cb6e66a", "27acc9cb1b"]
     },
     {
-      "accion": "Pedir a los COE cantonales publicar albergues y rutas por sector a evacuar; ofrecer apoyo subsidiario.",
-      "porque": "Evacuación de 157.172 personas en 65 sectores de 13 provincias; La República cuenta 2.922 albergados; Hechos Ecuador pregunta por albergues.",
-      "base_legal": "Art. 13, 14, 21.4 y 29",
-      "fuentes": ["ce5ea83093", "9251274f8a", "780e6c1354", "ade25a5326", "ac57afa576"]
+      "accion": "Publicar en redes SNGR ficha: fallecidos, afectados, damnificados, albergados y hora de corte.",
+      "porque": "Circulan 112, 113 y 114 fallecidos y damnificados de 189.000 a 203.000 en medios y canales de YouTube.",
+      "base_legal": "Art. 61 y 72",
+      "fuentes": ["9a073fb33a", "c3f8910ad6", "c716740508", "c4f905f8d4", "ac57afa576"]
     }
   ],
   "narrativas": [
     {
       "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "Medios nacionales y extranjeros publican a la vez 112, 113 y 114 fallecidos, entre 189.000 y 203.000 damnificados y más de 395.000 o 403.000 afectados, junto a los 10 millones que mencionó Noboa. Riesgo para la credibilidad de los reportes de la Secretaría si no se explica el corte de cada cifra.",
-      "ids": ["d72b060c4f", "8bdf42e5c5", "c3f8910ad6", "c716740508", "0329b8ed14", "e4e67b25a0", "c4f905f8d4", "ac57afa576", "6af504706e", "67188250d6", "2c1e26a321"]
+      "explicacion": "Medios nacionales y extranjeros y canales de YouTube publican 112, 113 o 114 fallecidos, damnificados de 189.000 a 203.053 y afectados de 395.000 a 403.308, junto a los 10 millones que mencionó Noboa. Riesgo para la credibilidad de los reportes de la Secretaría si no se explica qué mide cada cifra y su corte.",
+      "ids": ["9a073fb33a", "8bdf42e5c5", "e4e67b25a0", "0329b8ed14", "c3f8910ad6", "c716740508", "c4f905f8d4", "ac57afa576", "60ba31a6aa", "f76f5af8ec", "67188250d6", "2c1e26a321"]
     },
     {
-      "titulo": "Evacuar sí, pero ¿a dónde?",
-      "explicacion": "La orden de evacuar a 157.172 personas circula en medios y YouTube mientras La República cuenta 2.922 albergados y Hechos Ecuador pregunta dónde están los albergues. Riesgo directo para la Secretaría si la evacuación no tiene destino claro.",
-      "ids": ["ade25a5326", "ce5ea83093", "69b31c840f", "ac57afa576", "1cadc64c2d", "0442a5f769", "780e6c1354", "0eca8c86e1", "e8ec5acb5e"]
-    },
-    {
-      "titulo": "El toque de queda no debe frenar la emergencia",
-      "explicacion": "Radio Pichincha, El Comercio y Diario Extra explican que el toque de queda en seis provincias no impedirá evacuaciones y que las autoridades deberán coordinar con la SNGR. Apunta al Gobierno central; la Secretaría queda nombrada como garante de la atención.",
-      "ids": ["c50fb333bb", "ffc628de28", "189cb6e66a", "27acc9cb1b"]
+      "titulo": "¿Dónde están los albergues? Miedo a dejar la casa",
+      "explicacion": "Hechos Ecuador pregunta dónde están los albergues, canales de YouTube plantean si la gente saldrá de su casa y Paradis News habla de 203.000 damnificados sin casa en Año Nuevo; siguen desalojos en Súa y Ventanas. Riesgo directo para la Secretaría si la evacuación de 157.172 personas no tiene destino claro.",
+      "ids": ["ade25a5326", "ac57afa576", "ce5ea83093", "58c16c6c62", "1cadc64c2d", "0442a5f769", "0eca8c86e1", "e8ec5acb5e", "93bdcf3d25"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Medios cubren Jóvenes en Acción (USD 400 al mes), brigadas del Biess, ayuda del Ministerio de Trabajo en Santa Ana y Portoviejo, 186 máquinas en Manabí y Esmeraldas y el plan para el turismo. Oportunidad para mostrar el papel de la Secretaría en la ayuda.",
-      "ids": ["bd745d9c1f", "1822b4058b", "56986a12eb", "13976c970f", "d1a4d012ee", "fc0ce34d25", "92e973121f", "0948462eaa", "c30fa78ea1", "af44ed4e5b", "0caeb75b97"]
+      "explicacion": "El Diario cubre Jóvenes en Acción (USD 400 al mes), El Universo y El Diario la ayuda en Santa Ana y Portoviejo, TC y Metro las brigadas del Biess, FM Mundo 186 máquinas en Manabí y Esmeraldas, e Infobae el plan para el turismo. Oportunidad para mostrar el papel de la Secretaría en la respuesta.",
+      "ids": ["bd745d9c1f", "1822b4058b", "56986a12eb", "13976c970f", "d1a4d012ee", "fc0ce34d25", "92e973121f", "0948462eaa", "c30fa78ea1", "613eda5ed7", "1df31a64e1"]
     },
     {
-      "titulo": "La ayuda llega por la solidaridad ciudadana",
-      "explicacion": "Una columna de El Universo, la Fundación Río Manta, la red empresarial de Infobae, museos de Quito y puntos de donación destacan la ayuda privada. Oportunidad de orientar esas donaciones con lineamientos; riesgo de que se lea como ausencia del Estado.",
-      "ids": ["6138178f19", "39b64459ca", "c9ae9f99d8", "40cbb977d3", "b5fe6dd3e0", "5a246e2c58", "0c82ffbc9c", "d97dcfe4d1"]
+      "titulo": "La ayuda llega por solidaridad ciudadana",
+      "explicacion": "Una opinión en El Universo dice que la ayuda que llega es espontánea; Infobae y Ecuavisa cubren redes empresariales de donación y El Diario a la Fundación Río Manta («Ya estamos cansados»). Apunta a sociedad civil y empresas; oportunidad para que la Secretaría oriente cómo y dónde donar.",
+      "ids": ["6138178f19", "c9ae9f99d8", "0c82ffbc9c", "39b64459ca", "40cbb977d3", "b5fe6dd3e0", "d97dcfe4d1", "a4b91c0d10", "5a246e2c58"]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "La empuja Gregori Ecuador (12.833 vistas) y la repiten comentarios en YouTube; La Hora reporta damnificados de Los Ríos que aún necesitan ayuda. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
-      "ids": ["4c0ced1610", "5e44c7ee58", "8a3fd801c8", "f6a25fc36d", "88920f961f", "4d14860d08", "70b6a22f20"]
+      "explicacion": "La empuja Gregori Ecuador (12.833 vistas) en YouTube y la repiten comentarios en Hechos Ecuador y Paradis News; La Hora reporta damnificados de Los Ríos que aún necesitan ayuda. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
+      "ids": ["4c0ced1610", "5e44c7ee58", "f6a25fc36d", "88920f961f", "4d14860d08", "8a3fd801c8", "70b6a22f20", "11404d4da6"]
+    },
+    {
+      "titulo": "¿Dónde estuvo la prevención?",
+      "explicacion": "Hechos Ecuador lo pregunta con el SitRep 175 de la Secretaría, Pia Global dice que El Niño no era sorpresa y El Comercio pide un plan; El Universo señala los problemas de Guayaquil que dejaron expuestos las inundaciones. Apunta a la Secretaría, al Gobierno central y al Municipio de Guayaquil; oportunidad de mostrar lo hecho antes de la alerta roja.",
+      "ids": ["5a043273f6", "e5c6cb6c34", "7d37cbc5df", "ae3bee0cbd"]
     }
   ],
   "rumores": [
     {
-      "titulo": "Video de huaico atribuido a Atacames",
-      "explicacion": "La República desmiente que el video de un huaico sea de Atacames: fue grabado en Camaná, Perú. Respuesta sugerida: reportes oficiales de la Secretaría sobre Esmeraldas, con fuente y hora (arts. 61 y 72).",
+      "titulo": "Video de huaico en Atacames es de Perú",
+      "explicacion": "La República desmiente que el video de un huaico en Atacames sea de Ecuador: fue grabado en Camaná, Perú. Respuesta sugerida: difundir solo reportes oficiales de afectaciones en Esmeraldas (arts. 61 y 72).",
       "ids": ["3226c59a61"]
     },
     {
-      "titulo": "El clima estaría manipulado (HAARP)",
-      "explicacion": "Videos y comentarios de bajo alcance atribuyen las lluvias a manipulación artificial del clima. Respuesta sugerida: explicación técnica de El Niño con el Inamhi, sin confrontar a quien lo comparte (arts. 61 y 72).",
+      "titulo": "El clima y El Niño serían manipulados (HAARP)",
+      "explicacion": "Videos y comentarios de bajo alcance en YouTube atribuyen las lluvias a manipulación del clima o al proyecto HAARP. Puede restar confianza en las alertas; la respuesta es información técnica oficial del Inamhi y la Secretaría sobre El Niño (arts. 61 y 72).",
       "ids": ["dd0aba57fa", "74d185bbc7", "e0436696e7"]
     }
   ],
