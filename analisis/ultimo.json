@@ -1,160 +1,79 @@
 {
   "vinetas": [
-    "236 piezas en 24 h contra 376 ayer; críticas en YouTube bajan de 23 a 7; sin datos de redes.",
-    "Las cifras difieren entre medios: Radio Pichincha da 112 fallecidos y 395.000 afectados; Perú Informa, 111 y 380.000.",
-    "Manabí declarada en emergencia provincial (El Comercio); aluviones obligan a evacuar en Ventanas (Los Ríos) y Súa (Esmeraldas).",
-    "Medios anticipan lluvias fuertes en 12 provincias por Año Nuevo; La Hora reporta damnificados de Los Ríos aún sin ayuda."
+    "Críticas bajan en 24 h: medios 5 a 1, YouTube 12 a 4; sin datos de X, TikTok ni Facebook.",
+    "Fallecidos difieren por medio: 112 (Vistazo, El Comercio), 113 (Infobae), 114 (Panorama Ecuador); damnificados entre 189.000 y 203.053.",
+    "La evacuación de 157.172 personas se replica en medios y YouTube; Primicias: Guayas concentra más de la mitad.",
+    "Inamhi alerta lluvia fuerte en 52 cantones este 1 de enero; Primicias: El Niño podría intensificar lluvias en enero."
   ],
   "fuentes_vinetas": [
     [],
-    [
-      "f76f5af8ec",
-      "6a8be41333",
-      "e68a5e8f1a"
-    ],
-    [
-      "5061dfdf90",
-      "e8ec5acb5e",
-      "0eca8c86e1"
-    ],
-    [
-      "6e77ac6aa1",
-      "628d5d2be4",
-      "f281c68531",
-      "5e44c7ee58"
-    ]
+    ["6f9eccfd92", "82f10617e6", "c3f8910ad6", "31a24fe585", "c4f905f8d4", "60ba31a6aa"],
+    ["780e6c1354", "0442a5f769", "954726944b", "fb20ff84ac", "93bdcf3d25"],
+    ["8409d19731", "e43f7428db", "dfc99cecd7"]
   ],
   "acciones": [
     {
-      "accion": "Difundir esta noche alerta de Año Nuevo: 12 provincias, alejarse de ríos y quebradas.",
-      "porque": "Advertencia 95 del Inamhi rige hasta el 1 de enero; El Comercio y Vistazo prevén lluvias fuertes esta noche; aluviones en Ventanas y Súa.",
+      "accion": "Publicar hoy en web y redes un corte único de fallecidos, afectados y damnificados.",
+      "porque": "Medios dan 112, 113 y 114 fallecidos y entre 189.000 y 203.053 damnificados; Noboa habló de 10 millones de afectados.",
+      "base_legal": "Art. 61, 72 y 73",
+      "fuentes": ["31a24fe585", "c3f8910ad6", "82f10617e6", "c4f905f8d4", "60ba31a6aa", "67188250d6"]
+    },
+    {
+      "accion": "Difundir con los GAD la lista de albergues por cantón para las 65 zonas.",
+      "porque": "Hechos Ecuador pregunta dónde están los albergues; en el cerro Santa Ana no quieren evacuar; Guayas concentra más de la mitad.",
+      "base_legal": "Art. 13, 29 y 61",
+      "fuentes": ["ade25a5326", "fefdc73dbc", "93bdcf3d25", "b38c4443c3"]
+    },
+    {
+      "accion": "Difundir la alerta Inamhi de 52 cantones y desmentir el video falso de Atacames.",
+      "porque": "Inamhi alerta 52 cantones y podría llover más en enero; La República: el huaico atribuido a Atacames se grabó en Perú.",
       "base_legal": "Art. 61 y 64.6",
-      "fuentes": [
-        "f281c68531",
-        "628d5d2be4",
-        "6e77ac6aa1",
-        "e8ec5acb5e",
-        "0eca8c86e1"
-      ]
-    },
-    {
-      "accion": "Publicar nota que explique qué mide cada cifra: fallecidos, afectados, impactados.",
-      "porque": "Medios dan 380.000, 385.000 y 395.000 afectados; prensa extranjera repite los 10 millones de Noboa frente a 385.096 del registro.",
-      "base_legal": "Art. 61 y 72",
-      "fuentes": [
-        "f76f5af8ec",
-        "6a8be41333",
-        "e68a5e8f1a",
-        "67188250d6",
-        "28a6c59704"
-      ]
-    },
-    {
-      "accion": "Ofrecer al COE de Manabí y Los Ríos apoyo subsidiario en ayuda y registro de damnificados.",
-      "porque": "Manabí acaba de declararse en emergencia provincial; La Hora reporta que damnificados de Los Ríos aún necesitan ayuda.",
-      "base_legal": "Art. 14, 21.4 y 68",
-      "fuentes": [
-        "5061dfdf90",
-        "5e44c7ee58",
-        "e8ec5acb5e"
-      ]
+      "fuentes": ["8409d19731", "dfc99cecd7", "3226c59a61"]
     }
   ],
   "narrativas": [
     {
+      "titulo": "Albergues llenos y miedo a dejar la casa",
+      "explicacion": "Hechos Ecuador pregunta dónde están los albergues, Extra muestra vecinos del cerro Santa Ana que no quieren evacuar y Paradis News habla de 203.000 damnificados sin casa en Año Nuevo; siguen desalojos en Súa y Ventanas. Riesgo directo para la Secretaría si la evacuación de 157.172 personas no tiene destino claro.",
+      "ids": ["ade25a5326", "fefdc73dbc", "ac57afa576", "0eca8c86e1", "e8ec5acb5e", "596815d3f0", "93bdcf3d25", "8c712aed9a"]
+    },
+    {
       "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "Medios argentinos y nacionales replican los 10 millones de afectados de Noboa, y hoy circulan 380.000, 385.000 y 395.000 afectados según el medio. Riesgo para la credibilidad de los reportes de la Secretaría si no se aclara qué mide cada cifra.",
-      "ids": [
-        "67188250d6",
-        "28a6c59704",
-        "3de70af07e",
-        "641b8e73c4",
-        "b86fbe5883",
-        "2c1e26a321",
-        "6ab75842ee",
-        "f76f5af8ec",
-        "6a8be41333",
-        "e68a5e8f1a"
-      ]
+      "explicacion": "Medios nacionales y extranjeros publican 112, 113 o 114 fallecidos y damnificados de 189.000 a 203.053, junto a los 10 millones de afectados que mencionó Noboa. Riesgo para la credibilidad de los reportes de la Secretaría si no se aclara el corte y qué mide cada cifra.",
+      "ids": ["67188250d6", "2c1e26a321", "c85b3aa22c", "31a24fe585", "c3f8910ad6", "c4f905f8d4", "60ba31a6aa", "267352d7a5", "ba5f503e6a"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "Vistazo, FM Mundo y El Diario cubren Jóvenes en Acción (300.000 cupos, USD 400 al mes); El Universo y El Diario, entregas de ayuda en Esmeraldas, Santa Ana y Portoviejo, y la vía E-15 recuperada. Oportunidad para mostrar el papel de la Secretaría en la ayuda.",
-      "ids": [
-        "4486ef086e",
-        "427535df4c",
-        "bd745d9c1f",
-        "1822b4058b",
-        "52912a0124",
-        "56986a12eb",
-        "13976c970f",
-        "af44ed4e5b",
-        "40d9a240ed",
-        "af186ae377",
-        "552d6529fd"
-      ]
+      "explicacion": "El Diario cubre Jóvenes en Acción (USD 400 al mes), El Universo y El Diario la ayuda en Santa Ana y Portoviejo, TC y Metro las brigadas del Biess, FM Mundo 186 máquinas en Manabí y Esmeraldas. Oportunidad para mostrar el papel de la Secretaría en la ayuda.",
+      "ids": ["bd745d9c1f", "1822b4058b", "56986a12eb", "13976c970f", "d1a4d012ee", "fc0ce34d25", "92e973121f", "af186ae377", "1df31a64e1", "613eda5ed7"]
+    },
+    {
+      "titulo": "¿Dónde estuvo la prevención?",
+      "explicacion": "Hechos Ecuador lo pregunta con el SitRep 175 de la Secretaría, Pia Global dice que El Niño no era sorpresa y El Comercio pide un plan concertado. Apunta a la Secretaría y al Gobierno central; oportunidad de mostrar lo hecho antes de la alerta roja.",
+      "ids": ["5a043273f6", "e5c6cb6c34", "70b6a22f20", "7d37cbc5df"]
     },
     {
       "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "La empujan Gregori Ecuador (12.833 vistas) y Punto de Partida en YouTube; hoy se suman La Hora (damnificados de Los Ríos sin ayuda) y Pia Global (El Niño no era sorpresa). Apunta al Gobierno central y alcanza a la Secretaría por la prevención y la llegada de la ayuda.",
-      "ids": [
-        "4c0ced1610",
-        "882a4c08f3",
-        "27fa56d50f",
-        "8a3fd801c8",
-        "5e44c7ee58",
-        "e5c6cb6c34",
-        "5a043273f6"
-      ]
+      "explicacion": "La empuja Gregori Ecuador (12.833 vistas) en YouTube; La Hora reporta damnificados de Los Ríos que aún necesitan ayuda. Apunta al Gobierno central y alcanza a la Secretaría por la llegada de la ayuda.",
+      "ids": ["4c0ced1610", "5e44c7ee58", "8a3fd801c8", "d96c480c47"]
     },
     {
       "titulo": "Crudo en el río y agua en riesgo",
-      "explicacion": "Ecuavisa y Teleamazonas: petróleo en casas y limpieza del derrame en Esmeraldas; El Mercurio y Metro: Cuenca sin agua; Diario Correo y Extra: Machala sin agua y con apagones de hasta 40 horas; La Hora: Quevedo con problemas de agua. Apunta a municipios, Petroecuador y empresas de servicios.",
-      "ids": [
-        "6bdfc1cfe2",
-        "f95a813ed3",
-        "12faaeb676",
-        "6978f26278",
-        "173149c865",
-        "2ca17e3ea4",
-        "5195980f66",
-        "73d0c2385e"
-      ]
-    },
-    {
-      "titulo": "Tras el agua llegan las enfermedades",
-      "explicacion": "Radio Pichincha reporta 933 casos de leptospirosis y Teleamazonas un récord de enfermedades por lluvias en Guayaquil; Ecuavisa, vecinos de Esmeraldas con picazón y diarrea por petróleo. Riesgo en albergues; oportunidad de mensajes preventivos con el MSP.",
-      "ids": [
-        "d4f32aee4b",
-        "5e336f1b17",
-        "6bdfc1cfe2",
-        "f8370d72c8"
-      ]
-    },
-    {
-      "titulo": "Albergues llenos y miedo a dejar la casa",
-      "explicacion": "El Comercio y Extra muestran familias del cerro Santa Ana que no quieren evacuar; Hechos Ecuador pregunta dónde están los albergues; El Diario, incertidumbre con el bono de arriendo en Manta. Con 157.172 personas por evacuar y nuevos desalojos en Súa y Ventanas, es riesgo directo para la Secretaría.",
-      "ids": [
-        "fefdc73dbc",
-        "fa3f9f3358",
-        "ade25a5326",
-        "8c12ff4b22",
-        "b38c4443c3",
-        "0eca8c86e1",
-        "e8ec5acb5e",
-        "58c16c6c62",
-        "596815d3f0"
-      ]
+      "explicacion": "Teleamazonas y Ecuavisa muestran crudo en ríos y casas de Esmeraldas; Diario Extra, apagones de hasta 40 horas en Machala; La Hora, problemas de agua en Quevedo. Apunta a Petroecuador, municipios y empresas de servicios.",
+      "ids": ["f95a813ed3", "6bdfc1cfe2", "2ca17e3ea4", "5195980f66", "a12fed2fd6"]
     }
   ],
-  "rumores": [],
-  "hitos": [
+  "rumores": [
     {
-      "dia": "2026-12-31",
-      "titulo": "Manabí declarada en emergencia provincial",
-      "ids": [
-        "5061dfdf90"
-      ]
+      "titulo": "Video de huaico en Atacames",
+      "explicacion": "Circuló como deslave en Atacames un video grabado en Camaná, Perú (La República lo desmiente). Responder con el reporte oficial de afectaciones en Esmeraldas (arts. 61 y 72).",
+      "ids": ["3226c59a61"]
+    },
+    {
+      "titulo": "El Niño sería manipulado (HAARP)",
+      "explicacion": "Videos y comentarios de poco alcance atribuyen las lluvias a manipulación del clima. Responder con la explicación técnica del Inamhi sobre el calentamiento del mar (arts. 61 y 72).",
+      "ids": ["dd0aba57fa", "74d185bbc7", "e0436696e7"]
     }
-  ]
+  ],
+  "hitos": []
 }
