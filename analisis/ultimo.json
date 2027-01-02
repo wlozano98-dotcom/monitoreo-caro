@@ -1,81 +1,79 @@
 {
   "vinetas": [
-    "En 24 h hubo 68 notas y 73 videos, frente a 141 y 106; no hay datos de X, TikTok ni Facebook.",
-    "El balance SNGR de 114 fallecidos domina, pero videos aún citan 111 a 113 y damnificados de 203.053 a 206.501.",
-    "Radio Pichincha: Noboa adelantó elecciones por El Niño y ahora dice que nadie esperaba su magnitud; reabre la prevención.",
-    "Toque de queda de 00:00 a 05:00, del 4 al 10 de enero, en seis provincias; el ajuste pide coordinar con la SNGR."
+    "Balance difiere: DW y El Comercio dan 114 fallecidos; Infobae ya 116; El Comercio publicó además 89 y 91.",
+    "Cobertura cae a la mitad: 63 piezas de medios en 24 h frente a 136 ayer; tono casi todo neutro.",
+    "Extra: habitantes de Montecristi arriesgan la vida cruzando el río para conseguir alimentos; La Hora ya reportaba Los Ríos sin ayuda.",
+    "Atacames: El Universo dio por concluida la búsqueda el 1 de enero; Extra dice hoy que siguen buscando una familia."
   ],
   "fuentes_vinetas": [
+    ["f83c4342e7", "232229c0cb", "1398ee6f48", "8ca17c9612", "7b2b8104ca", "4391429acb", "a0a4cb5479"],
     [],
-    ["1398ee6f48", "55aeafacf1", "0b43a7c4bd", "0329b8ed14", "24aef10727", "37937a9128", "90f2fd3566", "be47e93a00"],
-    ["771c39643c", "5a043273f6"],
-    ["a0a4cb5479", "c50fb333bb", "40ad95f015"]
+    ["4c921054d9", "5e44c7ee58"],
+    ["0e52ce7748", "e6dc976855"]
   ],
   "acciones": [
     {
-      "accion": "Publicar con el COE los 45 albergues y cómo evacuar durante el toque de queda",
-      "porque": "Hay 2.922 personas en 45 albergues frente a 157.172 con orden de evacuar; el toque de queda rige del 4 al 10 de enero.",
-      "base_legal": "Art. 13, 29 y 61",
-      "fuentes": ["6e8dffb768", "ce5ea83093", "1cadc64c2d", "a0a4cb5479", "c50fb333bb", "189cb6e66a"]
+      "accion": "Pedir al COE de Manabí verificar el aislamiento en Montecristi y ofrecer apoyo subsidiario.",
+      "porque": "Extra reporta habitantes de Montecristi cruzando el río para conseguir alimentos; Manabí está en emergencia provincial.",
+      "base_legal": "Art. 14, 21.4 y 29",
+      "fuentes": ["4c921054d9", "d5e247bf2d"]
     },
     {
-      "accion": "Publicar ficha del último SitRep: qué mide cada cifra, su corte y diferencias",
-      "porque": "Circulan 111, 112, 113 y 114 fallecidos; El Comercio da 89 y 91 muertes para las mismas seis provincias.",
+      "accion": "Publicar por provincia los albergues abiertos y su capacidad para quienes deben evacuar.",
+      "porque": "2.922 personas en 45 albergues frente a 157.172 con orden de evacuar; canales de YouTube preguntan si la evacuación llegó tarde.",
+      "base_legal": "Art. 14, 61 y 64.6",
+      "fuentes": ["6e8dffb768", "ce5ea83093", "1cadc64c2d", "c746670710"]
+    },
+    {
+      "accion": "Difundir hoy el balance con su hora de corte y aclarar 114 frente a 116.",
+      "porque": "Infobae y un medio dominicano dan 116 muertos; DW, Yahoo y El Comercio 114; El Comercio publicó 89 y 91 para seis provincias.",
       "base_legal": "Art. 61 y 72",
-      "fuentes": ["0b43a7c4bd", "0329b8ed14", "24aef10727", "1398ee6f48", "4391429acb", "a0a4cb5479"]
-    },
-    {
-      "accion": "Preparar para Carolina cronología de alertas SNGR desde el 29 de agosto, para medios",
-      "porque": "Radio Pichincha cuestiona la prevención del Gobierno; Hechos Ecuador (756 vistas) pregunta a la SNGR dónde estuvo la prevención.",
-      "base_legal": "Art. 61, 72 y 76.1",
-      "fuentes": ["771c39643c", "5a043273f6", "c746670710", "60ba31a6aa"]
+      "fuentes": ["8ca17c9612", "7b2b8104ca", "f83c4342e7", "232229c0cb", "4391429acb", "a0a4cb5479"]
     }
   ],
   "narrativas": [
     {
       "titulo": "Las cifras oficiales no cuadran",
-      "explicacion": "El balance de 114 fallecidos y 403.325 afectados domina, pero videos y medios extranjeros siguen con 111, 112 o 113, damnificados de 189.000 a 206.501, los 10 millones que mencionó Noboa y, en El Comercio, 89 y 91 muertes para las mismas seis provincias. Riesgo para la credibilidad de los reportes de la Secretaría si no se explica qué mide cada cifra y su corte.",
-      "ids": ["0b43a7c4bd", "0329b8ed14", "c3f8910ad6", "24aef10727", "a96715c322", "c716740508", "37937a9128", "90f2fd3566", "be47e93a00", "c4f905f8d4", "267352d7a5", "c85b3aa22c", "3e72d6bac6", "4391429acb", "a0a4cb5479"]
-    },
-    {
-      "titulo": "¿Dónde estuvo la prevención?",
-      "explicacion": "Radio Pichincha contrasta el adelanto electoral por El Niño con la frase de Noboa de que nadie esperaba su magnitud; Hechos Ecuador lo pregunta con el SitRep 175, Pia Global dice que no era sorpresa y El Comercio pide un plan. Apunta al Gobierno central, a la Secretaría y al Municipio de Guayaquil; oportunidad de mostrar lo hecho desde la alerta roja.",
-      "ids": ["771c39643c", "5a043273f6", "c746670710", "e5c6cb6c34", "7d37cbc5df", "ae3bee0cbd", "f4ee4897b4"]
+      "explicacion": "Conviven 111, 112, 113, 114 y ya 116 fallecidos (Infobae, NoticiasEn30), damnificados de 203.053 a 206.501 y, en El Comercio, 89 y 91 muertes para las mismas seis provincias; en Atacames un medio da por cerrada la búsqueda y otro dice que sigue. Riesgo para la credibilidad de los reportes de la Secretaría si no se explica el corte de cada cifra.",
+      "ids": ["8ca17c9612", "617c316121", "7b2b8104ca", "4580230e43", "5f4dffe05e", "4391429acb", "a0a4cb5479", "0b43a7c4bd", "24aef10727", "0329b8ed14", "37937a9128", "0e52ce7748", "e6dc976855"]
     },
     {
       "titulo": "¿Dónde están los albergues? Miedo a dejar la casa",
-      "explicacion": "Medios y canales de YouTube contrastan 2.922 albergados en 45 albergues con 157.172 personas con orden de evacuar; Paradis News (7.673 vistas) habla de 203.000 damnificados sin casa y El Diario de familias de Manta con miedo a nuevas inundaciones. Riesgo directo para la Secretaría si la evacuación no tiene destino claro.",
-      "ids": ["ce5ea83093", "69b31c840f", "6e8dffb768", "0e25b95aef", "ac57afa576", "ea283b7754", "1cadc64c2d", "972219717e"]
-    },
-    {
-      "titulo": "El presidente y el Estado no aparecen",
-      "explicacion": "Comentarios en Jimmy Jairala, Hechos Ecuador y Paradis News acusan a Noboa de estar ausente; La Hora reporta damnificados de Los Ríos que aún necesitan ayuda. Apunta al Gobierno central; alcanza a la Secretaría por la llegada de la ayuda.",
-      "ids": ["f4ee4897b4", "f6a25fc36d", "88920f961f", "4d14860d08", "5e44c7ee58", "8a3fd801c8"]
+      "explicacion": "Medios y canales de YouTube contrastan 2.922 albergados en 45 albergues con 157.172 personas con orden de evacuar; Paradis News (7.673 vistas) habla de 203.000 damnificados sin casa y Última Respuesta TV pregunta si la evacuación debió ser antes. Riesgo directo para la Secretaría si la evacuación no tiene destino claro.",
+      "ids": ["6e8dffb768", "ce5ea83093", "0e25b95aef", "ac57afa576", "1cadc64c2d", "c746670710", "2be9f71084", "9251274f8a"]
     },
     {
       "titulo": "El Gobierno llega con bonos y brigadas",
-      "explicacion": "El Universo y El Diario reportan más de USD 25 millones en bonos; Infobae, El Universo y El Diario el plan para el turismo, y el toque de queda ajustado para proteger evacuaciones. Oportunidad para mostrar el papel de la Secretaría en la respuesta.",
-      "ids": ["8418bdbc2f", "ee991514ae", "da656e4ff7", "0948462eaa", "c30fa78ea1", "60a5fe0535", "613eda5ed7", "ffc628de28"]
+      "explicacion": "El Universo y El Diario reportan más de USD 25 millones en bonos; Infobae, El Universo y Panorama el plan para el turismo; TC y Metro las brigadas del Biess, y Radio Pichincha el toque de queda ajustado para coordinar con la Secretaría. Oportunidad para mostrar el papel de la Secretaría en la respuesta.",
+      "ids": ["8418bdbc2f", "ee991514ae", "da656e4ff7", "4d11a17d3b", "0948462eaa", "d1a4d012ee", "fc0ce34d25", "c50fb333bb", "ffc628de28", "92e973121f"]
+    },
+    {
+      "titulo": "¿Dónde estuvo la prevención?",
+      "explicacion": "Radio Pichincha contrasta el adelanto electoral por El Niño con la frase de Noboa de que nadie esperaba su magnitud; Hechos Ecuador lo pregunta con el SitRep 175 y El Universo repasa los problemas de Guayaquil. Apunta al Gobierno central, a la Secretaría y al Municipio de Guayaquil; oportunidad de mostrar lo hecho desde la alerta roja.",
+      "ids": ["771c39643c", "5a043273f6", "f4ee4897b4", "c746670710", "ae3bee0cbd"]
     },
     {
       "titulo": "La ayuda llega por solidaridad ciudadana",
-      "explicacion": "Una opinión en El Universo dice que la ayuda que llega es espontánea; Infobae y Radio Mitre cubren la red empresarial de donaciones y El Diario a la Fundación Río Manta («Ya estamos cansados»). Apunta a sociedad civil y empresas; oportunidad para que la Secretaría oriente cómo y dónde donar.",
-      "ids": ["6138178f19", "c9ae9f99d8", "1ea0280c45", "39b64459ca", "6e283567f1"]
+      "explicacion": "Una opinión en El Universo dice que la ayuda que llega es espontánea; Infobae y Radio Mitre cubren la red empresarial de donaciones y Teleamazonas los museos de Quito que reciben donaciones. Apunta a sociedad civil y empresas; oportunidad para que la Secretaría oriente cómo y dónde donar.",
+      "ids": ["6138178f19", "c9ae9f99d8", "1ea0280c45", "b5fe6dd3e0", "6e283567f1"]
+    },
+    {
+      "titulo": "El presidente y el Estado no aparecen",
+      "explicacion": "Extra muestra a vecinos de Montecristi cruzando el río por alimentos y La Hora a damnificados de Los Ríos que aún necesitan ayuda; comentarios en Jimmy Jairala, Hechos Ecuador y Paradis News acusan a Noboa de ausencia. Apunta al Gobierno central; alcanza a la Secretaría por la llegada de la ayuda.",
+      "ids": ["4c921054d9", "5e44c7ee58", "f4ee4897b4", "f6a25fc36d", "88920f961f", "4d14860d08", "d8be81cead"]
     }
   ],
   "rumores": [
     {
       "titulo": "Video de huaico en Atacames es de Perú",
-      "explicacion": "La República desmiente que el video de un huaico en Atacames sea de Ecuador: fue grabado en Camaná, Perú. Respuesta sugerida: remitir a los reportes oficiales de la Secretaría sobre Esmeraldas (arts. 61 y 72).",
+      "explicacion": "La República verificó que el video atribuido a Atacames se grabó en Camaná, Perú. Responder con la información oficial de lo ocurrido en Atacames-Súa (arts. 61 y 72).",
       "ids": ["3226c59a61"]
     },
     {
-      "titulo": "El Niño y el clima serían manipulados",
-      "explicacion": "Un video sobre HAARP y un comentario en Hechos Ecuador sugieren que el fenómeno es artificial; alcance muy bajo. Si crece, responder con información técnica del Inamhi y la Secretaría (arts. 61 y 72).",
+      "titulo": "El clima de El Niño está siendo manipulado",
+      "explicacion": "Cuentas pequeñas en YouTube hablan de HAARP y manipulación del clima; alcance mínimo. Si crece, responder con la explicación técnica del Inamhi y el Erfen (arts. 61 y 72).",
       "ids": ["dd0aba57fa", "e0436696e7"]
     }
   ],
-  "hitos": [
-    {"dia": "2027-01-01", "titulo": "Decreto 576 ajusta toque de queda en seis provincias", "ids": ["40ad95f015", "c50fb333bb", "ffc628de28"]}
-  ]
+  "hitos": []
 }
